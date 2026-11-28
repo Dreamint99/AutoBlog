@@ -10,6 +10,21 @@ URL = "https://probashiinfo.com/paaspeaartt-nbaayn-phi-2026-6000-8500-ttaakaa-tt
 MARK = "<!-- pbd-seo-w1128 -->"
 mode = sys.argv[1] if len(sys.argv) > 1 else "--dump"
 c.ensure_snippet()
+if mode == "--unwrap":
+    # broken internal links (404 targets) -> keep anchor text, drop the <a>
+    import re
+    FIX = [("https://probashiinfo.com/singgaapur-oyaark-bhisaa-khrc-2026-1-40-1-60-laakh-ttaakaa-laagbe/", "/singapore-housing-guide"),
+           ("https://probashiinfo.com/remittance-channels-2026-safe-ways-fees-bonus/", "/remittance-tax-guide-bangladesh")]
+    for u, href in FIX:
+        pst = c.find_post(u)
+        if not pst: print("no post", u); continue
+        r0 = pst["content"]["raw"]
+        r1, n = re.subn(r'<a [^>]*href="' + re.escape(href) + r'"[^>]*>(.*?)</a>', r"\1", r0, flags=re.S)
+        print("#", pst["id"], u, "links", n, "len", len(r0), "->", len(r1))
+        if n:
+            w = c.wp("POST", f"wp/v2/posts/{pst['id']}", json={"content": r1})
+            print("  write", w.status_code)
+    sys.exit(0)
 post = c.find_post(URL)
 if not post: print("no post", URL); sys.exit(1)
 m = post.get("meta") or {}
