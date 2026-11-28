@@ -1,0 +1,36 @@
+"""Weekly audit 2026-11-28: fact rewrite of the passport renewal fee post (wrong Indian 'Tatkal'/36-60 page data).
+  python wp_seo_w1128.py --dump      # print raw content + title + Rank Math meta (rollback source)
+  python wp_seo_w1128.py --apply     # write data/w1128_content.html + title + Rank Math title/description
+  python wp_seo_w1128.py --rollback  # restore from data/w1128_backup.json
+Slug is never changed."""
+import json, os, sys
+import wp_ctr as c
+HERE = os.path.dirname(os.path.abspath(__file__))
+URL = "https://probashiinfo.com/paaspeaartt-nbaayn-phi-2026-6000-8500-ttaakaa-ttaattkaal-2000-ttaakaa/"
+MARK = "<!-- pbd-seo-w1128 -->"
+mode = sys.argv[1] if len(sys.argv) > 1 else "--dump"
+c.ensure_snippet()
+post = c.find_post(URL)
+if not post: print("no post", URL); sys.exit(1)
+m = post.get("meta") or {}
+raw = post["content"]["raw"]
+print("#", post["id"], post["slug"], "len", len(raw), "modified", post.get("modified"))
+print("TITLE", post["title"]["raw"]); print("RM_TITLE", m.get("rank_math_title", "")); print("RM_DESC", m.get("rank_math_description", ""))
+if mode == "--dump":
+    print("=====RAW BEGIN=====\n" + raw + "\n=====RAW END====="); sys.exit(0)
+if mode == "--apply":
+    if MARK in raw: print("= already applied"); sys.exit(0)
+    spec = json.load(open(os.path.join(HERE, "data", "w1128.json"), encoding="utf-8"))
+    content = open(os.path.join(HERE, "data", "w1128_content.html"), encoding="utf-8").read()
+    body = {"content": MARK + "\n" + content, "title": spec["h1"],
+            "meta": {"rank_math_title": spec["title"], "rank_math_description": spec["description"]}}
+elif mode == "--rollback":
+    b = json.load(open(os.path.join(HERE, "data", "w1128_backup.json"), encoding="utf-8"))
+    body = {"content": b["content"], "title": b["post_title"],
+            "meta": {"rank_math_title": b["rank_math_title"], "rank_math_description": b["rank_math_description"]}}
+else:
+    print("unknown mode"); sys.exit(1)
+r = c.wp("POST", f"wp/v2/posts/{post['id']}", json=body)
+print("write", mode, r.status_code)
+if not r.ok: print(r.text[:300]); sys.exit(1)
+print("done", mode)
