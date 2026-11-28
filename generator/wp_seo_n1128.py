@@ -25,6 +25,12 @@ for p in spec:
         cur["content"] = raw
         print("=====JSON BEGIN=====\n" + json.dumps(cur, ensure_ascii=False) + "\n=====JSON END=====")
         continue
+    if mode in ("--alt", "--altrollback"):
+        fm = post.get("featured_media"); med = c.wp("GET", f"wp/v2/media/{fm}", params={"context": "edit"})
+        print("OLD_ALT", fm, med.json().get("alt_text", "") if med.ok else med.status_code)
+        new = p["image_alt"] if mode == "--alt" else p["image_alt_old"]
+        rm = c.wp("POST", f"wp/v2/media/{fm}", json={"alt_text": new}); print("  alt write", fm, rm.status_code)
+        continue
     b = next(x for x in bk if x["id"] == post["id"])
     if mode == "--apply":
         if cur["sha"] != b["sha"]:
