@@ -59,7 +59,7 @@ jobs:
           LIMIT: ${{ github.event.inputs.limit || '25' }}
           REDO_BEFORE: ${{ github.event.inputs.redo_before }}
         run: |
-          case "$LIMIT" in w1128dump) python wp_seo_w1128.py --dump; exit 0;; w1128apply) python wp_seo_w1128.py --apply; exit 0;; w1128rollback) python wp_seo_w1128.py --rollback; exit 0;; w1128fix2) python wp_seo_w1128.py --fix2; exit 0;; w1128unwrap) python wp_seo_w1128.py --unwrap; exit 0;; esac
+          case "$LIMIT" in n1128dump) python wp_seo_n1128.py --dump; exit 0;; n1128apply) python wp_seo_n1128.py --apply; exit 0;; n1128rollback) python wp_seo_n1128.py --rollback; exit 0;; w1128dump) python wp_seo_w1128.py --dump; exit 0;; w1128apply) python wp_seo_w1128.py --apply; exit 0;; w1128rollback) python wp_seo_w1128.py --rollback; exit 0;; w1128fix2) python wp_seo_w1128.py --fix2; exit 0;; w1128unwrap) python wp_seo_w1128.py --unwrap; exit 0;; esac
           if [ "${{ github.event.inputs.overrides }}" = "true" ] && [ "$LIMIT" = "rollback" ]; then
             python wp_seo_n1127.py --rollback
             exit 0
