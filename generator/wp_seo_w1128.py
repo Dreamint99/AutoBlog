@@ -28,6 +28,21 @@ elif mode == "--rollback":
     b = json.load(open(os.path.join(HERE, "data", "w1128_backup.json"), encoding="utf-8"))
     body = {"content": b["content"], "title": b["post_title"],
             "meta": {"rank_math_title": b["rank_math_title"], "rank_math_description": b["rank_math_description"]}}
+elif mode == "--fix2":
+    # second pass: inline FAQPage JSON-LD (same pattern as wp_faq_boost), excerpt (og/twitter description), featured image alt
+    spec = json.load(open(os.path.join(HERE, "data", "w1128.json"), encoding="utf-8"))
+    faq = open(os.path.join(HERE, "data", "w1128_faq.json"), encoding="utf-8").read().strip()
+    print("OLD_EXCERPT", post.get("excerpt", {}).get("raw", ""))
+    body = {"excerpt": spec["excerpt"]}
+    if '"FAQPage"' not in raw:
+        body["content"] = raw.rstrip() + '\n<script type="application/ld+json">' + faq + '</script>\n'
+    fm = post.get("featured_media")
+    if fm:
+        med = c.wp("GET", f"wp/v2/media/{fm}", params={"context": "edit"})
+        if med.ok:
+            print("OLD_ALT", fm, med.json().get("alt_text", ""))
+            rm = c.wp("POST", f"wp/v2/media/{fm}", json={"alt_text": spec["image_alt"]})
+            print("alt write", rm.status_code)
 else:
     print("unknown mode"); sys.exit(1)
 r = c.wp("POST", f"wp/v2/posts/{post['id']}", json=body)
