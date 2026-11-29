@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-08-28..2026-11-26",
+ "source": "Search Console API 2026-08-29..2026-11-27",
  "pages": [
   {
    "url": "https://visapoint.net/visa-check/romania",
@@ -245,8 +245,89 @@
    "ctr": 0.0294
   },
   {
+   "url": "https://visapoint.net/passport-index",
+   "impressions": 113,
+   "clicks": 1,
+   "queries": [
+    [
+     "passport index",
+     16,
+     0,
+     34.8
+    ],
+    [
+     "visa index",
+     14,
+     0,
+     32.8
+    ],
+    [
+     "index visa",
+     5,
+     0,
+     27.4
+    ],
+    [
+     "index passport",
+     4,
+     0,
+     36.2
+    ],
+    [
+     "passport ranking",
+     4,
+     0,
+     42.2
+    ],
+    [
+     "passport index 2026",
+     3,
+     0,
+     56
+    ],
+    [
+     "visaindex",
+     3,
+     0,
+     29
+    ],
+    [
+     "global passport index",
+     2,
+     0,
+     37
+    ],
+    [
+     "index of /passport",
+     2,
+     0,
+     35.5
+    ],
+    [
+     "passeport ranking",
+     2,
+     0,
+     58
+    ],
+    [
+     "passport",
+     2,
+     0,
+     10.5
+    ],
+    [
+     "passport global ranking",
+     2,
+     0,
+     60.5
+    ]
+   ],
+   "position": 34.9,
+   "ctr": 0.0088
+  },
+  {
    "url": "https://visapoint.net/",
-   "impressions": 111,
+   "impressions": 112,
    "clicks": 4,
    "queries": [
     [
@@ -322,89 +403,8 @@
      35
     ]
    ],
-   "position": 26.4,
-   "ctr": 0.036
-  },
-  {
-   "url": "https://visapoint.net/passport-index",
-   "impressions": 109,
-   "clicks": 1,
-   "queries": [
-    [
-     "passport index",
-     16,
-     0,
-     34.8
-    ],
-    [
-     "visa index",
-     14,
-     0,
-     32.8
-    ],
-    [
-     "index visa",
-     5,
-     0,
-     27.4
-    ],
-    [
-     "index passport",
-     4,
-     0,
-     36.2
-    ],
-    [
-     "passport ranking",
-     4,
-     0,
-     42.2
-    ],
-    [
-     "visaindex",
-     3,
-     0,
-     29
-    ],
-    [
-     "global passport index",
-     2,
-     0,
-     37
-    ],
-    [
-     "index of /passport",
-     2,
-     0,
-     35.5
-    ],
-    [
-     "passeport ranking",
-     2,
-     0,
-     58
-    ],
-    [
-     "passport",
-     2,
-     0,
-     10.5
-    ],
-    [
-     "passport global ranking",
-     2,
-     0,
-     60.5
-    ],
-    [
-     "passport ranking 2022",
-     2,
-     0,
-     50
-    ]
-   ],
-   "position": 34.6,
-   "ctr": 0.0092
+   "position": 26.2,
+   "ctr": 0.0357
   },
   {
    "url": "https://visapoint.net/visa-check/moldova",
@@ -1049,6 +1049,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/about",
+   "impressions": 31,
+   "clicks": 0,
+   "queries": [
+    [
+     "visapoint",
+     7,
+     0,
+     6.3
+    ],
+    [
+     "visa point",
+     1,
+     0,
+     23
+    ]
+   ],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/visa-checker",
    "impressions": 31,
    "clicks": 0,
@@ -1109,27 +1130,6 @@
     ]
    ],
    "position": 21.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/about",
-   "impressions": 30,
-   "clicks": 0,
-   "queries": [
-    [
-     "visapoint",
-     7,
-     0,
-     6.3
-    ],
-    [
-     "visa point",
-     1,
-     0,
-     23
-    ]
-   ],
-   "position": 7.2,
    "ctr": 0.0
   },
   {
@@ -1969,6 +1969,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/contact",
+   "impressions": 17,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/passport/sao-tome-and-principe",
    "impressions": 17,
    "clicks": 0,
@@ -2107,11 +2115,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://visapoint.net/contact",
+   "url": "https://visapoint.net/disclaimer",
    "impressions": 16,
    "clicks": 0,
    "queries": [],
-   "position": 6.9,
+   "position": 6.2,
    "ctr": 0.0
   },
   {
@@ -2151,14 +2159,6 @@
    "queries": [],
    "position": 5.2,
    "ctr": 0.0667
-  },
-  {
-   "url": "https://visapoint.net/disclaimer",
-   "impressions": 15,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.5,
-   "ctr": 0.0
   },
   {
    "url": "https://visapoint.net/malaysia-work-visa-2026-costs-requirements-bmet-guide",
@@ -2827,6 +2827,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/travel-map",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/tunisia-to-netherlands-work-permit-2026-step-by-step-guide-s",
    "impressions": 10,
    "clicks": 0,
@@ -2960,14 +2968,6 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/travel-map",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.4,
    "ctr": 0.0
   },
   {
@@ -3804,6 +3804,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/countries/poland",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/e-visa-countries-for-indians-2026-5-best-destinations",
    "impressions": 4,
    "clicks": 0,
@@ -4121,14 +4129,6 @@
     ]
    ],
    "position": 31.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/countries/poland",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.7,
    "ctr": 0.0
   },
   {

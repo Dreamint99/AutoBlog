@@ -1,14 +1,14 @@
 {
- "source": "Search Console API 2026-08-28..2026-11-26",
+ "source": "Search Console API 2026-08-29..2026-11-27",
  "pages": [
   {
    "url": "https://countly.net/",
-   "impressions": 272,
+   "impressions": 260,
    "clicks": 2,
    "queries": [
     [
      "countly",
-     27,
+     28,
      0,
      42.3
     ],
@@ -67,24 +67,24 @@
      66
     ],
     [
-     "numbers matter gmbh",
-     1,
-     0,
-     82
-    ],
-    [
      "numbers only",
      1,
      0,
      87
+    ],
+    [
+     "numbers only inc",
+     1,
+     0,
+     85
     ]
    ],
-   "position": 29.5,
-   "ctr": 0.0074
+   "position": 28.2,
+   "ctr": 0.0077
   },
   {
    "url": "https://countly.net/top-21-richest-people-in-greece-2026",
-   "impressions": 121,
+   "impressions": 118,
    "clicks": 0,
    "queries": [
     [
@@ -94,7 +94,7 @@
      26
     ]
    ],
-   "position": 8.1,
+   "position": 8.2,
    "ctr": 0.0
   },
   {
@@ -272,27 +272,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-82-richest-people-in-canada-2026",
-   "impressions": 27,
-   "clicks": 0,
-   "queries": [
-    [
-     "richard warke net worth",
-     14,
-     0,
-     18
-    ],
-    [
-     "site:countly.net",
-     2,
-     0,
-     28
-    ]
-   ],
-   "position": 14.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/currency-converter",
    "impressions": 26,
    "clicks": 0,
@@ -359,24 +338,45 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-100-richest-people-in-russia-2026",
+   "url": "https://countly.net/top-82-richest-people-in-canada-2026",
    "impressions": 25,
    "clicks": 0,
    "queries": [
     [
-     "forbes russia top 100",
-     2,
+     "richard warke net worth",
+     14,
      0,
-     50.5
+     18
     ],
     [
      "site:countly.net",
      2,
      0,
-     18
+     28
     ]
    ],
-   "position": 15.2,
+   "position": 15.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-100-richest-people-in-russia-2026",
+   "impressions": 24,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     18
+    ],
+    [
+     "forbes russia top 100",
+     1,
+     0,
+     48
+    ]
+   ],
+   "position": 13.7,
    "ctr": 0.0
   },
   {
@@ -525,7 +525,7 @@
   },
   {
    "url": "https://countly.net/top-71-richest-people-in-brazil-2026",
-   "impressions": 18,
+   "impressions": 17,
    "clicks": 0,
    "queries": [
     [
@@ -541,7 +541,7 @@
      24
     ]
    ],
-   "position": 7.7,
+   "position": 7.6,
    "ctr": 0.0
   },
   {
@@ -578,8 +578,23 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/tiktok-users-by-country-2026-top-rankings-growth-trends",
+   "impressions": 15,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     53
+    ]
+   ],
+   "position": 15.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/top-54-richest-people-in-singapore-2026",
-   "impressions": 16,
+   "impressions": 15,
    "clicks": 0,
    "queries": [
     [
@@ -601,43 +616,7 @@
      79
     ]
    ],
-   "position": 22.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/tiktok-users-by-country-2026-top-rankings-growth-trends",
-   "impressions": 15,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     53
-    ]
-   ],
-   "position": 15.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-e388",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     80.5
-    ],
-    [
-     "how many people are on pinterest",
-     1,
-     0,
-     14
-    ]
-   ],
-   "position": 25.6,
+   "position": 23.8,
    "ctr": 0.0
   },
   {
@@ -743,6 +722,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-e388",
+   "impressions": 13,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     80.5
+    ],
+    [
+     "how many people are on pinterest",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 22.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/richest-people-in-the-world-2026-net-worth-rankings-trends",
    "impressions": 13,
    "clicks": 0,
@@ -836,33 +836,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-100-richest-people-in-india-2026",
-   "impressions": 11,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     15
-    ],
-    [
-     "india richest man 2026 top 100",
-     1,
-     0,
-     77
-    ],
-    [
-     "top 100 richest person in india",
-     1,
-     0,
-     24
-    ]
-   ],
-   "position": 16.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/topic/internet",
    "impressions": 11,
    "clicks": 0,
@@ -932,6 +905,78 @@
     ]
    ],
    "position": 20.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-100-richest-people-in-india-2026",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     15
+    ],
+    [
+     "india richest man 2026 top 100",
+     1,
+     0,
+     77
+    ],
+    [
+     "top 100 richest person in india",
+     1,
+     0,
+     24
+    ]
+   ],
+   "position": 17.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-universities-in-bangladesh-2026-ranking-guide",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     13
+    ],
+    [
+     "dhaka international university ranking in bangladesh",
+     1,
+     0,
+     2
+    ],
+    [
+     "dhaka university world ranking 2026",
+     1,
+     0,
+     62
+    ],
+    [
+     "qs ranking 2026 bangladesh",
+     1,
+     0,
+     62
+    ],
+    [
+     "qs world university rankings 2026 bangladesh",
+     1,
+     0,
+     66
+    ],
+    [
+     "top 10 university in bangladesh world ranking 2026",
+     1,
+     0,
+     49
+    ]
+   ],
+   "position": 36.3,
    "ctr": 0.0
   },
   {
@@ -1025,45 +1070,6 @@
     ]
    ],
    "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-universities-in-bangladesh-2026-ranking-guide",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     13
-    ],
-    [
-     "dhaka university world ranking 2026",
-     1,
-     0,
-     62
-    ],
-    [
-     "qs ranking 2026 bangladesh",
-     1,
-     0,
-     62
-    ],
-    [
-     "qs world university rankings 2026 bangladesh",
-     1,
-     0,
-     66
-    ],
-    [
-     "top 10 university in bangladesh world ranking 2026",
-     1,
-     0,
-     49
-    ]
-   ],
-   "position": 40.1,
    "ctr": 0.0
   },
   {
@@ -1359,14 +1365,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-linkedin-users-are-there-in-2026-global-by-country",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [],
-   "position": 67.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/how-many-paypal-users-are-there-in-2026-global-by-country",
    "impressions": 5,
    "clicks": 0,
@@ -1385,21 +1383,6 @@
     ]
    ],
    "position": 40.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-shopify-stores-are-there-in-2026-global-by-country",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     67
-    ]
-   ],
-   "position": 30.4,
    "ctr": 0.0
   },
   {
@@ -1513,6 +1496,21 @@
     ]
    ],
    "position": 28.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-shopify-stores-are-there-in-2026-global-by-country",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     67
+    ]
+   ],
+   "position": 36.5,
    "ctr": 0.0
   },
   {
@@ -1638,6 +1636,14 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-linkedin-users-are-there-in-2026-global-by-country",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 59.0,
    "ctr": 0.0
   },
   {
