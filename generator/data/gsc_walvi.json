@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-08-29..2026-11-27",
+ "source": "Search Console API 2026-08-30..2026-11-28",
  "pages": [
   {
    "url": "https://visapoint.net/visa-check/romania",
@@ -245,6 +245,87 @@
    "ctr": 0.0294
   },
   {
+   "url": "https://visapoint.net/",
+   "impressions": 115,
+   "clicks": 4,
+   "queries": [
+    [
+     "visapoint",
+     17,
+     1,
+     14.5
+    ],
+    [
+     "visa index",
+     9,
+     0,
+     47.2
+    ],
+    [
+     "abroad visa point",
+     8,
+     0,
+     46.9
+    ],
+    [
+     "immigration point",
+     4,
+     0,
+     3.8
+    ],
+    [
+     "visa point",
+     4,
+     0,
+     46.5
+    ],
+    [
+     "all country visa check website",
+     3,
+     0,
+     57.3
+    ],
+    [
+     "all countries visa apply",
+     2,
+     0,
+     72
+    ],
+    [
+     "check my visa",
+     1,
+     0,
+     30
+    ],
+    [
+     "check passport visa",
+     1,
+     0,
+     57
+    ],
+    [
+     "check visa requirements for countries",
+     1,
+     0,
+     64
+    ],
+    [
+     "expat work permit verification",
+     1,
+     0,
+     51
+    ],
+    [
+     "index visa",
+     1,
+     0,
+     35
+    ]
+   ],
+   "position": 25.8,
+   "ctr": 0.0348
+  },
+  {
    "url": "https://visapoint.net/passport-index",
    "impressions": 113,
    "clicks": 1,
@@ -324,87 +405,6 @@
    ],
    "position": 34.9,
    "ctr": 0.0088
-  },
-  {
-   "url": "https://visapoint.net/",
-   "impressions": 112,
-   "clicks": 4,
-   "queries": [
-    [
-     "visapoint",
-     17,
-     1,
-     14.5
-    ],
-    [
-     "visa index",
-     9,
-     0,
-     47.2
-    ],
-    [
-     "abroad visa point",
-     6,
-     0,
-     59.2
-    ],
-    [
-     "immigration point",
-     4,
-     0,
-     3.8
-    ],
-    [
-     "visa point",
-     4,
-     0,
-     46.5
-    ],
-    [
-     "all country visa check website",
-     3,
-     0,
-     57.3
-    ],
-    [
-     "all countries visa apply",
-     2,
-     0,
-     72
-    ],
-    [
-     "check my visa",
-     1,
-     0,
-     30
-    ],
-    [
-     "check passport visa",
-     1,
-     0,
-     57
-    ],
-    [
-     "check visa requirements for countries",
-     1,
-     0,
-     64
-    ],
-    [
-     "expat work permit verification",
-     1,
-     0,
-     51
-    ],
-    [
-     "index visa",
-     1,
-     0,
-     35
-    ]
-   ],
-   "position": 26.2,
-   "ctr": 0.0357
   },
   {
    "url": "https://visapoint.net/visa-check/moldova",
@@ -945,7 +945,7 @@
   },
   {
    "url": "https://visapoint.net/slovenia-work-visa-processing-time-step-by-step-process-2026",
-   "impressions": 35,
+   "impressions": 36,
    "clicks": 1,
    "queries": [
     [
@@ -986,7 +986,7 @@
     ]
    ],
    "position": 6.2,
-   "ctr": 0.0286
+   "ctr": 0.0278
   },
   {
    "url": "https://visapoint.net/moldova-work-permit-2025-complete-guide-for-bangladeshi-workers",
@@ -1939,6 +1939,45 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/visa-check",
+   "impressions": 18,
+   "clicks": 0,
+   "queries": [
+    [
+     "visa open data",
+     2,
+     0,
+     30
+    ],
+    [
+     "all country visa check website",
+     1,
+     0,
+     7
+    ],
+    [
+     "mosaic visa sorgulama",
+     1,
+     0,
+     62
+    ],
+    [
+     "visa check online by passport number nepal",
+     1,
+     0,
+     68
+    ],
+    [
+     "visa validity check online",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 20.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/nepal-to-croatia-work-permit-2026-cost-process-salary-guide",
    "impressions": 17,
    "clicks": 1,
@@ -2057,45 +2096,6 @@
    "clicks": 0,
    "queries": [],
    "position": 6.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/visa-check",
-   "impressions": 17,
-   "clicks": 0,
-   "queries": [
-    [
-     "visa open data",
-     2,
-     0,
-     30
-    ],
-    [
-     "all country visa check website",
-     1,
-     0,
-     7
-    ],
-    [
-     "mosaic visa sorgulama",
-     1,
-     0,
-     62
-    ],
-    [
-     "visa check online by passport number nepal",
-     1,
-     0,
-     68
-    ],
-    [
-     "visa validity check online",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 17.6,
    "ctr": 0.0
   },
   {
@@ -2819,6 +2819,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/privacy",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/serbia-visa-from-bangladesh-2026-guide",
    "impressions": 10,
    "clicks": 0,
@@ -2921,14 +2929,6 @@
     ]
    ],
    "position": 9.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/privacy",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.7,
    "ctr": 0.0
   },
   {
@@ -3110,6 +3110,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/countries",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/latvia-work-visa-2026-processing-time-step-by-step-process",
    "impressions": 7,
    "clicks": 0,
@@ -3207,6 +3215,35 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/visa-check/turkey",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "how to check turkey visa original or fake",
+     1,
+     0,
+     7
+    ],
+    [
+     "how to check turkey visa status",
+     1,
+     0,
+     27
+    ]
+   ],
+   "position": 9.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/welder-salary-romania-2026-complete-gross-vs-net-savings",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/poland-work-permit-2025-complete-guide-for-bangladeshi-workers",
    "impressions": 6,
    "clicks": 1,
@@ -3266,14 +3303,6 @@
    "clicks": 0,
    "queries": [],
    "position": 4.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/countries",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -3467,35 +3496,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/visa-check/turkey",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "how to check turkey visa original or fake",
-     1,
-     0,
-     7
-    ],
-    [
-     "how to check turkey visa status",
-     1,
-     0,
-     27
-    ]
-   ],
-   "position": 10.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/welder-salary-romania-2026-complete-gross-vs-net-savings",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.7,
    "ctr": 0.0
   },
   {
@@ -4993,6 +4993,30 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/passport/afghanistan",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/passport/angola",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/passport/burundi",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/passport/cameroon",
    "impressions": 1,
    "clicks": 0,
@@ -5064,6 +5088,30 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/passport/liechtenstein",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/passport/malta",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/passport/mauritius",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/passport/palau",
    "impressions": 1,
    "clicks": 0,
@@ -5084,6 +5132,14 @@
     ]
    ],
    "position": 75.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/passport/slovakia",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {

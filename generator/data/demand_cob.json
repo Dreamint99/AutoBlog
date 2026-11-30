@@ -1,16 +1,22 @@
 {
- "_note": "Real queries (Search Console 2026-08-29..2026-11-27, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-08-30..2026-11-28, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
-   "impr": 76,
-   "pos": 9.0,
+   "impr": 92,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
    "q": "রোনান সুলিভান",
-   "impr": 57,
-   "pos": 10.2,
+   "impr": 60,
+   "pos": 10.3,
+   "src": "gsc"
+  },
+  {
+   "q": "বদিউর রহমান",
+   "impr": 49,
+   "pos": 9.2,
    "src": "gsc"
   },
   {
@@ -20,21 +26,21 @@
    "src": "gsc"
   },
   {
-   "q": "বদিউর রহমান",
-   "impr": 37,
-   "pos": 9.3,
-   "src": "gsc"
-  },
-  {
    "q": "jaya ahsan",
-   "impr": 34,
-   "pos": 13.9,
+   "impr": 37,
+   "pos": 13.3,
    "src": "gsc"
   },
   {
    "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
    "impr": 27,
    "pos": 9.3,
+   "src": "gsc"
+  },
+  {
+   "q": "badiur rahman",
+   "impr": 25,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
@@ -47,18 +53,6 @@
    "q": "বি বাড়িয়া জেলার আয়তন কত",
    "impr": 24,
    "pos": 9.4,
-   "src": "gsc"
-  },
-  {
-   "q": "national university post code",
-   "impr": 24,
-   "pos": 8,
-   "src": "gsc"
-  },
-  {
-   "q": "badiur rahman",
-   "impr": 21,
-   "pos": 8.9,
    "src": "gsc"
   },
   {
@@ -99,8 +93,14 @@
   },
   {
    "q": "সাভার উপজেলার আয়তন কত",
-   "impr": 18,
+   "impr": 19,
    "pos": 8.9,
+   "src": "gsc"
+  },
+  {
+   "q": "মুশফিকুর রহিম বয়স",
+   "impr": 18,
+   "pos": 11.1,
    "src": "gsc"
   },
   {
@@ -116,6 +116,12 @@
    "src": "gsc"
   },
   {
+   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
+   "impr": 14,
+   "pos": 8.2,
+   "src": "gsc"
+  },
+  {
    "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
    "impr": 14,
    "pos": 10.4,
@@ -128,15 +134,15 @@
    "src": "gsc"
   },
   {
-   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
-   "impr": 13,
-   "pos": 8.1,
-   "src": "gsc"
-  },
-  {
    "q": "fazlul qadir chaudhry",
    "impr": 11,
    "pos": 9.4,
+   "src": "gsc"
+  },
+  {
+   "q": "shobnom bubly",
+   "impr": 11,
+   "pos": 11,
    "src": "gsc"
   }
  ]

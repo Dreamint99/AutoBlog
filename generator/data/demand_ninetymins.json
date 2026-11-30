@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-08-29..2026-11-27, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-08-30..2026-11-28, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league standings",
@@ -28,6 +28,12 @@
   {
    "q": "la liga standings",
    "impr": 43150,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
+   "q": "fiba world cup 2026 berlin",
+   "impr": 35071,
    "pos": null,
    "src": "bingkw"
   },
@@ -82,12 +88,6 @@
   {
    "q": "english premier league",
    "impr": 11801,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "champions league draw 2026",
-   "impr": 10951,
    "pos": null,
    "src": "bingkw"
   },
@@ -164,6 +164,12 @@
    "src": "bingkw"
   },
   {
+   "q": "where to watch champions league",
+   "impr": 3144,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
    "q": "soccer world cup",
    "impr": 3004,
    "pos": null,
@@ -230,6 +236,12 @@
    "src": "bingkw"
   },
   {
+   "q": "fiba world cup 2026",
+   "impr": 2148,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
    "q": "champions league games today",
    "impr": 2044,
    "pos": null,
@@ -244,18 +256,6 @@
   {
    "q": "premier league games today",
    "impr": 1754,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "world cup winners",
-   "impr": 1735,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "rugby world cup",
-   "impr": 1641,
    "pos": null,
    "src": "bingkw"
   },
@@ -362,6 +362,12 @@
    "src": "bingkw"
   },
   {
+   "q": "champions league 2026-27 schedule",
+   "impr": 1139,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
    "q": "real madrid champions league",
    "impr": 1130,
    "pos": null,
@@ -374,12 +380,6 @@
    "src": "bingkw"
   },
   {
-   "q": "rugby league world cup",
-   "impr": 1074,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
    "q": "world cup schedule",
    "impr": 1067,
    "pos": null,
@@ -388,12 +388,6 @@
   {
    "q": "premier league today",
    "impr": 1048,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "uefa women's champions league",
-   "impr": 1006,
    "pos": null,
    "src": "bingkw"
   },
@@ -476,6 +470,12 @@
    "src": "bingkw"
   },
   {
+   "q": "champions league 2026",
+   "impr": 778,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
    "q": "us open tennis 2026 schedule",
    "impr": 2438,
    "pos": 9.4,
@@ -513,7 +513,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 357,
+   "impr": 358,
    "pos": 8.0,
    "src": "bing"
   },
@@ -818,13 +818,13 @@
    "src": "bing"
   },
   {
-   "q": "fifa 2026 group standings",
+   "q": "world cup 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "world cup 2026 group standings",
+   "q": "fifa 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
@@ -926,25 +926,25 @@
    "src": "bing"
   },
   {
-   "q": "what time are england playing today",
-   "impr": 11,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
    "q": "saff cup",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "monaco vs auxerre",
+   "q": "what time are england playing today",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
    "q": "paris saint-germain vs as roma",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "monaco vs auxerre",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
