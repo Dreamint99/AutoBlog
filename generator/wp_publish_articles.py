@@ -1,6 +1,8 @@
 """Publish hand-written, fact-checked probashiinfo articles from articles/probashiinfo/*.json.
 
 Each JSON file: {slug, title, description, focus_keyword, categories:[ids], tags:[names], content (HTML)}.
+Optional: featured_image (path relative to articles/probashiinfo/) + image_alt -> uploaded to the media
+library and set as the new post's featured image (only for posts this script creates).
 Only CREATES new posts: if a post with the slug already exists (any status) it is skipped, so existing
 posts/slugs are never changed. Sets Rank Math title/description/focus keyword (meta keys exposed by the
 "AutoBlog Rank Math REST meta" snippet, see wp_ctr.py), then pings IndexNow (modules/indexnow.py).
@@ -33,9 +35,10 @@ H = {"Authorization": f"Basic {_AUTH}", "User-Agent": "AutoBlog/1.0"}
 
 def wp(method, path, **kw):
     r = None
+    hdrs = kw.pop("headers", H)
     for i in range(3):
         try:
-            r = requests.request(method, f"{BASE}/wp-json/{path}", headers=H, timeout=60, **kw)
+            r = requests.request(method, f"{BASE}/wp-json/{path}", headers=hdrs, timeout=60, **kw)
             if r.status_code < 500:
                 return r
         except requests.RequestException:
@@ -70,6 +73,30 @@ def tag_ids(names):
     return ids
 
 
+def upload_featured(a):
+    """Upload the article's own featured image (if any). Returns media id or None."""
+    rel = a.get("featured_image")
+    if not rel:
+        return None
+    path = os.path.join(os.path.dirname(SRC), rel)
+    if not os.path.isfile(path):
+        print("    ! featured image missing:", rel)
+        return None
+    name = os.path.basename(path)
+    ctype = "image/png" if name.lower().endswith(".png") else "image/jpeg"
+    with open(path, "rb") as fh:
+        r = wp("POST", "wp/v2/media", data=fh.read(),
+               headers={**H, "Content-Type": ctype, "Content-Disposition": f'attachment; filename="{name}"'})
+    if r is None or not r.ok:
+        print("    ! media upload failed", getattr(r, "status_code", None), (r.text[:200] if r is not None else ""))
+        return None
+    mid = r.json()["id"]
+    alt = a.get("image_alt") or a["title"]
+    wp("POST", f"wp/v2/media/{mid}", json={"alt_text": alt, "title": a["title"], "caption": "প্রতীকী ছবি (এআই দিয়ে তৈরি)"})
+    print(f"    media #{mid} uploaded ({name})")
+    return mid
+
+
 def main():
     me = wp("GET", "wp/v2/users/me", params={"context": "edit"})
     print("auth check users/me:", me.status_code, "(200 = app password OK)")
@@ -96,6 +123,9 @@ def main():
             "meta": {"rank_math_title": a["title"], "rank_math_description": a["description"],
                      "rank_math_focus_keyword": a["focus_keyword"]},
         }
+        mid = upload_featured(a)
+        if mid:
+            body["featured_media"] = mid
         r = wp("POST", "wp/v2/posts", json=body)
         if not r.ok:
             print("    ! create failed", r.status_code, r.text[:300])
@@ -107,7 +137,8 @@ def main():
     for url in published:
         try:
             g = requests.get(url, headers={"User-Agent": "Mozilla/5.0"}, timeout=60)
-            print(f"  verify {g.status_code} {url} faq={'FAQPage' in g.text} article={'Article' in g.text}")
+            has_article = '"Article"' in g.text or "BlogPosting" in g.text
+            print(f"  verify {g.status_code} {url} faq={'FAQPage' in g.text} article={has_article}")
         except requests.RequestException as e:
             print("  verify error", url, e)
     if published:
