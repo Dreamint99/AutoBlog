@@ -13736,6 +13736,1882 @@
      ]
     }
    }
+  },
+  {
+   "date": "2026-12-01",
+   "sites": {
+    "countly": {
+     "lighthouse": [
+      {
+       "url": "https://countly.net/",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/hayden-panettiere-net-worth-2026-35m-breakdown-career-earnings",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0.019,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/hayden-panettiere-net-worth-2026-35m-breakdown-career-earnings",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://countly.net/assets/hayden-panettiere-net-worth-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/hayden-panettiere-net-worth-2026-35m-breakdown-career-earnings"
+      },
+      {
+       "url": "https://countly.net/images/billboard-hot-100-chart-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/billboard-hot-100-chart-2026-3-key-rules-top-songs"
+      },
+      {
+       "url": "https://countly.net/images/ai-inference-leakage-sandbox-escape-diagram.png",
+       "status": 404,
+       "on": "https://countly.net/ai-inference-leakage-40-of-enterprises-hit-4-7m-avg-cost-2026"
+      },
+      {
+       "url": "https://countly.net/images/richest-people-portugal-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/richest-people-portugal-2026-5-6-billionaires-net-worths"
+      },
+      {
+       "url": "https://countly.net/nvidia-stock-price-chart-november-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/nvidia-stock-price-125-53-today"
+      },
+      {
+       "url": "https://countly.net/social-media-platforms-by-monthly-active-users-2026-chart.jpg",
+       "status": 404,
+       "on": "https://countly.net/social-media-platforms-by-monthly-active-users-top-10-2026"
+      },
+      {
+       "url": "https://countly.net/billionaire-wealth-chart-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/how-many-billionaires-in-2026-complete-global-count"
+      },
+      {
+       "url": "https://countly.net/top-ecommerce-websites-usa-infographic-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/top-10-e-commerce-websites-in-the-usa-2026-data"
+      }
+     ]
+    },
+    "walvi": {
+     "lighthouse": [
+      {
+       "url": "https://visapoint.net/",
+       "form": "mobile",
+       "performance": 98,
+       "accessibility": 94,
+       "best-practices": 89,
+       "seo": 83,
+       "lcp_s": 1.76,
+       "cls": 0,
+       "tbt_ms": 36,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/e-visa-countries-for-filipinos-2026-45-destinations-fees",
+       "form": "mobile",
+       "performance": 92,
+       "accessibility": 94,
+       "best-practices": 89,
+       "seo": 83,
+       "lcp_s": 3.12,
+       "cls": 0,
+       "tbt_ms": 21,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0.25,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/e-visa-countries-for-filipinos-2026-45-destinations-fees",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://visapoint.net/images/hvac-technician-salary-poland-2026-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/hvac-technician-salary-in-poland-2026-eur2100-pay-permits"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/us-visa-free-europe-map-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-free-europe-2026-50-countries-etias-eur7-job-permits"
+      },
+      {
+       "url": "https://visapoint.net/japan-visa-status-online-tracking.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/japan-visa-status-online-2026-official-tracking-guide"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/european-job-offer-scam-warning.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/european-job-offer-scam-5-ways-to-spot-fake-jobs-in-2026"
+      },
+      {
+       "url": "https://visapoint.net/visa-check/japan-visa-status-online-tracking.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/visa-check/japan"
+      },
+      {
+       "url": "https://visapoint.net/images/hvac-technician-poland-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/hvac-technician-jobs-in-poland-2026-eur2100-salary-visa"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1-visa-requirements-checklist.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1-visa-fee-breakdown.png",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1a-vs-l1b-comparison.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/images/moldova-work-permit-process.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/moldova-work-permit-2025-complete-guide-for-bangladeshi-workers"
+      },
+      {
+       "url": "https://visapoint.net/images/us-visa-appointment-wait-times-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-appointment-wait-times-2026-vs-europe-which-is-faster"
+      },
+      {
+       "url": "https://visapoint.net/country-work-permits",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/poland-work-permit",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/portugal-work-visa",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/croatia-work-permit",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/scam-check",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/worker-predeparture-checklist",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/images/us-citizens-working-europe-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-citizens-working-in-europe-2026-visa-rules"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/qatar-france-work-visa-vfs-doha.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/qatar-to-france-work-visa-2025-routes-for-skilled-workers"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/serbia-work-visa-documents.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/serbia-work-visa-2025-saudi-arabia-to-serbia-guide"
+      },
+      {
+       "url": "https://visapoint.net/images/serbia-work-permit-application.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/serbia-work-permit-2025-complete-guide-from-qatar"
+      },
+      {
+       "url": "https://visapoint.net/images/europe-work-visa-trades-2026-map.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-trades-2026-10-countries-eur600-800-savings"
+      },
+      {
+       "url": "https://visapoint.net/images/schengen-visa-photo-example.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/schengen-visa-photo-2026-35x45-mm-digital-upload-vfs-costs"
+      },
+      {
+       "url": "https://visapoint.net/images/carpenter-croatia-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/carpenter-jobs-in-croatia-2026-eur1400-gross-eur470-760-savings"
+      },
+      {
+       "url": "https://visapoint.net/romania-work-permit",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/images/tn-visa-requirements-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/tn-visa-requirements-2026-63-professions-185-fee-3-year-limit"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/europe-work-permits-2026-quota-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-permits-2026-82k-italy-65k-croatia-eur520-eur1-2k"
+      },
+      {
+       "url": "https://visapoint.net/images/european-work-visa-application.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/easiest-countries-to-get-work-visa-6-permits-for-2026"
+      },
+      {
+       "url": "https://visapoint.net/images/passport-index-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/passport-index-2026-199-rankings-india-82nd-62-visa-free"
+      },
+      {
+       "url": "https://visapoint.net/croatia-work-permit-process",
+       "status": 404,
+       "on": "https://visapoint.net/europe-visa-requirements-2026-fees-docs-etias"
+      },
+      {
+       "url": "https://visapoint.net/poland-work-visa-guide",
+       "status": 404,
+       "on": "https://visapoint.net/europe-visa-requirements-2026-fees-docs-etias"
+      },
+      {
+       "url": "https://visapoint.net/lithuania-national-d-visa",
+       "status": 404,
+       "on": "https://visapoint.net/europe-visa-requirements-2026-fees-docs-etias"
+      },
+      {
+       "url": "https://visapoint.net/hungary-blue-card-requirements",
+       "status": 404,
+       "on": "https://visapoint.net/europe-visa-requirements-2026-fees-docs-etias"
+      },
+      {
+       "url": "https://visapoint.net/schengen-90-180-rule",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-requirements-2026-etias-uk-eta-china-l-visa"
+      },
+      {
+       "url": "https://visapoint.net/romania-seasonal-visa-guide",
+       "status": 404,
+       "on": "https://visapoint.net/europe-visa-requirements-2026-fees-docs-etias"
+      },
+      {
+       "url": "https://visapoint.net/images/us-citizens-europe-visa.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-citizens-europe-visa-2026-etias-eur7-work-visas-savings"
+      }
+     ]
+    },
+    "infkey": {
+     "lighthouse": [
+      {
+       "url": "https://infkey.com/",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/nifty-ai-tools-2026-20-vs-16-vs-free-tier-breakdown",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/nifty-ai-tools-2026-20-vs-16-vs-free-tier-breakdown",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://image\r\r\n<section class='faq'><h2 id=",
+       "status": 0,
+       "on": "https://infkey.com/function-calling-cost-complete-2026-guide-3x-reality"
+      },
+      {
+       "url": "https://infkey.com/ai-writing-tools",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/images/ai-passport-photo-prompts-testing.jpg",
+       "status": 404,
+       "on": "https://infkey.com/ai-passport-photo-prompts-2-of-12-pass-icao-2026-test"
+      },
+      {
+       "url": "https://infkey.com/ai-detector-comparison",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/ai-pricing-calculator",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/images/chatgpt-headshot-prompt.jpg",
+       "status": 404,
+       "on": "https://infkey.com/chatgpt-prompt-for-professional-headshot-5-second-formula"
+      },
+      {
+       "url": "https://infkey.com/ai-humanizer-guide",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/templates/ai-cost-calculator.csv",
+       "status": 404,
+       "on": "https://infkey.com/deepseek-pricing-2026-0-15-m-input-vs-gpt-4o-mini"
+      },
+      {
+       "url": "https://infkey.com/api-combos",
+       "status": 404,
+       "on": "https://infkey.com/deepseek-pricing-2026-0-15-m-input-vs-gpt-4o-mini"
+      },
+      {
+       "url": "https://infkey.com/ai-cost-calculator/",
+       "status": 404,
+       "on": "https://infkey.com/llm-cost-per-token-2026-complete-14-model-price-table"
+      },
+      {
+       "url": "https://infkey.com/fine-tuning-vs-rag-cost-comparison-chart-2026.png",
+       "status": 404,
+       "on": "https://infkey.com/fine-tuning-vs-rag-cost-real-2026-pricing-per-1m-queries"
+      }
+     ]
+    },
+    "gccguide": {
+     "lighthouse": [
+      {
+       "url": "https://gccguide.com/",
+       "form": "mobile",
+       "performance": 86,
+       "accessibility": 97,
+       "best-practices": 75,
+       "seo": 100,
+       "lcp_s": 4.02,
+       "cls": 0.001,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/renting-a-villa-in-qatar-2025-hidden-costs-lease-tips",
+       "form": "mobile",
+       "performance": 83,
+       "accessibility": 97,
+       "best-practices": 75,
+       "seo": 100,
+       "lcp_s": 4.52,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/",
+       "form": "desktop",
+       "performance": 97,
+       "accessibility": 97,
+       "best-practices": 74,
+       "seo": 100,
+       "lcp_s": 1.3,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/renting-a-villa-in-qatar-2025-hidden-costs-lease-tips",
+       "form": "desktop",
+       "performance": 98,
+       "accessibility": 97,
+       "best-practices": 74,
+       "seo": 100,
+       "lcp_s": 1.19,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://gccguide.com/_next/static/chunks/webpack-0ade654e8a0f0188.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/1796-6d9165e2321182c6.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/page-a939b30cc62c8c41.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/country/%5Bc%5D/page-c36798b3233c7ce7.js",
+       "status": 404,
+       "on": "https://gccguide.com/country/saudi-arabia"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/44-645d710dc50cb9d8.js",
+       "status": 404,
+       "on": "https://gccguide.com/search?q=Renew%20residence%20ID"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/%5Bslug%5D/page-a939b30cc62c8c41.js",
+       "status": 404,
+       "on": "https://gccguide.com/renting-a-villa-in-qatar-2025-hidden-costs-lease-tips"
+      },
+      {
+       "url": "https://www.gccguide.com/downloads/oman-cost-of-living-2026.xlsx",
+       "status": 404,
+       "on": "https://gccguide.com/oman-cost-of-living-2026-guide-for-singles-families"
+      }
+     ]
+    },
+    "ninetymins": {
+     "lighthouse": [
+      {
+       "url": "https://ninetymins.com/",
+       "form": "mobile",
+       "performance": 94,
+       "accessibility": 99,
+       "best-practices": 100,
+       "seo": 92,
+       "lcp_s": 2.76,
+       "cls": 0.071,
+       "tbt_ms": 28,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/bangladesh-cricket-schedule-2026-12-time-zones-tv-streaming",
+       "form": "mobile",
+       "performance": 90,
+       "accessibility": 96,
+       "best-practices": 96,
+       "seo": 92,
+       "lcp_s": 3.16,
+       "cls": 0.027,
+       "tbt_ms": 20,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/",
+       "form": "desktop",
+       "performance": 96,
+       "accessibility": 99,
+       "best-practices": 100,
+       "seo": 92,
+       "lcp_s": 1.02,
+       "cls": 0.097,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/bangladesh-cricket-schedule-2026-12-time-zones-tv-streaming",
+       "form": "desktop",
+       "performance": 99,
+       "accessibility": 96,
+       "best-practices": 96,
+       "seo": 92,
+       "lcp_s": 0.76,
+       "cls": 0.014,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://ninetymins.com/event/psl-2027/team/rawalpindiz",
+       "status": 404,
+       "on": "https://ninetymins.com/event/psl-2027/team/islamabad-united"
+      },
+      {
+       "url": "https://ninetymins.com/images/real-sociedad-schedule-november-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-sociedad-schedule-nov-2026-3-fixtures-kickoff-times-tv"
+      },
+      {
+       "url": "https://ninetymins.com/real-sociedad-team-training-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-sociedad-fixtures-2026-full-la-liga-schedule-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/cricket/ashes-ticket-guide",
+       "status": 404,
+       "on": "https://ninetymins.com/ashes-2026-27-full-schedule-start-times-how-to-watch"
+      },
+      {
+       "url": "https://ninetymins.com/images/rennes-vs-olympicos-preview.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/rennes-vs-olympiacos-4-nov-2026-16-30-cet-kickoff-tv-streams"
+      },
+      {
+       "url": "https://ninetymins.com/ucl-final-2026-live-stream.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/ucl-final-2026-live-stream-tv-channels-uk-us-india-worldwide"
+      },
+      {
+       "url": "https://ninetymins.com/assets/isl-2026-27-schedule-banner.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/isl-2026-27-schedule-13-teams-kick-off-times-free-youtube-stream"
+      },
+      {
+       "url": "https://ninetymins.com/premier-league-logo.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/premier-league-most-red-cards-all-time-top-20-players-complete-records"
+      },
+      {
+       "url": "https://ninetymins.com/basketball-court-tv-broadcast.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/how-to-watch-north-carolina-vs-duke-2026-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/football-streaming.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/champions-league-quarterfinal-streaming-2026-complete-guide"
+      },
+      {
+       "url": "https://ninetymins.com/masters-2026-tee-times-schedule.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/masters-2026-tee-times-tv-schedule-how-to-watch"
+      }
+     ]
+    },
+    "probashiinfo": {
+     "lighthouse": [
+      {
+       "url": "https://probashiinfo.com/",
+       "form": "mobile",
+       "performance": 95,
+       "accessibility": 96,
+       "best-practices": 79,
+       "seo": 100,
+       "lcp_s": 2.55,
+       "cls": 0.0,
+       "tbt_ms": 51,
+       "seo_fails": []
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-registration-cost-certificate-2026/",
+       "form": "mobile",
+       "performance": 81,
+       "accessibility": 90,
+       "best-practices": 0,
+       "seo": 100,
+       "lcp_s": 4.1,
+       "cls": 0,
+       "tbt_ms": 196,
+       "seo_fails": []
+      },
+      {
+       "url": "https://probashiinfo.com/",
+       "form": "desktop",
+       "performance": 90,
+       "accessibility": 96,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 1.5,
+       "cls": 0.091,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-registration-cost-certificate-2026/",
+       "form": "desktop",
+       "performance": 89,
+       "accessibility": 90,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 1.74,
+       "cls": 0.089,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-28-3-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-28-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-25-3-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-25-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-report-2026-11-24/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-24-2-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-24-2-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-24-2-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/bmet-report-2026-11-24-2.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/7/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-11-30-1-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/ajker-takar-rate-2026-11-30/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-11-30-1-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/ajker-takar-rate-2026-11-30/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-11-30-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/ajker-takar-rate-2026-11-30/"
+      },
+      {
+       "url": "https://probashiinfo.com/ajker-takar-rate-2026-11-25/",
+       "status": 0,
+       "on": "https://probashiinfo.com/ajker-takar-rate-2026-11-30/"
+      },
+      {
+       "url": "https://probashiinfo.com/ajker-takar-rate-2026-11-24/",
+       "status": 0,
+       "on": "https://probashiinfo.com/ajker-takar-rate-2026-11-30/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-29-1-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/taka-rate-news/page/2/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-29-1-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-29-1-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-29-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-25-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-25-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-25-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-25-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-25.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-24-2-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-24-2-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-24-2-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/ajker-takar-rate-2026-11-23/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-24-2.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-23-1-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-23-1-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-23-1-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-23-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-21-1-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-21-1-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-21-1-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-21-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-21-1-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-21-1.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/ajker-takar-rate-2026-11-20/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-20-3-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-20-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-20-3-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-20-3.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/ajker-takar-rate-2026-11-20-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/taka-rate-news/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/taka-rate-news/page/5/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/croatia-minimum-wage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/croatia-work-permit/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1-300x300.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/CR1.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0-%e0%a6%95%e0%a6%bf%e0%a6%9b%e0%a7%81-%e0%a6%97%e0%a7%81%e0%a6%b0%e0%a7%81%e0%a6%a4/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law-300x300.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/law.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia-300x300.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ad%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a6%a3%e0%a7%87%e0%a6%b0-%e0%a6%b8/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be-trc-%e0%a6%95%e0%a7%80-%e0%a6%8f%e0%a6%9f%e0%a6%bf-%e0%a6%95%e0%a7%80%e0%a6%ad%e0%a6%be/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/images-7.jpeg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0-%e0%a6%9c%e0%a6%b0%e0%a7%81%e0%a6%b0%e0%a6%bf-%e0%a6%95%e0%a6%bf%e0%a6%9b%e0%a7%81/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services-920x920.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Emergency_Services.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0-%e0%a6%95%e0%a6%bf%e0%a6%9b%e0%a7%81-%e0%a6%ad%e0%a6%be%e0%a6%b7%e0%a6%be/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-300x293.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-1024x1001.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-768x751.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-2048x2001.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-1536x1501.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-512x500.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-920x899.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-1600x1564.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011-1920x1876.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_minority_languages_2011.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%b0%e0%a7%8b%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be-%e0%a6%ac%e0%a6%a8%e0%a6%be%e0%a6%ae-%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-300x300.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison-920x920.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Romania_vs_Croatia_Work_Comparison.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%aa-%e0%a6%b8%e0%a6%be%e0%a6%b2%e0%a7%87-%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%af%e0%a6%bc/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-300x300.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024-920x920.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Work_Permit_2024.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%8b%e0%a6%af%e0%a6%bc%e0%a7%87%e0%a6%b6%e0%a6%bf%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ab-%e0%a6%b8%e0%a6%be%e0%a6%b2%e0%a7%87/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-300x300.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-150x150.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-768x768.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-148x148.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-512x512.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-296x296.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025-920x920.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2024/12/Croatia_Job_Demands_2025.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/croatia/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/european-countries/page/2/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/serbia-minimum-wage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/romania-minimum-wage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/poland-minimum-wage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/italy-minimum-wage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%a6%e0%a7%81%e0%a6%ac%e0%a6%be%e0%a6%87-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b%e0%a6%aa-%e0%a6%af%e0%a6%be%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/DUBAI-E-300x200.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/DUBAI-E-512x341.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/DUBAI-E.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/%e0%a6%a6%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%a3-%e0%a6%86%e0%a6%ab%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95%e0%a6%be-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-1536x864.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-2048x1152.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-1600x900.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/08/Cape_Town_When_to_Visit_South_Africa_November_GettyImages-671323338-1920x1080.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/germany-visa-application-process-from-bangladesh-2025/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/05/Higher-study-germany-featured-300x183.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/05/Higher-study-germany-featured-512x313.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2025/05/Higher-study-germany-featured.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/european-countries/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/european-countries/page/5/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/european-countries/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/career-guide/page/2/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/russia-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/brunei-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/south-korea-minimum-wage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG2",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG1",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG5",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG6",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG7",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG8",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG15",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG16",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG18",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG17",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG25",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG21",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG26",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG27",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG36",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG39",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG41",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG44",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG43",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG46",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG45",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG47",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG48",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG49",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG52",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG51",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG56",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG60",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG66",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG67",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG79",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG78",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG84",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG82",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG85",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG87",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG86",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      }
+     ]
+    },
+    "cob": {
+     "lighthouse": [
+      {
+       "url": "https://coloursofbangladesh.com/",
+       "form": "mobile",
+       "performance": 81,
+       "accessibility": 81,
+       "best-practices": 93,
+       "seo": 100,
+       "lcp_s": 3.96,
+       "cls": 0,
+       "tbt_ms": 24,
+       "seo_fails": []
+      },
+      {
+       "url": "https://coloursofbangladesh.com/news/feni-expatriate-house-loot-arrest-g2zq",
+       "form": "mobile",
+       "performance": 68,
+       "accessibility": 85,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 8.73,
+       "cls": 0.154,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://coloursofbangladesh.com/",
+       "form": "desktop",
+       "performance": 81,
+       "accessibility": 91,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 2.26,
+       "cls": 0.102,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://coloursofbangladesh.com/news/feni-expatriate-house-loot-arrest-g2zq",
+       "form": "desktop",
+       "performance": 90,
+       "accessibility": 95,
+       "best-practices": 93,
+       "seo": 100,
+       "lcp_s": 1.88,
+       "cls": 0.076,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://coloursofbangladesh.com/video/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%B0%E0%A6%B9%E0%A6%B8%E0%A7%8D%E0%A6%AF%E0%A6%AE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A6%BE%E0%A6%AF%E",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/trending"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.taxesinspection.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15576-stenographer-cum-computer-operator"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/bazar/report.csv",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/bazar/report"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/taxeszone15dhaka.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15381-office-assistant-cum-computer-typist"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.taxappealkhulna.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15510-steno-typist-cum-computer-operator"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.bdpost.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15475-office-sohayak-mlss-circle-office"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/taxeszone14.dhaka.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15369-head-assistant"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.parliament.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15260-legislative-assistant"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/c/14.31.00000.207.11.0001.26.69",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/c/other"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.taxeszone19.dhaka.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15081-office-support-staff"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/14.31.00000.207.11.0001.26.69",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15487-runner-dhaka-dvn"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.jessore.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15347-office-assistant-cum-computer-typist"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/calendar/2023/december",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/calendar/2024/january"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/calendar/2031/january",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/calendar/2030/december"
+      }
+     ]
+    }
+   }
   }
  ]
 }
