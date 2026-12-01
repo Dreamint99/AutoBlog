@@ -1,22 +1,28 @@
 {
- "_note": "Real queries (Search Console 2026-08-30..2026-11-28, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-08-31..2026-11-29, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
-   "impr": 92,
-   "pos": 9.1,
+   "impr": 95,
+   "pos": 9,
+   "src": "gsc"
+  },
+  {
+   "q": "এজাজুল ইসলাম",
+   "impr": 64,
+   "pos": 13.3,
    "src": "gsc"
   },
   {
    "q": "রোনান সুলিভান",
-   "impr": 60,
+   "impr": 61,
    "pos": 10.3,
    "src": "gsc"
   },
   {
    "q": "বদিউর রহমান",
-   "impr": 49,
-   "pos": 9.2,
+   "impr": 52,
+   "pos": 9.3,
    "src": "gsc"
   },
   {
@@ -27,26 +33,32 @@
   },
   {
    "q": "jaya ahsan",
-   "impr": 37,
-   "pos": 13.3,
+   "impr": 38,
+   "pos": 13.2,
    "src": "gsc"
   },
   {
-   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
-   "impr": 27,
-   "pos": 9.3,
+   "q": "মুশফিকুর রহিম বয়স",
+   "impr": 32,
+   "pos": 10.7,
    "src": "gsc"
   },
   {
    "q": "badiur rahman",
-   "impr": 25,
-   "pos": 9.1,
+   "impr": 29,
+   "pos": 9.3,
+   "src": "gsc"
+  },
+  {
+   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
+   "impr": 28,
+   "pos": 9.2,
    "src": "gsc"
   },
   {
    "q": "apu biswas",
-   "impr": 25,
-   "pos": 13.8,
+   "impr": 26,
+   "pos": 13.4,
    "src": "gsc"
   },
   {
@@ -74,9 +86,21 @@
    "src": "gsc"
   },
   {
+   "q": "রোনান সুলিভান কোন দেশের",
+   "impr": 20,
+   "pos": 8.5,
+   "src": "gsc"
+  },
+  {
    "q": "সাদিয়া আয়মান",
    "impr": 20,
    "pos": 9.9,
+   "src": "gsc"
+  },
+  {
+   "q": "সাভার উপজেলার আয়তন কত",
+   "impr": 20,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
@@ -86,21 +110,15 @@
    "src": "gsc"
   },
   {
-   "q": "রোনান সুলিভান কোন দেশের",
-   "impr": 19,
-   "pos": 8.5,
+   "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
+   "impr": 17,
+   "pos": 10.1,
    "src": "gsc"
   },
   {
-   "q": "সাভার উপজেলার আয়তন কত",
-   "impr": 19,
-   "pos": 8.9,
-   "src": "gsc"
-  },
-  {
-   "q": "মুশফিকুর রহিম বয়স",
-   "impr": 18,
-   "pos": 11.1,
+   "q": "ডা এজাজুল ইসলাম",
+   "impr": 17,
+   "pos": 15.4,
    "src": "gsc"
   },
   {
@@ -116,15 +134,15 @@
    "src": "gsc"
   },
   {
-   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
-   "impr": 14,
-   "pos": 8.2,
+   "q": "shobnom bubly",
+   "impr": 15,
+   "pos": 10.1,
    "src": "gsc"
   },
   {
-   "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
+   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
    "impr": 14,
-   "pos": 10.4,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
@@ -134,15 +152,21 @@
    "src": "gsc"
   },
   {
+   "q": "ডা. এজাজুল ইসলাম",
+   "impr": 14,
+   "pos": 12.3,
+   "src": "gsc"
+  },
+  {
    "q": "fazlul qadir chaudhry",
    "impr": 11,
    "pos": 9.4,
    "src": "gsc"
   },
   {
-   "q": "shobnom bubly",
-   "impr": 11,
-   "pos": 11,
+   "q": "কক্সবাজার জেলার আয়তন কত",
+   "impr": 10,
+   "pos": 8.8,
    "src": "gsc"
   }
  ]
