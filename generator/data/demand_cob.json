@@ -1,21 +1,21 @@
 {
- "_note": "Real queries (Search Console 2026-08-31..2026-11-29, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-02..2026-12-01, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
-   "impr": 95,
-   "pos": 9,
+   "impr": 97,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
    "q": "এজাজুল ইসলাম",
-   "impr": 64,
+   "impr": 65,
    "pos": 13.3,
    "src": "gsc"
   },
   {
    "q": "রোনান সুলিভান",
-   "impr": 61,
+   "impr": 62,
    "pos": 10.3,
    "src": "gsc"
   },
@@ -26,39 +26,45 @@
    "src": "gsc"
   },
   {
+   "q": "jaya ahsan",
+   "impr": 42,
+   "pos": 13.5,
+   "src": "gsc"
+  },
+  {
    "q": "এমিলিয়ানো মার্টিনেজ কোন ক্লাবে খেলে",
    "impr": 41,
    "pos": 9.6,
    "src": "gsc"
   },
   {
-   "q": "jaya ahsan",
-   "impr": 38,
-   "pos": 13.2,
+   "q": "এজাজুল ইসলাম জন্ম",
+   "impr": 39,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
    "q": "মুশফিকুর রহিম বয়স",
-   "impr": 32,
-   "pos": 10.7,
+   "impr": 36,
+   "pos": 10.6,
    "src": "gsc"
   },
   {
    "q": "badiur rahman",
-   "impr": 29,
-   "pos": 9.3,
+   "impr": 30,
+   "pos": 9,
    "src": "gsc"
   },
   {
    "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
-   "impr": 28,
-   "pos": 9.2,
+   "impr": 30,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
    "q": "apu biswas",
-   "impr": 26,
-   "pos": 13.4,
+   "impr": 28,
+   "pos": 12.6,
    "src": "gsc"
   },
   {
@@ -69,14 +75,26 @@
   },
   {
    "q": "ব্রাহ্মণবাড়িয়া জেলার আয়তন কত",
-   "impr": 21,
-   "pos": 10.2,
+   "impr": 22,
+   "pos": 9.8,
+   "src": "gsc"
+  },
+  {
+   "q": "অপু বিশ্বাস",
+   "impr": 22,
+   "pos": 24.7,
    "src": "gsc"
   },
   {
    "q": "এমি মার্টিনেজ কোন ক্লাবে খেলে",
    "impr": 21,
    "pos": 10.1,
+   "src": "gsc"
+  },
+  {
+   "q": "সাভার উপজেলার আয়তন কত",
+   "impr": 21,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
@@ -98,15 +116,15 @@
    "src": "gsc"
   },
   {
-   "q": "সাভার উপজেলার আয়তন কত",
-   "impr": 20,
-   "pos": 9.1,
-   "src": "gsc"
-  },
-  {
    "q": "চাঁদপুর জেলার জনসংখ্যা কত ২০২৬",
    "impr": 19,
    "pos": 10.2,
+   "src": "gsc"
+  },
+  {
+   "q": "shobnom bubly",
+   "impr": 19,
+   "pos": 10,
    "src": "gsc"
   },
   {
@@ -134,21 +152,9 @@
    "src": "gsc"
   },
   {
-   "q": "shobnom bubly",
-   "impr": 15,
-   "pos": 10.1,
-   "src": "gsc"
-  },
-  {
    "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
    "impr": 14,
    "pos": 8.2,
-   "src": "gsc"
-  },
-  {
-   "q": "অপু বিশ্বাস",
-   "impr": 14,
-   "pos": 33.6,
    "src": "gsc"
   },
   {
@@ -158,15 +164,21 @@
    "src": "gsc"
   },
   {
-   "q": "fazlul qadir chaudhry",
-   "impr": 11,
-   "pos": 9.4,
+   "q": "কক্সবাজার জেলার আয়তন কত",
+   "impr": 13,
+   "pos": 8.9,
    "src": "gsc"
   },
   {
-   "q": "কক্সবাজার জেলার আয়তন কত",
-   "impr": 10,
-   "pos": 8.8,
+   "q": "dp deloar",
+   "impr": 11,
+   "pos": 59.6,
+   "src": "gsc"
+  },
+  {
+   "q": "fazlul qadir chaudhry",
+   "impr": 11,
+   "pos": 9.4,
    "src": "gsc"
   }
  ]
