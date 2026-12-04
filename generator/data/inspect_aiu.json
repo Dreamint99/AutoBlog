@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-03T01:07:28+00:00",
+ "checked": "2026-12-04T03:37:00+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,23 +9,22 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-02T04:36:44.259Z",
+   "lastDownloaded": "2026-12-04T01:49:57.671Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "3390",
+     "submitted": "3690",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 3517,
+ "sitemap_count": 3718,
  "byState": {
-  "Submitted and indexed": 39,
-  "Discovered - currently not indexed": 1,
-  "Crawled - currently not indexed": 1
+  "Submitted and indexed": 40,
+  "Discovered - currently not indexed": 1
  },
  "urls": [
   {
@@ -37,7 +36,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/",
    "userCanonical": "https://aiuniversitybd.com/",
-   "lastCrawlTime": "2026-12-02T04:13:35Z",
+   "lastCrawlTime": "2026-12-03T19:27:51Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/",
@@ -54,7 +53,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/courses",
    "userCanonical": "https://aiuniversitybd.com/courses",
-   "lastCrawlTime": "2026-11-30T13:01:06Z",
+   "lastCrawlTime": "2026-12-03T03:19:42Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/courses?fac=language",
@@ -101,7 +100,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/board",
    "userCanonical": "https://aiuniversitybd.com/board",
-   "lastCrawlTime": "2026-11-21T11:16:59Z",
+   "lastCrawlTime": "2026-11-30T13:00:20Z",
    "crawledAs": "MOBILE",
    "referringUrls": null
   },
@@ -189,7 +188,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/refund",
    "userCanonical": "https://aiuniversitybd.com/refund",
-   "lastCrawlTime": "2026-11-30T23:25:44Z",
+   "lastCrawlTime": "2026-12-03T19:27:50Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/privacy"
@@ -204,7 +203,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/privacy",
    "userCanonical": "https://aiuniversitybd.com/privacy",
-   "lastCrawlTime": "2026-12-02T16:16:58Z",
+   "lastCrawlTime": "2026-12-03T19:27:51Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/"
@@ -234,7 +233,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/app",
    "userCanonical": "https://aiuniversitybd.com/app",
-   "lastCrawlTime": "2026-11-27T19:40:04Z",
+   "lastCrawlTime": "2026-12-03T23:56:08Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/app"
@@ -296,7 +295,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/subscription",
    "userCanonical": "https://aiuniversitybd.com/subscription",
-   "lastCrawlTime": "2026-11-24T15:00:48Z",
+   "lastCrawlTime": "2026-12-02T07:03:16Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/subscription",
@@ -554,8 +553,8 @@
   },
   {
    "url": "https://aiuniversitybd.com/course/personal-branding",
-   "verdict": "NEUTRAL",
-   "coverageState": "Crawled - currently not indexed",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
