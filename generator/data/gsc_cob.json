@@ -1,16 +1,16 @@
 {
- "source": "Search Console API 2026-09-02..2026-12-01",
+ "source": "Search Console API 2026-09-03..2026-12-02",
  "pages": [
   {
    "url": "https://coloursofbangladesh.com/data/district/brahmanbaria",
-   "impressions": 551,
-   "clicks": 2,
+   "impressions": 576,
+   "clicks": 3,
    "queries": [
     [
      "বি বাড়িয়া জেলার জনসংখ্যা কত",
-     30,
+     31,
      0,
-     9.1
+     8.9
     ],
     [
      "বি বাড়িয়া জেলার আয়তন কত",
@@ -38,9 +38,9 @@
     ],
     [
      "ব্রাহ্মণবাড়িয়া জেলার জনসংখ্যা কত",
-     9,
+     10,
      0,
-     8.4
+     8.7
     ],
     [
      "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত ২০২৬",
@@ -80,11 +80,11 @@
     ]
    ],
    "position": 9.1,
-   "ctr": 0.0036
+   "ctr": 0.0052
   },
   {
    "url": "https://coloursofbangladesh.com/data/district/gopalganj",
-   "impressions": 375,
+   "impressions": 394,
    "clicks": 0,
    "queries": [
     [
@@ -106,6 +106,12 @@
      9.5
     ],
     [
+     "গোপালগঞ্জে জনসংখ্যা কত",
+     3,
+     0,
+     10.7
+    ],
+    [
      "গোপালগঞ্জে মোট জনসংখ্যা কত",
      3,
      0,
@@ -116,12 +122,6 @@
      2,
      0,
      11
-    ],
-    [
-     "গোপালগঞ্জে জনসংখ্যা কত",
-     2,
-     0,
-     10.5
     ]
    ],
    "position": 8.9,
@@ -129,14 +129,14 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/bhola",
-   "impressions": 301,
+   "impressions": 346,
    "clicks": 1,
    "queries": [
     [
      "চরফ্যাশন পোস্ট কোড",
-     22,
+     25,
      0,
-     6.9
+     6.7
     ],
     [
      "লালমোহন পোস্ট কোড",
@@ -146,9 +146,9 @@
     ],
     [
      "ভোলা বোরহানউদ্দিন পোস্ট কোড",
-     2,
+     3,
      0,
-     3
+     4
     ],
     [
      "charfassion post code",
@@ -163,8 +163,71 @@
      7
     ]
    ],
-   "position": 6.9,
-   "ctr": 0.0033
+   "position": 6.8,
+   "ctr": 0.0029
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
+   "impressions": 290,
+   "clicks": 0,
+   "queries": [
+    [
+     "jamuna bridge",
+     260,
+     0,
+     6.0
+    ],
+    [
+     "jamuna multipurpose bridge",
+     3,
+     0,
+     21
+    ],
+    [
+     "bangladesh jamuna setu",
+     2,
+     0,
+     62.5
+    ],
+    [
+     "jamuna setu",
+     2,
+     0,
+     33
+    ],
+    [
+     "যমুনা সেতু",
+     2,
+     0,
+     11
+    ],
+    [
+     "jamuna bridge distance",
+     1,
+     0,
+     76
+    ],
+    [
+     "jamuna setu bangladesh",
+     1,
+     0,
+     2
+    ],
+    [
+     "jamuna setu toll",
+     1,
+     0,
+     70
+    ],
+    [
+     "যমুনা সেতু কে তৈরি করেছে",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 8.2,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/ejajul-islam",
@@ -249,7 +312,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/emiliano-martinez",
-   "impressions": 268,
+   "impressions": 271,
    "clicks": 0,
    "queries": [
     [
@@ -325,76 +388,13 @@
      12.5
     ]
    ],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
-   "impressions": 267,
-   "clicks": 0,
-   "queries": [
-    [
-     "jamuna bridge",
-     240,
-     0,
-     6.0
-    ],
-    [
-     "bangladesh jamuna setu",
-     2,
-     0,
-     62.5
-    ],
-    [
-     "jamuna setu",
-     2,
-     0,
-     33
-    ],
-    [
-     "যমুনা সেতু",
-     2,
-     0,
-     11
-    ],
-    [
-     "jamuna bridge distance",
-     1,
-     0,
-     76
-    ],
-    [
-     "jamuna multipurpose bridge",
-     1,
-     0,
-     58
-    ],
-    [
-     "jamuna setu bangladesh",
-     1,
-     0,
-     2
-    ],
-    [
-     "jamuna setu toll",
-     1,
-     0,
-     70
-    ],
-    [
-     "যমুনা সেতু কে তৈরি করেছে",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 8.4,
+   "position": 10.1,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/munshiganj",
-   "impressions": 242,
-   "clicks": 1,
+   "impressions": 264,
+   "clicks": 2,
    "queries": [
     [
      "munshiganj district",
@@ -403,12 +403,12 @@
      9.0
     ]
    ],
-   "position": 7.7,
-   "ctr": 0.0041
+   "position": 7.5,
+   "ctr": 0.0076
   },
   {
    "url": "https://coloursofbangladesh.com/data/district/gazipur",
-   "impressions": 227,
+   "impressions": 242,
    "clicks": 2,
    "queries": [
     [
@@ -419,7 +419,7 @@
     ],
     [
      "গাজীপুর জেলার জনসংখ্যা কত ২০২৪",
-     28,
+     30,
      0,
      6.3
     ],
@@ -434,6 +434,12 @@
      2,
      0,
      83
+    ],
+    [
+     "gazipur district",
+     2,
+     0,
+     52.5
     ],
     [
      "gazipur zila",
@@ -460,12 +466,6 @@
      66
     ],
     [
-     "gazipur district",
-     1,
-     0,
-     65
-    ],
-    [
      "gazipur district bangladesh",
      1,
      0,
@@ -485,11 +485,11 @@
     ]
    ],
    "position": 10.8,
-   "ctr": 0.0088
+   "ctr": 0.0083
   },
   {
    "url": "https://coloursofbangladesh.com/data/upazila/savar",
-   "impressions": 215,
+   "impressions": 218,
    "clicks": 1,
    "queries": [
     [
@@ -500,9 +500,9 @@
     ],
     [
      "savar",
-     5,
+     6,
      0,
-     61.6
+     61.8
     ],
     [
      "savar bangladesh",
@@ -535,6 +535,12 @@
      83
     ],
     [
+     "savar dhaka",
+     1,
+     0,
+     61
+    ],
+    [
      "savar kon district",
      1,
      0,
@@ -557,20 +563,14 @@
      1,
      0,
      67
-    ],
-    [
-     "savar upazila union list",
-     1,
-     0,
-     51
     ]
    ],
-   "position": 15.1,
-   "ctr": 0.0047
+   "position": 15.5,
+   "ctr": 0.0046
   },
   {
    "url": "https://coloursofbangladesh.com/data/district/coxs-bazar",
-   "impressions": 208,
+   "impressions": 213,
    "clicks": 2,
    "queries": [
     [
@@ -580,16 +580,16 @@
      7.7
     ],
     [
+     "কক্সবাজার জেলার জনসংখ্যা কত ২০২৬",
+     14,
+     0,
+     6.2
+    ],
+    [
      "কক্সবাজার জেলার আয়তন কত",
      13,
      0,
      8.9
-    ],
-    [
-     "কক্সবাজার জেলার জনসংখ্যা কত ২০২৬",
-     12,
-     0,
-     6
     ],
     [
      "কক্সবাজার",
@@ -647,11 +647,11 @@
     ]
    ],
    "position": 9.2,
-   "ctr": 0.0096
+   "ctr": 0.0094
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/declan-sullivan",
-   "impressions": 195,
+   "impressions": 199,
    "clicks": 0,
    "queries": [
     [
@@ -667,16 +667,16 @@
      5
     ],
     [
+     "declan sullivan",
+     10,
+     0,
+     9.7
+    ],
+    [
      "declan sullivan bangladesh",
      8,
      0,
      11.9
-    ],
-    [
-     "declan sullivan",
-     7,
-     0,
-     10.1
     ],
     [
      "declan sullivan footballer",
@@ -707,8 +707,29 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/satkhira",
+   "impressions": 191,
+   "clicks": 3,
+   "queries": [
+    [
+     "debhata postal code",
+     1,
+     0,
+     9
+    ],
+    [
+     "post code",
+     1,
+     0,
+     5
+    ]
+   ],
+   "position": 7.2,
+   "ctr": 0.0157
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/people/aafia-siddiqui",
-   "impressions": 189,
+   "impressions": 190,
    "clicks": 2,
    "queries": [
     [
@@ -785,24 +806,30 @@
     ]
    ],
    "position": 7.7,
-   "ctr": 0.0106
+   "ctr": 0.0105
   },
   {
    "url": "https://coloursofbangladesh.com/bazar/murgi",
-   "impressions": 172,
+   "impressions": 183,
    "clicks": 4,
    "queries": [
     [
      "আজকের মুরগির বাজার দর 2026",
-     9,
+     12,
      0,
-     4.9
+     5.6
     ],
     [
      "দেশি মুরগির কেজি কত ২০২৬",
      2,
      0,
      2
+    ],
+    [
+     "বয়লার মুরগি কত টাকা কেজি ২০২৬",
+     2,
+     0,
+     9.5
     ],
     [
      "21/11/2026",
@@ -857,16 +884,10 @@
      1,
      0,
      1
-    ],
-    [
-     "murgir bazar",
-     1,
-     0,
-     24
     ]
    ],
-   "position": 4.4,
-   "ctr": 0.0233
+   "position": 4.5,
+   "ctr": 0.0219
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/badiur-rahman",
@@ -950,34 +971,13 @@
    "ctr": 0.0368
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/satkhira",
-   "impressions": 160,
-   "clicks": 2,
-   "queries": [
-    [
-     "debhata postal code",
-     1,
-     0,
-     9
-    ],
-    [
-     "post code",
-     1,
-     0,
-     5
-    ]
-   ],
-   "position": 7.2,
-   "ctr": 0.0125
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/people/ronan-sullivan",
-   "impressions": 158,
+   "impressions": 161,
    "clicks": 0,
    "queries": [
     [
      "রোনান সুলিভান",
-     62,
+     63,
      0,
      10.3
     ],
@@ -1030,6 +1030,12 @@
      33
     ],
     [
+     "ronan sullivan religion",
+     1,
+     0,
+     10
+    ],
+    [
      "রোনান সুলিভান এর পরিচয়",
      1,
      0,
@@ -1040,12 +1046,6 @@
      1,
      0,
      8
-    ],
-    [
-     "রোনাল সুলিভান",
-     1,
-     0,
-     10
     ]
    ],
    "position": 11.0,
@@ -1053,18 +1053,75 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/nilphamari",
-   "impressions": 140,
+   "impressions": 149,
    "clicks": 2,
    "queries": [
     [
      "নীলফামারী পোস্ট কোড",
-     5,
+     6,
      0,
-     6.8
+     7.5
+    ],
+    [
+     "nilphamari kishoreganj postal code",
+     1,
+     0,
+     11
     ]
    ],
-   "position": 7.8,
-   "ctr": 0.0143
+   "position": 7.9,
+   "ctr": 0.0134
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/district/rajbari",
+   "impressions": 132,
+   "clicks": 0,
+   "queries": [
+    [
+     "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
+     19,
+     0,
+     10
+    ],
+    [
+     "rajbari district",
+     9,
+     0,
+     17.9
+    ],
+    [
+     "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৬",
+     3,
+     0,
+     7.3
+    ],
+    [
+     "রাজবাড়ী উপজেলা কয়টি",
+     1,
+     0,
+     12
+    ],
+    [
+     "রাজবাড়ী জেলা কোন বিভাগে",
+     1,
+     0,
+     22
+    ],
+    [
+     "রাজবাড়ী জেলার আয়তন কত বর্গ কিলোমিটার",
+     1,
+     0,
+     11
+    ],
+    [
+     "রাজবাড়ী জেলার থানা কয়টি",
+     1,
+     0,
+     27
+    ]
+   ],
+   "position": 9.3,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/district/chandpur",
@@ -1100,53 +1157,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/district/rajbari",
-   "impressions": 121,
-   "clicks": 0,
-   "queries": [
-    [
-     "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
-     17,
-     0,
-     10.1
-    ],
-    [
-     "rajbari district",
-     9,
-     0,
-     17.9
-    ],
-    [
-     "রাজবাড়ী উপজেলা কয়টি",
-     1,
-     0,
-     12
-    ],
-    [
-     "রাজবাড়ী জেলা কোন বিভাগে",
-     1,
-     0,
-     22
-    ],
-    [
-     "রাজবাড়ী জেলার আয়তন কত বর্গ কিলোমিটার",
-     1,
-     0,
-     11
-    ],
-    [
-     "রাজবাড়ী জেলার থানা কয়টি",
-     1,
-     0,
-     27
-    ]
-   ],
-   "position": 9.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/seat/zila/narayanganj",
-   "impressions": 119,
+   "impressions": 129,
    "clicks": 2,
    "queries": [
     [
@@ -1157,9 +1169,9 @@
     ],
     [
      "নারায়ণগঞ্জ এমপি",
-     7,
+     8,
      0,
-     8.7
+     8.6
     ],
     [
      "নারায়ণগঞ্জ আসন কয়টি",
@@ -1172,6 +1184,12 @@
      2,
      1,
      5
+    ],
+    [
+     "নারায়ণগঞ্জ এমপি কে",
+     2,
+     0,
+     8.5
     ],
     [
      "নারায়ণগঞ্জ বর্তমান এমপি কে",
@@ -1198,12 +1216,6 @@
      69
     ],
     [
-     "নারায়ণগঞ্জ এমপি কে",
-     1,
-     0,
-     10
-    ],
-    [
      "নারায়ণগঞ্জ ২ আসনের এমপি",
      1,
      0,
@@ -1222,83 +1234,74 @@
      39
     ]
    ],
-   "position": 9.8,
-   "ctr": 0.0168
+   "position": 9.6,
+   "ctr": 0.0155
   },
   {
-   "url": "https://coloursofbangladesh.com/data/district/sylhet",
-   "impressions": 114,
+   "url": "https://coloursofbangladesh.com/postcode/3546",
+   "impressions": 125,
+   "clicks": 1,
+   "queries": [
+    [
+     "হোমনা পোস্ট কোড",
+     17,
+     0,
+     4.8
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.008
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3560",
+   "impressions": 125,
+   "clicks": 1,
+   "queries": [
+    [
+     "বরুড়া পোস্ট কোড",
+     21,
+     0,
+     5.7
+    ]
+   ],
+   "position": 5.2,
+   "ctr": 0.008
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3530",
+   "impressions": 121,
    "clicks": 0,
    "queries": [
     [
-     "সিলেট জেলার জনসংখ্যা কত ২০২৪",
-     36,
+     "দেবিদ্বার পোস্ট কোড",
+     17,
      0,
-     7.5
+     6.5
+    ],
+    [
+     "কুমিল্লা দেবিদ্বার পোস্ট কোড",
+     12,
+     0,
+     4.3
     ]
    ],
-   "position": 8.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/upazila/sarail",
-   "impressions": 113,
-   "clicks": 0,
-   "queries": [
-    [
-     "sarail",
-     1,
-     0,
-     43
-    ],
-    [
-     "sarail brahmanbaria",
-     1,
-     0,
-     9
-    ],
-    [
-     "sarail upazila",
-     1,
-     0,
-     29
-    ],
-    [
-     "সরাইল",
-     1,
-     0,
-     37
-    ],
-    [
-     "সরাইল উপজেলা",
-     1,
-     0,
-     29
-    ],
-    [
-     "সরাইল উপজেলার ইউনিয়ন সমূহ",
-     1,
-     0,
-     6
-    ]
-   ],
-   "position": 8.0,
+   "position": 5.2,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/bazar/lobon",
-   "impressions": 108,
+   "impressions": 117,
    "clicks": 1,
    "queries": [
     [
      "১ কেজি লবণের দাম কত ২০২৬",
-     38,
+     43,
      1,
      3.2
     ],
     [
      "লবণের দাম ২০২৬",
-     17,
+     18,
      0,
      4.3
     ],
@@ -1328,16 +1331,16 @@
     ]
    ],
    "position": 3.5,
-   "ctr": 0.0093
+   "ctr": 0.0085
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/sadia-ayman",
-   "impressions": 103,
+   "impressions": 115,
    "clicks": 1,
    "queries": [
     [
      "sadia ayman",
-     25,
+     30,
      0,
      6.0
     ],
@@ -1378,6 +1381,12 @@
      1
     ],
     [
+     "sadia ayman age",
+     1,
+     0,
+     31
+    ],
+    [
      "sadia ayman education",
      1,
      0,
@@ -1396,40 +1405,85 @@
      31
     ]
    ],
-   "position": 10.0,
-   "ctr": 0.0097
+   "position": 9.8,
+   "ctr": 0.0087
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3546",
-   "impressions": 102,
-   "clicks": 1,
+   "url": "https://coloursofbangladesh.com/data/district/sylhet",
+   "impressions": 115,
+   "clicks": 0,
    "queries": [
     [
-     "হোমনা পোস্ট কোড",
-     14,
+     "সিলেট জেলার জনসংখ্যা কত ২০২৪",
+     36,
      0,
-     4.7
+     7.5
     ]
    ],
-   "position": 5.1,
-   "ctr": 0.0098
+   "position": 8.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/sarail",
+   "impressions": 114,
+   "clicks": 0,
+   "queries": [
+    [
+     "sarail",
+     1,
+     0,
+     43
+    ],
+    [
+     "sarail brahmanbaria",
+     1,
+     0,
+     9
+    ],
+    [
+     "sarail upazila",
+     1,
+     0,
+     29
+    ],
+    [
+     "সরাইল",
+     1,
+     0,
+     37
+    ],
+    [
+     "সরাইল উপজেলা",
+     1,
+     0,
+     29
+    ],
+    [
+     "সরাইল উপজেলার ইউনিয়ন সমূহ",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 7.9,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/ain/75/151",
-   "impressions": 99,
+   "impressions": 112,
    "clicks": 3,
    "queries": [
     [
      "ফৌজদারি কার্যবিধি ১৫১ ধারা কি",
-     21,
+     23,
      1,
-     4.0
+     4
     ],
     [
      "১৫১ ধারা কি",
-     19,
+     23,
      0,
-     4.1
+     4.3
     ],
     [
      "ফৌজদারি কার্যবিধি ১৫১ ধারা",
@@ -1462,62 +1516,12 @@
      1
     ]
    ],
-   "position": 4.2,
-   "ctr": 0.0303
-  },
-  {
-   "url": "https://coloursofbangladesh.com/jobs/govt/15393-security-guard",
-   "impressions": 99,
-   "clicks": 1,
-   "queries": [
-    [
-     "বেপজা নিরাপত্তা প্রহরী",
-     29,
-     1,
-     7.9
-    ],
-    [
-     "বেপজা নিরাপত্তা প্রহরী নিয়োগ",
-     3,
-     0,
-     9.7
-    ]
-   ],
-   "position": 7.3,
-   "ctr": 0.0101
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/district/sirajganj",
-   "impressions": 96,
-   "clicks": 2,
-   "queries": [],
-   "position": 7.8,
-   "ctr": 0.0208
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3530",
-   "impressions": 96,
-   "clicks": 0,
-   "queries": [
-    [
-     "দেবিদ্বার পোস্ট কোড",
-     15,
-     0,
-     6.7
-    ],
-    [
-     "কুমিল্লা দেবিদ্বার পোস্ট কোড",
-     7,
-     0,
-     5.1
-    ]
-   ],
-   "position": 5.3,
-   "ctr": 0.0
+   "position": 4.3,
+   "ctr": 0.0268
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/coxs-bazar",
-   "impressions": 95,
+   "impressions": 109,
    "clicks": 2,
    "queries": [
     [
@@ -1528,9 +1532,9 @@
     ],
     [
      "উখিয়া পোস্ট কোড",
-     4,
+     5,
      0,
-     9
+     8.8
     ],
     [
      "টেকনাফ পোস্ট কোড",
@@ -1551,183 +1555,25 @@
      9
     ]
    ],
-   "position": 8.4,
-   "ctr": 0.0211
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3560",
-   "impressions": 92,
-   "clicks": 1,
-   "queries": [
-    [
-     "বরুড়া পোস্ট কোড",
-     14,
-     0,
-     5.6
-    ]
-   ],
-   "position": 5.4,
-   "ctr": 0.0109
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/mushfiqur-rahim",
-   "impressions": 89,
-   "clicks": 0,
-   "queries": [
-    [
-     "মুশফিকুর রহিম বয়স",
-     36,
-     0,
-     10.6
-    ],
-    [
-     "mushfiqur rahim",
-     4,
-     0,
-     68.5
-    ],
-    [
-     "முஷ்பிகுர் ரகீம்",
-     1,
-     0,
-     91
-    ]
-   ],
-   "position": 13.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/1704",
-   "impressions": 88,
-   "clicks": 1,
-   "queries": [
-    [
-     "national university post code",
-     36,
-     0,
-     7.8
-    ],
-    [
-     "national university postal code",
-     4,
-     0,
-     8.2
-    ],
-    [
-     "ghazipur post office",
-     1,
-     1,
-     1
-    ],
-    [
-     "gazipur national university postcode",
-     1,
-     0,
-     9
-    ],
-    [
-     "gazipur post office",
-     1,
-     0,
-     1
-    ],
-    [
-     "post office near me",
-     1,
-     0,
-     2
-    ],
-    [
-     "জাতীয় বিশ্ববিদ্যালয় পোস্ট কোড",
-     1,
-     0,
-     2
-    ]
-   ],
-   "position": 5.7,
-   "ctr": 0.0114
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/joypurhat",
-   "impressions": 88,
-   "clicks": 1,
-   "queries": [],
-   "position": 7.2,
-   "ctr": 0.0114
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/division/mymensingh",
-   "impressions": 88,
-   "clicks": 0,
-   "queries": [
-    [
-     "ময়মনসিংহ বিভাগের জনসংখ্যা কত",
-     7,
-     0,
-     6.4
-    ],
-    [
-     "ময়মনসিংহ বিভাগের আয়তন কত",
-     5,
-     0,
-     9.6
-    ],
-    [
-     "mymensingh division",
-     4,
-     0,
-     5
-    ],
-    [
-     "mymensingh bibag koiti jela",
-     1,
-     0,
-     9
-    ],
-    [
-     "ময়মনসিংহ কোন বিভাগে",
-     1,
-     0,
-     46
-    ],
-    [
-     "ময়মনসিংহ জেলার জনসংখ্যা কত ২০২৪",
-     1,
-     0,
-     11
-    ],
-    [
-     "ময়মনসিংহ বিভাগের জনসংখ্যা কত ২০২৬",
-     1,
-     0,
-     11
-    ],
-    [
-     "ময়মনসিংহ বিভাগের জেলা কয়টি",
-     1,
-     0,
-     65
-    ]
-   ],
-   "position": 10.0,
-   "ctr": 0.0
+   "position": 8.3,
+   "ctr": 0.0183
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/apu-biswas",
-   "impressions": 85,
+   "impressions": 105,
    "clicks": 1,
    "queries": [
     [
-     "apu biswas",
-     28,
+     "অপু বিশ্বাস",
+     37,
      0,
-     12.6
+     22.8
     ],
     [
-     "অপু বিশ্বাস",
-     22,
+     "apu biswas",
+     33,
      0,
-     24.7
+     12
     ],
     [
      "apubiswas",
@@ -1784,34 +1630,236 @@
      7
     ]
    ],
-   "position": 19.4,
-   "ctr": 0.0118
+   "position": 19.0,
+   "ctr": 0.0095
   },
   {
-   "url": "https://coloursofbangladesh.com/data/district/sunamganj",
-   "impressions": 79,
+   "url": "https://coloursofbangladesh.com/data/district/sirajganj",
+   "impressions": 100,
+   "clicks": 2,
+   "queries": [],
+   "position": 7.7,
+   "ctr": 0.02
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15393-security-guard",
+   "impressions": 99,
    "clicks": 1,
    "queries": [
     [
-     "sunamganj district",
+     "বেপজা নিরাপত্তা প্রহরী",
+     29,
      1,
+     7.9
+    ],
+    [
+     "বেপজা নিরাপত্তা প্রহরী নিয়োগ",
+     3,
      0,
-     64
+     9.7
     ]
    ],
-   "position": 8.0,
-   "ctr": 0.0127
+   "position": 7.3,
+   "ctr": 0.0101
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15423-health-assistant",
+   "impressions": 98,
+   "clicks": 4,
+   "queries": [
+    [
+     "স্বাস্থ্য সহকারী নিয়োগ ২০২৬ সিলেট",
+     6,
+     0,
+     6.5
+    ],
+    [
+     "সিলেট হাসপাতালে চাকরি ২০২৬",
+     2,
+     0,
+     1
+    ]
+   ],
+   "position": 5.6,
+   "ctr": 0.0408
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1704",
+   "impressions": 98,
+   "clicks": 1,
+   "queries": [
+    [
+     "national university post code",
+     39,
+     0,
+     7.8
+    ],
+    [
+     "national university postal code",
+     6,
+     0,
+     8.3
+    ],
+    [
+     "ghazipur post office",
+     1,
+     1,
+     1
+    ],
+    [
+     "1704",
+     1,
+     0,
+     10
+    ],
+    [
+     "gazipur national university postcode",
+     1,
+     0,
+     9
+    ],
+    [
+     "gazipur post office",
+     1,
+     0,
+     1
+    ],
+    [
+     "post office near me",
+     1,
+     0,
+     2
+    ],
+    [
+     "জাতীয় বিশ্ববিদ্যালয় পোস্ট কোড",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 5.8,
+   "ctr": 0.0102
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/joypurhat",
+   "impressions": 98,
+   "clicks": 1,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0102
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/division/mymensingh",
+   "impressions": 97,
+   "clicks": 0,
+   "queries": [
+    [
+     "ময়মনসিংহ বিভাগের জনসংখ্যা কত",
+     9,
+     0,
+     7.4
+    ],
+    [
+     "ময়মনসিংহ বিভাগের আয়তন কত",
+     5,
+     0,
+     9.6
+    ],
+    [
+     "mymensingh division",
+     4,
+     0,
+     5
+    ],
+    [
+     "mymensingh bibag koiti jela",
+     1,
+     0,
+     9
+    ],
+    [
+     "ময়মনসিংহ কোন বিভাগে",
+     1,
+     0,
+     46
+    ],
+    [
+     "ময়মনসিংহ জেলা",
+     1,
+     0,
+     92
+    ],
+    [
+     "ময়মনসিংহ জেলার জনসংখ্যা কত ২০২৪",
+     1,
+     0,
+     11
+    ],
+    [
+     "ময়মনসিংহ বিভাগের জনসংখ্যা কত ২০২৬",
+     1,
+     0,
+     11
+    ],
+    [
+     "ময়মনসিংহ বিভাগের জেলা কয়টি",
+     1,
+     0,
+     65
+    ]
+   ],
+   "position": 11.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/mushfiqur-rahim",
+   "impressions": 96,
+   "clicks": 0,
+   "queries": [
+    [
+     "মুশফিকুর রহিম বয়স",
+     36,
+     0,
+     10.6
+    ],
+    [
+     "mushfiqur rahim",
+     5,
+     0,
+     66
+    ],
+    [
+     "mushfiqur rahim age",
+     1,
+     0,
+     46
+    ],
+    [
+     "মুশফিকুর রহিম",
+     1,
+     0,
+     21
+    ],
+    [
+     "முஷ்பிகுர் ரகீம்",
+     1,
+     0,
+     91
+    ]
+   ],
+   "position": 14.5,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/bazar/dal",
-   "impressions": 77,
+   "impressions": 95,
    "clicks": 3,
    "queries": [
     [
      "ছোলার দাম ২০২৬",
-     4,
+     5,
      0,
-     5.5
+     5.2
     ],
     [
      "মসুর ডাল কেজি কত",
@@ -1850,52 +1898,37 @@
      6
     ],
     [
+     "মসুর ডালের দাম",
+     1,
+     0,
+     75
+    ],
+    [
      "মোটা মসুর ডাল কত টাকা কেজি",
      1,
      0,
      1
     ]
    ],
-   "position": 2.8,
-   "ctr": 0.039
-  },
-  {
-   "url": "https://coloursofbangladesh.com/jobs/govt/15423-health-assistant",
-   "impressions": 76,
-   "clicks": 3,
-   "queries": [
-    [
-     "স্বাস্থ্য সহকারী নিয়োগ ২০২৬ সিলেট",
-     5,
-     0,
-     6.2
-    ],
-    [
-     "সিলেট হাসপাতালে চাকরি ২০২৬",
-     2,
-     0,
-     1
-    ]
-   ],
-   "position": 5.6,
-   "ctr": 0.0395
+   "position": 3.5,
+   "ctr": 0.0316
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/jaya-ahsan",
-   "impressions": 75,
+   "impressions": 85,
    "clicks": 0,
    "queries": [
     [
      "jaya ahsan",
-     42,
+     49,
      0,
-     13.5
+     12.6
     ],
     [
      "জয়া আহসান",
-     8,
+     9,
      0,
-     21.5
+     19.9
     ],
     [
      "joya ahsan",
@@ -1908,6 +1941,12 @@
      3,
      0,
      4.3
+    ],
+    [
+     "jaya ahsan wikipedia",
+     1,
+     0,
+     28
     ],
     [
      "জয়া আহসান উইকিপিডিয়া",
@@ -1934,28 +1973,100 @@
      1
     ]
    ],
-   "position": 14.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/chuadanga",
-   "impressions": 71,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.9,
+   "position": 14.2,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/panchagarh",
-   "impressions": 69,
+   "impressions": 84,
    "clicks": 1,
    "queries": [],
-   "position": 8.2,
-   "ctr": 0.0145
+   "position": 8.1,
+   "ctr": 0.0119
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/district/sunamganj",
+   "impressions": 83,
+   "clicks": 1,
+   "queries": [
+    [
+     "sunamganj district",
+     1,
+     0,
+     64
+    ]
+   ],
+   "position": 7.9,
+   "ctr": 0.012
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/chuadanga",
+   "impressions": 83,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/ruhul-kabir-rizvi",
+   "impressions": 82,
+   "clicks": 10,
+   "queries": [
+    [
+     "রুহুল কবির রিজভী জন্ম তারিখ",
+     8,
+     5,
+     28.4
+    ],
+    [
+     "ruhul kabir rizvi date of birth",
+     3,
+     2,
+     24.7
+    ],
+    [
+     "রুহুল কবির রিজভী",
+     3,
+     0,
+     22.3
+    ],
+    [
+     "রুহুল কবির রিজভী এর জীবনী",
+     2,
+     1,
+     17
+    ],
+    [
+     "ruhul kabir rizvi",
+     1,
+     0,
+     15
+    ],
+    [
+     "ruhul kabir rizvi family",
+     1,
+     0,
+     33
+    ],
+    [
+     "ruhul kabir rizvi home district",
+     1,
+     0,
+     41
+    ],
+    [
+     "রুহুল কবির রিজভী বয়স",
+     1,
+     0,
+     20
+    ]
+   ],
+   "position": 13.0,
+   "ctr": 0.122
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/delwar-hossain-sayeedi",
-   "impressions": 69,
+   "impressions": 75,
    "clicks": 0,
    "queries": [
     [
@@ -1983,16 +2094,16 @@
      13.5
     ],
     [
+     "delwar hossain",
+     3,
+     0,
+     13.3
+    ],
+    [
      "deloar",
      2,
      0,
      63
-    ],
-    [
-     "delwar hossain",
-     2,
-     0,
-     8
     ],
     [
      "delwar hossain sayeedi died",
@@ -2025,18 +2136,39 @@
      6
     ],
     [
-     "delwar hossain sayeedi son",
+     "delower hossain",
      1,
      0,
-     25
+     8
     ]
    ],
-   "position": 28.4,
+   "position": 28.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1450",
+   "impressions": 72,
+   "clicks": 0,
+   "queries": [
+    [
+     "আড়াইহাজার পোস্ট কোড",
+     4,
+     0,
+     5
+    ],
+    [
+     "araihazar post office",
+     3,
+     0,
+     6
+    ]
+   ],
+   "position": 4.3,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/division/chattogram",
-   "impressions": 67,
+   "impressions": 68,
    "clicks": 0,
    "queries": [
     [
@@ -2068,37 +2200,79 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/1450",
-   "impressions": 61,
-   "clicks": 0,
-   "queries": [
-    [
-     "araihazar post office",
-     3,
-     0,
-     6
-    ],
-    [
-     "আড়াইহাজার পোস্ট কোড",
-     3,
-     0,
-     5.7
-    ]
-   ],
-   "position": 4.2,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/district/pirojpur",
-   "impressions": 60,
+   "impressions": 66,
    "clicks": 0,
    "queries": [],
    "position": 9.2,
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/408",
+   "impressions": 64,
+   "clicks": 2,
+   "queries": [
+    [
+     "দন্ডবিধি ৪০৮ ধারা",
+     5,
+     1,
+     3.4
+    ],
+    [
+     "408 penal code",
+     5,
+     0,
+     7.2
+    ],
+    [
+     "পেনাল কোড ৪০৮ ধারা",
+     5,
+     0,
+     1.6
+    ],
+    [
+     "৪০৮ ধারা কি",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.0312
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3420",
+   "impressions": 60,
+   "clicks": 0,
+   "queries": [
+    [
+     "বাঞ্ছারামপুর পোস্ট কোড",
+     3,
+     0,
+     5.3
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3520",
+   "impressions": 60,
+   "clicks": 0,
+   "queries": [
+    [
+     "বুড়িচং পোস্ট কোড",
+     13,
+     0,
+     5.3
+    ]
+   ],
+   "position": 4.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/6740",
-   "impressions": 58,
+   "impressions": 60,
    "clicks": 0,
    "queries": [
     [
@@ -2108,7 +2282,79 @@
      6
     ]
    ],
-   "position": 4.3,
+   "position": 4.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5880",
+   "impressions": 59,
+   "clicks": 1,
+   "queries": [
+    [
+     "dupchanchia postal code",
+     9,
+     0,
+     9.3
+    ],
+    [
+     "দুপচাঁচিয়া পোস্ট কোড",
+     2,
+     0,
+     4.5
+    ],
+    [
+     "dupchanchia upazila",
+     1,
+     0,
+     71
+    ],
+    [
+     "দুপচাঁচিয়া",
+     1,
+     0,
+     4
+    ],
+    [
+     "দুপচাঁচিয়া উপজেলা",
+     1,
+     0,
+     12
+    ]
+   ],
+   "position": 8.3,
+   "ctr": 0.0169
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/hajiganj",
+   "impressions": 56,
+   "clicks": 0,
+   "queries": [
+    [
+     "হাজীগঞ্জ থানা",
+     2,
+     0,
+     46.5
+    ],
+    [
+     "hajiganj",
+     1,
+     0,
+     63
+    ],
+    [
+     "haziganj",
+     1,
+     0,
+     66
+    ],
+    [
+     "হাজীগঞ্জ চাঁদপুর",
+     1,
+     0,
+     43
+    ]
+   ],
+   "position": 14.7,
    "ctr": 0.0
   },
   {
@@ -2163,209 +2409,77 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/people/ruhul-kabir-rizvi",
-   "impressions": 54,
-   "clicks": 9,
-   "queries": [
-    [
-     "রুহুল কবির রিজভী জন্ম তারিখ",
-     8,
-     5,
-     28.4
-    ],
-    [
-     "ruhul kabir rizvi date of birth",
-     3,
-     2,
-     24.7
-    ],
-    [
-     "রুহুল কবির রিজভী",
-     3,
-     0,
-     22.3
-    ],
-    [
-     "রুহুল কবির রিজভী এর জীবনী",
-     2,
-     1,
-     17
-    ],
-    [
-     "ruhul kabir rizvi family",
-     1,
-     0,
-     33
-    ],
-    [
-     "ruhul kabir rizvi home district",
-     1,
-     0,
-     41
-    ],
-    [
-     "রুহুল কবির রিজভী বয়স",
-     1,
-     0,
-     20
-    ]
-   ],
-   "position": 15.2,
-   "ctr": 0.1667
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/5880",
-   "impressions": 54,
-   "clicks": 1,
-   "queries": [
-    [
-     "dupchanchia postal code",
-     9,
-     0,
-     9.3
-    ],
-    [
-     "দুপচাঁচিয়া পোস্ট কোড",
-     2,
-     0,
-     4.5
-    ],
-    [
-     "dupchanchia upazila",
-     1,
-     0,
-     71
-    ],
-    [
-     "দুপচাঁচিয়া",
-     1,
-     0,
-     4
-    ],
-    [
-     "দুপচাঁচিয়া উপজেলা",
-     1,
-     0,
-     12
-    ]
-   ],
-   "position": 8.7,
-   "ctr": 0.0185
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/408",
-   "impressions": 53,
-   "clicks": 1,
-   "queries": [
-    [
-     "408 penal code",
-     5,
-     0,
-     7.2
-    ],
-    [
-     "পেনাল কোড ৪০৮ ধারা",
-     5,
-     0,
-     1.6
-    ],
-    [
-     "দন্ডবিধি ৪০৮ ধারা",
-     3,
-     0,
-     5
-    ]
-   ],
-   "position": 4.7,
-   "ctr": 0.0189
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/upazila/hajiganj",
-   "impressions": 53,
-   "clicks": 0,
-   "queries": [
-    [
-     "হাজীগঞ্জ থানা",
-     2,
-     0,
-     46.5
-    ],
-    [
-     "hajiganj",
-     1,
-     0,
-     63
-    ],
-    [
-     "haziganj",
-     1,
-     0,
-     66
-    ],
-    [
-     "হাজীগঞ্জ চাঁদপুর",
-     1,
-     0,
-     43
-    ]
-   ],
-   "position": 15.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3520",
-   "impressions": 52,
-   "clicks": 0,
-   "queries": [
-    [
-     "বুড়িচং পোস্ট কোড",
-     12,
-     0,
-     5.2
-    ]
-   ],
-   "position": 4.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3420",
-   "impressions": 50,
-   "clicks": 0,
-   "queries": [
-    [
-     "বাঞ্ছারামপুর পোস্ট কোড",
-     3,
-     0,
-     5.3
-    ]
-   ],
-   "position": 5.1,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/75/344",
-   "impressions": 47,
+   "impressions": 55,
    "clicks": 1,
    "queries": [
     [
      "৩৪৪ ধারা কি",
-     6,
+     7,
      0,
-     2.3
+     3.3
     ],
     [
      "344 dhara in bengali",
      2,
      0,
      4.5
+    ],
+    [
+     "344 ধারা কি",
+     1,
+     0,
+     9
     ]
    ],
-   "position": 5.0,
-   "ctr": 0.0213
+   "position": 5.1,
+   "ctr": 0.0182
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3170",
+   "impressions": 50,
+   "clicks": 0,
+   "queries": [
+    [
+     "বিয়ানীবাজার পোস্ট কোড",
+     14,
+     0,
+     3.4
+    ],
+    [
+     "bianibazar",
+     2,
+     0,
+     16.5
+    ]
+   ],
+   "position": 4.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1208",
+   "impressions": 49,
+   "clicks": 0,
+   "queries": [
+    [
+     "dhaka 1208",
+     9,
+     0,
+     8.6
+    ],
+    [
+     "dhaka 1208 area name",
+     2,
+     0,
+     10.5
+    ]
+   ],
+   "position": 7.7,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/upazila/nazirpur",
-   "impressions": 47,
+   "impressions": 48,
    "clicks": 1,
    "queries": [
     [
@@ -2388,7 +2502,82 @@
     ]
    ],
    "position": 10.8,
-   "ctr": 0.0213
+   "ctr": 0.0208
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3440",
+   "impressions": 48,
+   "clicks": 0,
+   "queries": [
+    [
+     "brahmanbaria nasirnagar",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5870",
+   "impressions": 47,
+   "clicks": 2,
+   "queries": [
+    [
+     "kahaloo postal code",
+     8,
+     0,
+     7.8
+    ],
+    [
+     "kahaloo post code",
+     7,
+     0,
+     9
+    ]
+   ],
+   "position": 7.1,
+   "ctr": 0.0426
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/352",
+   "impressions": 47,
+   "clicks": 0,
+   "queries": [
+    [
+     "352 penal code",
+     1,
+     0,
+     5
+    ],
+    [
+     "352 ধারা কি",
+     1,
+     0,
+     4
+    ],
+    [
+     "criminal force penal code",
+     1,
+     0,
+     8
+    ],
+    [
+     "illegal street fight",
+     1,
+     0,
+     1
+    ],
+    [
+     "৩৫২ ধারা কি",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 7.2,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/neymar",
@@ -2430,47 +2619,55 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/352",
-   "impressions": 45,
+   "url": "https://coloursofbangladesh.com/data/people/shabnom-bubly",
+   "impressions": 47,
    "clicks": 0,
    "queries": [
     [
-     "352 penal code",
-     1,
+     "shobnom bubly",
+     21,
      0,
-     5
+     10
     ],
     [
-     "352 ধারা কি",
-     1,
+     "শবনম বুবলি",
+     14,
      0,
-     4
+     15.4
     ],
     [
-     "criminal force penal code",
-     1,
+     "শবনম বুবলি উইকিপিডিয়া",
+     4,
      0,
-     8
+     10.5
     ],
     [
-     "illegal street fight",
+     "shabnam bubly",
      1,
      0,
-     1
+     18
     ],
     [
-     "৩৫২ ধারা কি",
+     "shabnom bubly",
      1,
      0,
-     1
+     51
     ]
    ],
-   "position": 7.2,
+   "position": 12.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/7010",
+   "impressions": 47,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.7,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/upazila/derai",
-   "impressions": 45,
+   "impressions": 46,
    "clicks": 0,
    "queries": [
     [
@@ -2487,6 +2684,65 @@
     ]
    ],
    "position": 11.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5420",
+   "impressions": 45,
+   "clicks": 1,
+   "queries": [],
+   "position": 5.8,
+   "ctr": 0.0222
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3402",
+   "impressions": 45,
+   "clicks": 0,
+   "queries": [
+    [
+     "আশুগঞ্জ পোস্ট কোড",
+     10,
+     0,
+     6.9
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3450",
+   "impressions": 45,
+   "clicks": 0,
+   "queries": [
+    [
+     "আখাউড়া পোস্ট কোড",
+     7,
+     0,
+     8.4
+    ]
+   ],
+   "position": 7.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5310",
+   "impressions": 45,
+   "clicks": 0,
+   "queries": [
+    [
+     "syedpur",
+     2,
+     0,
+     60
+    ],
+    [
+     "নীলফামারী",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 8.9,
    "ctr": 0.0
   },
   {
@@ -2511,27 +2767,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5310",
-   "impressions": 44,
-   "clicks": 0,
-   "queries": [
-    [
-     "syedpur",
-     2,
-     0,
-     60
-    ],
-    [
-     "নীলফামারী",
-     1,
-     0,
-     6
-    ]
-   ],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/district/joypurhat",
    "impressions": 43,
    "clicks": 1,
@@ -2540,42 +2775,27 @@
    "ctr": 0.0233
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3402",
-   "impressions": 43,
-   "clicks": 0,
+   "url": "https://coloursofbangladesh.com/",
+   "impressions": 41,
+   "clicks": 4,
    "queries": [
     [
-     "আশুগঞ্জ পোস্ট কোড",
-     9,
-     0,
-     7.3
-    ]
-   ],
-   "position": 5.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3440",
-   "impressions": 43,
-   "clicks": 0,
-   "queries": [
-    [
-     "brahmanbaria nasirnagar",
+     "colors bangladesh",
      1,
      0,
-     10
+     4
     ]
    ],
-   "position": 5.0,
-   "ctr": 0.0
+   "position": 2.4,
+   "ctr": 0.0976
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5420",
-   "impressions": 42,
-   "clicks": 1,
+   "url": "https://coloursofbangladesh.com/ain/11/64",
+   "impressions": 41,
+   "clicks": 0,
    "queries": [],
-   "position": 6.0,
-   "ctr": 0.0238
+   "position": 6.3,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/upazila/dharmapasha",
@@ -2599,82 +2819,108 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3170",
-   "impressions": 41,
+   "url": "https://coloursofbangladesh.com/postcode/1462",
+   "impressions": 40,
+   "clicks": 2,
+   "queries": [],
+   "position": 5.1,
+   "ctr": 0.05
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4202",
+   "impressions": 40,
+   "clicks": 1,
+   "queries": [
+    [
+     "ডাকঘর",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 5.2,
+   "ctr": 0.025
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5610",
+   "impressions": 40,
+   "clicks": 1,
+   "queries": [],
+   "position": 6.3,
+   "ctr": 0.025
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/ishurdi",
+   "impressions": 40,
    "clicks": 0,
    "queries": [
     [
-     "বিয়ানীবাজার পোস্ট কোড",
-     11,
-     0,
-     3.5
-    ],
-    [
-     "bianibazar",
+     "ঈশ্বরদী কোন জেলায় অবস্থিত",
      2,
      0,
-     16.5
-    ]
-   ],
-   "position": 4.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/",
-   "impressions": 40,
-   "clicks": 4,
-   "queries": [
+     10
+    ],
     [
-     "colors bangladesh",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 2.4,
-   "ctr": 0.1
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/1208",
-   "impressions": 40,
-   "clicks": 0,
-   "queries": [
-    [
-     "dhaka 1208",
-     7,
-     0,
-     8.1
-    ]
-   ],
-   "position": 7.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4301",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [
-    [
-     "4301",
-     1,
+     "পাবনা ঈশ্বরদী",
+     2,
      0,
      8
+    ],
+    [
+     "ishwardi bangladesh",
+     1,
+     0,
+     49
+    ],
+    [
+     "ishwardi pabna",
+     1,
+     0,
+     46
+    ],
+    [
+     "pabna ishwardi",
+     1,
+     0,
+     40
+    ],
+    [
+     "ঈশবরদ",
+     1,
+     0,
+     74
+    ],
+    [
+     "ঈশ্বরদী উপজেলার ইউনিয়ন সমূহ",
+     1,
+     0,
+     32
+    ],
+    [
+     "ঈশ্বরদী থানা",
+     1,
+     0,
+     10
+    ],
+    [
+     "ঈশ্বরদী পাবনা",
+     1,
+     0,
+     41
+    ],
+    [
+     "হুম",
+     1,
+     0,
+     6
     ]
    ],
-   "position": 5.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/7010",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.4,
+   "position": 13.4,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/2130",
-   "impressions": 38,
+   "impressions": 40,
    "clicks": 0,
    "queries": [
     [
@@ -2684,108 +2930,127 @@
      5
     ]
    ],
-   "position": 5.3,
+   "position": 5.1,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5870",
-   "impressions": 37,
-   "clicks": 2,
+   "url": "https://coloursofbangladesh.com/postcode/4301",
+   "impressions": 40,
+   "clicks": 0,
    "queries": [
     [
-     "kahaloo post code",
-     5,
+     "4301",
+     1,
      0,
-     9.8
-    ],
-    [
-     "kahaloo postal code",
-     3,
-     0,
-     8.3
+     8
     ]
    ],
-   "position": 6.6,
-   "ctr": 0.0541
+   "position": 5.4,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/jobs/govt/15331-telex-operator",
-   "impressions": 37,
+   "impressions": 39,
    "clicks": 1,
    "queries": [
     [
      "টেলেক্স অপারেটর",
-     24,
+     25,
      1,
-     4.7
+     4.6
     ]
    ],
-   "position": 4.7,
-   "ctr": 0.027
+   "position": 4.8,
+   "ctr": 0.0256
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/64",
-   "impressions": 37,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/shabnom-bubly",
-   "impressions": 37,
+   "url": "https://coloursofbangladesh.com/ain/11/471",
+   "impressions": 39,
    "clicks": 0,
    "queries": [
     [
-     "shobnom bubly",
-     19,
-     0,
-     10
-    ],
-    [
-     "শবনম বুবলি",
-     7,
-     0,
-     17.4
-    ],
-    [
-     "শবনম বুবলি উইকিপিডিয়া",
+     "471 penal code bangladesh",
      4,
      0,
-     10.5
+     8
     ],
     [
-     "shabnom bubly",
-     1,
+     "পেনাল কোড ৪৭১ ধারা",
+     4,
      0,
-     51
+     10.8
+    ],
+    [
+     "৪৭১ ধারা কি",
+     3,
+     0,
+     8
     ]
    ],
-   "position": 12.2,
+   "position": 7.0,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3450",
+   "url": "https://coloursofbangladesh.com/postcode/3430",
+   "impressions": 37,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/kushtia-1",
    "impressions": 36,
    "clicks": 0,
    "queries": [
     [
-     "আখাউড়া পোস্ট কোড",
-     5,
+     "kushtia mp name",
+     3,
      0,
-     8.6
+     6.7
+    ],
+    [
+     "কুষ্টিয়া এমপি কে",
+     3,
+     0,
+     9.3
+    ],
+    [
+     "কুষ্টিয়া ১ আসনের এমপি",
+     3,
+     0,
+     6.3
+    ],
+    [
+     "kushtia 1",
+     2,
+     0,
+     21
+    ],
+    [
+     "kushtia mp list",
+     1,
+     0,
+     55
     ]
    ],
-   "position": 7.3,
+   "position": 9.4,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/1462",
-   "impressions": 35,
-   "clicks": 2,
-   "queries": [],
-   "position": 5.4,
-   "ctr": 0.0571
+   "url": "https://coloursofbangladesh.com/tools/land/shotangsho-to-ojutangsho",
+   "impressions": 36,
+   "clicks": 0,
+   "queries": [
+    [
+     "কত অযুতাংশে এক শতক",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 6.0,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/atish-dipankar",
@@ -2821,24 +3086,47 @@
    "ctr": 0.0286
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5610",
-   "impressions": 35,
-   "clicks": 1,
-   "queries": [],
-   "position": 6.6,
-   "ctr": 0.0286
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3430",
+   "url": "https://coloursofbangladesh.com/data/people/samira-khan-mahi",
    "impressions": 33,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.8,
-   "ctr": 0.0
+   "clicks": 1,
+   "queries": [
+    [
+     "সামিরা খান মাহির বয়স কত",
+     13,
+     0,
+     7.2
+    ],
+    [
+     "সামিরা খান মাহি age",
+     3,
+     0,
+     11.3
+    ],
+    [
+     "samira khan mahi age",
+     2,
+     0,
+     8.5
+    ],
+    [
+     "samira khan mahi university",
+     1,
+     0,
+     48
+    ],
+    [
+     "samira mahi",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 10.6,
+   "ctr": 0.0303
   },
   {
    "url": "https://coloursofbangladesh.com/data/upazila/bishwambarpur",
-   "impressions": 32,
+   "impressions": 33,
    "clicks": 1,
    "queries": [
     [
@@ -2867,33 +3155,18 @@
     ]
    ],
    "position": 8.8,
-   "ctr": 0.0312
-  },
-  {
-   "url": "https://coloursofbangladesh.com/tools/land/shotangsho-to-ojutangsho",
-   "impressions": 32,
-   "clicks": 0,
-   "queries": [
-    [
-     "কত অযুতাংশে এক শতক",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 5.6,
-   "ctr": 0.0
+   "ctr": 0.0303
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/mahmudullah",
-   "impressions": 31,
+   "impressions": 33,
    "clicks": 0,
    "queries": [
     [
      "mahmudullah",
-     4,
+     5,
      0,
-     64.2
+     57.2
     ],
     [
      "মাহমুদুল্লাহ রিয়াদ",
@@ -2912,107 +3185,67 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/upazila/ishurdi",
+   "url": "https://coloursofbangladesh.com/postcode/4100",
+   "impressions": 32,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4376",
+   "impressions": 32,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6421",
+   "impressions": 32,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/441",
    "impressions": 31,
    "clicks": 0,
    "queries": [
     [
-     "ঈশ্বরদী কোন জেলায় অবস্থিত",
-     2,
-     0,
-     10
-    ],
-    [
-     "পাবনা ঈশ্বরদী",
-     2,
-     0,
-     8
-    ],
-    [
-     "pabna ishwardi",
+     "criminal trespass penal code",
      1,
      0,
-     40
+     7
     ],
     [
-     "ঈশবরদ",
+     "trespass rules",
      1,
      0,
-     74
+     33
     ],
     [
-     "ঈশ্বরদী উপজেলার ইউনিয়ন সমূহ",
-     1,
-     0,
-     32
-    ],
-    [
-     "ঈশ্বরদী থানা",
+     "৪৪১ ধারা কি",
      1,
      0,
      10
-    ],
-    [
-     "ঈশ্বরদী পাবনা",
-     1,
-     0,
-     41
     ]
    ],
-   "position": 12.5,
+   "position": 9.7,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/people/samira-khan-mahi",
-   "impressions": 30,
-   "clicks": 1,
-   "queries": [
-    [
-     "সামিরা খান মাহির বয়স কত",
-     12,
-     0,
-     6.9
-    ],
-    [
-     "সামিরা খান মাহি age",
-     3,
-     0,
-     11.3
-    ],
-    [
-     "samira khan mahi university",
-     1,
-     0,
-     48
-    ],
-    [
-     "samira mahi",
-     1,
-     0,
-     8
-    ]
-   ],
-   "position": 10.7,
-   "ctr": 0.0333
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4202",
-   "impressions": 30,
-   "clicks": 1,
-   "queries": [
-    [
-     "ডাকঘর",
-     1,
-     0,
-     1
-    ]
-   ],
-   "position": 5.3,
-   "ctr": 0.0333
+   "url": "https://coloursofbangladesh.com/data/division/khulna",
+   "impressions": 31,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.4,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/shakib-khan",
-   "impressions": 30,
+   "impressions": 31,
    "clicks": 0,
    "queries": [
     [
@@ -3028,55 +3261,55 @@
      35
     ]
    ],
-   "position": 12.6,
+   "position": 12.5,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/4376",
-   "impressions": 30,
+   "url": "https://coloursofbangladesh.com/postcode/3541",
+   "impressions": 31,
    "clicks": 0,
    "queries": [],
-   "position": 9.3,
+   "position": 6.6,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/kushtia-1",
-   "impressions": 30,
+   "url": "https://coloursofbangladesh.com/postcode/5260",
+   "impressions": 31,
    "clicks": 0,
    "queries": [
     [
-     "কুষ্টিয়া এমপি কে",
-     3,
-     0,
-     9.3
-    ],
-    [
-     "kushtia mp name",
+     "phulbari post office",
      2,
      0,
-     9.5
-    ],
-    [
-     "কুষ্টিয়া ১ আসনের এমপি",
-     2,
-     0,
-     5.5
-    ],
-    [
-     "kushtia 1",
-     1,
-     0,
-     27
-    ],
-    [
-     "kushtia mp list",
-     1,
-     0,
-     55
+     10
     ]
    ],
-   "position": 9.6,
+   "position": 7.7,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4212",
+   "impressions": 30,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.7,
+   "ctr": 0.0333
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/440",
+   "impressions": 29,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.6,
+   "ctr": 0.0345
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2320",
+   "impressions": 29,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.8,
+   "ctr": 0.0345
   },
   {
    "url": "https://coloursofbangladesh.com/ain/75/394",
@@ -3118,19 +3351,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/division/khulna",
+   "url": "https://coloursofbangladesh.com/postcode/3410",
    "impressions": 29,
    "clicks": 0,
-   "queries": [],
-   "position": 7.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/6421",
-   "impressions": 29,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.8,
+   "queries": [
+    [
+     "নবীনগর পোস্ট অফিস",
+     3,
+     0,
+     4.7
+    ]
+   ],
+   "position": 5.6,
    "ctr": 0.0
   },
   {
@@ -3155,171 +3387,15 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/4212",
-   "impressions": 28,
-   "clicks": 1,
-   "queries": [],
-   "position": 4.8,
-   "ctr": 0.0357
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/441",
-   "impressions": 28,
-   "clicks": 0,
-   "queries": [
-    [
-     "criminal trespass penal code",
-     1,
-     0,
-     7
-    ],
-    [
-     "৪৪১ ধারা কি",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 9.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/471",
-   "impressions": 28,
-   "clicks": 0,
-   "queries": [
-    [
-     "পেনাল কোড ৪৭১ ধারা",
-     4,
-     0,
-     10.8
-    ],
-    [
-     "৪৭১ ধারা কি",
-     3,
-     0,
-     8
-    ],
-    [
-     "471 penal code bangladesh",
-     1,
-     0,
-     11
-    ]
-   ],
-   "position": 7.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4100",
-   "impressions": 28,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/440",
-   "impressions": 27,
-   "clicks": 1,
-   "queries": [],
-   "position": 4.9,
-   "ctr": 0.037
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/28",
-   "impressions": 27,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/upazila/zakiganj",
-   "impressions": 27,
-   "clicks": 0,
-   "queries": [
-    [
-     "zakiganj",
-     1,
-     0,
-     41
-    ]
-   ],
-   "position": 9.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/2050",
-   "impressions": 27,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3541",
-   "impressions": 27,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/rajnath-singh",
-   "impressions": 26,
-   "clicks": 0,
-   "queries": [
-    [
-     "রাজনাথ সিং কি মন্ত্রী",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 8.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/5260",
-   "impressions": 26,
-   "clicks": 0,
-   "queries": [
-    [
-     "phulbari post office",
-     2,
-     0,
-     10
-    ]
-   ],
-   "position": 7.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/5450",
-   "impressions": 26,
-   "clicks": 0,
-   "queries": [
-    [
-     "৫৪৫০",
-     1,
-     0,
-     2
-    ]
-   ],
-   "position": 4.9,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/people/md-fazlur-rahman",
-   "impressions": 25,
+   "impressions": 28,
    "clicks": 1,
    "queries": [
     [
      "ফজলুর রহমান এমপি",
+     2,
      1,
-     1,
-     13
+     26
     ],
     [
      "fazlur rahman",
@@ -3346,7 +3422,137 @@
      39
     ]
    ],
-   "position": 13.9,
+   "position": 14.4,
+   "ctr": 0.0357
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2050",
+   "impressions": 28,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/28",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/zakiganj",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [
+    [
+     "zakiganj",
+     1,
+     0,
+     41
+    ]
+   ],
+   "position": 9.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3161",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [
+    [
+     "dakshin surma postal code",
+     6,
+     0,
+     6.7
+    ]
+   ],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3920",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4355",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [
+    [
+     "ফটিকছড়ি পোস্ট কোড",
+     7,
+     0,
+     11
+    ]
+   ],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4392",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [
+    [
+     "বাঁশখালী পোস্ট কোড",
+     3,
+     0,
+     11
+    ]
+   ],
+   "position": 8.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5450",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [
+    [
+     "৫৪৫০",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 4.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/rajnath-singh",
+   "impressions": 26,
+   "clicks": 0,
+   "queries": [
+    [
+     "রাজনাথ সিং কি মন্ত্রী",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 8.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3010",
+   "impressions": 25,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.7,
+   "ctr": 0.04
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5760",
+   "impressions": 25,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.8,
    "ctr": 0.04
   },
   {
@@ -3389,6 +3595,22 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/data/upazila/chandpur-sadar",
+   "impressions": 25,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/chhatak",
+   "impressions": 25,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/upazila/madhyanagar",
    "impressions": 25,
    "clicks": 0,
@@ -3404,27 +3626,20 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3410",
-   "impressions": 25,
-   "clicks": 0,
-   "queries": [
-    [
-     "নবীনগর পোস্ট অফিস",
-     2,
-     0,
-     4.5
-    ]
-   ],
-   "position": 5.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3920",
+   "url": "https://coloursofbangladesh.com/postcode/5890",
    "impressions": 25,
    "clicks": 0,
    "queries": [],
-   "position": 4.6,
+   "position": 4.0,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3804",
+   "impressions": 24,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.7,
+   "ctr": 0.0417
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/mehazabien-chowdhury",
@@ -3448,63 +3663,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/upazila/chhatak",
-   "impressions": 24,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4392",
-   "impressions": 24,
-   "clicks": 0,
-   "queries": [
-    [
-     "বাঁশখালী পোস্ট কোড",
-     3,
-     0,
-     11
-    ]
-   ],
-   "position": 8.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3804",
-   "impressions": 23,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/2320",
-   "impressions": 22,
-   "clicks": 1,
-   "queries": [],
-   "position": 5.1,
-   "ctr": 0.0455
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3010",
-   "impressions": 22,
-   "clicks": 1,
-   "queries": [],
-   "position": 3.6,
-   "ctr": 0.0455
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/5760",
-   "impressions": 22,
-   "clicks": 1,
-   "queries": [],
-   "position": 3.9,
-   "ctr": 0.0455
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/people/orchita-sporshia",
-   "impressions": 22,
+   "impressions": 24,
    "clicks": 0,
    "queries": [
     [
@@ -3532,15 +3692,187 @@
      1
     ]
    ],
-   "position": 10.0,
+   "position": 9.8,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/upazila/chandpur-sadar",
-   "impressions": 22,
+   "url": "https://coloursofbangladesh.com/postcode/3060",
+   "impressions": 24,
+   "clicks": 0,
+   "queries": [
+    [
+     "জগন্নাথপুর পোস্ট কোড",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5720",
+   "impressions": 24,
    "clicks": 0,
    "queries": [],
-   "position": 9.9,
+   "position": 5.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6600",
+   "impressions": 24,
+   "clicks": 0,
+   "queries": [],
+   "position": 15.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3320",
+   "impressions": 23,
+   "clicks": 1,
+   "queries": [
+    [
+     "চুনারুঘাট পোস্ট কোড",
+     3,
+     0,
+     4.3
+    ]
+   ],
+   "position": 3.8,
+   "ctr": 0.0435
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/tasnia-farin",
+   "impressions": 23,
+   "clicks": 0,
+   "queries": [
+    [
+     "তাসনিয়া ফারিন এর পরিচয়",
+     6,
+     0,
+     18
+    ],
+    [
+     "tasnia farin",
+     2,
+     0,
+     46.5
+    ],
+    [
+     "তানিয়া ফারিন মিশু",
+     1,
+     0,
+     30
+    ],
+    [
+     "তানিয়া ফারিন মিশু",
+     1,
+     0,
+     42
+    ],
+    [
+     "তাসনিয়া ফারিণ",
+     1,
+     0,
+     13
+    ]
+   ],
+   "position": 19.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1330",
+   "impressions": 23,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4366",
+   "impressions": 23,
+   "clicks": 0,
+   "queries": [
+    [
+     "boalkhali post office",
+     2,
+     0,
+     7.5
+    ]
+   ],
+   "position": 5.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/8564",
+   "impressions": 23,
+   "clicks": 0,
+   "queries": [
+    [
+     "মঠবাড়িয়া পোস্ট কোড",
+     5,
+     0,
+     7.2
+    ]
+   ],
+   "position": 8.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/pabna",
+   "impressions": 23,
+   "clicks": 0,
+   "queries": [
+    [
+     "পোস্ট কোড কত",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 9.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/jamalpur-5",
+   "impressions": 22,
+   "clicks": 1,
+   "queries": [
+    [
+     "jamalpur 5",
+     1,
+     0,
+     39
+    ],
+    [
+     "জামালপুর ৫",
+     1,
+     0,
+     44
+    ],
+    [
+     "জামালপুর ৫ আসনের এমপি নাম",
+     1,
+     0,
+     43
+    ]
+   ],
+   "position": 13.0,
+   "ctr": 0.0455
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/19",
+   "impressions": 22,
+   "clicks": 0,
+   "queries": [
+    [
+     "dara 19",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 3.5,
    "ctr": 0.0
   },
   {
@@ -3583,26 +3915,65 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/1330",
+   "url": "https://coloursofbangladesh.com/postcode/4540",
    "impressions": 22,
    "clicks": 0,
    "queries": [],
-   "position": 5.4,
+   "position": 5.8,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/19",
-   "impressions": 21,
+   "url": "https://coloursofbangladesh.com/postcode/7351",
+   "impressions": 22,
    "clicks": 0,
    "queries": [
     [
-     "dara 19",
+     "kaliganj jhenaidah post code",
+     2,
+     0,
+     9.5
+    ],
+    [
+     "jhenaidah kaliganj postal code",
      1,
      0,
-     1
+     11
     ]
    ],
-   "position": 3.2,
+   "position": 8.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/comilla-10",
+   "impressions": 22,
+   "clicks": 0,
+   "queries": [
+    [
+     "comilla 10 mp",
+     5,
+     0,
+     11.2
+    ],
+    [
+     "comilla 10",
+     1,
+     0,
+     35
+    ],
+    [
+     "কুমিল্লা ১০",
+     1,
+     0,
+     35
+    ],
+    [
+     "কুমিল্লা ১০ আসনের এমপি",
+     1,
+     0,
+     43
+    ]
+   ],
+   "position": 14.1,
    "ctr": 0.0
   },
   {
@@ -3651,34 +4022,26 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3161",
+   "url": "https://coloursofbangladesh.com/data/upazila/jamalganj",
+   "impressions": 21,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4327",
    "impressions": 21,
    "clicks": 0,
    "queries": [
     [
-     "dakshin surma postal code",
-     4,
+     "korerhat",
+     1,
      0,
-     7.2
+     87
     ]
    ],
-   "position": 6.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4540",
-   "impressions": 21,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/5890",
-   "impressions": 21,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.4,
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -3690,92 +4053,111 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6600",
+   "url": "https://coloursofbangladesh.com/postcode/barguna",
    "impressions": 21,
    "clicks": 0,
    "queries": [],
-   "position": 16.9,
+   "position": 6.3,
    "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/upazila/jamalganj",
-   "impressions": 20,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3060",
-   "impressions": 20,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4355",
-   "impressions": 20,
-   "clicks": 0,
-   "queries": [
-    [
-     "ফটিকছড়ি পোস্ট কোড",
-     4,
-     0,
-     11.2
-    ]
-   ],
-   "position": 8.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/barguna",
-   "impressions": 20,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/seat/jamalpur-5",
-   "impressions": 19,
-   "clicks": 1,
-   "queries": [
-    [
-     "jamalpur 5",
-     1,
-     0,
-     39
-    ],
-    [
-     "জামালপুর ৫",
-     1,
-     0,
-     44
-    ],
-    [
-     "জামালপুর ৫ আসনের এমপি নাম",
-     1,
-     0,
-     43
-    ]
-   ],
-   "position": 14.6,
-   "ctr": 0.0526
   },
   {
    "url": "https://coloursofbangladesh.com/ain/11/477",
-   "impressions": 19,
+   "impressions": 20,
    "clicks": 0,
    "queries": [
     [
      "৪৭৭ ধারা",
-     8,
+     9,
      0,
-     6
+     5.8
     ]
    ],
    "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/265i",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "ফৌজদারি কার্যবিধি ২৬৫",
+     2,
+     0,
+     5
+    ]
+   ],
+   "position": 6.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/faridgonj",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3632",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3913",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "ছাগলনাইয়া পোস্ট কোড",
+     4,
+     0,
+     8.2
+    ]
+   ],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5860",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6661",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/7042",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "ভেড়ামারা পোস্ট কোড",
+     2,
+     0,
+     9
+    ]
+   ],
+   "position": 7.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/rajbari-1",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.5,
    "ctr": 0.0
   },
   {
@@ -3821,21 +4203,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/75/265i",
-   "impressions": 19,
-   "clicks": 0,
-   "queries": [
-    [
-     "ফৌজদারি কার্যবিধি ২৬৫",
-     2,
-     0,
-     5
-    ]
-   ],
-   "position": 6.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data",
    "impressions": 19,
    "clicks": 0,
@@ -3859,74 +4226,28 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/people/tasnia-farin",
-   "impressions": 19,
-   "clicks": 0,
-   "queries": [
-    [
-     "তাসনিয়া ফারিন এর পরিচয়",
-     6,
-     0,
-     18
-    ],
-    [
-     "tasnia farin",
-     2,
-     0,
-     46.5
-    ],
-    [
-     "তানিয়া ফারিন মিশু",
-     1,
-     0,
-     30
-    ],
-    [
-     "তানিয়া ফারিন মিশু",
-     1,
-     0,
-     42
-    ],
-    [
-     "তাসনিয়া ফারিণ",
-     1,
-     0,
-     13
-    ]
-   ],
-   "position": 19.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4327",
-   "impressions": 19,
-   "clicks": 0,
-   "queries": [
-    [
-     "korerhat",
-     1,
-     0,
-     87
-    ]
-   ],
-   "position": 10.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/5720",
+   "url": "https://coloursofbangladesh.com/postcode/3030",
    "impressions": 19,
    "clicks": 0,
    "queries": [],
-   "position": 5.2,
+   "position": 6.0,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/rajbari-1",
+   "url": "https://coloursofbangladesh.com/postcode/3891",
    "impressions": 19,
    "clicks": 0,
    "queries": [],
-   "position": 7.9,
+   "position": 7.2,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/52a",
+   "impressions": 18,
+   "clicks": 1,
+   "queries": [],
+   "position": 5.8,
+   "ctr": 0.0556
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/mohammad-ashraful",
@@ -3950,19 +4271,27 @@
    "ctr": 0.0556
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3320",
+   "url": "https://coloursofbangladesh.com/ain/75/195",
    "impressions": 18,
-   "clicks": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/district/dhaka",
+   "impressions": 18,
+   "clicks": 0,
    "queries": [
     [
-     "চুনারুঘাট পোস্ট কোড",
-     3,
+     "ঢাকার আয়তন কত",
+     1,
      0,
-     4.3
+     24
     ]
    ],
-   "position": 3.8,
-   "ctr": 0.0556
+   "position": 9.9,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/places/inani-beach",
@@ -4018,68 +4347,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/upazila/faridgonj",
-   "impressions": 18,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3030",
-   "impressions": 18,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/7042",
-   "impressions": 18,
-   "clicks": 0,
-   "queries": [
-    [
-     "ভেড়ামারা পোস্ট কোড",
-     2,
-     0,
-     9
-    ]
-   ],
-   "position": 7.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/7351",
-   "impressions": 18,
-   "clicks": 0,
-   "queries": [
-    [
-     "jhenaidah kaliganj postal code",
-     1,
-     0,
-     11
-    ],
-    [
-     "kaliganj jhenaidah post code",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 8.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/75/195",
-   "impressions": 17,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/upazila/ranisankail",
-   "impressions": 17,
+   "impressions": 18,
    "clicks": 0,
    "queries": [
     [
@@ -4089,43 +4358,36 @@
      27
     ]
    ],
-   "position": 16.7,
+   "position": 16.3,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3632",
-   "impressions": 17,
+   "url": "https://coloursofbangladesh.com/postcode/3400",
+   "impressions": 18,
    "clicks": 0,
    "queries": [],
-   "position": 8.1,
+   "position": 12.9,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3891",
-   "impressions": 17,
+   "url": "https://coloursofbangladesh.com/postcode/4470",
+   "impressions": 18,
    "clicks": 0,
    "queries": [],
-   "position": 6.9,
+   "position": 6.3,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/8564",
-   "impressions": 17,
+   "url": "https://coloursofbangladesh.com/postcode/4530",
+   "impressions": 18,
    "clicks": 0,
-   "queries": [
-    [
-     "মঠবাড়িয়া পোস্ট কোড",
-     4,
-     0,
-     6.8
-    ]
-   ],
-   "position": 8.2,
+   "queries": [],
+   "position": 4.6,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/seat/gazipur-5",
-   "impressions": 17,
+   "impressions": 18,
    "clicks": 0,
    "queries": [
     [
@@ -4135,22 +4397,28 @@
      46
     ]
    ],
-   "position": 20.8,
+   "position": 20.2,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/ain/11/90",
-   "impressions": 16,
+   "impressions": 17,
    "clicks": 0,
    "queries": [],
-   "position": 5.3,
+   "position": 5.5,
    "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/ain/462",
-   "impressions": 16,
+   "impressions": 17,
    "clicks": 0,
    "queries": [
+    [
+     "special powers act 1974",
+     2,
+     0,
+     21.5
+    ],
     [
      "বিশেষ ক্ষমতা আইন",
      2,
@@ -4170,34 +4438,74 @@
      3
     ],
     [
-     "special powers act 1974",
-     1,
-     0,
-     4
-    ],
-    [
      "স্পেশাল পাওয়ার অ্যাক্ট ১৯৭৪ বাংলা পিডিএফ",
      1,
      0,
      1
     ]
    ],
-   "position": 26.9,
+   "position": 27.6,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/district/dhaka",
-   "impressions": 16,
+   "url": "https://coloursofbangladesh.com/data/people/benazir-ahmed",
+   "impressions": 17,
    "clicks": 0,
    "queries": [
     [
-     "ঢাকার আয়তন কত",
+     "বেনজির আহমেদ এর পরিচয়",
+     2,
+     0,
+     7
+    ],
+    [
+     "benojir ahmed",
      1,
      0,
-     24
+     92
     ]
    ],
-   "position": 9.8,
+   "position": 12.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6772",
+   "impressions": 17,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/kishoreganj",
+   "impressions": 17,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15261-photographer-still",
+   "impressions": 16,
+   "clicks": 2,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.125
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/86/35",
+   "impressions": 16,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0625
+  },
+  {
+   "url": "https://coloursofbangladesh.com/calendar/2026/december",
+   "impressions": 16,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.2,
    "ctr": 0.0
   },
   {
@@ -4228,6 +4536,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/3230",
+   "impressions": 16,
+   "clicks": 0,
+   "queries": [],
+   "position": 11.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/4225",
    "impressions": 16,
    "clicks": 0,
@@ -4236,42 +4552,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/4366",
-   "impressions": 16,
-   "clicks": 0,
-   "queries": [
-    [
-     "boalkhali post office",
-     1,
-     0,
-     8
-    ]
-   ],
-   "position": 6.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4470",
+   "url": "https://coloursofbangladesh.com/postcode/6250",
    "impressions": 16,
    "clicks": 0,
    "queries": [],
-   "position": 6.6,
+   "position": 6.2,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/4530",
+   "url": "https://coloursofbangladesh.com/postcode/7610",
    "impressions": 16,
    "clicks": 0,
    "queries": [],
-   "position": 4.4,
+   "position": 5.4,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6661",
+   "url": "https://coloursofbangladesh.com/postcode/naogaon",
    "impressions": 16,
    "clicks": 0,
    "queries": [],
-   "position": 6.9,
+   "position": 7.9,
    "ctr": 0.0
   },
   {
@@ -4283,12 +4584,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/86/35",
+   "url": "https://coloursofbangladesh.com/ain/11/348",
    "impressions": 15,
-   "clicks": 1,
-   "queries": [],
-   "position": 3.7,
-   "ctr": 0.0667
+   "clicks": 0,
+   "queries": [
+    [
+     "section 348",
+     3,
+     0,
+     5.7
+    ]
+   ],
+   "position": 4.9,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/ain/75/476",
@@ -4401,19 +4709,26 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5860",
+   "url": "https://coloursofbangladesh.com/postcode/4660",
    "impressions": 15,
    "clicks": 0,
-   "queries": [],
-   "position": 5.2,
+   "queries": [
+    [
+     "লামা পোস্ট কোড",
+     2,
+     0,
+     11
+    ]
+   ],
+   "position": 7.6,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6772",
+   "url": "https://coloursofbangladesh.com/postcode/thakurgaon",
    "impressions": 15,
    "clicks": 0,
    "queries": [],
-   "position": 6.5,
+   "position": 7.7,
    "ctr": 0.0
   },
   {
@@ -4422,29 +4737,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/jobs/govt/15261-photographer-still",
-   "impressions": 14,
-   "clicks": 2,
-   "queries": [],
-   "position": 5.1,
-   "ctr": 0.1429
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/348",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [
-    [
-     "section 348",
-     3,
-     0,
-     5.7
-    ]
-   ],
-   "position": 5.2,
    "ctr": 0.0
   },
   {
@@ -4506,26 +4798,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3230",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [],
-   "position": 12.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3913",
+   "url": "https://coloursofbangladesh.com/postcode/3200",
    "impressions": 14,
    "clicks": 0,
    "queries": [
     [
-     "ছাগলনাইয়া পোস্ট কোড",
-     2,
+     "৩২০০",
+     1,
      0,
-     8
+     5
     ]
    ],
-   "position": 6.1,
+   "position": 12.6,
    "ctr": 0.0
   },
   {
@@ -4537,45 +4821,42 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6250",
+   "url": "https://coloursofbangladesh.com/postcode/4380",
    "impressions": 14,
    "clicks": 0,
    "queries": [],
-   "position": 6.4,
+   "position": 11.2,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/comilla-10",
+   "url": "https://coloursofbangladesh.com/postcode/6260",
    "impressions": 14,
    "clicks": 0,
    "queries": [
     [
-     "comilla 10",
-     1,
+     "puthia postal code",
+     3,
      0,
-     35
-    ],
-    [
-     "comilla 10 mp",
-     1,
-     0,
-     16
-    ],
-    [
-     "কুমিল্লা ১০",
-     1,
-     0,
-     35
-    ],
-    [
-     "কুমিল্লা ১০ আসনের এমপি",
-     1,
-     0,
-     43
+     7
     ]
    ],
-   "position": 17.0,
+   "position": 5.3,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/507",
+   "impressions": 13,
+   "clicks": 1,
+   "queries": [
+    [
+     "৫০৭ ধারা মামলা কি",
+     5,
+     1,
+     4.6
+    ]
+   ],
+   "position": 5.2,
+   "ctr": 0.0769
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/3890",
@@ -4656,11 +4937,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/4660",
+   "url": "https://coloursofbangladesh.com/postcode/3332",
    "impressions": 13,
    "clicks": 0,
    "queries": [],
-   "position": 7.1,
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -4672,20 +4953,47 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/7610",
+   "url": "https://coloursofbangladesh.com/postcode/6683",
    "impressions": 13,
    "clicks": 0,
    "queries": [],
-   "position": 5.2,
+   "position": 7.0,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/thakurgaon",
-   "impressions": 13,
-   "clicks": 0,
+   "url": "https://coloursofbangladesh.com/jobs/govt/15276-cameraman-assistant",
+   "impressions": 12,
+   "clicks": 1,
+   "queries": [
+    [
+     "parliament job",
+     1,
+     0,
+     6
+    ],
+    [
+     "parliament jobs",
+     1,
+     0,
+     4
+    ],
+    [
+     "ক্যামেরাম্যান নিয়োগ",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 4.8,
+   "ctr": 0.0833
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6580",
+   "impressions": 12,
+   "clicks": 1,
    "queries": [],
-   "position": 8.1,
-   "ctr": 0.0
+   "position": 6.2,
+   "ctr": 0.0833
   },
   {
    "url": "https://coloursofbangladesh.com/ain/11/385",
@@ -4741,27 +5049,6 @@
    "clicks": 0,
    "queries": [],
    "position": 5.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/benazir-ahmed",
-   "impressions": 12,
-   "clicks": 0,
-   "queries": [
-    [
-     "বেনজির আহমেদ এর পরিচয়",
-     2,
-     0,
-     7
-    ],
-    [
-     "benojir ahmed",
-     1,
-     0,
-     92
-    ]
-   ],
-   "position": 15.2,
    "ctr": 0.0
   },
   {
@@ -4845,29 +5132,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3200",
-   "impressions": 12,
-   "clicks": 0,
-   "queries": [
-    [
-     "৩২০০",
-     1,
-     0,
-     5
-    ]
-   ],
-   "position": 12.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3400",
-   "impressions": 12,
-   "clicks": 0,
-   "queries": [],
-   "position": 15.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/postcode/3526",
    "impressions": 12,
    "clicks": 0,
@@ -4891,46 +5155,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6260",
+   "url": "https://coloursofbangladesh.com/postcode/3631",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/feni",
    "impressions": 12,
    "clicks": 0,
    "queries": [
     [
-     "puthia postal code",
-     3,
+     "ফেনী পোস্ট কোড",
+     1,
      0,
      7
     ]
    ],
-   "position": 5.2,
+   "position": 6.0,
    "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/jobs/govt/15276-cameraman-assistant",
-   "impressions": 11,
-   "clicks": 1,
-   "queries": [
-    [
-     "parliament job",
-     1,
-     0,
-     6
-    ],
-    [
-     "parliament jobs",
-     1,
-     0,
-     4
-    ],
-    [
-     "ক্যামেরাম্যান নিয়োগ",
-     1,
-     0,
-     1
-    ]
-   ],
-   "position": 5.1,
-   "ctr": 0.0909
   },
   {
    "url": "https://coloursofbangladesh.com/ain/957/43",
@@ -4963,11 +5208,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/calendar/2027/january",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/division/rajshahi",
    "impressions": 11,
    "clicks": 0,
    "queries": [],
    "position": 8.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/sabina-khatun",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.8,
    "ctr": 0.0
   },
   {
@@ -5019,11 +5280,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6683",
+   "url": "https://coloursofbangladesh.com/postcode/4440",
    "impressions": 11,
    "clicks": 0,
    "queries": [],
-   "position": 6.9,
+   "position": 6.8,
    "ctr": 0.0
   },
   {
@@ -5043,12 +5304,70 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6580",
+   "url": "https://coloursofbangladesh.com/postcode/sylhet",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [
+    [
+     "বিয়ানীবাজার পোস্ট কোড",
+     3,
+     0,
+     8.3
+    ],
+    [
+     "জকিগঞ্জ পোস্ট কোড",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 8.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/1710",
    "impressions": 10,
    "clicks": 1,
-   "queries": [],
-   "position": 6.5,
+   "queries": [
+    [
+     "সাইবার সুরক্ষা আইন ২০২৬ গেজেট",
+     2,
+     0,
+     8
+    ]
+   ],
+   "position": 2.4,
    "ctr": 0.1
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/52",
+   "impressions": 10,
+   "clicks": 1,
+   "queries": [
+    [
+     "সম্পত্তি হস্তান্তর আইন ১৮৮২ এর ৫২ ধারা",
+     2,
+     0,
+     4
+    ]
+   ],
+   "position": 14.2,
+   "ctr": 0.1
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/404",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [
+    [
+     "৪০৪ ধারা কি",
+     3,
+     0,
+     7.7
+    ]
+   ],
+   "position": 5.6,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/ain/11/52a",
@@ -5092,21 +5411,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/75/507",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "৫০৭ ধারা মামলা কি",
-     3,
-     0,
-     5
-    ]
-   ],
-   "position": 5.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/957/46",
    "impressions": 10,
    "clicks": 0,
@@ -5123,11 +5427,30 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/people/sabina-khatun",
+   "url": "https://coloursofbangladesh.com/data/people/a-s-m-abdur-rab",
    "impressions": 10,
    "clicks": 0,
-   "queries": [],
-   "position": 8.0,
+   "queries": [
+    [
+     "আ স ম আব্দুর রব",
+     1,
+     0,
+     18
+    ],
+    [
+     "আসম আব্দুর রব",
+     1,
+     0,
+     18
+    ],
+    [
+     "আসম রব",
+     1,
+     0,
+     15
+    ]
+   ],
+   "position": 14.1,
    "ctr": 0.0
   },
   {
@@ -5149,14 +5472,6 @@
     ]
    ],
    "position": 11.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3332",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -5191,11 +5506,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/4440",
+   "url": "https://coloursofbangladesh.com/postcode/5400",
    "impressions": 10,
    "clicks": 0,
    "queries": [],
-   "position": 6.6,
+   "position": 13.4,
    "ctr": 0.0
   },
   {
@@ -5237,6 +5552,22 @@
    "queries": [],
    "position": 6.6,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15277-security-assistant",
+   "impressions": 9,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.9,
+   "ctr": 0.1111
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/gaibandha-3",
+   "impressions": 9,
+   "clicks": 1,
+   "queries": [],
+   "position": 12.2,
+   "ctr": 0.1111
   },
   {
    "url": "https://coloursofbangladesh.com/ain/11/225b",
@@ -5301,6 +5632,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/data/people/al-mahmud",
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    [
+     "ahmahmud",
+     2,
+     0,
+     70
+    ],
+    [
+     "al mahmud",
+     1,
+     0,
+     68
+    ]
+   ],
+   "position": 33.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/places",
    "impressions": 9,
    "clicks": 0,
@@ -5335,22 +5687,6 @@
    "clicks": 0,
    "queries": [],
    "position": 10.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3631",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4380",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [],
-   "position": 12.9,
    "ctr": 0.0
   },
   {
@@ -5393,18 +5729,11 @@
    "ctr": 0.125
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/1710",
+   "url": "https://coloursofbangladesh.com/postcode/3902",
    "impressions": 8,
    "clicks": 1,
-   "queries": [
-    [
-     "সাইবার সুরক্ষা আইন ২০২৬ গেজেট",
-     2,
-     0,
-     8
-    ]
-   ],
-   "position": 2.8,
+   "queries": [],
+   "position": 2.1,
    "ctr": 0.125
   },
   {
@@ -5424,18 +5753,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/404",
+   "url": "https://coloursofbangladesh.com/ain/24/22",
    "impressions": 8,
    "clicks": 0,
-   "queries": [
-    [
-     "৪০৪ ধারা কি",
-     3,
-     0,
-     7.7
-    ]
-   ],
-   "position": 5.9,
+   "queries": [],
+   "position": 6.6,
    "ctr": 0.0
   },
   {
@@ -5478,6 +5800,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/957/117",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.9,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/c/country",
    "impressions": 8,
    "clicks": 0,
@@ -5510,18 +5840,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/people/al-mahmud",
+   "url": "https://coloursofbangladesh.com/data/people/jibanananda-das",
    "impressions": 8,
    "clicks": 0,
    "queries": [
     [
-     "ahmahmud",
-     2,
+     "jibanananda das",
+     1,
      0,
-     70
+     7
     ]
    ],
-   "position": 29.2,
+   "position": 7.5,
    "ctr": 0.0
   },
   {
@@ -5565,26 +5895,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/48/52",
-   "impressions": 7,
-   "clicks": 1,
-   "queries": [
-    [
-     "সম্পত্তি হস্তান্তর আইন ১৮৮২ এর ৫২ ধারা",
-     2,
-     0,
-     4
-    ]
-   ],
-   "position": 17.1,
-   "ctr": 0.1429
+   "url": "https://coloursofbangladesh.com/postcode/6640",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.6,
+   "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/gaibandha-3",
+   "url": "https://coloursofbangladesh.com/postcode/lakshmipur",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15347-office-assistant-cum-computer-typist",
    "impressions": 7,
    "clicks": 1,
    "queries": [],
-   "position": 13.3,
+   "position": 6.6,
    "ctr": 0.1429
   },
   {
@@ -5612,6 +5943,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/24/47",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/56",
    "impressions": 7,
    "clicks": 0,
@@ -5635,42 +5974,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/calendar/2026/december",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/calendar/2027/january",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/people/gabriel-martinelli",
    "impressions": 7,
    "clicks": 0,
    "queries": [],
    "position": 21.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/jibanananda-das",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "jibanananda das",
-     1,
-     0,
-     7
-    ]
-   ],
-   "position": 7.4,
    "ctr": 0.0
   },
   {
@@ -5697,11 +6005,63 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/jobs/govt/14966-sub-assistant-engineer",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "উপ সহকারী প্রকৌশলী",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 4.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15197-audio-visual-unit-operator",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1711",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "nishatnagar",
+     3,
+     0,
+     13
+    ],
+    [
+     "nishat nagar",
+     1,
+     0,
+     13
+    ]
+   ],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/2440",
    "impressions": 7,
    "clicks": 0,
    "queries": [],
    "position": 5.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3803",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.6,
    "ctr": 0.0
   },
   {
@@ -5721,14 +6081,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5400",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [],
-   "position": 16.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/postcode/7021",
    "impressions": 7,
    "clicks": 0,
@@ -5737,11 +6089,26 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/lakshmipur",
+   "url": "https://coloursofbangladesh.com/seat/moulavibazar-4",
    "impressions": 7,
    "clicks": 0,
    "queries": [],
-   "position": 10.9,
+   "position": 14.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/train/live/721-mohanagar-express",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "মহানগর এক্সপ্রেস ৭২১ এখন কোথায় আছে",
+     5,
+     0,
+     8.8
+    ]
+   ],
+   "position": 8.7,
    "ctr": 0.0
   },
   {
@@ -5753,19 +6120,18 @@
    "ctr": 0.3333
   },
   {
-   "url": "https://coloursofbangladesh.com/jobs/govt/15347-office-assistant-cum-computer-typist",
+   "url": "https://coloursofbangladesh.com/ain/957/133",
    "impressions": 6,
    "clicks": 1,
-   "queries": [],
-   "position": 6.2,
-   "ctr": 0.1667
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3902",
-   "impressions": 6,
-   "clicks": 1,
-   "queries": [],
-   "position": 2.3,
+   "queries": [
+    [
+     "সংবিধানের ১৩৩ অনুচ্ছেদ",
+     2,
+     1,
+     8
+    ]
+   ],
+   "position": 7.7,
    "ctr": 0.1667
   },
   {
@@ -5780,6 +6146,14 @@
      5
     ]
    ],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/154",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
    "position": 7.0,
    "ctr": 0.0
   },
@@ -5800,11 +6174,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/22",
+   "url": "https://coloursofbangladesh.com/ain/24/162",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
-   "position": 7.2,
+   "position": 4.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/165",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.3,
    "ctr": 0.0
   },
   {
@@ -5816,11 +6198,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/47",
+   "url": "https://coloursofbangladesh.com/ain/24/30",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
-   "position": 4.8,
+   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -5847,19 +6229,38 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/957/117",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/c/travel",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
    "position": 11.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/abdul-quader-molla",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "kader molla",
+     2,
+     0,
+     14.5
+    ],
+    [
+     "কাদের মোল্লা",
+     2,
+     0,
+     20.5
+    ],
+    [
+     "abdul kader mullah",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 15.7,
    "ctr": 0.0
   },
   {
@@ -5891,6 +6292,39 @@
    "clicks": 0,
    "queries": [],
    "position": 7.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/sadia-jahan-prova",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "bangla actress prova",
+     1,
+     0,
+     64
+    ],
+    [
+     "prova actress",
+     1,
+     0,
+     40
+    ],
+    [
+     "sadia jahan",
+     1,
+     0,
+     49
+    ],
+    [
+     "sadia jahan prova",
+     1,
+     0,
+     12
+    ]
+   ],
+   "position": 42.2,
    "ctr": 0.0
   },
   {
@@ -5931,29 +6365,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/jobs/govt/14966-sub-assistant-engineer",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "উপ সহকারী প্রকৌশলী",
-     1,
-     0,
-     6
-    ]
-   ],
-   "position": 5.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/jobs/govt/15197-audio-visual-unit-operator",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/jobs/govt/15367-office-assistant-cum-computer-typist",
    "impressions": 6,
    "clicks": 0,
@@ -5970,11 +6381,34 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/2411",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/3210",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
    "position": 6.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3371",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "নবীগঞ্জ পোস্ট কোড",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -5986,10 +6420,25 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3803",
+   "url": "https://coloursofbangladesh.com/postcode/3845",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
+   "position": 5.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4338",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "4338",
+     1,
+     0,
+     5
+    ]
+   ],
    "position": 2.7,
    "ctr": 0.0
   },
@@ -6002,11 +6451,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6640",
+   "url": "https://coloursofbangladesh.com/postcode/6432",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
-   "position": 5.8,
+   "position": 5.2,
    "ctr": 0.0
   },
   {
@@ -6036,6 +6485,14 @@
     ]
    ],
    "position": 23.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/train/738-egarosindhur-provati",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 22.3,
    "ctr": 0.0
   },
   {
@@ -6071,11 +6528,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/154",
+   "url": "https://coloursofbangladesh.com/ain/11/297",
    "impressions": 5,
    "clicks": 0,
    "queries": [],
-   "position": 7.8,
+   "position": 4.4,
    "ctr": 0.0
   },
   {
@@ -6102,6 +6559,22 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/117",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/106",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/24/128",
    "impressions": 5,
    "clicks": 0,
@@ -6110,11 +6583,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/162",
+   "url": "https://coloursofbangladesh.com/ain/24/155",
    "impressions": 5,
    "clicks": 0,
    "queries": [],
-   "position": 4.4,
+   "position": 3.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/158",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -6142,6 +6623,45 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/36/31",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "১৮৭৭ এর ৩১ ধারা",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 6.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/36/8",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/106",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/53a",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/48/68",
    "impressions": 5,
    "clicks": 0,
@@ -6166,6 +6686,30 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/88/12",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/122",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/143",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.4,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/957/16",
    "impressions": 5,
    "clicks": 0,
@@ -6187,6 +6731,21 @@
    "clicks": 0,
    "queries": [],
    "position": 8.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/best/bengal-tiger",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "টাইগার",
+     1,
+     0,
+     23
+    ]
+   ],
+   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -6219,6 +6778,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/data/division/dhaka",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/people",
    "impressions": 5,
    "clicks": 0,
@@ -6231,60 +6798,6 @@
     ]
    ],
    "position": 20.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/a-s-m-abdur-rab",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "আ স ম আব্দুর রব",
-     1,
-     0,
-     18
-    ],
-    [
-     "আসম আব্দুর রব",
-     1,
-     0,
-     18
-    ],
-    [
-     "আসম রব",
-     1,
-     0,
-     15
-    ]
-   ],
-   "position": 18.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/abdul-quader-molla",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "kader molla",
-     2,
-     0,
-     14.5
-    ],
-    [
-     "কাদের মোল্লা",
-     2,
-     0,
-     20.5
-    ],
-    [
-     "abdul kader mullah",
-     1,
-     0,
-     14
-    ]
-   ],
-   "position": 16.8,
    "ctr": 0.0
   },
   {
@@ -6382,6 +6895,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/1312",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "dhaka 1312",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 6.4,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/3129",
    "impressions": 5,
    "clicks": 0,
@@ -6427,34 +6955,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3845",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/postcode/3851",
    "impressions": 5,
    "clicks": 0,
    "queries": [],
    "position": 7.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4338",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "4338",
-     1,
-     0,
-     5
-    ]
-   ],
-   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -6490,11 +6995,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/moulavibazar-4",
+   "url": "https://coloursofbangladesh.com/postcode/lalmonirhat",
    "impressions": 5,
    "clicks": 0,
    "queries": [],
-   "position": 18.8,
+   "position": 7.6,
    "ctr": 0.0
   },
   {
@@ -6513,11 +7018,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/train/738-egarosindhur-provati",
+   "url": "https://coloursofbangladesh.com/seat/zila/pirojpur",
    "impressions": 5,
    "clicks": 0,
    "queries": [],
-   "position": 25.4,
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -6629,19 +7134,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/297",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.2,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/46",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
    "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/51",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.5,
    "ctr": 0.0
   },
   {
@@ -6661,19 +7166,41 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/381",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "৩৮১ ধারা কি",
+     3,
+     0,
+     3.7
+    ]
+   ],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/387",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "৩৮৭ ধারা কি",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 6.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/24/104",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
    "position": 5.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/24/106",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.8,
    "ctr": 0.0
   },
   {
@@ -6685,19 +7212,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/155",
+   "url": "https://coloursofbangladesh.com/ain/24/118",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 4.5,
+   "position": 6.2,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/165",
+   "url": "https://coloursofbangladesh.com/ain/24/17",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 3.0,
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -6709,14 +7236,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/30",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/24/49",
    "impressions": 4,
    "clicks": 0,
@@ -6725,11 +7244,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/48/53a",
+   "url": "https://coloursofbangladesh.com/ain/36/57",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 6.5,
+   "position": 6.2,
    "ctr": 0.0
   },
   {
@@ -6765,27 +7284,74 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/90/52a",
+   "url": "https://coloursofbangladesh.com/ain/75/485",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 6.0,
+   "position": 2.8,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/957/122",
+   "url": "https://coloursofbangladesh.com/ain/835/30",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 7.8,
+   "position": 7.2,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/957/143",
+   "url": "https://coloursofbangladesh.com/ain/88/5",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "statute of limitations in bangladesh",
+     4,
+     0,
+     2
+    ]
+   ],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/53",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 7.0,
+   "position": 5.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/115",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/127",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/138",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/7",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.2,
    "ctr": 0.0
   },
   {
@@ -6820,26 +7386,24 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/data/best/bengal-tiger",
+   "url": "https://coloursofbangladesh.com/data/people/andaleeve-rahman",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
-     "টাইগার",
+     "andaleeve rahman",
      1,
      0,
-     23
+     29
+    ],
+    [
+     "আন্দালিব রহমান পার্থ পরিচয়",
+     1,
+     0,
+     12
     ]
    ],
-   "position": 11.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/division/dhaka",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.5,
+   "position": 31.8,
    "ctr": 0.0
   },
   {
@@ -6914,6 +7478,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15257-veterinary-officer",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/jobs/govt/15355-programmer-it",
    "impressions": 4,
    "clicks": 0,
@@ -6971,6 +7543,14 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/3373",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3519",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
@@ -7074,14 +7654,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6432",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/postcode/6622",
    "impressions": 4,
    "clicks": 0,
@@ -7128,12 +7700,28 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/zila/pirojpur",
+   "url": "https://coloursofbangladesh.com/seat/zila/dhaka",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 5.5,
+   "position": 10.0,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/18",
+   "impressions": 3,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.3,
+   "ctr": 0.3333
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/5",
+   "impressions": 3,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.7,
+   "ctr": 0.3333
   },
   {
    "url": "https://coloursofbangladesh.com/news/probashir-kofin-14-coffins-a-day",
@@ -7164,6 +7752,14 @@
    "clicks": 0,
    "queries": [],
    "position": 4.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/27",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -7207,14 +7803,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/51",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 1.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/63",
    "impressions": 3,
    "clicks": 0,
@@ -7238,6 +7826,67 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/283",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/328",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "328 dhara",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/353",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "৩৫৩ ধারা কি",
+     2,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/36",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/365",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "365 act",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 7.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/366",
    "impressions": 3,
    "clicks": 0,
@@ -7250,14 +7899,6 @@
     ]
    ],
    "position": 28.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/138/387",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.7,
    "ctr": 0.0
   },
   {
@@ -7291,19 +7932,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/118",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/24/120",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
    "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/137",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -7330,11 +7971,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/158",
+   "url": "https://coloursofbangladesh.com/ain/24/163",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 4.3,
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -7343,14 +7984,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/24/17",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.3,
    "ctr": 0.0
   },
   {
@@ -7410,19 +8043,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/36/8",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/48/22",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
    "position": 17.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/64/24",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 31.7,
    "ctr": 0.0
   },
   {
@@ -7450,14 +8083,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/75/485",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/835/17",
    "impressions": 3,
    "clicks": 0,
@@ -7466,11 +8091,24 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/835/30",
+   "url": "https://coloursofbangladesh.com/ain/835/35",
    "impressions": 3,
    "clicks": 0,
-   "queries": [],
-   "position": 7.7,
+   "queries": [
+    [
+     "নারী নির্যাতন মামলার ধারা",
+     1,
+     0,
+     51
+    ],
+    [
+     "নারী নির্যাতন মামলার ধারা সমূহ",
+     1,
+     0,
+     52
+    ]
+   ],
+   "position": 36.0,
    "ctr": 0.0
   },
   {
@@ -7482,6 +8120,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/90/51",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/90/70c",
    "impressions": 3,
    "clicks": 0,
@@ -7490,19 +8136,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/957/127",
+   "url": "https://coloursofbangladesh.com/ain/957/108",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 6.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/957/133",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.3,
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -7575,6 +8213,21 @@
    "clicks": 0,
    "queries": [],
    "position": 4.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/calendar/2027/april",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "april 2027",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -7688,6 +8341,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/llms.txt",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 79.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/metro?a=মিরপুর-১১&b=মিরপুর-১০",
    "impressions": 3,
    "clicks": 0,
@@ -7728,11 +8389,40 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/news/natore-july-monument-fire-lakshmipur-oc-threat-mzq8",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/news/rural-loan-installment-pressure-bangladesh-ncck",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
    "position": 9.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1340",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "সাভার ডাকঘর",
+     1,
+     0,
+     12
+    ],
+    [
+     "সাভার পোস্ট অফিস কোথায়",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 7.7,
    "ctr": 0.0
   },
   {
@@ -7744,11 +8434,73 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/1632",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1712",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "এরশাদ নগর পোস্ট অফিস",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 5.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1750",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2232",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/2291",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
    "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2350",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "ভৈরব পোস্ট কোড",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 6.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2380",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -7773,29 +8525,6 @@
    "clicks": 0,
    "queries": [],
    "position": 6.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3371",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "নবীগঞ্জ পোস্ট কোড",
-     1,
-     0,
-     11
-    ]
-   ],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3519",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.3,
    "ctr": 0.0
   },
   {
@@ -7855,14 +8584,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/zila/dhaka",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/train/live/748-simanta-express",
    "impressions": 3,
    "clicks": 0,
@@ -7876,6 +8597,30 @@
    ],
    "position": 4.7,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/105",
+   "impressions": 2,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.5
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/41",
+   "impressions": 2,
+   "clicks": 1,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.5
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/126",
+   "impressions": 2,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.5,
+   "ctr": 0.5
   },
   {
    "url": "https://coloursofbangladesh.com/jobs/govt/15253-medical-officer-emergency-department-02",
@@ -7966,6 +8711,29 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/204",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 22.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/21",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "dhara 21",
+     2,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/223",
    "impressions": 2,
    "clicks": 0,
@@ -7978,6 +8746,22 @@
     ]
    ],
    "position": 9.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/224",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/240",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.5,
    "ctr": 0.0
   },
   {
@@ -7996,19 +8780,43 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/36",
+   "url": "https://coloursofbangladesh.com/ain/138/308",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 6.5,
+   "position": 21.0,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/365",
+   "url": "https://coloursofbangladesh.com/ain/138/317",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 7.0,
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/335",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/341",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 52.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/359",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -8017,21 +8825,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/138/381",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "৩৮১ ধারা কি",
-     1,
-     0,
-     6
-    ]
-   ],
-   "position": 4.5,
    "ctr": 0.0
   },
   {
@@ -8066,19 +8859,19 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/24/119",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/24/13",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 4.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/24/137",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -8097,19 +8890,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/163",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/24/21",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 37.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/31",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 19.0,
    "ctr": 0.0
   },
   {
@@ -8129,11 +8922,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/24/68",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/24/78",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 31.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/81",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.5,
    "ctr": 0.0
   },
   {
@@ -8153,19 +8962,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/36/31",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/36/39",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/36/5",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -8197,6 +9006,21 @@
    "clicks": 0,
    "queries": [],
    "position": 5.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/23",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "section 23 of transfer of property act",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -8287,6 +9111,22 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/835/28",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/86/10",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/86/25",
    "impressions": 2,
    "clicks": 0,
@@ -8303,11 +9143,42 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/88/13",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/88/16",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 2.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/30",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/49",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "section 49",
+     1,
+     0,
+     3
+    ]
+   ],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -8331,22 +9202,6 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/957/108",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 11.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/957/115",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -8382,14 +9237,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/957/138",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/957/150",
    "impressions": 2,
    "clicks": 0,
@@ -8406,11 +9253,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/957/4",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/957/44",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 11.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/957/47ka",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -8462,18 +9325,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/calendar/2027/april",
+   "url": "https://coloursofbangladesh.com/calendar/2026/march",
    "impressions": 2,
    "clicks": 0,
-   "queries": [
-    [
-     "april 2027",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 11.0,
+   "queries": [],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/calendar/2027/february",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -8482,21 +9346,6 @@
    "clicks": 0,
    "queries": [],
    "position": 32.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/andaleeve-rahman",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "আন্দালিব রহমান পার্থ পরিচয়",
-     1,
-     0,
-     12
-    ]
-   ],
-   "position": 44.0,
    "ctr": 0.0
   },
   {
@@ -8682,11 +9531,95 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15266-data-entry-control-operator",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15295-computer-operator",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/16",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "ilisha launch ghat",
+     1,
+     0,
+     11
+    ],
+    [
+     "ঢাকা থেকে ইলিশা লঞ্চ সময়সূচী ২০২৬",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 10.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/20",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/31",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/33",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/metro?a=মতিঝিল&b=কারওয়ান বাজার",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 5.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/namaz/magura",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/news/ai-training-selection-test-64-districts-57k-applicants-p9ry",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "ai54057",
+     2,
+     0,
+     8
+    ]
+   ],
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -8703,6 +9636,14 @@
    "clicks": 0,
    "queries": [],
    "position": 3.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/news/comilla-gias-uddin-taheri-mahfil-cancelled-zqt5",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -8730,11 +9671,43 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/1750",
+   "url": "https://coloursofbangladesh.com/postcode/1219",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 5.0,
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1223",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1463",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 38.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1551",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1910",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -8743,6 +9716,30 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1944",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1971",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2252",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -8849,6 +9846,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/4346",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/4352",
    "impressions": 2,
    "clicks": 0,
@@ -8866,6 +9871,14 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/5231",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/5282",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
@@ -8975,6 +9988,22 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/zila/jhenaidah",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/zila/sunamganj",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/train/live/778-haor-express",
    "impressions": 2,
    "clicks": 0,
@@ -8999,14 +10028,6 @@
    "ctr": 1.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/75/105",
-   "impressions": 1,
-   "clicks": 1,
-   "queries": [],
-   "position": 1.0,
-   "ctr": 1.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/75/539a",
    "impressions": 1,
    "clicks": 1,
@@ -9020,14 +10041,6 @@
    "clicks": 1,
    "queries": [],
    "position": 3.0,
-   "ctr": 1.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/launch/route/5",
-   "impressions": 1,
-   "clicks": 1,
-   "queries": [],
-   "position": 1.0,
    "ctr": 1.0
   },
   {
@@ -9118,7 +10131,39 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/52",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/11/55a",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/105",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/106",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/113",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -9158,6 +10203,37 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/137",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/143",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "143 dhara in bangladesh",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/148",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 14.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/156",
    "impressions": 1,
    "clicks": 0,
@@ -9189,11 +10265,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/204",
+   "url": "https://coloursofbangladesh.com/ain/138/184",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 40.0,
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/213",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -9205,11 +10289,35 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/227",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 60.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/231",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/245",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/248",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -9229,6 +10337,38 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/255",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/259",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/260",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/263",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/273",
    "impressions": 1,
    "clicks": 0,
@@ -9245,19 +10385,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/280",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 28.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/292",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/298",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/138/308",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 33.0,
    "ctr": 0.0
   },
   {
@@ -9269,27 +10417,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/317",
+   "url": "https://coloursofbangladesh.com/ain/138/310",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 1.0,
+   "position": 6.0,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/335",
+   "url": "https://coloursofbangladesh.com/ain/138/316",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 8.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/138/341",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -9309,18 +10449,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/353",
+   "url": "https://coloursofbangladesh.com/ain/138/355",
    "impressions": 1,
    "clicks": 0,
-   "queries": [
-    [
-     "৩৫৩ ধারা কি",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 9.0,
+   "queries": [],
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -9340,11 +10473,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/138/359",
+   "url": "https://coloursofbangladesh.com/ain/138/363",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 8.0,
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -9386,6 +10519,54 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/43",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/49",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/71",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/83",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/91",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/138/96",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/24/10",
    "impressions": 1,
    "clicks": 0,
@@ -9403,14 +10584,6 @@
   },
   {
    "url": "https://coloursofbangladesh.com/ain/24/113",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/24/119",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -9447,14 +10620,6 @@
    "clicks": 0,
    "queries": [],
    "position": 8.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/24/31",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 28.0,
    "ctr": 0.0
   },
   {
@@ -9514,14 +10679,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/68",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/24/7",
    "impressions": 1,
    "clicks": 0,
@@ -9570,14 +10727,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/24/81",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/24/95",
    "impressions": 1,
    "clicks": 0,
@@ -9602,7 +10751,47 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/36/15",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/36/22",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/36/28",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/36/37",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/36/38",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 69.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/36/6",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -9626,6 +10815,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/48/107",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/48/11",
    "impressions": 1,
    "clicks": 0,
@@ -9634,7 +10831,38 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/48/110",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "section 110 of transfer of property act",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/48/125",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/126",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/127",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -9647,6 +10875,22 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/130",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/48/135a",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 33.0,
    "ctr": 0.0
   },
   {
@@ -9776,11 +11020,42 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/64/24",
+   "url": "https://coloursofbangladesh.com/ain/64/32",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 84.0,
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/64/36",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "সমপতত কনর আগ আইন দকগল জন https //ghury.com/news/%e0%a6%b8%e0%a6%ae%e0%a6%aa%e0%a6%a4%e0%a6%a4-%e0%a6%95%e0%a6%a8%e0%a6%b0-%e0%a6%86%e0%a6%97-%e0%a6%86%e0%a6%87%e0%a6%a8-%e0%a6%a6%e0%a6%95%e0%a6%97%e0%a6%b2-%e0%a6%9c%e0%a6%a8-%e0%a6%a8%e0%a6%a8-%e0%a6%ac%e0%a6%b8%e0%a6%a4%e0%a6%b0%e0%a6%a4-%e0%a6%a8%e0%a6%b0%e0%a6%a6%e0%a6%b6/",
+     1,
+     0,
+     69
+    ]
+   ],
+   "position": 69.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/64/41",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/64/7",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -9792,11 +11067,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/75/41",
+   "url": "https://coloursofbangladesh.com/ain/75/338",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 1.0,
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -9864,29 +11139,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/835/28",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/835/35",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "নারী নির্যাতন মামলার ধারা সমূহ",
-     1,
-     0,
-     52
-    ]
-   ],
-   "position": 52.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/835/9kha",
    "impressions": 1,
    "clicks": 0,
@@ -9907,14 +11159,6 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/86/10",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -9942,6 +11186,30 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/88/23",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/88/27",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/88/28",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/90/1",
    "impressions": 1,
    "clicks": 0,
@@ -9962,6 +11230,22 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/15",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/21",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 84.0,
    "ctr": 0.0
   },
   {
@@ -9996,15 +11280,22 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/90/49",
+   "url": "https://coloursofbangladesh.com/ain/90/50",
    "impressions": 1,
    "clicks": 0,
-   "queries": [],
-   "position": 5.0,
+   "queries": [
+    [
+     "section 50",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 2.0,
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/90/53",
+   "url": "https://coloursofbangladesh.com/ain/90/57",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -10024,6 +11315,29 @@
     ]
    ],
    "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/7",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "sub registrar",
+     1,
+     0,
+     38
+    ]
+   ],
+   "position": 38.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/90/80",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -10056,14 +11370,6 @@
    "clicks": 0,
    "queries": [],
    "position": 11.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/957/126",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -10138,22 +11444,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/957/4",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 11.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/957/7",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/957/9",
    "impressions": 1,
    "clicks": 0,
@@ -10162,19 +11452,19 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/bazar/ilish",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/c/sports?page=3",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/calendar/2027/february",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -10201,11 +11491,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/data/people/aupee-karim",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/people/sufia-kamal",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/tawhid-hridoy",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -10241,6 +11547,29 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/data/upazila/basail",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "basail upazila",
+     1,
+     0,
+     38
+    ]
+   ],
+   "position": 38.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/sarishabari",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/jobs/govt/15034-bearer-circuit-house",
    "impressions": 1,
    "clicks": 0,
@@ -10249,11 +11578,73 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15158-security-guard",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "security guard job",
+     1,
+     0,
+     5
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15165-finance-assistant-costing-assistant",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15167-office-assistant-cum-computer-operator-for-dhaka-city-office",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/jobs/govt/15255-dental-surgeon",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15259-cataloger",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "ক্যাটালগার",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15278-muezzin",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15281-assistant-dispatch-rider",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -10289,6 +11680,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/jobs/govt/15512-office-assistant-cum-computer-typist",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "katax",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/launch/route/51",
    "impressions": 1,
    "clicks": 0,
@@ -10297,11 +11703,35 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/launch/route/76",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/launch/route/8",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 14.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/80",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/launch/route/95",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -10345,14 +11775,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/namaz/magura",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/namaz/sunamganj",
    "impressions": 1,
    "clicks": 0,
@@ -10361,18 +11783,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/news/ai-training-selection-test-64-districts-57k-applicants-p9ry",
+   "url": "https://coloursofbangladesh.com/news/actress-antora-body-exhumed-forensic-test-ozo5",
    "impressions": 1,
    "clicks": 0,
-   "queries": [
-    [
-     "ai54057",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 9.0,
+   "queries": [],
+   "position": 96.0,
    "ctr": 0.0
   },
   {
@@ -10421,14 +11836,6 @@
    "clicks": 0,
    "queries": [],
    "position": 5.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/news/comilla-gias-uddin-taheri-mahfil-cancelled-zqt5",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -10485,6 +11892,14 @@
    "clicks": 0,
    "queries": [],
    "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/news/kustia-judge-residence-cocktail-attack-22ri",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -10552,6 +11967,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/1313",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/1321",
    "impressions": 1,
    "clicks": 0,
@@ -10576,11 +11999,42 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/1463",
+   "url": "https://coloursofbangladesh.com/postcode/1341",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 69.0,
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1344",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1362",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "dhaka 1362",
+     1,
+     0,
+     7
+    ]
+   ],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/1421",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -10592,11 +12046,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/1551",
+   "url": "https://coloursofbangladesh.com/postcode/1701",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 7.0,
+   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -10605,14 +12059,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/1971",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -10648,7 +12094,31 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/2270",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/2331",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2337",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2416",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -10728,11 +12198,35 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/3601",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3821",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 11.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/3823",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3837",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -10864,11 +12358,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/5282",
+   "url": "https://coloursofbangladesh.com/postcode/4610",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 11.0,
+   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -10896,11 +12390,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/postcode/6100",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/6211",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6230",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -10972,14 +12482,6 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/naogaon",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -11078,6 +12580,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/gopalgonj-2",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/seat/jessor-4",
    "impressions": 1,
    "clicks": 0,
@@ -11109,22 +12619,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/zila/jhenaidah",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/seat/zila/sunamganj",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 1.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/today",
    "impressions": 1,
    "clicks": 0,
@@ -11146,6 +12640,29 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/train/757-drutojan-express",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 94.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/train/788-sonar-bangla-express",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "সোনার বাংলা এক্সপ্রেস",
+     1,
+     0,
+     42
+    ]
+   ],
+   "position": 42.0,
    "ctr": 0.0
   },
   {
@@ -11181,11 +12698,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/train/live/721-mohanagar-express",
+   "url": "https://coloursofbangladesh.com/train/live/765-nilsagar-express",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 7.0,
+   "position": 8.0,
    "ctr": 0.0
   },
   {

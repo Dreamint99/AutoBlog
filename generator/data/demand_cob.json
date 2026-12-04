@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-02..2026-12-01, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-03..2026-12-02, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
@@ -15,7 +15,7 @@
   },
   {
    "q": "রোনান সুলিভান",
-   "impr": 62,
+   "impr": 63,
    "pos": 10.3,
    "src": "gsc"
   },
@@ -27,8 +27,8 @@
   },
   {
    "q": "jaya ahsan",
-   "impr": 42,
-   "pos": 13.5,
+   "impr": 49,
+   "pos": 12.6,
    "src": "gsc"
   },
   {
@@ -44,27 +44,33 @@
    "src": "gsc"
   },
   {
+   "q": "অপু বিশ্বাস",
+   "impr": 37,
+   "pos": 22.8,
+   "src": "gsc"
+  },
+  {
    "q": "মুশফিকুর রহিম বয়স",
    "impr": 36,
    "pos": 10.6,
    "src": "gsc"
   },
   {
-   "q": "badiur rahman",
-   "impr": 30,
-   "pos": 9,
+   "q": "apu biswas",
+   "impr": 33,
+   "pos": 12,
    "src": "gsc"
   },
   {
    "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
-   "impr": 30,
-   "pos": 9.1,
+   "impr": 31,
+   "pos": 8.9,
    "src": "gsc"
   },
   {
-   "q": "apu biswas",
-   "impr": 28,
-   "pos": 12.6,
+   "q": "badiur rahman",
+   "impr": 30,
+   "pos": 9,
    "src": "gsc"
   },
   {
@@ -80,15 +86,15 @@
    "src": "gsc"
   },
   {
-   "q": "অপু বিশ্বাস",
-   "impr": 22,
-   "pos": 24.7,
-   "src": "gsc"
-  },
-  {
    "q": "এমি মার্টিনেজ কোন ক্লাবে খেলে",
    "impr": 21,
    "pos": 10.1,
+   "src": "gsc"
+  },
+  {
+   "q": "shobnom bubly",
+   "impr": 21,
+   "pos": 10,
    "src": "gsc"
   },
   {
@@ -122,15 +128,9 @@
    "src": "gsc"
   },
   {
-   "q": "shobnom bubly",
+   "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
    "impr": 19,
    "pos": 10,
-   "src": "gsc"
-  },
-  {
-   "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
-   "impr": 17,
-   "pos": 10.1,
    "src": "gsc"
   },
   {
@@ -164,6 +164,12 @@
    "src": "gsc"
   },
   {
+   "q": "শবনম বুবলি",
+   "impr": 14,
+   "pos": 15.4,
+   "src": "gsc"
+  },
+  {
    "q": "কক্সবাজার জেলার আয়তন কত",
    "impr": 13,
    "pos": 8.9,
@@ -179,6 +185,18 @@
    "q": "fazlul qadir chaudhry",
    "impr": 11,
    "pos": 9.4,
+   "src": "gsc"
+  },
+  {
+   "q": "ব্রাহ্মণবাড়িয়া জেলার জনসংখ্যা কত",
+   "impr": 10,
+   "pos": 8.7,
+   "src": "gsc"
+  },
+  {
+   "q": "declan sullivan",
+   "impr": 10,
+   "pos": 9.7,
    "src": "gsc"
   }
  ]

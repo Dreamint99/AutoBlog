@@ -1,9 +1,9 @@
 {
- "_note": "Real queries (Search Console 2026-09-02..2026-12-01, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-03..2026-12-02, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
-   "impr": 76,
+   "impr": 88,
    "pos": 9.2,
    "src": "gsc"
   },
@@ -86,6 +86,12 @@
    "src": "gsc"
   },
   {
+   "q": "lisbon airport code",
+   "impr": 14,
+   "pos": 59.4,
+   "src": "gsc"
+  },
+  {
    "q": "prathomik chikitsa bolte ki bojho",
    "impr": 14,
    "pos": 9.4,
@@ -104,15 +110,15 @@
    "src": "gsc"
   },
   {
-   "q": "lisbon airport code",
-   "impr": 13,
-   "pos": 58.7,
-   "src": "gsc"
-  },
-  {
    "q": "স্পোকেন ইংলিশ বাংলা টু ইংরেজি",
    "impr": 12,
    "pos": 13.7,
+   "src": "gsc"
+  },
+  {
+   "q": "san diego airport code",
+   "impr": 11,
+   "pos": 59.3,
    "src": "gsc"
   },
   {
@@ -134,9 +140,9 @@
    "src": "gsc"
   },
   {
-   "q": "san diego airport code",
+   "q": "name of chennai international airport",
    "impr": 10,
-   "pos": 58.8,
+   "pos": 22.6,
    "src": "gsc"
   },
   {

@@ -1,24 +1,36 @@
 {
- "source": "Search Console API 2026-09-02..2026-12-01",
+ "source": "Search Console API 2026-09-03..2026-12-02",
  "pages": [
   {
    "url": "https://ninetymins.com/",
-   "impressions": 27,
-   "clicks": 5,
+   "impressions": 32,
+   "clicks": 6,
    "queries": [
     [
      "ninetymins.com",
      5,
      0,
      24.6
+    ],
+    [
+     "90minslive",
+     1,
+     0,
+     31
+    ],
+    [
+     "90sport live",
+     1,
+     0,
+     18
     ]
    ],
-   "position": 7.7,
-   "ctr": 0.1852
+   "position": 8.2,
+   "ctr": 0.1875
   },
   {
    "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
-   "impressions": 15,
+   "impressions": 16,
    "clicks": 2,
    "queries": [
     [
@@ -28,8 +40,8 @@
      53
     ]
    ],
-   "position": 22.8,
-   "ctr": 0.1333
+   "position": 21.5,
+   "ctr": 0.125
   },
   {
    "url": "https://ninetymins.com/players/dan-burn",
