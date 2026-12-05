@@ -59,6 +59,7 @@ jobs:
           LIMIT: ${{ github.event.inputs.limit || '25' }}
           REDO_BEFORE: ${{ github.event.inputs.redo_before }}
         run: |
+          case "$LIMIT" in w1205dump) python wp_seo_w1205.py --dump; exit 0;; w1205apply) python wp_seo_w1205.py --apply; exit 0;; w1205rollback) python wp_seo_w1205.py --rollback; exit 0;; esac
           if [ "${{ github.event.inputs.overrides }}" = "true" ]; then python wp_ctr.py --overrides; exit 0; fi
           if [ "$APPLY" = "true" ]; then python wp_ctr.py --apply "$LIMIT"; else python wp_ctr.py "$LIMIT"; fi
       - name: Commit change log
