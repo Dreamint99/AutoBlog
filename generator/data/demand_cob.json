@@ -1,10 +1,16 @@
 {
- "_note": "Real queries (Search Console 2026-09-03..2026-12-02, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-04..2026-12-03, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
    "impr": 97,
    "pos": 9.0,
+   "src": "gsc"
+  },
+  {
+   "q": "jaya ahsan",
+   "impr": 66,
+   "pos": 11.2,
    "src": "gsc"
   },
   {
@@ -26,9 +32,15 @@
    "src": "gsc"
   },
   {
-   "q": "jaya ahsan",
-   "impr": 49,
-   "pos": 12.6,
+   "q": "apu biswas",
+   "impr": 45,
+   "pos": 9.8,
+   "src": "gsc"
+  },
+  {
+   "q": "অপু বিশ্বাস",
+   "impr": 41,
+   "pos": 22,
    "src": "gsc"
   },
   {
@@ -44,9 +56,9 @@
    "src": "gsc"
   },
   {
-   "q": "অপু বিশ্বাস",
+   "q": "shobnom bubly",
    "impr": 37,
-   "pos": 22.8,
+   "pos": 8.7,
    "src": "gsc"
   },
   {
@@ -56,15 +68,15 @@
    "src": "gsc"
   },
   {
-   "q": "apu biswas",
-   "impr": 33,
-   "pos": 12,
+   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
+   "impr": 32,
+   "pos": 8.6,
    "src": "gsc"
   },
   {
-   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
+   "q": "declan sullivan",
    "impr": 31,
-   "pos": 8.9,
+   "pos": 9.5,
    "src": "gsc"
   },
   {
@@ -81,20 +93,20 @@
   },
   {
    "q": "ব্রাহ্মণবাড়িয়া জেলার আয়তন কত",
-   "impr": 22,
+   "impr": 23,
    "pos": 9.8,
+   "src": "gsc"
+  },
+  {
+   "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
+   "impr": 22,
+   "pos": 10,
    "src": "gsc"
   },
   {
    "q": "এমি মার্টিনেজ কোন ক্লাবে খেলে",
    "impr": 21,
    "pos": 10.1,
-   "src": "gsc"
-  },
-  {
-   "q": "shobnom bubly",
-   "impr": 21,
-   "pos": 10,
    "src": "gsc"
   },
   {
@@ -128,12 +140,6 @@
    "src": "gsc"
   },
   {
-   "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
-   "impr": 19,
-   "pos": 10,
-   "src": "gsc"
-  },
-  {
    "q": "ডা এজাজুল ইসলাম",
    "impr": 17,
    "pos": 15.4,
@@ -146,15 +152,21 @@
    "src": "gsc"
   },
   {
+   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
+   "impr": 15,
+   "pos": 8.3,
+   "src": "gsc"
+  },
+  {
    "q": "চট্টগ্রাম বিভাগের আয়তন কত",
    "impr": 15,
    "pos": 9.8,
    "src": "gsc"
   },
   {
-   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
-   "impr": 14,
-   "pos": 8.2,
+   "q": "শবনম বুবলি",
+   "impr": 15,
+   "pos": 17.1,
    "src": "gsc"
   },
   {
@@ -164,15 +176,21 @@
    "src": "gsc"
   },
   {
-   "q": "শবনম বুবলি",
-   "impr": 14,
-   "pos": 15.4,
-   "src": "gsc"
-  },
-  {
    "q": "কক্সবাজার জেলার আয়তন কত",
    "impr": 13,
    "pos": 8.9,
+   "src": "gsc"
+  },
+  {
+   "q": "narayanganj mp",
+   "impr": 13,
+   "pos": 8,
+   "src": "gsc"
+  },
+  {
+   "q": "ব্রাহ্মণবাড়িয়া জেলার জনসংখ্যা কত",
+   "impr": 11,
+   "pos": 8.8,
    "src": "gsc"
   },
   {
@@ -188,15 +206,39 @@
    "src": "gsc"
   },
   {
-   "q": "ব্রাহ্মণবাড়িয়া জেলার জনসংখ্যা কত",
-   "impr": 10,
-   "pos": 8.7,
+   "q": "dhaka 1208",
+   "impr": 11,
+   "pos": 8.6,
    "src": "gsc"
   },
   {
-   "q": "declan sullivan",
-   "impr": 10,
+   "q": "আখাউড়া পোস্ট কোড",
+   "impr": 11,
+   "pos": 8.4,
+   "src": "gsc"
+  },
+  {
+   "q": "comilla 10 mp",
+   "impr": 11,
    "pos": 9.7,
+   "src": "gsc"
+  },
+  {
+   "q": "৩৯৪ ধারা কি",
+   "impr": 10,
+   "pos": 9.5,
+   "src": "gsc"
+  },
+  {
+   "q": "declan sullivan bangladesh",
+   "impr": 10,
+   "pos": 11.3,
+   "src": "gsc"
+  },
+  {
+   "q": "লালমোহন পোস্ট কোড",
+   "impr": 10,
+   "pos": 9.4,
    "src": "gsc"
   }
  ]
