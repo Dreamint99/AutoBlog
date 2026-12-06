@@ -3,15 +3,27 @@
  "queries": [
   {
    "q": "aiubxyz",
-   "impr": 7,
+   "impr": 33,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 7.8
   },
   {
    "q": "https://aiuniversitybd.com/gds-lab?chal=1",
-   "impr": 4,
+   "impr": 12,
    "clicks": 1,
-   "pos": 3.0
+   "pos": 3.7
+  },
+  {
+   "q": "কম্পিউটার",
+   "impr": 7,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "এআই কোর্স",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 2.0
   },
   {
    "q": "ai centre",
@@ -26,22 +38,28 @@
    "pos": 8.0
   },
   {
+   "q": "aiun",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.5
+  },
+  {
    "q": "basic computer course for beginners in bangla tutorial ba",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "basic computer bangla",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
    "q": "gds galileo",
    "impr": 2,
    "clicks": 0,
    "pos": 9.0
+  },
+  {
+   "q": "basic computer bangla",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
   },
   {
    "q": "ielts preparation kivabe shuru korbo ar kun mdule theke shuru korbo",
@@ -68,10 +86,10 @@
    "pos": 2.0
   },
   {
-   "q": "অনলাইন কম্পিউটার শিক্ষা",
+   "q": "কম্পিউটার বেসিক কোর্সের সার্টিফিকেট",
    "impr": 2,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 1.0
   },
   {
    "q": "শূন্য থেকে ielts প্রস্তুতি শুরু করবেন যেভাবে ,পরীক্ষার ধরন, ব্যান্ড স্কোর ও ভালো করার গাইড",
@@ -80,10 +98,10 @@
    "pos": 7.0
   },
   {
-   "q": "কম্পিউটার বেসিক কোর্সের সার্টিফিকেট",
+   "q": "অনলাইন কম্পিউটার শিক্ষা",
    "impr": 2,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 4.0
   },
   {
    "q": "academy.kidsgrow.com.bd",
@@ -92,28 +110,10 @@
    "pos": 9.0
   },
   {
-   "q": "aiun",
-   "impr": 1,
+   "q": "ielts k kivabe enjoy korbo",
+   "impr": 2,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "aitinstitutebd vip coure",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "ailearninbangla",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "fytechai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
+   "pos": 6.0
   },
   {
    "q": "ailuqai",
@@ -128,6 +128,12 @@
    "pos": 7.0
   },
   {
+   "q": "fytechai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
    "q": "uai bd",
    "impr": 1,
    "clicks": 0,
@@ -140,10 +146,40 @@
    "pos": 1.0
   },
   {
+   "q": "ailearninbangla",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "aitinstitutebd vip coure",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
    "q": "amadeus pdf bangla",
    "impr": 1,
    "clicks": 1,
    "pos": 2.0
+  },
+  {
+   "q": "aiub business communication book",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "aibkd",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "gsrytesd",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "aiub bvusscomm book",
@@ -164,28 +200,16 @@
    "pos": 3.0
   },
   {
-   "q": "aibkd",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
    "q": "gallileo gds",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "aiub business communication book",
+   "q": "avy truck driving শিখতে",
    "impr": 1,
    "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "gsrytesd",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 7.0
   },
   {
    "q": "a man driving a car bangla",
@@ -200,22 +224,16 @@
    "pos": 2.0
   },
   {
-   "q": "driving course level 3",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "avy truck driving শিখতে",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
    "q": "dmrsti edu bd blog car",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
+  },
+  {
+   "q": "driving course level 3",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "ai coach instruction name bangladesh university",
@@ -224,10 +242,10 @@
    "pos": 1.0
   },
   {
-   "q": "aiajsbe",
+   "q": "dars ai",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 7.0
   },
   {
    "q": "excell e table banano",
@@ -254,36 +272,6 @@
    "pos": 3.0
   },
   {
-   "q": "এক্সেলের ফরমুলা",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "dars ai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "takamul driving demo class hevy truck driver parts",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "ai appl jubounnoyon",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "কোর্সেরা জনপ্রিয় কোর্স",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "gre aiyaz website",
    "impr": 1,
    "clicks": 0,
@@ -302,10 +290,58 @@
    "pos": 8.0
   },
   {
+   "q": "কোর্সেরা জনপ্রিয় কোর্স",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "aiajsbe",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": "aiuyak",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
+  },
+  {
+   "q": "এক্সেলের ফরমুলা",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "takamul driving demo class hevy truck driver parts",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "ai appl jubounnoyon",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "শূন্য থেকে ielts প্রস্তুতি শুরু করবেন যেভাবে",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "কম্পিউটার কোর্স ব্যানার",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "শূন্য থেকে ielts প্রস্তুতি",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "gysudd",
@@ -320,28 +356,10 @@
    "pos": 5.0
   },
   {
-   "q": "কম্পিউটার কোর্স ব্যানার",
+   "q": "opciu ai course code",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "short course on ticketing & reservation through gds",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "শূন্য থেকে ielts প্রস্তুতি",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "শূন্য থেকে ielts প্রস্তুতি শুরু করবেন যেভাবে",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 10.0
   },
   {
    "q": "কম্পিউটার বেসিক কোর্স",
@@ -350,10 +368,10 @@
    "pos": 3.0
   },
   {
-   "q": "opciu ai course code",
+   "q": "short course on ticketing & reservation through gds",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 5.0
   },
   {
    "q": "অপারেটিং সেগমেন্ট কি?",
@@ -372,6 +390,78 @@
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
+  },
+  {
+   "q": "অপারেটিং সিস্টেমের মুল বিষয় unit-i সাজেকসান",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "সিলেট বিমানবন্দরের কোড কী?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "দুবাই বিমানবন্দরের কোড কী?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "general education about computer in bangla",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "হট প্রম্পট",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "ielts ki ofqual regulated explain in bangla",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "ielts free courses online bangla",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "galileo bangladesh",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "কম্পিউটার প্রশিক্ষণ কোর্স এ কি কি কাজ শিখায়?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "galileo bd",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "driving ar porikha dawar por ki korte hoi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "দেশ ai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
   }
  ]
 }

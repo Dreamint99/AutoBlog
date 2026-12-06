@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-04..2026-12-03, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-05..2026-12-04, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league standings",
@@ -513,7 +513,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 357,
+   "impr": 361,
    "pos": 8.0,
    "src": "bing"
   },
@@ -585,7 +585,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 77,
+   "impr": 81,
    "pos": 9.0,
    "src": "bing"
   },
@@ -614,6 +614,12 @@
    "src": "bing"
   },
   {
+   "q": "today england match",
+   "impr": 54,
+   "pos": 9.0,
+   "src": "bing"
+  },
+  {
    "q": "norway team world cup",
    "impr": 43,
    "pos": 9.0,
@@ -629,6 +635,12 @@
    "q": "us open tennis 2026 seeds",
    "impr": 40,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "nba cup 2026 schedule",
+   "impr": 40,
+   "pos": 8.6,
    "src": "bing"
   },
   {
@@ -698,6 +710,12 @@
    "src": "bing"
   },
   {
+   "q": "england kick off time today",
+   "impr": 29,
+   "pos": 8.2,
+   "src": "bing"
+  },
+  {
    "q": "switzerland world cup",
    "impr": 28,
    "pos": 8.0,
@@ -706,12 +724,6 @@
   {
    "q": "us open seeds 2026",
    "impr": 26,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
-   "q": "england kick off time today",
-   "impr": 24,
    "pos": 8.0,
    "src": "bing"
   },
@@ -749,12 +761,6 @@
    "q": "esp vs ath",
    "impr": 19,
    "pos": 8.0,
-   "src": "bing"
-  },
-  {
-   "q": "nba cup 2026 schedule",
-   "impr": 18,
-   "pos": 8.2,
    "src": "bing"
   },
   {
@@ -818,13 +824,19 @@
    "src": "bing"
   },
   {
-   "q": "world cup 2026 group standings",
+   "q": "premier league schedule 2026",
+   "impr": 15,
+   "pos": 9.0,
+   "src": "bing"
+  },
+  {
+   "q": "fifa 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "fifa 2026 group standings",
+   "q": "world cup 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
@@ -938,13 +950,13 @@
    "src": "bing"
   },
   {
-   "q": "paris saint-germain vs as roma",
+   "q": "monaco vs auxerre",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "monaco vs auxerre",
+   "q": "paris saint-germain vs as roma",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"

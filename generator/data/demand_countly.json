@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-04..2026-12-03, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-05..2026-12-04, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "richest countries in world",
@@ -120,13 +120,13 @@
    "src": "bingkw"
   },
   {
-   "q": "aaron rodgers net worth",
+   "q": "miley cyrus net worth",
    "impr": 4737,
    "pos": null,
    "src": "bingkw"
   },
   {
-   "q": "miley cyrus net worth",
+   "q": "aaron rodgers net worth",
    "impr": 4737,
    "pos": null,
    "src": "bingkw"
@@ -623,21 +623,15 @@
    "src": "gsc"
   },
   {
-   "q": "what is the fastest car in the world",
-   "impr": 693,
-   "pos": 8.1,
-   "src": "bing"
-  },
-  {
    "q": "top 10 richest people in the world",
-   "impr": 639,
+   "impr": 665,
    "pos": 8.8,
    "src": "bing"
   },
   {
    "q": "who has the most subscribers on youtube",
-   "impr": 388,
-   "pos": 8.1,
+   "impr": 482,
+   "pos": 8.2,
    "src": "bing"
   },
   {
@@ -650,6 +644,12 @@
    "q": "who is the richest person in the world",
    "impr": 199,
    "pos": 9.0,
+   "src": "bing"
+  },
+  {
+   "q": "top ten richest people in the world",
+   "impr": 198,
+   "pos": 8.2,
    "src": "bing"
   },
   {
@@ -671,6 +671,24 @@
    "src": "bing"
   },
   {
+   "q": "elon musk net worth 2026",
+   "impr": 101,
+   "pos": 9.0,
+   "src": "bing"
+  },
+  {
+   "q": "elizabeth holmes net worth",
+   "impr": 85,
+   "pos": 10.0,
+   "src": "bing"
+  },
+  {
+   "q": "what is the fastest car",
+   "impr": 76,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
    "q": "reddit users in india",
    "impr": 54,
    "pos": 8.3,
@@ -683,21 +701,9 @@
    "src": "bing"
   },
   {
-   "q": "what is the fastest car",
-   "impr": 50,
-   "pos": 8.5,
-   "src": "bing"
-  },
-  {
    "q": "taylor swift net worth 2026",
    "impr": 40,
    "pos": 9.0,
-   "src": "bing"
-  },
-  {
-   "q": "highest paid athletes 2026",
-   "impr": 37,
-   "pos": 8.1,
    "src": "bing"
   },
   {
@@ -713,15 +719,21 @@
    "src": "bing"
   },
   {
-   "q": "who is the richest person in the world 2026",
+   "q": "highest paid athletes 2026",
    "impr": 34,
-   "pos": 8.4,
+   "pos": 8.1,
    "src": "bing"
   },
   {
    "q": "countries with the most roblox players",
    "impr": 33,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "who is the richest person in the world 2026",
+   "impr": 31,
+   "pos": 8.4,
    "src": "bing"
   },
   {
@@ -737,15 +749,21 @@
    "src": "bing"
   },
   {
-   "q": "most starred github repo",
-   "impr": 21,
-   "pos": 8.2,
+   "q": "most popular github projects",
+   "impr": 24,
+   "pos": 14.0,
    "src": "bing"
   },
   {
    "q": "languages with over 10 million speakers",
    "impr": 20,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "most starred github repo",
+   "impr": 18,
+   "pos": 8.4,
    "src": "bing"
   },
   {
@@ -770,6 +788,12 @@
    "q": "most downloaded apps",
    "impr": 15,
    "pos": 9.0,
+   "src": "bing"
+  },
+  {
+   "q": "github most starred repositories",
+   "impr": 13,
+   "pos": 8.0,
    "src": "bing"
   },
   {
