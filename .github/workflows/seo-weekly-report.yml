@@ -1,0 +1,28 @@
+name: SEO weekly report
+
+# Added 7 Dec 2026. Every Monday, after the daily Search Console pull, writes
+# docs/reports/seo-weekly-<date>.md (week vs previous week + striking-distance pages per site).
+on:
+  schedule:
+    - cron: "10 4 * * 1"   # Mon 05:10 Budapest (gsc-pull runs 02:17 UTC daily)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python generator/seo_weekly_report.py
+      - name: Commit report
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add docs/reports/
+          git diff --cached --quiet || (git commit -m "SEO weekly report $(date -u +%F)" && git pull --rebase && git push)
