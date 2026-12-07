@@ -1,4 +1,4 @@
-# Backlink & mention report — 2026-11-30
+# Backlink & mention report — 2026-12-07
 
 Earned links only (links between our own sites are left out). Source: Bing Webmaster API + Google News.
 
@@ -27,8 +27,10 @@ Earned links only (links between our own sites are left out). Source: Bing Webma
 - Referring domains: **0** (0 links)
 
 ## News mentions (new this week)
-- [cob] আকর্ষণীয় বিশেষ থিমে কেয়ার অফ ঢাকার স্প্রিং কার্নিভাল সিজন ২ - Dhaka Mail — Dhaka Mail (Thu, 06 Feb 2025) https://news.google.com/rss/articles/CBMiT0FVX3lxTFBLdmlsckN6a3lCN3RpbnoxdXpMQURtUU5vS0FiMmFROGotdzZkTGwtS2NUUzNLUnVzR3BjYlBVT1Y1dVNuT3E1aFdXU3hreVnSAVRBVV95cUxOa0E4ZTBZaC1weUdha01NbGlwVWt0Mkd6elV5UmsycVhkSjRObER6cEwyem9keXZJRlJWY2U0eEg2TE96VVVMVDlmM1lwbkZ3UXdsRDQ?oc=5
-- [aiu] AI-দুনিয়ায় নতুন সংযোজন, মহারাষ্ট্রে তৈরি হচ্ছে প্রথম এআই বিশ্ববিদ্যালয় - Oneindia Bengali — Oneindia Bengali (Sun, 02 Feb 2025) https://news.google.com/rss/articles/CBMixwFBVV95cUxONVhoRmJXWU1QSkhfZWZxeVRWR0U3MDNNSUVsQXh2ck9jSzlzNkFJQjNmTzRFZGhUYmlESjViQmZpREg3NWNYUVVzWEVyZjNaUG01bWdpWVBWX3ZlOVdCbTZMbE02OE1ZZS1xdDdVOGJPZlhXQjJJd01oZmN5X1NWTUlfRW1yeVZ4WXFpeEppcmlISVRpN1NlbTVVQklCdVdWaC1WcU96cEd0RUhwSWF5bWVZREtMSUdabXhSSzl0WUZ1UTFKbndF?oc=5
+- [cob] Tower Bridge lit up to celebrate anniversary of Bangladesh independence, not Marcos Jr's win - AFP Fact Check — AFP Fact Check (Thu, 19 May 2022) https://news.google.com/rss/articles/CBMiWEFVX3lxTFBQT0tHOWpES1lXRGRuVnJKd0tZdkJmRUVtcXNQaTdYNG9oN3VneUl4eUxxd0RrVzVKcG4yT2xCVWxoN0hDX3V6ZTk0cFlKZzlUV0hLcEpVLV8?oc=5
+- [cob] Soccer: Argentina and Bangladesh - Meer | English edition — Meer | English edition (Tue, 17 Jan 2023) https://news.google.com/rss/articles/CBMibkFVX3lxTE54MXVpTFRianVBM1VKTUhRcXlfdWpsSF8yZUNXbU5qb3h4d1RxMG56VXpUVXBtTzVZN1VXcTE4eHVlNmVHVUkyV0p3aHBONzZPTG9yV1FHVVh6TVRiZFhRbEVKMWJmRUJjRk5kNk13?oc=5
+- [cob] Club Deportivo Bangladesh start journey in Argentina - The Financial Express — The Financial Express (Wed, 03 Jan 2024) https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnhoaW14aUJrQXNXMTZnMUxxd1BmMDJZT2N5MEliZ3h4ME5vT21kSFZNcVpDbkZmMFJVV0hHX2dSak96cU43OF9LNjNnQmg5YlRLTl9qLUlUbHZyYVppUVpXT0xnb2FUUUNyY2VpUm5fM3FtQ0FUdDBab2V0WEJyVndQZmcyV2x0V1VLOWtENHpFbW5zaUFtQ0pDdW1jNjF5WWNGQkZqTUJrc2MyWHBRYdIBvAFBVV95cUxPczVrbEVtYXdYSTN6YV9uMlQ3TkdmdTVQMzBQekVpU1VtbG1MUlFIUE9ZczE3bk5GRG9XZDd1cWxvdTBaQzFoNVRjSjVlZWVfYUE0ODZYV1o0X1luR0ZZc05pYnpOSzJkck5SZXhWR2VYQ3pGUHBnNC1XaDR4b3RFZUFBRV9VcjdET3VVN1VaVnJhODhDQUFPNHh5U25JamxPa3NDdW1Ibk1aOUQzemJwMHBEM0tSZEIyTUVYbw?oc=5
+- [aiu] AI City: এবার লখনউতে দেশের প্রথম AI শহর, টেক-বিপ্লব আনতে তৈরি যোগী সরকার? - Asianet News Bangla — Asianet News Bangla (Fri, 20 Feb 2026) https://news.google.com/rss/articles/CBMi8AFBVV95cUxOanBYSzBKdUdfMnlTQWgyeUJzVHg1WjRqdWJyeThUT29UM2t0RWc0RjNmS2JaLTdBeVl5S282MWVvdlF6cjVNc1RfYWNPbzktVnR0TE1Nek9vVkZseUluQ2hPRG9YS2JJcHdVMTRMLXliaHZ6aGZ6aFhpQTE5WGNYaGpJY2tKTVpIMWpLd2puOGZhTDBnM1BaRnQ4ZVR3WDZ3Q0J3U3JueVdxN0ZxSVFTVURpb2IzbWdzUF9OelpySDRPN2dpbEVseUFSM09Qa0NUMFpfNXFnMHJzUmt2THRQcUlBcm1NdVZXX1lYdWhoUTLSAfYBQVVfeXFMT09VUFo0WDRIZ2s4N2J2MUlGdnczVjRiUWJCZTVmNHlLbFlsdnp0VDJ5NFVfNDNIclQyVEJRYTlfRHZnUDA2RjNsblBTWlBRVjZuSUFIN05KZlpNcGdITHgySFFKRkNTWS1FV2hPVGVDSFA0SjJDYzRjTFhTWFNMMk9hQjdYcVVOVHpNTVRFZWFwZUluUkVZZlhhX25tLVlnckthMjc1SGVONjlvU09tM3YzTGdQQWdjNWNoTUhlbHhMWFlObEpUb0NkZDN0SzlZRlN0cXl4UWphSkVaYjgwWUk0ajRVOXl6NFFSS0pOZlNOWGtoU013?oc=5
 
 ## Totals
 | Site | Referring domains | Links | New | Lost |
