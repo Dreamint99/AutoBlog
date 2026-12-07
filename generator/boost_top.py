@@ -40,6 +40,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 
 from modules import llm, indexnow, store  # noqa: E402
+from modules.data_managed import is_data_managed  # noqa: E402
 
 APPLY = "--apply" in sys.argv
 N = next((int(a) for a in sys.argv[1:] if a.isdigit()), 50)
@@ -340,7 +341,8 @@ def main():
         arts = d1_query(f"SELECT id, slug, title, keyword, created_at FROM articles WHERE site_id='{sid}' AND status='published';")
         lists[sid] = arts
         dem = demand(sid, arts)
-        ranked = sorted(((d["impr"], slug, d) for slug, d in dem.items() if d["impr"] > 0 and f"{sid}/{slug}" not in recent),
+        ranked = sorted(((d["impr"], slug, d) for slug, d in dem.items() if d["impr"] > 0 and f"{sid}/{slug}" not in recent
+                         and not is_data_managed(sid, slug)),  # Forbes pages: forbes_refresh.py owns them
                         key=lambda x: -x[0])[:PER_SITE_CAP]
         log(f"[{sid}] {len(arts)} articles, {len(dem)} with search demand → {len(ranked)} candidates")
         picks += [(imp, sid, slug, d) for imp, slug, d in ranked]
