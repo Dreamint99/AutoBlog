@@ -195,6 +195,9 @@ def apply_overrides():
         if o.get("prepend") and o.get("marker") and o["marker"] not in html:
             html = o["prepend"] + "\n" + html
             print("   + prepended", o["marker"])
+        if o.get("append") and o.get("append_marker") and o["append_marker"] not in html:
+            html = html + "\n" + o["append"]
+            print("   + appended", o["append_marker"])
         if html != post["content"]["raw"]:
             body["content"] = html
         r = wp("POST", f"wp/v2/posts/{post['id']}", json=body)
