@@ -33,3 +33,16 @@ VisaPoint's live Worker is an API upload (`canonical-20261122-v2`, version `6e0d
 * New `seo-weekly-report.yml` (Mon 04:10 UTC) → `docs/reports/seo-weekly-<date>.md`: week vs previous week per site, plus striking-distance pages (position 4–20, ≥ 30 impressions, CTR under half the usual for that position). First report: `docs/reports/seo-weekly-2026-12-07.md`.
 * probashiinfo keeps its own weekly `probashi-ctr.yml` (Tue). Hand-written overrides were applied on 7 Dec 01:01–01:20 UTC.
 * Rollback: revert the commit, or disable the workflow in Actions.
+
+## 2026-12-07 (early morning, SE-27 "do all") — merges, hubs check, ninetymins h2h
+
+- **probashiinfo duplicate merges (live).** Workflow `probashi-merge-se27.yml` apply run 47749104999; backup artifact `se27-merge-backup-47749104999` (posts 2750/3034/4131/5173 + snippet-before.json, 90 days).
+  - Mauritius: kept `/mauritius-work-permit-visa-cost-2026/` (5173); `/mauritius-work-permit-2026/` (4131, fabricated figures, nothing carried over) → 301 + draft. Added a sourced section: minimum wage 17,745 rupees from 1 Jan 2026 (GN No. 8 of 2026, labour.govmu.org) ≈ ৪৭,৪০০ টাকা; the "~২ লাখ টাকা" claim is corrected.
+  - Romania: kept `/reaamaaniyaa-oyaark-bhisaa-2026-betn-khrc-o-shj-gaaidd/` (3034); the Bangla slug `রোমানিয়া-যেতে-কত-টাকা-লা` (2750) → 301 + draft. Added minimum wage 4,325 lei from 1 Jul 2026 (HG 146/2026, mmuncii.gov.ro) and the Middle East → Romania steps (IGI aviz de muncă → D/AM visa).
+  - Redirects go through the existing Code Snippets "AutoBlog 301 redirects" snippet (id 10), now matched case-insensitively. Rank Math redirections have no REST API.
+  - Verified: both duplicates return 301 (upper- and lowercase %-encoding); the keepers show the new sections.
+  - Rollback: restore posts from the artifact JSON, put the snippet back to snippet-before.json, republish 4131/2750.
+  - Indexing: GSC sitemap_index was already re-read today. There's no probashiinfo IndexNow key and the GSC API can't request indexing.
+- **Hubs and related posts.** Audit only, no deploy. Every Worker site already has indexable hubs in its sitemap plus a related block on articles: visapoint /guides + /countries, countly /topic/*, gccguide /country/*. InfKey articles are noindex by design, so no topic hubs. coloursofbangladesh is served by the banglatimeline Worker (skip list), so it's skipped.
+- **Homepage UI/CWV.** No change. visapoint: live 6e0d9cdb is an API upload with no source parity, so no deploy. countly: TTFB ~0.3 s, the first image is a 40 px logo, the rest are lazy. PSI quota was exhausted, so no lab score was taken.
+- **ninetymins sitemap-h2h.** There are no h2h pages (/h2h → 404) and the index never listed the sitemap, so the GSC submission was deleted (it had 1 error). Rollback: resubmit `https://ninetymins.com/sitemap-h2h.xml`. Other sitemaps untouched.
