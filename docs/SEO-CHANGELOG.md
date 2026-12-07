@@ -26,3 +26,10 @@ VisaPoint's live Worker is an API upload (`canonical-20261122-v2`, version `6e0d
 * Verified live 7 Dec 2026 ~02:51 Europe/Budapest: all 15 URLs (and their trailing-slash 308s) return `X-Robots-Tag: noindex, follow`. Controls that do **not** carry the header: `/`, `/saudi-visa-status-2026-official-check-guide`, `/visa-check/uae` (destination of the one 308 in the list), and two other visa-check redirects.
 
 **Rollback:** disable or delete that one rule (see `docs/RUNBOOK.md`). Do not delete the whole ruleset if later rules are added.
+
+## 2026-12-07 (night, SE-27) — weekly automation
+
+* `boost-top.yml` now also runs **weekly (Mon 04:40 UTC) with apply, 30 articles**. Before this it only ran by hand. It strengthens the Worker-site articles Google/Bing already show: query-matched title and description, quick answer, FAQ, and incoming links. Forbes data-managed pages are skipped. The previous article fields are uploaded as a `boost-backup` artifact (90 days), so each change can be rolled back.
+* New `seo-weekly-report.yml` (Mon 04:10 UTC) → `docs/reports/seo-weekly-<date>.md`: week vs previous week per site, plus striking-distance pages (position 4–20, ≥ 30 impressions, CTR under half the usual for that position). First report: `docs/reports/seo-weekly-2026-12-07.md`.
+* probashiinfo keeps its own weekly `probashi-ctr.yml` (Tue). Hand-written overrides were applied on 7 Dec 01:01–01:20 UTC.
+* Rollback: revert the commit, or disable the workflow in Actions.
