@@ -2,6 +2,29 @@
 
 Newest first. All times are Europe/Budapest (UTC+1). Each entry lists what changed, why, the URLs, how to roll back, and how it was verified.
 
+## 2026-12-07 overnight, part 2 (Grok Bot)
+
+### makercrown.com: noindex templated pages (live)
+- Cause of the −98% Google drop: after the domain move on 22 Nov, Google indexed the site, then put pages into "Crawled – currently not indexed" (checked with URL Inspection; the homepage is still indexed). The sitemap lists 41,825 URLs on a weeks-old domain, mostly templates: 8,700 `/tool/*/alternatives`, 8,657 `/is-down/*`, 7,013 `/tool/*/is-free` and 4,745 `/compare/*`. Together those templates earned 743 impressions and 8 clicks between 20 Nov and 6 Dec. This is a site-quality signal, not a technical error.
+- Fix: a Cloudflare response-header Transform Rule on zone f61862e55bd1d253ba32a2d03c7c7980 sends `X-Robots-Tag: noindex, follow` on those four templates. It does not apply to 9 pages that earned clicks or ≥20 impressions (4 `/is-down/` and 5 `/alternatives` pages; the list is in the rule expression). Tool, AI-model, category, founder, news and lab pages are untouched.
+- Ruleset be1285183bd744059bacb57c8580dbcd (phase http_response_headers_transform), rule 3bbdb06c994c4c598b324f3f66168a99, ref `mc_noindex_templated_20261207`.
+- Rollback: disable or delete that rule in Cloudflare → Rules → Transform Rules → Modify Response Header. No worker deploy was involved; the live worker is still d3bc7a9f-c520-4613-9274-8ab61b117ab1 (5 Dec).
+- Verified live: alternatives, is-free, is-down and compare samples send the header; the kept pages, tool pages, home, /ai-news and categories do not.
+- Not done: shrinking the sitemap needs a worker code change. The box copy of the code (0ea0da7, 30 Nov) is older than the live worker (versions from 1 Dec and 5 Dec, deployed from the PC), and GitHub main is older still (22 Nov). Deploying from the box would roll back the 5xx fixes, so this waits for the PC. Next step there: generate the sitemap only from tool, AI-model, category, lab, founder and news pages, and drop the four noindexed templates.
+
+### findsoul.app: no content published (blocked)
+- findsoul.app, www.findsoul.app and app.findsoul.app are all served by the same Worker, `soulmate-web` (api.findsoul.app is `soulmate-api`). Publishing pages there means redeploying the Soulmate app's worker, which the rules forbid. Needs a separate content host or Ahmed's OK.
+- Finding: Google impressions come from numerology and time-zone tool pages at positions 40–75, not from marriage queries.
+
+### qount.net: reviewed, no change needed
+- Every sitemap page sampled returns 200 with a unique Bengali title, a meta description and a self-canonical. hreflang bn/en (`?lang=en`) is set correctly. Robots is open. Its traffic comes from blog posts at positions 3–8.
+
+### probashiinfo.com: CTR batch 2 + Spain links (live)
+- Titles: /oman-visa-2026/ (query "ওমানের ভিসা কবে খুলবে"), /saudi-arabia-to-europe/ (query "…কোন দেশে সহজে যাওয়া যায়"), /bangladeshi-migrant-population-2026/ (now "প্রায় ১ কোটি ৪২ লাখ").
+- An "আরও পড়ুন" box linking the Spain article was appended to both Europe hubs (marker `data-pi-related="spain-2026"`). `wp_ctr.py` gained `append` / `append_marker`.
+- Europe wage hub /iureaape-srbnimn-betn-2026-saashryii-5-desh/: the weekly CTR job had renamed it to "স্পেনের সর্বনিম্ন বেতন কত ২০২৬? ১,৩৮০ ইউরো" (outdated figure; it competed with the new Spain article). It now has a Europe-wide title again, with Spain €1,221 (BOE RD 126/2026) and Germany €13.90/h (2026). Body text corrected (runs 47727773243, 47728092328 and a follow-up): Spain table cell and paragraph now say €1,221; Germany paragraph, table and FAQ say €13.90/h (about €2,400/month); the FAQ no longer claims Germany has the highest minimum wage in Europe (Luxembourg does).
+- Rollback: edit the override entries and re-run, or edit in WP admin; delete the `pi-related` div.
+
 ## 2026-12-07 overnight (Grok Bot), branch `seo/overnight-20261207`
 
 ### probashiinfo.com: CTR titles, H1 years, sourced updates (live)
