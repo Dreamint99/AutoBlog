@@ -173,7 +173,19 @@
   "url": "https://probashiinfo.com/iureaape-srbnimn-betn-2026-saashryii-5-desh/",
   "append": "<div class=\"pi-related\" data-pi-related=\"spain-2026\" style=\"border:1px solid #d6e9df;background:#f7fcf9;padding:10px 14px;margin:18px 0;border-radius:6px\"><strong>আরও পড়ুন:</strong> <a href=\"https://probashiinfo.com/spain-minimum-wage-2026/\">স্পেনের সর্বনিম্ন বেতন কত ২০২৬? মাসে ১,২২১ ইউরো, ২০২৭ সালে ১,২৮৬ ইউরো</a></div>",
   "append_marker": "data-pi-related=\"spain-2026\"",
-  "note": "2026-12-07: link to new Spain minimum wage article (hub gets Spain wage queries)."
+  "note": "2026-12-07: link to new Spain minimum wage article (hub gets Spain wage queries). Also: the weekly CTR job had retitled this Europe hub to a Spain title with an outdated €1,380 figure; restored a Europe-wide title so it does not compete with /spain-minimum-wage-2026/, corrected Spain (BOE RD 126/2026) and Germany 2026 figures.",
+  "title": "ইউরোপে সর্বনিম্ন বেতন ২০২৬: জার্মানি, স্পেন, ফ্রান্সসহ ৫ দেশের তুলনা",
+  "description": "২০২৬ সালে ইউরোপের ৫ দেশে সর্বনিম্ন বেতন, ভাড়া ও খরচের তুলনা: স্পেনে মাসে ১,২২১ ইউরো (১৪ কিস্তি), জার্মানিতে ঘণ্টায় ১৩.৯০ ইউরো। বাংলাদেশিদের জন্য কোন দেশ সাশ্রয়ী।",
+  "replace": [
+   [
+    "স্পেনে মাসিক ন্যূনতম বেতন ১,৩৮০ ইউরো (১৪ ভাগে বিভক্ত)",
+    "স্পেনে মাসিক ন্যূনতম বেতন ১,২২১ ইউরো (বছরে ১৪ কিস্তি; ১২ মাসে ভাগ করলে ১,৪২৪.৫০ ইউরো)"
+   ],
+   [
+    "জার্মানিতে ন্যূনতম মজুরি ১২.৮২ ইউরো প্রতি ঘণ্টা, যা মাসে প্রায় ২,০০০ ইউরোর বেশি",
+    "জার্মানিতে ন্যূনতম মজুরি ১ জানুয়ারি ২০২৬ থেকে ১৩.৯০ ইউরো প্রতি ঘণ্টা, যা পূর্ণকালীন কাজে মাসে প্রায় ২,৪০০ ইউরো"
+   ]
+  ]
  },
  {
   "url": "https://probashiinfo.com/oman-visa-2026/",
