@@ -184,13 +184,19 @@ def apply_overrides():
             continue
         meta = {k: v for k, v in (("rank_math_title", o.get("title")), ("rank_math_description", o.get("description"))) if v}
         body = {"meta": meta}
+        if o.get("post_title") and post["title"]["raw"] != o["post_title"]:  # the visible H1
+            body["title"] = o["post_title"]
+        html = post["content"]["raw"]
         if o.get("replace"):  # exact-text corrections in the article itself
-            html = post["content"]["raw"]
             for old, new in o["replace"]:
                 print(("   ✓ " if old in html else "   ✗ not found: ") + old[:60])
                 html = html.replace(old, new)
-            if html != post["content"]["raw"]:
-                body["content"] = html
+        # One-time sourced update box at the top of the article; the marker keeps re-runs idempotent.
+        if o.get("prepend") and o.get("marker") and o["marker"] not in html:
+            html = o["prepend"] + "\n" + html
+            print("   + prepended", o["marker"])
+        if html != post["content"]["raw"]:
+            body["content"] = html
         r = wp("POST", f"wp/v2/posts/{post['id']}", json=body)
         print(f"#{post['id']} {r.status_code} {o.get('title', '')}")
 
