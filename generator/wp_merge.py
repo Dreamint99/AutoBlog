@@ -48,7 +48,7 @@ def snippet_code(redirects: dict) -> str:
         "/* Merged duplicate posts → the kept article (managed by AutoBlog generator/wp_merge.py). */\n"
         "add_action( 'template_redirect', function () {\n"
         "\t$map = array(\n" + rows + "\n\t);\n"
-        "\t$path = trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' );\n"
+        "\t$path = strtolower( trim( (string) wp_parse_url( $_SERVER['REQUEST_URI'] ?? '', PHP_URL_PATH ), '/' ) );  // %E0 == %e0\n"
         "\tif ( isset( $map[ $path ] ) ) { wp_redirect( home_url( '/' . $map[ $path ] . '/' ), 301 ); exit; }\n"
         "}, 1 );\n"
     )

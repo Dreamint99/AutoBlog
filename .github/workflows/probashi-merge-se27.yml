@@ -1,0 +1,43 @@
+name: probashiinfo merge duplicates (SE-27)
+
+# One-off, owner-approved 7 Dec 2026: Mauritius + Romania duplicate pairs (generator/wp_merge_se27.py).
+# Dry run by default. Backups of all four posts + the redirect snippet are uploaded as an artifact.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Apply (otherwise dry run)"
+        type: boolean
+        default: false
+
+concurrency:
+  group: probashi-merge
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    defaults:
+      run:
+        working-directory: generator
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: Merge
+        env:
+          PROBASHIINFO_WP_URL: ${{ secrets.PROBASHIINFO_WP_URL }}
+          PROBASHIINFO_WP_USER: ${{ secrets.PROBASHIINFO_WP_USER }}
+          PROBASHIINFO_WP_APP_PASSWORD: ${{ secrets.PROBASHIINFO_WP_APP_PASSWORD }}
+          PYTHONUTF8: "1"
+        run: python wp_merge_se27.py ${{ inputs.apply && '--apply' || '' }}
+      - name: Upload backups
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: se27-merge-backup-${{ github.run_id }}
+          path: generator/output/se27_backup/
+          retention-days: 90
