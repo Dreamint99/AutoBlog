@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-05..2026-12-04, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-06..2026-12-05, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "average dubai salary",
@@ -165,6 +165,12 @@
   {
    "q": "cost of living in dubai",
    "impr": 88,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
+   "q": "qatar airways jobs",
+   "impr": 68,
    "pos": null,
    "src": "bingkw"
   },

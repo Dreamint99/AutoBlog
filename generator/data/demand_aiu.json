@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-05..2026-12-04, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-06..2026-12-05, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -38,15 +38,15 @@
    "src": "gsc"
   },
   {
-   "q": "প্রাথমিক চিকিৎসা বলতে কী বোঝো",
-   "impr": 30,
+   "q": "a an the এর ব্যবহার",
+   "impr": 31,
    "pos": 9.6,
    "src": "gsc"
   },
   {
-   "q": "a an the এর ব্যবহার",
-   "impr": 29,
-   "pos": 9.4,
+   "q": "প্রাথমিক চিকিৎসা বলতে কী বোঝো",
+   "impr": 30,
+   "pos": 9.6,
    "src": "gsc"
   },
   {
@@ -57,8 +57,14 @@
   },
   {
    "q": "kochu biggani",
-   "impr": 27,
-   "pos": 9.3,
+   "impr": 28,
+   "pos": 9.0,
+   "src": "gsc"
+  },
+  {
+   "q": "lisbon airport code",
+   "impr": 22,
+   "pos": 59.1,
    "src": "gsc"
   },
   {
@@ -74,12 +80,6 @@
    "src": "gsc"
   },
   {
-   "q": "lisbon airport code",
-   "impr": 19,
-   "pos": 61.4,
-   "src": "gsc"
-  },
-  {
    "q": "প্রাথমিক চিকিৎসা কি?",
    "impr": 19,
    "pos": 8.6,
@@ -92,15 +92,21 @@
    "src": "gsc"
   },
   {
-   "q": "article a an the এর ব্যবহার",
-   "impr": 15,
-   "pos": 10.3,
+   "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
+   "impr": 16,
+   "pos": 9,
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
+   "q": "নতুনদের জন্য ফ্রিল্যান্সিং",
+   "impr": 16,
+   "pos": 22.4,
+   "src": "gsc"
+  },
+  {
+   "q": "article a an the এর ব্যবহার",
    "impr": 15,
-   "pos": 8.9,
+   "pos": 10.3,
    "src": "gsc"
   },
   {
@@ -134,27 +140,27 @@
    "src": "gsc"
   },
   {
+   "q": "স্পোকেন ইংলিশ বাংলা টু ইংরেজি",
+   "impr": 13,
+   "pos": 14.1,
+   "src": "gsc"
+  },
+  {
+   "q": "can airport code",
+   "impr": 12,
+   "pos": 75.5,
+   "src": "gsc"
+  },
+  {
    "q": "কম্পিউটারের বিভিন্ন অংশের নাম ও ছবি",
    "impr": 12,
    "pos": 44.3,
    "src": "gsc"
   },
   {
-   "q": "স্পোকেন ইংলিশ বাংলা টু ইংরেজি",
-   "impr": 12,
-   "pos": 13.7,
-   "src": "gsc"
-  },
-  {
-   "q": "can airport code",
+   "q": "কম্পিউটারের বিভিন্ন অংশের নাম",
    "impr": 11,
-   "pos": 75.8,
-   "src": "gsc"
-  },
-  {
-   "q": "নতুনদের জন্য ফ্রিল্যান্সিং",
-   "impr": 11,
-   "pos": 24.1,
+   "pos": 49.8,
    "src": "gsc"
   },
   {
@@ -167,6 +173,18 @@
    "q": "প্রাথমিক চিকিৎসা কী",
    "impr": 11,
    "pos": 11.9,
+   "src": "gsc"
+  },
+  {
+   "q": "chennai airport code",
+   "impr": 10,
+   "pos": 47,
+   "src": "gsc"
+  },
+  {
+   "q": "san airport code",
+   "impr": 10,
+   "pos": 58.1,
    "src": "gsc"
   },
   {

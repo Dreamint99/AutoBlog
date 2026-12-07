@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-05..2026-12-04, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-06..2026-12-05, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
@@ -9,8 +9,8 @@
   },
   {
    "q": "jaya ahsan",
-   "impr": 72,
-   "pos": 10.7,
+   "impr": 77,
+   "pos": 10.2,
    "src": "gsc"
   },
   {
@@ -21,8 +21,8 @@
   },
   {
    "q": "রোনান সুলিভান",
-   "impr": 64,
-   "pos": 10.3,
+   "impr": 65,
+   "pos": 10.4,
    "src": "gsc"
   },
   {
@@ -33,14 +33,20 @@
   },
   {
    "q": "apu biswas",
-   "impr": 49,
-   "pos": 9.4,
+   "impr": 52,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
    "q": "অপু বিশ্বাস",
+   "impr": 44,
+   "pos": 22.5,
+   "src": "gsc"
+  },
+  {
+   "q": "declan sullivan",
    "impr": 42,
-   "pos": 22.2,
+   "pos": 9.4,
    "src": "gsc"
   },
   {
@@ -56,27 +62,21 @@
    "src": "gsc"
   },
   {
-   "q": "declan sullivan",
-   "impr": 37,
-   "pos": 9.4,
-   "src": "gsc"
-  },
-  {
    "q": "shobnom bubly",
    "impr": 37,
    "pos": 8.7,
    "src": "gsc"
   },
   {
-   "q": "মুশফিকুর রহিম বয়স",
+   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
    "impr": 36,
-   "pos": 10.6,
+   "pos": 8.6,
    "src": "gsc"
   },
   {
-   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
-   "impr": 34,
-   "pos": 8.7,
+   "q": "মুশফিকুর রহিম বয়স",
+   "impr": 36,
+   "pos": 10.6,
    "src": "gsc"
   },
   {
@@ -93,14 +93,14 @@
   },
   {
    "q": "ব্রাহ্মণবাড়িয়া জেলার আয়তন কত",
-   "impr": 23,
+   "impr": 24,
    "pos": 9.8,
    "src": "gsc"
   },
   {
    "q": "রাজবাড়ী জেলার জনসংখ্যা কত ২০২৪",
-   "impr": 22,
-   "pos": 10,
+   "impr": 23,
+   "pos": 9.9,
    "src": "gsc"
   },
   {
@@ -140,6 +140,12 @@
    "src": "gsc"
   },
   {
+   "q": "sadia jahan prova",
+   "impr": 18,
+   "pos": 47.2,
+   "src": "gsc"
+  },
+  {
    "q": "ডা এজাজুল ইসলাম",
    "impr": 17,
    "pos": 15.4,
@@ -149,6 +155,12 @@
    "q": "ব্রাহ্মণবাড়িয়া কত বর্গ কিলোমিটার",
    "impr": 16,
    "pos": 9.5,
+   "src": "gsc"
+  },
+  {
+   "q": "লালমোহন পোস্ট কোড",
+   "impr": 16,
+   "pos": 9.4,
    "src": "gsc"
   },
   {
@@ -164,6 +176,12 @@
    "src": "gsc"
   },
   {
+   "q": "আখাউড়া পোস্ট কোড",
+   "impr": 15,
+   "pos": 8.5,
+   "src": "gsc"
+  },
+  {
    "q": "কক্সবাজার জেলার আয়তন কত",
    "impr": 14,
    "pos": 8.9,
@@ -176,9 +194,9 @@
    "src": "gsc"
   },
   {
-   "q": "লালমোহন পোস্ট কোড",
-   "impr": 14,
-   "pos": 9.4,
+   "q": "indefinite imprisonment",
+   "impr": 13,
+   "pos": 8.5,
    "src": "gsc"
   },
   {
@@ -194,15 +212,21 @@
    "src": "gsc"
   },
   {
-   "q": "আখাউড়া পোস্ট কোড",
+   "q": "dhaka 1208",
    "impr": 12,
-   "pos": 8.4,
+   "pos": 8,
    "src": "gsc"
   },
   {
    "q": "মঠবাড়িয়া পোস্ট কোড",
    "impr": 12,
    "pos": 8,
+   "src": "gsc"
+  },
+  {
+   "q": "৩৯৪ ধারা কি",
+   "impr": 11,
+   "pos": 9.5,
    "src": "gsc"
   },
   {
@@ -230,27 +254,15 @@
    "src": "gsc"
   },
   {
-   "q": "dhaka 1208",
+   "q": "নীলফামারী পোস্ট কোড",
    "impr": 11,
-   "pos": 8.6,
-   "src": "gsc"
-  },
-  {
-   "q": "৩৯৪ ধারা কি",
-   "impr": 10,
-   "pos": 9.5,
+   "pos": 8,
    "src": "gsc"
   },
   {
    "q": "declan sullivan bangladesh",
    "impr": 10,
    "pos": 11.3,
-   "src": "gsc"
-  },
-  {
-   "q": "নীলফামারী পোস্ট কোড",
-   "impr": 10,
-   "pos": 8.7,
    "src": "gsc"
   }
  ]
