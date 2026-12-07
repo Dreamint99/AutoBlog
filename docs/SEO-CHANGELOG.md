@@ -14,3 +14,15 @@ Earlier work that night (Countly world and country Forbes pages, gccguide and Vi
 | 4 | **Caps 500 → 1000** for VisaPoint (walvi) and Countly. | `.github/workflows/autoblog-drip.yml` (`DRIP_TARGET_OVERRIDES`, countly lines) | next drip run |
 
 Rule for the noindex list: published AND (word_count < 800 OR is_mock = 1) AND < 10 impressions (GSC Sep–Dec 2026 + Bing 120 days). Pages refreshed by the Forbes job are excluded.
+
+## 2026-12-07 (later) — VisaPoint edge noindex (no Worker deploy)
+
+VisaPoint's live Worker is an API upload (`canonical-20261122-v2`, version `6e0d9cdb-589c-4f36-b8b6-be8ef23fa78c`) that cannot be confirmed against master, so master was **not** deployed. Instead a Cloudflare response-header Transform rule, modelled on makercrown's `mc_noindex_templated_20261207`, adds `X-Robots-Tag: noindex, follow` for exactly the 15 thin VisaPoint URLs in `docs/seo-noindex-2026-12-07.json`.
+
+* Zone: visapoint.net
+* Ruleset (phase `http_response_headers_transform`): `4688d07082f04784b073eff7ef030eaa`
+* Rule id: `f7a5a6ef8c2040b0b6153a1fad8a2f8a`
+* Rule ref / label: `vp_noindex_thin_20261207`
+* Verified live 7 Dec 2026 ~02:51 Europe/Budapest: all 15 URLs (and their trailing-slash 308s) return `X-Robots-Tag: noindex, follow`. Controls that do **not** carry the header: `/`, `/saudi-visa-status-2026-official-check-guide`, `/visa-check/uae` (destination of the one 308 in the list), and two other visa-check redirects.
+
+**Rollback:** disable or delete that one rule (see `docs/RUNBOOK.md`). Do not delete the whole ruleset if later rules are added.
