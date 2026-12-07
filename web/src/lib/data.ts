@@ -167,6 +167,22 @@ async function readD1Article(siteId: string, slug: string): Promise<Article | un
   return row ? parseArticleRow(row) : undefined;
 }
 
+/** Article slugs listed in D1 `seo_pruning` for this site (thin / placeholder posts, 7 Dec 2026).
+ *  They stay readable (noindex, follow) and leave the sitemap. Remove a row to re-index. */
+export const getPrunedSlugs = cache(async (siteId: string): Promise<Set<string>> => {
+  const db = d1();
+  if (!db) return new Set();
+  try {
+    const rows = await cachedRead(`pruned/${siteId}`, 3600, async () => {
+      const { results } = await db.prepare("SELECT slug FROM seo_pruning WHERE site_id = ?").bind(siteId).all<{ slug: string }>();
+      return (results ?? []).map((r) => r.slug);
+    });
+    return new Set(rows);
+  } catch {
+    return new Set(); // table missing / D1 down → index as before, never block a page
+  }
+});
+
 /** Merged duplicates keep their row with status 'redirect:<target-slug>' so the
  *  old URL 301s to the article that now owns the keyword. Only read on a miss. */
 export const getRedirect = cache(async (siteId: string, slug: string): Promise<string | null> => {

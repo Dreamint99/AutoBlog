@@ -25,6 +25,7 @@ sys.path.insert(0, ROOT)
 
 from modules import store
 from modules.pipeline import generate_article, suggest_titles, too_similar
+from modules.data_managed import is_data_managed
 
 ARGS = [a for a in sys.argv[1:] if not a.startswith("--")]
 DRY = "--dry-run" in sys.argv
@@ -128,6 +129,8 @@ def stale(arts: list, site_id: str = "") -> list:
     for a in arts:
         if a.get("slug") in boosted:
             continue
+        if is_data_managed(site_id, a.get("slug", "")):
+            continue  # facts kept live by forbes_refresh.py
         title = a.get("title", "")
         try:
             created = datetime.fromisoformat(str(a.get("created_at", "")).replace("Z", "+00:00"))

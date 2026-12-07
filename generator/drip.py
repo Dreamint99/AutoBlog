@@ -27,6 +27,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from modules import store
 from modules import pipeline as _pipe
 from modules.pipeline import generate_article, suggest_titles
+from modules.data_managed import is_data_managed
 
 # CLI values. Parsed in _parse_cli() under __main__ only, so other scripts
 # (hot_drip.py imports datapage_avoid / ranked_guard) can import this module
@@ -51,6 +52,49 @@ def _parse_cli(argv: list) -> None:
     PER_RUN = int(argv[2]) if len(argv) > 2 else 3
     TARGET = int(argv[3]) if len(argv) > 3 else 50
     SEED = argv[4] if len(argv) > 4 else ""
+
+
+def _target_for(site_id: str) -> int:
+    """DRIP_TARGET_OVERRIDES="walvi=1000,countly=1000" raises one site's cap above the CLI target
+    (used by `drip.py all`, which shares one target across sites)."""
+    for part in os.getenv("DRIP_TARGET_OVERRIDES", "").split(","):
+        k, _, v = part.partition("=")
+        if k.strip() == site_id and v.strip().isdigit():
+            return int(v)
+    return TARGET
+
+
+# ── Dedupe-to-update (7 Dec 2026) ──
+# A planned title that matches a PUBLISHED article on the same site (title / keyword / slug words)
+# refreshes that article in place (same id + slug, content_update.py's path) instead of adding a
+# competing URL. Off with DRIP_DEDUPE_UPDATE=0. WordPress sites (probashiinfo) keep their own guards.
+DEDUPE_UPDATE = os.getenv("DRIP_DEDUPE_UPDATE", "1") != "0"
+DEDUPE_THRESH = float(os.getenv("DRIP_DEDUPE_THRESH", "0.6"))
+# Don't rewrite the same page again if it was (re)written less than this many days ago.
+REFRESH_MIN_DAYS = int(os.getenv("DRIP_REFRESH_MIN_DAYS", "21"))
+
+
+def match_existing(text: str, published: list) -> dict | None:
+    """The published article `text` would cannibalise, if any."""
+    for a in published:
+        cands = [a.get("title", ""), a.get("keyword", ""), unquote(a.get("slug") or "").replace("-", " ")]
+        if _pipe.too_similar(text, [c for c in cands if c], DEDUPE_THRESH):
+            return a
+    return None
+
+
+def _age_days(a: dict) -> float:
+    try:
+        t = datetime.fromisoformat(str(a.get("created_at", "")).replace("Z", "+00:00"))
+        from datetime import timezone as _tz
+        return (datetime.now(_tz.utc) - (t if t.tzinfo else t.replace(tzinfo=_tz.utc))).total_seconds() / 86400
+    except Exception:
+        return 9999.0
+
+
+def _refresh_title(a: dict) -> str:
+    import re as _r
+    return _r.sub(r"\b20[2-3]\d\b", str(datetime.now().year), a.get("title", ""))
 
 
 def _apply_tag() -> None:
@@ -286,10 +330,35 @@ def drip_site(site: dict):
         site = dict(site, tone=f"{site['tone']} STYLE FOR THIS BATCH: {STYLE}")
     existing = store.list_articles(site["id"])
     have = len(existing)
-    if have >= TARGET:
-        log(f"[{site['id']}] at target ({have}/{TARGET}) — skip")
+    target = _target_for(site["id"])
+    if have >= target:
+        log(f"[{site['id']}] at target ({have}/{target}) — skip")
         return 0
-    n = min(PER_RUN, TARGET - have)
+    n = min(PER_RUN, target - have)
+    dedupe = DEDUPE_UPDATE and site.get("publish_target") != "wordpress"
+    published = [a for a in existing if (a.get("status") or "published") == "published"]
+    refreshed_ids: set = set()
+
+    def try_refresh(planned: str, a: dict) -> bool:
+        """Rewrite `a` in place instead of publishing `planned`. True when it was refreshed."""
+        if is_data_managed(site["id"], a.get("slug", "")):
+            log(f"[{site['id']}] skip: near-duplicate of existing article '{a.get('title')}' "
+                f"(data-managed page, kept live by forbes_refresh.py) — planned: {planned}")
+            return False
+        if a.get("id") in refreshed_ids or _age_days(a) < REFRESH_MIN_DAYS:
+            # keep site-autopilot's wording: a dedupe skip is not a pipeline failure
+            log(f"[{site['id']}] skip: near-duplicate of existing article '{a.get('title')}' "
+                f"(refreshed {_age_days(a):.0f}d ago) — planned: {planned}")
+            return False
+        t2 = _refresh_title(a)
+        try:
+            art = generate_article(site, t2, replace={"id": a["id"], "slug": a["slug"]})
+        except Exception as e:
+            log(f"[{site['id']}] ❌ refresh /{a.get('slug')} — {e}")
+            return False
+        refreshed_ids.add(a["id"])
+        log(f"[{site['id']}] ♻️  REFRESHED (dedupe) /{a['slug']} → {art['title']} ({art['word_count']}w) ← planned: {planned}")
+        return True
     avoid = [a.get("title", "") for a in existing] + [a.get("keyword", "") for a in existing]
     # published slugs too ("check-saudi-arabia-visa-status-online" → words): the topic picker
     # must never re-suggest a page we already have under a different headline
@@ -363,13 +432,19 @@ def drip_site(site: dict):
             if titles:
                 break
     titles = demand_titles + titles
-    log(f"[{site['id']}] planning {len(titles)} new ({have}/{TARGET})" + (f" [seed: {SEED}]" if SEED else ""))
+    log(f"[{site['id']}] planning {len(titles)} new ({have}/{target})" + (f" [seed: {SEED}]" if SEED else ""))
     done = 0
     for t in titles:
         own = ranked(t)
         if own:
             log(f"[{site['id']}] skip title (already covered: {own[1]} for \"{own[0]}\"): {t}")
             continue
+        if dedupe:
+            m = match_existing(t, published)
+            if m:
+                if try_refresh(t, m):
+                    done += 1
+                continue
         # One retry: a rejected draft (thin, wrong language, all providers briefly
         # rate-limited) usually succeeds on a second pass.
         for attempt in (1, 2):
@@ -385,11 +460,18 @@ def drip_site(site: dict):
                 break
             except Exception as e:
                 log(f"[{site['id']}] ❌ {t} — {e}" + (" — retrying" if attempt == 1 else ""))
+                if attempt == 1 and "near-duplicate" in str(e) and dedupe:
+                    # the writer converged on an existing page's title: refresh that page instead
+                    clash = str(e).split("'")[1] if "'" in str(e) else ""
+                    m = match_existing(clash, published) if clash else None
+                    if m and try_refresh(t, m):
+                        done += 1
+                    break
                 if attempt == 1 and "near-duplicate" in str(e):
                     # the same title would clash again — ask for a different angle instead
                     avoid.append(t)
                     t = (suggest_titles(site, count=1, seed=SEED, avoid=avoid + titles) or [t])[0]
-    log(f"[{site['id']}] drip done +{done} → {have + done}/{TARGET}")
+    log(f"[{site['id']}] drip done +{done} → {have + done}/{target}")
     if done == 0:
         _FAILED.append(site["id"])
     return done

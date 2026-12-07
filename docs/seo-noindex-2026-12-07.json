@@ -1,0 +1,536 @@
+{
+ "generated": "2026-12-07",
+ "rule": "published AND (word_count<800 OR is_mock=1) AND <10 impressions (GSC Sep-Dec 2026 + Bing 120d); Forbes-refreshed pages excluded",
+ "apply": "docs/seo-noindex-2026-12-07.sql",
+ "rollback": "docs/seo-noindex-2026-12-07-ROLLBACK.sql",
+ "pages": [
+  {
+   "site_id": "countly",
+   "id": "da367c51b94c",
+   "slug": "global-tourism-statistics-2026-top-destinations-revenue",
+   "word_count": 1935,
+   "is_mock": 1,
+   "impr_recent": 3
+  },
+  {
+   "site_id": "countly",
+   "id": "c4bcded9b9b5",
+   "slug": "how-many-airbnb-hosts-are-there-in-2026-global-by-country",
+   "word_count": 779,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "de6d76b2eff7",
+   "slug": "how-many-airbnb-listings-are-there-in-2026-global-by-country-de6d",
+   "word_count": 711,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "0524329650ed",
+   "slug": "how-many-aws-customers-are-there-in-2026-global-by-segment",
+   "word_count": 717,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "c7157d57d1f7",
+   "slug": "how-many-dropbox-users-are-there-in-2026-global-by-country",
+   "word_count": 711,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "08f86b6f130a",
+   "slug": "how-many-etsy-sellers-are-there-in-2026-global-statistics-tr",
+   "word_count": 760,
+   "is_mock": 0,
+   "impr_recent": 6
+  },
+  {
+   "site_id": "countly",
+   "id": "8ea9b9f29063",
+   "slug": "how-many-icloud-users-are-there-in-2026-global-by-country-8ea9",
+   "word_count": 758,
+   "is_mock": 0,
+   "impr_recent": 2
+  },
+  {
+   "site_id": "countly",
+   "id": "8e701a6a18c8",
+   "slug": "how-many-meta-ai-users-are-there-in-2026-global-by-country",
+   "word_count": 757,
+   "is_mock": 0,
+   "impr_recent": 2
+  },
+  {
+   "site_id": "countly",
+   "id": "3bd8edcec784",
+   "slug": "how-many-notion-users-are-there-in-2026-global-by-country",
+   "word_count": 767,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "countly",
+   "id": "107f40cc6bb7",
+   "slug": "how-many-onlyfans-subscribers-are-there-in-2026-global-by-co",
+   "word_count": 735,
+   "is_mock": 0,
+   "impr_recent": 2
+  },
+  {
+   "site_id": "countly",
+   "id": "99f767c14d0e",
+   "slug": "how-many-shopify-merchants-are-there-in-2026-global-by-count-99f7",
+   "word_count": 772,
+   "is_mock": 0,
+   "impr_recent": 3
+  },
+  {
+   "site_id": "countly",
+   "id": "15b5809eeabd",
+   "slug": "how-many-shopify-stores-are-there-in-2026-global-by-country",
+   "word_count": 721,
+   "is_mock": 0,
+   "impr_recent": 4
+  },
+  {
+   "site_id": "countly",
+   "id": "6b88edd18fa8",
+   "slug": "how-many-slack-users-are-there-in-2026-global-by-country",
+   "word_count": 795,
+   "is_mock": 0,
+   "impr_recent": 6
+  },
+  {
+   "site_id": "countly",
+   "id": "aa55db365a7f",
+   "slug": "how-many-thrift-stores-in-the-us-2026-stats",
+   "word_count": 1238,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "da49299a4f03",
+   "slug": "how-many-twitch-streamers-are-there-in-2026-global-by-countr-da49",
+   "word_count": 767,
+   "is_mock": 0,
+   "impr_recent": 3
+  },
+  {
+   "site_id": "countly",
+   "id": "750f8a3c6905",
+   "slug": "how-many-twitch-viewers-are-there-in-2026-global-by-country",
+   "word_count": 657,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "957b148f1f08",
+   "slug": "how-many-weibo-users-are-there-in-2026-global-by-country",
+   "word_count": 740,
+   "is_mock": 0,
+   "impr_recent": 3
+  },
+  {
+   "site_id": "countly",
+   "id": "193cddd83e23",
+   "slug": "how-many-x-users-are-there-in-2026-global-by-country-193c",
+   "word_count": 515,
+   "is_mock": 0,
+   "impr_recent": 5
+  },
+  {
+   "site_id": "countly",
+   "id": "bc9412f4222d",
+   "slug": "how-many-xiaomi-users-are-there-in-2026-global-by-country-bc94",
+   "word_count": 701,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "countly",
+   "id": "669f7bde313a",
+   "slug": "how-many-youtube-premium-subscribers-in-2026-global-by-count",
+   "word_count": 684,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "65065fffe27f",
+   "slug": "japan-2026-population-economy-internet-social-media-data",
+   "word_count": 2163,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "cebf036dbd8a",
+   "slug": "netflix-subscribers-2026-global-count-growth-revenue",
+   "word_count": 1276,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "05c6bf616fa6",
+   "slug": "nvidia-revenue-2026-earnings-segments-market-cap",
+   "word_count": 530,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "c86dc5967f90",
+   "slug": "richest-families-in-the-world-2024-top-25-dynasties-ranked-by-net-wort",
+   "word_count": 1965,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "151220ce8faa",
+   "slug": "richest-people-in-dubai-2026-billionaires-net-worth",
+   "word_count": 270,
+   "is_mock": 0,
+   "impr_recent": 9
+  },
+  {
+   "site_id": "countly",
+   "id": "2f92134a2c89",
+   "slug": "top-50-countries-by-gdp-december-2026",
+   "word_count": 216,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "countly",
+   "id": "5a17bebfde8c",
+   "slug": "top-50-countries-by-gdp-june-2026",
+   "word_count": 216,
+   "is_mock": 0,
+   "impr_recent": 5
+  },
+  {
+   "site_id": "countly",
+   "id": "008bd6cc4d10",
+   "slug": "top-50-countries-by-population-june-2026",
+   "word_count": 206,
+   "is_mock": 0,
+   "impr_recent": 4
+  },
+  {
+   "site_id": "infkey",
+   "id": "c83a7d290693",
+   "slug": "ai-api-pricing-in-2026-how-to-calculate-and-reduce-costs",
+   "word_count": 1826,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "8038b9e17029",
+   "slug": "best-llm-for-code-generation-cost-quality-2025",
+   "word_count": 775,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "5b02c70d02fd",
+   "slug": "best-llm-for-function-calling-2025-cost-quality",
+   "word_count": 737,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "53b81049592d",
+   "slug": "chatgpt-prompt-for-professional-headshot-5-second-formula",
+   "word_count": 1193,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "a4a966d4c546",
+   "slug": "cheapest-llm-for-code-generation-cost-quality-2025",
+   "word_count": 710,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "b6f054b5d091",
+   "slug": "cheapest-llm-for-email-classification-2026-api-cost",
+   "word_count": 719,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "infkey",
+   "id": "73dd0d50a311",
+   "slug": "cheapest-llm-for-embedding-api-cost-2025",
+   "word_count": 730,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "a289af592d3f",
+   "slug": "cheapest-llm-for-named-entity-recognition-2025-api-cost",
+   "word_count": 656,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "527a35e30c0f",
+   "slug": "cheapest-llm-for-real-time-agentic-workflows-api-cost-2026",
+   "word_count": 743,
+   "is_mock": 0,
+   "impr_recent": 4
+  },
+  {
+   "site_id": "infkey",
+   "id": "0aad63e0dfe5",
+   "slug": "cheapest-llm-for-real-time-code-execution-api-cost-2026",
+   "word_count": 733,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "0fc316c3e038",
+   "slug": "cheapest-llm-for-real-time-image-generation-api-cost-2026",
+   "word_count": 511,
+   "is_mock": 0,
+   "impr_recent": 2
+  },
+  {
+   "site_id": "infkey",
+   "id": "18ef0220cddf",
+   "slug": "cheapest-llm-for-real-time-multi-agent-api-cost-2026",
+   "word_count": 750,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "infkey",
+   "id": "ae009b8b38d7",
+   "slug": "cheapest-llm-for-real-time-ocr-api-cost-2026",
+   "word_count": 716,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "infkey",
+   "id": "f35396c30b30",
+   "slug": "cheapest-llm-for-real-time-question-answering-api-cost-2026",
+   "word_count": 625,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "26343ffbb0d6",
+   "slug": "cheapest-llm-for-real-time-summarization-api-cost-2026",
+   "word_count": 744,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "3b9deac5260e",
+   "slug": "cheapest-llm-for-summarization-at-scale-2025",
+   "word_count": 616,
+   "is_mock": 0,
+   "impr_recent": 2
+  },
+  {
+   "site_id": "infkey",
+   "id": "ed81d70bd419",
+   "slug": "cheapest-llm-for-text-summarization-api-cost-2025",
+   "word_count": 795,
+   "is_mock": 0,
+   "impr_recent": 2
+  },
+  {
+   "site_id": "infkey",
+   "id": "39272862068e",
+   "slug": "cheapest-llm-for-voice-transcription-2025-api-pricing",
+   "word_count": 706,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "infkey",
+   "id": "dca251a06298",
+   "slug": "llm-fine-tuning-cost-2026-7-ways-to-slash-api-spend",
+   "word_count": 1271,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "7680de1ac5dc",
+   "slug": "rag-cost-2026-why-embeddings-and-vector-dbs-double-your-api-bill",
+   "word_count": 1607,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "abfd597e288f",
+   "slug": "rag-embedding-cost-2026-real-price-per-1m-tokens",
+   "word_count": 1608,
+   "is_mock": 1,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "infkey",
+   "id": "8d750a1ec58e",
+   "slug": "us-government-forces-anthropic-to-shut-down-fable-5-and-mythos-5",
+   "word_count": 789,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "infkey",
+   "id": "441edd072de0",
+   "slug": "voice-agent-cost-per-minute-2026-stt-tts-llm-pricing",
+   "word_count": 1165,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "0905be02f773",
+   "slug": "bangladesh-to-finland-work-permit-2026-cost-process",
+   "word_count": 699,
+   "is_mock": 0,
+   "impr_recent": 3
+  },
+  {
+   "site_id": "walvi",
+   "id": "e728a1ac968d",
+   "slug": "carpenter-salary-hungary-2026-hourly-pay-net-savings",
+   "word_count": 2129,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "d88057d60a63",
+   "slug": "germany-schengen-visa-2026-eur80-fee-15-day-processing-south-asia-guid",
+   "word_count": 1791,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "5ac14bcd605b",
+   "slug": "ghana-to-hungary-work-permit-2026-cost-process-salary-guide",
+   "word_count": 792,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "walvi",
+   "id": "c7121116b388",
+   "slug": "how-to-check-uae-visa-status-online-2026-step-by-step-guide",
+   "word_count": 1653,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "68d79681309e",
+   "slug": "how-to-spot-fake-european-job-offers-scam-checklist-for-work",
+   "word_count": 693,
+   "is_mock": 0,
+   "impr_recent": 8
+  },
+  {
+   "site_id": "walvi",
+   "id": "d77cbfac7460",
+   "slug": "hvac-technician-salary-in-bulgaria-2026-gross-net-savings-gu",
+   "word_count": 687,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "8a0369d345ca",
+   "slug": "morocco-to-bulgaria-work-permit-2026-cost-process-salary-gui",
+   "word_count": 761,
+   "is_mock": 0,
+   "impr_recent": 1
+  },
+  {
+   "site_id": "walvi",
+   "id": "3e1349215e4f",
+   "slug": "north-macedonia-to-romania-work-permit-2026-process-salary-c",
+   "word_count": 794,
+   "is_mock": 0,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "16b5fe6360bf",
+   "slug": "painter-salary-in-croatia-2026-gross-net-savings-guide",
+   "word_count": 600,
+   "is_mock": 0,
+   "impr_recent": 6
+  },
+  {
+   "site_id": "walvi",
+   "id": "1ce90d0f3d72",
+   "slug": "poland-skilled-trade-jobs-salaries-savings-visas-2026",
+   "word_count": 2336,
+   "is_mock": 1,
+   "impr_recent": 5
+  },
+  {
+   "site_id": "walvi",
+   "id": "9bdd33e67791",
+   "slug": "poland-skilled-trade-jobs-salary-savings-visa-guide",
+   "word_count": 2099,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "5f1715888ea4",
+   "slug": "serbia-to-slovenia-work-permit-2026-process-salary-costs",
+   "word_count": 774,
+   "is_mock": 0,
+   "impr_recent": 9
+  },
+  {
+   "site_id": "walvi",
+   "id": "62921a85114b",
+   "slug": "truck-driver-salary-europe-2026-poland-vs-croatia-vs-lithuania",
+   "word_count": 3736,
+   "is_mock": 1,
+   "impr_recent": 0
+  },
+  {
+   "site_id": "walvi",
+   "id": "87780bb94db4",
+   "slug": "welder-jobs-in-croatia-2026-pay-permits-savings",
+   "word_count": 2628,
+   "is_mock": 1,
+   "impr_recent": 2
+  }
+ ]
+}

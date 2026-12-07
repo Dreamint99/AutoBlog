@@ -2,7 +2,7 @@ import { publicPath } from "@/lib/site-context";
 import { notFound, permanentRedirect } from "next/navigation";
 import { isVcArticle, vcFor } from "@/sites/walvi/visacheck/data";
 import type { Metadata } from "next";
-import { getSite, getArticle, getArticles, getRedirect } from "@/lib/data";
+import { getSite, getArticle, getArticles, getRedirect, getPrunedSlugs } from "@/lib/data";
 import { processBody, dropDeadLinks } from "@/lib/article";
 import { SITE_COMPONENTS } from "@/sites/registry";
 import { siteBaseUrl } from "@/lib/sites.config";
@@ -71,7 +71,8 @@ export async function generateMetadata({
     alternates: { canonical: `/${slug}` },
     // InfKey is a data site now: its generic AI articles earned 0 Google impressions in
     // 90 days (owner approved 14 Nov 2026), so they stay readable but are not indexed.
-    robots: site.id === "infkey" ? { index: false, follow: true } : undefined,
+    // + thin/placeholder posts listed in D1 seo_pruning (7 Dec 2026, docs/seo-noindex-2026-12-07.json).
+    robots: site.id === "infkey" || (await getPrunedSlugs(site.id)).has(slug) ? { index: false, follow: true } : undefined,
     keywords: article.tags,
     openGraph: {
       title: clamp(article.title, 60),

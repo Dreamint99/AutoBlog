@@ -67,6 +67,9 @@ jobs:
           IMAGE_PROVIDER: pixabay
           PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
           PYTHONUTF8: "1"
+          # 7 Dec 2026: VisaPoint (walvi) and Countly cap raised 500 → 1000. Safe because drip.py now
+          # refreshes the existing page in place when a planned title matches one (dedupe-to-update).
+          DRIP_TARGET_OVERRIDES: "walvi=1000,countly=1000"
         run: |
           # 2 runs/day × N=1 → 2 new articles per site per day (+1 NinetyMins at 09:30).
           N="${{ github.event.inputs.per_site || '1' }}"
@@ -104,9 +107,9 @@ jobs:
               "richest people in Asia or the Middle East by country net worth ranking"
             )
             SEED="${WEALTH[$(( $(date +%j | sed 's/^0*//') % ${#WEALTH[@]} ))]}"
-            python drip.py countly "$N" 500 "$SEED" || FAIL=1
+            python drip.py countly "$N" 1000 "$SEED" || FAIL=1
           else
-            python drip.py countly "$N" 500 || FAIL=1
+            python drip.py countly "$N" 1000 || FAIL=1
           fi
           # Best AI Tools directory — refresh live GitHub stars + trending repos.
           python gen_ai_tools_d1.py --all || true

@@ -1,5 +1,5 @@
 import type { MetadataRoute } from "next";
-import { getArticles } from "@/lib/data";
+import { getArticles, getPrunedSlugs } from "@/lib/data";
 import { getModels, getFlagships, getChangeDays } from "@/lib/models";
 import { changeSummary } from "@/sites/infkey/Changes";
 import { getHfModels, getStatuses, RUN_INDEX_TOP } from "@/lib/aidata";
@@ -20,7 +20,8 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const site = activeSite();
   const base = siteBaseUrl(site);
   // VisaPoint Visa Check guides redirect to /visa-check/<country> — list that URL instead.
-  const articles = (await getArticles(site.id)).filter((a) => !(site.id === "walvi" && isVcArticle(a) && vcFor(a)));
+  const pruned = await getPrunedSlugs(site.id); // noindexed thin posts stay out of the sitemap
+  const articles = (await getArticles(site.id)).filter((a) => !(site.id === "walvi" && isVcArticle(a) && vcFor(a)) && !pruned.has(a.slug));
 
   const entries: MetadataRoute.Sitemap = [
     { url: `${base}/`, changeFrequency: "daily", priority: 1 },
