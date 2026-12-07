@@ -2,6 +2,23 @@
 
 Newest first. All times are Europe/Budapest (UTC+1). Each entry lists what changed, why, the URLs, how to roll back, and how it was verified.
 
+## 2026-12-07 overnight, part 3: PC pushes and makercrown sitemap (Grok Bot)
+
+PC (DESKTOP-M7NTB10) was online, gh logged in as Dreamint99, wrangler logged in, Vercel CLI logged out.
+
+**makercrown sitemap shrink (live).** Code lives at `M:\Code\accolo` (GitHub Dreamint99/maker-crown). Its committed `src` matches the live 5 Dec worker (version d3bc7a9f was built before commit dede527, which only touches `ingest/`). The uncommitted `ToolPage.tsx` change in that folder is NOT live and was NOT used or committed.
+- Built from a clean worktree `M:\Code\accolo-sitemap` (branch `seo/makercrown-sitemap-20261207`, commit cc88ced, pushed).
+- Sitemap went from 41,867 URLs in 5 shards to 1,957 URLs in 1 shard: hubs, categories, countries, AI labs, newest 40 AI news, 300 best AI models + any with impressions, 60 popular AI comparisons + any with impressions, 788 tool pages with impressions + 250 most laureled/viewed tools, 79 founder pages with impressions, and the 9 template pages left indexable.
+- Worker version `dd71f6c2-5651-4aff-a33a-cb280df0a698` uploaded, tested at 0% on the real domain through the version-override header (1,957 URLs, 129 sampled URLs all 200 and not noindex), then promoted to 100% (deployment 8436f5ee-3c4e-48f5-a5fb-7bf1d247cbc5). Sitemap resubmitted in Search Console (sc-domain and URL-prefix).
+- **Rollback:** `npx wrangler versions deploy d3bc7a9f-c520-4613-9274-8ab61b117ab1@100%` in `M:\Code\accolo`, then resubmit the sitemap. Bindings of both versions are identical (19).
+- Full note: `docs/SEO-CHANGELOG.md` in the maker-crown branch.
+
+**Pushes from the PC (all fast-forward or new branches, nothing forced, no uncommitted files).**
+- maker-crown (accolo): `main` ba1af9a -> 41f49b8 (fast-forward, only the approved commit and its older ancestors a8d6d63, b8cad2a). Later local commits bc747d1, 2c97f5b and dede527 are on `seo/makercrown-sitemap-20261207` only. The uncommitted `ToolPage.tsx`, `docs/cloudflare-billing-request.txt` and `scripts/set-openrouter-key.ps1` were not touched.
+- dreamit-site: after `git fetch` GitHub master (1e924ab) turned out to be an ancestor of the PC master, so it was a clean fast-forward: `master` 1e924ab -> ab3bb97 (9 commits incl. approved 54ddbf6, 80132cb, ab3bb97). The same history is also on new branch `pc-sync-20261207`. dreamithq.com is a Cloudflare Pages direct-upload project (no git source), so the push deploys nothing. Uncommitted `_redirects`, `index.html` and `CLAUDE.md` were not pushed.
+- dream-international (dreamintcs): Vercel CLI on the PC is logged out, so no deploy. Commit 158fb9c (mobile perf) pushed to new branch `ui/omg-refresh` (also carries 0b33cc9 and older PC commits). To ship: `vercel login`, then deploy a preview, promote, verify.
+- Rollback for pushes: delete the new branches; master/main pushes are fast-forwards (previous tips 1e924ab and ba1af9a).
+
 ## 2026-12-07 overnight, part 2 (Grok Bot)
 
 ### makercrown.com: noindex templated pages (live)
