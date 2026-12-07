@@ -69,18 +69,24 @@ def _target_for(site_id: str) -> int:
 # refreshes that article in place (same id + slug, content_update.py's path) instead of adding a
 # competing URL. Off with DRIP_DEDUPE_UPDATE=0. WordPress sites (probashiinfo) keep their own guards.
 DEDUPE_UPDATE = os.getenv("DRIP_DEDUPE_UPDATE", "1") != "0"
-DEDUPE_THRESH = float(os.getenv("DRIP_DEDUPE_THRESH", "0.6"))
+DEDUPE_THRESH = float(os.getenv("DRIP_DEDUPE_THRESH", "0.65"))
 # Don't rewrite the same page again if it was (re)written less than this many days ago.
 REFRESH_MIN_DAYS = int(os.getenv("DRIP_REFRESH_MIN_DAYS", "21"))
 
 
 def match_existing(text: str, published: list) -> dict | None:
-    """The published article `text` would cannibalise, if any."""
+    """The published article `text` would cannibalise (best title / keyword / slug-word overlap), if any."""
+    a_t, low = _pipe._tokens(text), (text or "").strip().lower()
+    best, best_k = None, (0.0, 0)
     for a in published:
-        cands = [a.get("title", ""), a.get("keyword", ""), unquote(a.get("slug") or "").replace("-", " ")]
-        if _pipe.too_similar(text, [c for c in cands if c], DEDUPE_THRESH):
-            return a
-    return None
+        cands = [c for c in (a.get("title", ""), a.get("keyword", ""), unquote(a.get("slug") or "").replace("-", " ")) if c]
+        js = [1.0 if c.strip().lower() == low else (len(a_t & _pipe._tokens(c)) / len(a_t | _pipe._tokens(c)) if a_t and _pipe._tokens(c) else 0.0)
+              for c in cands]
+        # tie-break on how many of the planned words the article covers at all ("india" beats a world page)
+        k = (max(js, default=0.0), len(a_t & set().union(*[_pipe._tokens(c) for c in cands])) if cands else 0)
+        if k > best_k:
+            best, best_k = a, k
+    return best if best_k[0] >= DEDUPE_THRESH else None
 
 
 def _age_days(a: dict) -> float:
@@ -441,6 +447,8 @@ def drip_site(site: dict):
             continue
         if dedupe:
             m = match_existing(t, published)
+            if m and is_data_managed(site["id"], m.get("slug", "")):
+                m = None  # never rewrite a data page; the writer's own near-duplicate guard still applies
             if m:
                 if try_refresh(t, m):
                     done += 1

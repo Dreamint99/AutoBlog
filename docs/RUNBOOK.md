@@ -6,7 +6,7 @@
 * "have" counts every row, including redirects and drafts.
 
 ## Dedupe → update (drip.py)
-* `DRIP_DEDUPE_UPDATE=0` turns it off. `DRIP_DEDUPE_THRESH` sets the threshold (default 0.6). `DRIP_REFRESH_MIN_DAYS` sets the minimum age before a rewrite (default 21).
+* `DRIP_DEDUPE_UPDATE=0` turns it off. `DRIP_DEDUPE_THRESH` sets the threshold (default 0.65, best-scoring match wins). `DRIP_REFRESH_MIN_DAYS` sets the minimum age before a rewrite (default 21).
 * Log lines: `♻️  REFRESHED (dedupe) /slug …` means it counts as published. `skip: near-duplicate of existing article '…'` matches the pattern site-autopilot treats as a dedupe skip, not a crash.
 * A run where every title was deduped and skipped still prints `FAILED: no article published for <site>`, the same as before.
 * WordPress sites (probashiinfo) are not affected.
