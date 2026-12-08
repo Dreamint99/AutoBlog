@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-07T12:11:44+00:00",
+ "checked": "2026-12-08T13:43:00+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,22 +9,23 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-05T21:35:17.080Z",
+   "lastDownloaded": "2026-12-07T16:47:36.366Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "4021",
+     "submitted": "4351",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 4311,
+ "sitemap_count": 4570,
  "byState": {
-  "Submitted and indexed": 40,
-  "URL is unknown to Google": 1
+  "Submitted and indexed": 39,
+  "Page with redirect": 1,
+  "Discovered - currently not indexed": 1
  },
  "urls": [
   {
@@ -36,9 +37,10 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/",
    "userCanonical": "https://aiuniversitybd.com/",
-   "lastCrawlTime": "2026-12-05T13:13:11Z",
+   "lastCrawlTime": "2026-12-08T08:08:52Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/learn?c=solar-system-3d&l=solar-system-3d-1",
     "https://www.aiuniversitybd.com/",
     "https://aiuniversitybd.com/blog/english-speaking-tips-bangla",
     "https://uplinke-seo-enhancement.za.com/ruvm/"
@@ -60,6 +62,21 @@
     "http://www.aiuniversitybd.com/learn?c=vibe-coding&l=web-security",
     "https://www.aiuniversitybd.com/courses",
     "https://aiuniversitybd.com/blog/english-speaking-tips-bangla"
+   ]
+  },
+  {
+   "url": "https://aiuniversitybd.com/offer",
+   "verdict": "NEUTRAL",
+   "coverageState": "Page with redirect",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/subscription",
+   "userCanonical": "https://aiuniversitybd.com/subscription",
+   "lastCrawlTime": "2026-12-08T11:52:53Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": [
+    "https://aiuniversitybd.com/subscription"
    ]
   },
   {
@@ -133,6 +150,19 @@
    "referringUrls": [
     "https://aiuniversitybd.com/sitemap.xml"
    ]
+  },
+  {
+   "url": "https://aiuniversitybd.com/academy",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/academy",
+   "userCanonical": "https://aiuniversitybd.com/academy",
+   "lastCrawlTime": "2026-12-07T21:38:06Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": null
   },
   {
    "url": "https://aiuniversitybd.com/guide",
@@ -295,7 +325,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/subscription",
    "userCanonical": "https://aiuniversitybd.com/subscription",
-   "lastCrawlTime": "2026-12-04T15:10:49Z",
+   "lastCrawlTime": "2026-12-08T11:52:53Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/subscription",
@@ -437,7 +467,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/air-ticketing",
    "userCanonical": "https://aiuniversitybd.com/course/air-ticketing",
-   "lastCrawlTime": "2026-12-04T20:49:31Z",
+   "lastCrawlTime": "2026-12-08T07:18:30Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/air-ticketing"
@@ -446,15 +476,17 @@
   {
    "url": "https://aiuniversitybd.com/course/ai-video",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "googleCanonical": null,
    "userCanonical": null,
    "lastCrawlTime": null,
-   "crawledAs": null,
-   "referringUrls": null
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "referringUrls": [
+    "https://www.aiuniversitybd.com/course/ai-video"
+   ]
   },
   {
    "url": "https://aiuniversitybd.com/course/prompt-engineering",
@@ -623,37 +655,6 @@
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/first-aid"
-   ]
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/personal-finance",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/personal-finance",
-   "userCanonical": "https://aiuniversitybd.com/course/personal-finance",
-   "lastCrawlTime": "2026-11-09T08:37:18Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://www.aiuniversitybd.com/course/personal-finance"
-   ]
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/snake-rescue",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/snake-rescue",
-   "userCanonical": "https://aiuniversitybd.com/course/snake-rescue",
-   "lastCrawlTime": "2026-12-04T21:38:18Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://www.aiuniversitybd.com/course/snake-rescue",
-    "https://aiuniversitybd.com/blog/bishadhor-sap-chenar-upay"
    ]
   }
  ]
