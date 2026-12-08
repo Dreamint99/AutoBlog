@@ -182,8 +182,16 @@ def apply_overrides():
         if not post:
             print("  - no published post for", o["url"])
             continue
+        if o.get("dump"):  # n1208: read-only backup of the current post (no write)
+            m = post.get("meta") or {}
+            print("DUMP", json.dumps({"id": post["id"], "post_title": post["title"]["raw"], "modified": post.get("modified_gmt"),
+                                      "rank_math_title": m.get("rank_math_title"), "rank_math_description": m.get("rank_math_description"),
+                                      "content": post["content"]["raw"]}, ensure_ascii=False))
+            continue
         meta = {k: v for k, v in (("rank_math_title", o.get("title")), ("rank_math_description", o.get("description"))) if v}
         body = {"meta": meta}
+        if o.get("post_title"):  # n1208: H1 (post title) correction; slug is not sent, so it stays unchanged
+            body["title"] = o["post_title"]
         if o.get("replace"):  # exact-text corrections in the article itself
             html = post["content"]["raw"]
             for old, new in o["replace"]:
