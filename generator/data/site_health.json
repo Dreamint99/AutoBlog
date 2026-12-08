@@ -15612,6 +15612,2725 @@
      ]
     }
    }
+  },
+  {
+   "date": "2026-12-08",
+   "sites": {
+    "countly": {
+     "lighthouse": [
+      {
+       "url": "https://countly.net/",
+       "form": "mobile",
+       "performance": 90,
+       "accessibility": 94,
+       "best-practices": 89,
+       "seo": 75,
+       "lcp_s": 3.41,
+       "cls": 0.042,
+       "tbt_ms": 62,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/richest-sports-team-owners-2026-903b-forbes-leaderboard",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0.007,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/richest-sports-team-owners-2026-903b-forbes-leaderboard",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0.002,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://countly.net/assets/hayden-panettiere-net-worth-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/hayden-panettiere-net-worth-2026-35m-breakdown-career-earnings"
+      },
+      {
+       "url": "https://countly.net/images/richest-people-portugal-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/richest-people-portugal-2026-5-6-billionaires-net-worths"
+      },
+      {
+       "url": "https://countly.net/images/ai-inference-leakage-sandbox-escape-diagram.png",
+       "status": 404,
+       "on": "https://countly.net/ai-inference-leakage-40-of-enterprises-hit-4-7m-avg-cost-2026"
+      },
+      {
+       "url": "https://countly.net/images/billboard-hot-100-chart-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/billboard-hot-100-chart-2026-3-key-rules-top-songs"
+      },
+      {
+       "url": "https://countly.net/nvidia-stock-price-chart-november-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/nvidia-stock-price-125-53-today"
+      },
+      {
+       "url": "https://countly.net/social-media-platforms-by-monthly-active-users-2026-chart.jpg",
+       "status": 404,
+       "on": "https://countly.net/social-media-platforms-by-monthly-active-users-top-10-2026"
+      },
+      {
+       "url": "https://countly.net/billionaire-wealth-chart-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/how-many-billionaires-in-2026-complete-global-count"
+      },
+      {
+       "url": "https://countly.net/top-ecommerce-websites-usa-infographic-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/top-10-e-commerce-websites-in-the-usa-2026-data"
+      }
+     ]
+    },
+    "walvi": {
+     "lighthouse": [
+      {
+       "url": "https://visapoint.net/",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/hvac-jobs-hungary-2026-eur850-eur1600-salary-visa-guide",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 82,
+       "lcp_s": 0.93,
+       "cls": 0.25,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/hvac-jobs-hungary-2026-eur850-eur1600-salary-visa-guide",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://visapoint.net/assets/images/japan-visa-status-tracking-portal.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/japan-visa-status-2026-check-online-in-3-steps-free"
+      },
+      {
+       "url": "https://visapoint.net/korea-visa-status-check.png",
+       "status": 404,
+       "on": "https://visapoint.net/korea-visa-status-2026-check-e-9-e-7-h-2-work-visas-online"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/us-visa-free-europe-map-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-free-europe-2026-50-countries-etias-eur7-job-permits"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/european-job-offer-scam-warning.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/european-job-offer-scam-5-ways-to-spot-fake-jobs-in-2026"
+      },
+      {
+       "url": "https://visapoint.net/images/hvac-technician-salary-poland-2026-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/hvac-technician-salary-in-poland-2026-eur2100-pay-permits"
+      },
+      {
+       "url": "https://visapoint.net/visa-check/korea-visa-status-check.png",
+       "status": 404,
+       "on": "https://visapoint.net/visa-check/south-korea"
+      },
+      {
+       "url": "https://visapoint.net/images/carpenter-croatia-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/carpenter-jobs-in-croatia-2026-eur1400-gross-eur470-760-savings"
+      },
+      {
+       "url": "https://visapoint.net/images/hvac-technician-poland-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/hvac-technician-jobs-in-poland-2026-eur2100-salary-visa"
+      },
+      {
+       "url": "https://visapoint.net/images/us-visa-appointment-wait-times-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-appointment-wait-times-2026-vs-europe-which-is-faster"
+      },
+      {
+       "url": "https://visapoint.net/images/us-citizens-working-europe-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-citizens-working-in-europe-2026-visa-rules"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1-visa-fee-breakdown.png",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1a-vs-l1b-comparison.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1-visa-requirements-checklist.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/qatar-france-work-visa-vfs-doha.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/qatar-to-france-work-visa-2025-routes-for-skilled-workers"
+      },
+      {
+       "url": "https://visapoint.net/images/passport-index-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/passport-index-2026-199-rankings-india-82nd-62-visa-free"
+      },
+      {
+       "url": "https://visapoint.net/images/schengen-visa-photo-example.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/schengen-visa-photo-2026-35x45-mm-digital-upload-vfs-costs"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/serbia-work-visa-documents.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/serbia-work-visa-2025-saudi-arabia-to-serbia-guide"
+      },
+      {
+       "url": "https://visapoint.net/images/serbia-work-permit-application.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/serbia-work-permit-2025-complete-guide-from-qatar"
+      },
+      {
+       "url": "https://visapoint.net/images/tn-visa-requirements-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/tn-visa-requirements-2026-63-professions-185-fee-3-year-limit"
+      },
+      {
+       "url": "https://visapoint.net/images/moldova-work-permit-process.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/moldova-work-permit-2025-complete-guide-for-bangladeshi-workers"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/europe-work-permits-2026-quota-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-permits-2026-82k-italy-65k-croatia-eur520-eur1-2k"
+      },
+      {
+       "url": "https://visapoint.net/images/europe-work-visa-trades-2026-map.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-trades-2026-10-countries-eur600-800-savings"
+      },
+      {
+       "url": "https://visapoint.net/images/european-work-visa-application.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/easiest-countries-to-get-work-visa-6-permits-for-2026"
+      },
+      {
+       "url": "https://visapoint.net/schengen-90-180-rule",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-requirements-2026-etias-uk-eta-china-l-visa"
+      },
+      {
+       "url": "https://visapoint.net/images/us-citizens-europe-visa.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-citizens-europe-visa-2026-etias-eur7-work-visas-savings"
+      },
+      {
+       "url": "https://visapoint.net/poland-work-permit",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/country-work-permits",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/portugal-work-visa",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/croatia-work-permit",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/romania-work-permit",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/scam-check",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      },
+      {
+       "url": "https://visapoint.net/worker-predeparture-checklist",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-2026-complete-permit-guide-scam-alerts"
+      }
+     ]
+    },
+    "infkey": {
+     "lighthouse": [
+      {
+       "url": "https://infkey.com/",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/nifty-ai-tools-2026-20-vs-16-vs-free-tier-breakdown",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/",
+       "form": "desktop",
+       "performance": 100,
+       "accessibility": 94,
+       "best-practices": 93,
+       "seo": 75,
+       "lcp_s": 0.8,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/nifty-ai-tools-2026-20-vs-16-vs-free-tier-breakdown",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://image\r\r\n<section class='faq'><h2 id=",
+       "status": 0,
+       "on": "https://infkey.com/function-calling-cost-complete-2026-guide-3x-reality"
+      },
+      {
+       "url": "https://infkey.com/ai-writing-tools",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/images/ai-passport-photo-prompts-testing.jpg",
+       "status": 404,
+       "on": "https://infkey.com/ai-passport-photo-prompts-2-of-12-pass-icao-2026-test"
+      },
+      {
+       "url": "https://infkey.com/ai-detector-comparison",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/ai-pricing-calculator",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/images/chatgpt-headshot-prompt.jpg",
+       "status": 404,
+       "on": "https://infkey.com/chatgpt-prompt-for-professional-headshot-5-second-formula"
+      },
+      {
+       "url": "https://infkey.com/ai-humanizer-guide",
+       "status": 404,
+       "on": "https://infkey.com/best-ai-humanizer-2026-96-turnitin-bypass-14-99-mo"
+      },
+      {
+       "url": "https://infkey.com/templates/ai-cost-calculator.csv",
+       "status": 404,
+       "on": "https://infkey.com/deepseek-pricing-2026-0-15-m-input-vs-gpt-4o-mini"
+      },
+      {
+       "url": "https://infkey.com/api-combos",
+       "status": 404,
+       "on": "https://infkey.com/deepseek-pricing-2026-0-15-m-input-vs-gpt-4o-mini"
+      },
+      {
+       "url": "https://infkey.com/ai-cost-calculator/",
+       "status": 404,
+       "on": "https://infkey.com/llm-cost-per-token-2026-complete-14-model-price-table"
+      },
+      {
+       "url": "https://infkey.com/fine-tuning-vs-rag-cost-comparison-chart-2026.png",
+       "status": 404,
+       "on": "https://infkey.com/fine-tuning-vs-rag-cost-real-2026-pricing-per-1m-queries"
+      }
+     ]
+    },
+    "gccguide": {
+     "lighthouse": [
+      {
+       "url": "https://gccguide.com/",
+       "form": "mobile",
+       "performance": 85,
+       "accessibility": 97,
+       "best-practices": 75,
+       "seo": 100,
+       "lcp_s": 4.14,
+       "cls": 0,
+       "tbt_ms": 44,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/qatar-driving-license-for-expats-2025-step-by-step-guide",
+       "form": "mobile",
+       "performance": 82,
+       "accessibility": 97,
+       "best-practices": 75,
+       "seo": 100,
+       "lcp_s": 4.65,
+       "cls": 0,
+       "tbt_ms": 8,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/",
+       "form": "desktop",
+       "performance": 97,
+       "accessibility": 97,
+       "best-practices": 74,
+       "seo": 100,
+       "lcp_s": 1.22,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/qatar-driving-license-for-expats-2025-step-by-step-guide",
+       "form": "desktop",
+       "performance": 98,
+       "accessibility": 97,
+       "best-practices": 74,
+       "seo": 100,
+       "lcp_s": 1.18,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://gccguide.com/_next/static/chunks/1796-6d9165e2321182c6.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/webpack-0ade654e8a0f0188.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/page-a939b30cc62c8c41.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/country/%5Bc%5D/page-c36798b3233c7ce7.js",
+       "status": 404,
+       "on": "https://gccguide.com/country/uae"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/44-645d710dc50cb9d8.js",
+       "status": 404,
+       "on": "https://gccguide.com/search?q=Renew%20residence%20ID"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/%5Bslug%5D/page-a939b30cc62c8c41.js",
+       "status": 404,
+       "on": "https://gccguide.com/qatar-driving-license-for-expats-2025-step-by-step-guide"
+      },
+      {
+       "url": "https://www.gccguide.com/downloads/oman-cost-of-living-2026.xlsx",
+       "status": 404,
+       "on": "https://gccguide.com/oman-cost-of-living-2026-guide-for-singles-families"
+      }
+     ]
+    },
+    "ninetymins": {
+     "lighthouse": [
+      {
+       "url": "https://ninetymins.com/",
+       "form": "mobile",
+       "performance": 92,
+       "accessibility": 99,
+       "best-practices": 0,
+       "seo": 83,
+       "lcp_s": 3.08,
+       "cls": 0,
+       "tbt_ms": 34,
+       "seo_fails": [
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/women-champions-league-schedule-2026-27-tv-streaming",
+       "form": "mobile",
+       "performance": 85,
+       "accessibility": 96,
+       "best-practices": 75,
+       "seo": 92,
+       "lcp_s": 3.72,
+       "cls": 0.001,
+       "tbt_ms": 64,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/",
+       "form": "desktop",
+       "performance": 99,
+       "accessibility": 99,
+       "best-practices": 0,
+       "seo": 83,
+       "lcp_s": 0.86,
+       "cls": 0.005,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/women-champions-league-schedule-2026-27-tv-streaming",
+       "form": "desktop",
+       "performance": 98,
+       "accessibility": 96,
+       "best-practices": 74,
+       "seo": 92,
+       "lcp_s": 1.06,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://ninetymins.com/images/fa-cup-third-round-draw-wembley-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/fa-cup-third-round-2026-27-draw-32-ties-tv-live-stream"
+      },
+      {
+       "url": "https://ninetymins.com/premier-league-2026-27-teams.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/premier-league-teams-2026-27-20-clubs-stadiums-managers"
+      },
+      {
+       "url": "https://ninetymins.com/images/u19-cricket-scoreboard.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/u19-asia-cup-cricket-live-score-2026-fixtures-points-table-streaming"
+      },
+      {
+       "url": "https://ninetymins.com/la-liga-us-streaming-guide",
+       "status": 404,
+       "on": "https://ninetymins.com/la-liga-games-today-3-matches-kickoff-times-tv-5-dec-2026"
+      },
+      {
+       "url": "https://ninetymins.com/event/psl-2027/team/rawalpindiz",
+       "status": 404,
+       "on": "https://ninetymins.com/event/psl-2027/team/peshawar-zalmi"
+      },
+      {
+       "url": "https://ninetymins.com/images/laliga-today-schedule-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/la-liga-today-2026-kickoff-times-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/images/real-sociedad-schedule-november-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-sociedad-schedule-nov-2026-3-fixtures-kickoff-times-tv"
+      },
+      {
+       "url": "https://ninetymins.com/real-sociedad-team-training-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-sociedad-fixtures-2026-full-la-liga-schedule-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/cricket/ashes-ticket-guide",
+       "status": 404,
+       "on": "https://ninetymins.com/ashes-2026-27-full-schedule-start-times-how-to-watch"
+      },
+      {
+       "url": "https://ninetymins.com/images/rennes-vs-olympicos-preview.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/rennes-vs-olympiacos-4-nov-2026-16-30-cet-kickoff-tv-streams"
+      },
+      {
+       "url": "https://ninetymins.com/ucl-final-2026-live-stream.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/ucl-final-2026-live-stream-tv-channels-uk-us-india-worldwide"
+      },
+      {
+       "url": "https://ninetymins.com/assets/isl-2026-27-schedule-banner.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/isl-2026-27-schedule-13-teams-kick-off-times-free-youtube-stream"
+      },
+      {
+       "url": "https://ninetymins.com/premier-league-logo.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/premier-league-most-red-cards-all-time-top-20-players-complete-records"
+      },
+      {
+       "url": "https://ninetymins.com/basketball-court-tv-broadcast.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/how-to-watch-north-carolina-vs-duke-2026-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/football-streaming.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/champions-league-quarterfinal-streaming-2026-complete-guide"
+      },
+      {
+       "url": "https://ninetymins.com/masters-2026-tee-times-schedule.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/masters-2026-tee-times-tv-schedule-how-to-watch"
+      },
+      {
+       "url": "https://ninetymins.com/embed/match/ufc_401922642",
+       "status": 0,
+       "on": "https://ninetymins.com/match/ufc/401922642-drew-dober-vs-chris-duncan"
+      },
+      {
+       "url": "https://ninetymins.com/h2h/aleksandre-topuria-mma-5185662-vs-santiago-luna-mma-5307799",
+       "status": 0,
+       "on": "https://ninetymins.com/team/aleksandre-topuria-mma-5185662"
+      }
+     ]
+    },
+    "probashiinfo": {
+     "lighthouse": [
+      {
+       "url": "https://probashiinfo.com/",
+       "form": "mobile",
+       "performance": 89,
+       "accessibility": 96,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 3.2,
+       "cls": 0.0,
+       "tbt_ms": 110,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://probashiinfo.com/whatsapp-sim-binding-bangladesh-2026/",
+       "form": "mobile",
+       "performance": 80,
+       "accessibility": 90,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 4.15,
+       "cls": 0,
+       "tbt_ms": 238,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://probashiinfo.com/",
+       "form": "desktop",
+       "performance": 85,
+       "accessibility": 96,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 1.57,
+       "cls": 0.154,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://probashiinfo.com/whatsapp-sim-binding-bangladesh-2026/",
+       "form": "desktop",
+       "performance": 94,
+       "accessibility": 90,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 1.25,
+       "cls": 0.057,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/boisel-recruitment-2026.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-2026-300x158.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-2026-1024x538.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-2026-768x403.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-2026-512x269.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/prabasi-betone-2026-300x200.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/prabasi-betone-2026-512x341.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/prabasi-betone-2026-920x613.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-bangladesh-apply-2026-300x158.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/prabasi-betone-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-bangladesh-apply-2026-1024x538.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-bangladesh-apply-2026-512x269.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-bangladesh-apply-2026-920x483.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/probashi-loan-bangladesh-apply-2026.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/australia-work-permit-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/australia-work-permit-2026-300x225.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/australia-work-permit-2026-1024x767.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/australia-work-permit-2026-512x384.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/australia-work-permit-2026-768x575.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/australia-work-permit-2026-920x689.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/special/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/special/page/29/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/migration-guidelines",
+       "status": 0,
+       "on": "https://probashiinfo.com/probashi-loan-2026/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/2/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-07-3-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-07-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-06-3-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-06-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-06-3-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-06-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-06-3.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-05-3-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-05-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-05-3-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-05-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-05-3.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-02-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-02-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-02-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-02-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-02.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-01-3-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-01-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-01-3-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-01-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-01-3.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-monthly-report-2026-11-2-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-monthly-report-2026-11-2-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-monthly-report-2026-11-2-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-monthly-report-2026-11-2-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-monthly-report-2026-11-2.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-report-2026-11-30/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-11-30-2-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-11-30-2-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-11-30-2-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-11-30-2-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-11-30-2-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-11-30-2.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/8/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/montenegro-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/montenegro-jete-koto-taka-lage-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/montenegro-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/montenegro-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/montenegro-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/montenegro-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/fiji-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/fiji-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/fiji-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/fiji-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/slovenia-jete-koto-taka-lage-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/slovenia-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/slovenia-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/fiji-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/slovenia-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/slovenia-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/slovenia-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/slovenia-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/norway-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/norway-jete-koto-taka-lage-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/norway-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/norway-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/norway-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/norway-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/malta-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/latvia-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-512x288.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/russia-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/latvia-jete-koto-taka-lage-2026.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/brunei-jete-koto-taka-lage-2026/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/career-guide/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/feed/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/comments/feed/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/xmlrpc.php?rsd",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/afghanistan/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/nepal-kathmandu/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/pakistan-karachi/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/india-agartala/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/india-chennai/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/india-guwahati/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/india-kolkata/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/india-mumbai/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/india-new-delhi/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/bhutan-thimphu/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/sri-lanka-colombo/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/indonesia-jakarta/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/cambodia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/thailand-bangkok/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/timor-leste/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/philippines-manila/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/11/malta-jete-koto-taka-lage-2026-768x432.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/career-guide/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/brunei-bandar-seri-begawan/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/vietnam-hanoi/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/malaysia-kuala-lumpur/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/myanmar-sittwe/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/myanmar-yangon/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/singapore/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/australia-canberra/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/australia-sydney/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/north-korea/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/kiribati/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/china-beijing/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/china-hong-kong/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/china-kunming/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/japan-tokyo/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/tuvalu/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/tonga/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/pakistan-islamabad/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/south-korea-seoul/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/nauru/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/new-zealand-wellington/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/palau/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/fiji/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/mongolia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/vanuatu/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/micronesia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/marshall-islands/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/solomon-islands/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/samoa/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/yemen/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/iraq-baghdad/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/iran-tehran/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/oman-muscat/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/israel/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/kuwait-kuwait-city/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/qatar-doha/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/jordan-amman/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/bahrain-manama/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/palestine/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/uae-abu-dhabi/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/uae-dubai/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/syria/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/saudi-arabia-riyadh/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/saudi-arabia-jeddah/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/austria-vienna/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/andorra/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/iceland/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/ireland-dublin/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/albania/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/italy-rome/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/italy-milan/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/north-macedonia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/estonia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/croatia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/czech-republic/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/germany-berlin/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/denmark-copenhagen/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/norway/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/netherlands-the-hague/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/portugal-lisbon/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/finland/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/bosnia-and-herzegovina/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/france-paris/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/belgium-brussels/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/montenegro/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/malta/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/monaco/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/uk-london/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/latvia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/uk-manchester/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/lithuania/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/liechtenstein/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/luxembourg/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/cyprus/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/sweden-stockholm/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/spain-madrid/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/switzerland-geneva/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/slovakia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/slovenia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/azerbaijan/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/armenia/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/ukraine/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      },
+      {
+       "url": "https://probashiinfo.com/embassy/uzbekistan-tashkent/",
+       "status": 0,
+       "on": "https://probashiinfo.com/embassy/"
+      }
+     ]
+    },
+    "cob": {
+     "lighthouse": [
+      {
+       "url": "https://coloursofbangladesh.com/",
+       "form": "mobile",
+       "performance": 64,
+       "accessibility": 81,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 5.98,
+       "cls": 0.017,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://coloursofbangladesh.com/news/messi-argentina-return-rumor-inter-miami-2027-sscd",
+       "form": "mobile",
+       "performance": 65,
+       "accessibility": 85,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 8.84,
+       "cls": 0.125,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://coloursofbangladesh.com/",
+       "form": "desktop",
+       "performance": 78,
+       "accessibility": 91,
+       "best-practices": 0,
+       "seo": 92,
+       "lcp_s": 2.81,
+       "cls": 0.02,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://coloursofbangladesh.com/news/messi-argentina-return-rumor-inter-miami-2027-sscd",
+       "form": "desktop",
+       "performance": 86,
+       "accessibility": 95,
+       "best-practices": 93,
+       "seo": 100,
+       "lcp_s": 1.73,
+       "cls": 0.061,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://coloursofbangladesh.com/bazar/report.csv",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/bazar/report"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/dig.chittagongdiv.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15661-office-assistant-cum-computer-typist"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.taxesinspection.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15576-stenographer-cum-computer-operator"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.bdpost.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15445-mail-operator-rms-v-dvn"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.jessore.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15617-office-support-staff"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/taxeszone15dhaka.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15381-office-assistant-cum-computer-typist"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sirajganj/baiddya-jam-toil",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sirajganj/belkuchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sirajganj/tarash",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sirajganj/belkuchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/dhaka-cantt",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/jatrabari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/dhanmondi",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/khilgaon",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/khilkhet",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/lalbag",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/new-market",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/mirpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/palton",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/ramna",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/sabujbag",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/tejgaon",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/uttara",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dhaka/tejgaon-industrial-area",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dhaka/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/hossenpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/itna",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/bhairob",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/nikli",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/pakundia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/karimganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/tarial",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kishoreganj/ostagram",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kishoreganj/katiadi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/gazipur/kapashia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/gazipur/kaliakaar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/tangail/bhuapur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/tangail/delduar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/tangail/kashkaolia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/tangail/delduar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/tangail/basail",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/tangail/delduar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/gopalganj/kotalipara",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/gopalganj/gopalganj-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/narsingdi/belabo",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/narsingdi/monohordi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/narsingdi/shibpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/narsingdi/monohordi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/faridpur/bhanga",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/faridpur/boalmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/faridpur/alfadanga",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/faridpur/boalmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/faridpur/shriangan",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/faridpur/boalmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/faridpur/charbhadrasan",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/faridpur/boalmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/narayanganj/narayanganj-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/narayanganj/baidder-bazar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rajshahi/durgapur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rajshahi/rajshahi-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rajshahi/putia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rajshahi/rajshahi-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rajshahi/tanor",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rajshahi/rajshahi-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rajshahi/khod-mohanpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rajshahi/rajshahi-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/manikganj/doulatpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/manikganj/saturia"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/manikganj/gheor",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/manikganj/saturia"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/shariatpur/damudhya",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/shariatpur/shariatpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/shariatpur/bhedorganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/shariatpur/shariatpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/shariatpur/jajira",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/shariatpur/shariatpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/shariatpur/gosairhat",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/shariatpur/shariatpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/mymensingh/bhaluka",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/mymensingh/gaforgaon"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/mymensingh/fulbaria",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/mymensingh/gaforgaon"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/mymensingh/muktagachha",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/mymensingh/gaforgaon"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/atpara",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/dharmapasha",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/barhatta",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/kendua",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/madan",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/kalmakanda",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/moddhynagar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/mohanganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/netrokona/susung-durgapur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/netrokona/netrakona-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/moulvibazar/rajnagar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/moulvibazar/baralekha"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/habiganj/bahubal",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/habiganj/baniachang"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/habiganj/azmireeganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/habiganj/baniachang"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sunamganj/bishamsarpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sunamganj/chhatak"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sunamganj/sachna",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sunamganj/chhatak"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sunamganj/ghungiar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sunamganj/chhatak"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sunamganj/duara-bazar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sunamganj/chhatak"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sunamganj/tahirpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sunamganj/chhatak"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sherpur/bakshigonj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sherpur/nakla"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sherpur/sherpur-shadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sherpur/nakla"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sherpur/shribardi",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sherpur/nakla"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sylhet/jaintapur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sylhet/sylhet-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sylhet/kompanyganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sylhet/sylhet-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/sherpur/jhinaigati",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/sherpur/nakla"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/coxs-bazar/ramu",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/coxs-bazar/chiringga"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/coxs-bazar/kutubdia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/coxs-bazar/chiringga"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/coxs-bazar/gorakghat",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/coxs-bazar/chiringga"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/coxs-bazar/ukhia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/coxs-bazar/chiringga"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/cumilla/brahmanpara",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/cumilla/barura"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/cumilla/homna",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/cumilla/barura"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/brahmanbaria/banchharampur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/brahmanbaria/akhaura"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/khulna/phultala",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/khulna/khulna-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/thakurgaon/jibanpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/thakurgaon/pirganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/gaibandha/palashbari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/gaibandha/gobindaganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/gaibandha/gaibandha-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/gaibandha/gobindaganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/nilphamari/jaldhaka",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/nilphamari/dimla"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/nilphamari/kishoriganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/nilphamari/dimla"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/lalmonirhat/hatibandha",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/lalmonirhat/lalmonirhat-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/lalmonirhat/aditmari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/lalmonirhat/lalmonirhat-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/lalmonirhat/tushbhandar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/lalmonirhat/lalmonirhat-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangpur/gangachara",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangpur/badarganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangpur/pirgachha",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangpur/badarganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangpur/taraganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangpur/badarganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangpur/mithapukur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangpur/badarganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/joypurhat/joypurhat-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/joypurhat/akkelpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/joypurhat/khetlal",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/joypurhat/akkelpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/joypurhat/kalai",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/joypurhat/akkelpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/joypurhat/panchbibi",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/joypurhat/akkelpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/bangla-hili",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/birganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/biral",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/birampur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/parbatipur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/phulbari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/setabganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/dinajpur/maharajganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/dinajpur/dinajpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/naogaon/badalgachhi",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/naogaon/ahsanganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/naogaon/mahadebpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/naogaon/ahsanganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/naogaon/naogaon-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/naogaon/ahsanganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/naogaon/niamatpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/naogaon/ahsanganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/naogaon/dhamuirhat",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/naogaon/ahsanganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/naogaon/patnitala",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/naogaon/ahsanganj"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/natore/hatgurudaspur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/natore/harua"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/natore/laxman",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/natore/harua"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/natore/singra",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/natore/harua"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bogura/kahalu",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bogura/alamdighi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bogura/nandigram",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bogura/alamdighi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bogura/shibganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bogura/alamdighi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bogura/sonatola",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bogura/alamdighi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/pabna/banwarinagar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/pabna/bera"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/pabna/chatmohar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/pabna/bera"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/pabna/bhangura",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/pabna/bera"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/pabna/debottar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/pabna/bera"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/pabna/sathia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/pabna/bera"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jhenaidah/harinakundu",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jhenaidah/jinaidaha-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jhenaidah/kotchandpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jhenaidah/jinaidaha-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/chuadanga/doulatganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/chuadanga/alamdanga"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jhenaidah/maheshpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jhenaidah/jinaidaha-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bagerhat/rayenda",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bagerhat/chalna-ankorage"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bandarban/alikadam",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bandarban/thanchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bandarban/naikhong",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bandarban/thanchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bandarban/bandarban-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bandarban/thanchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bandarban/ruma",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bandarban/thanchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bandarban/roanchhari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bandarban/thanchi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/magura/arpara",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/magura/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/magura/magura-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/magura/mohammadpur"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/barakal",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/jarachhari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/bilaichhari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/longachh",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/marishya",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/rangamati-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/naniachhar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/rangamati/rajsthali",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/rangamati/kalampati"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jhalakathi/rajapur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jhalakathi/jhalokathi-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kurigram/bhurungamari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kurigram/chilmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kurigram/rajibpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kurigram/chilmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kurigram/roumari",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kurigram/chilmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/kurigram/nageshwar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/kurigram/chilmari"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jashore/chaugachha",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jashore/bagharpara"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jashore/jhikargachha",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jashore/bagharpara"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jashore/monirampur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jashore/bagharpara"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/jashore/keshabpur",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/jashore/bagharpara"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/patuakhali/dashmina",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/patuakhali/bauphal"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/patuakhali/subidkhali",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/patuakhali/bauphal"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bhola/hajirhat",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bhola/bhola-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/bhola/hatshoshiganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/bhola/bhola-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/panchagarh/dabiganj",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/panchagarh/chotto-dab"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/panchagarh/boda",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/panchagarh/chotto-dab"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/panchagarh/panchagra-sadar",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/panchagarh/chotto-dab"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/chapainawabganj/bholahat",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/chapainawabganj/chapinawabganj-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/panchagarh/tetulia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/panchagarh/chotto-dab"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/narail/kalia",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/narail/narail-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/narail/mohajan",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/narail/narail-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/meherpur/gangni",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/meherpur/meherpur-sadar"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/barguna/bamna",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/barguna/betagi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/postcode/barguna/amtali",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/postcode/barguna/betagi"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.parliament.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15285-cleaner-helper"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/c/14.31.00000.207.11.0001.26.69",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/c/other"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/www.taxappealkhulna.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15511-driver"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/taxeszone14.dhaka.gov.bd",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15372-office-support-staff"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/jobs/govt/14.31.00000.207.11.0001.26.69",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/jobs/govt/15487-runner-dhaka-dvn"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/calendar/2023/december",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/calendar/2024/january"
+      },
+      {
+       "url": "https://coloursofbangladesh.com/calendar/2031/january",
+       "status": 404,
+       "on": "https://coloursofbangladesh.com/calendar/2030/december"
+      }
+     ]
+    }
+   }
   }
  ]
 }
