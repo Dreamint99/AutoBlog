@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-06..2026-12-05, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-07..2026-12-06, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
@@ -9,7 +9,7 @@
   },
   {
    "q": "jaya ahsan",
-   "impr": 77,
+   "impr": 78,
    "pos": 10.2,
    "src": "gsc"
   },
@@ -26,15 +26,15 @@
    "src": "gsc"
   },
   {
-   "q": "বদিউর রহমান",
-   "impr": 52,
-   "pos": 9.3,
+   "q": "apu biswas",
+   "impr": 55,
+   "pos": 8.7,
    "src": "gsc"
   },
   {
-   "q": "apu biswas",
+   "q": "বদিউর রহমান",
    "impr": 52,
-   "pos": 9.1,
+   "pos": 9.3,
    "src": "gsc"
   },
   {
@@ -45,8 +45,8 @@
   },
   {
    "q": "declan sullivan",
-   "impr": 42,
-   "pos": 9.4,
+   "impr": 44,
+   "pos": 9.5,
    "src": "gsc"
   },
   {
@@ -86,15 +86,15 @@
    "src": "gsc"
   },
   {
-   "q": "বি বাড়িয়া জেলার আয়তন কত",
-   "impr": 24,
-   "pos": 9.4,
+   "q": "ব্রাহ্মণবাড়িয়া জেলার আয়তন কত",
+   "impr": 26,
+   "pos": 9.5,
    "src": "gsc"
   },
   {
-   "q": "ব্রাহ্মণবাড়িয়া জেলার আয়তন কত",
+   "q": "বি বাড়িয়া জেলার আয়তন কত",
    "impr": 24,
-   "pos": 9.8,
+   "pos": 9.4,
    "src": "gsc"
   },
   {
@@ -104,21 +104,33 @@
    "src": "gsc"
   },
   {
+   "q": "লালমোহন পোস্ট কোড",
+   "impr": 23,
+   "pos": 9.5,
+   "src": "gsc"
+  },
+  {
    "q": "রোনান সুলিভান কোন দেশের",
    "impr": 22,
    "pos": 8.3,
    "src": "gsc"
   },
   {
-   "q": "এমি মার্টিনেজ কোন ক্লাবে খেলে",
-   "impr": 21,
-   "pos": 10.1,
+   "q": "সাদিয়া আয়মান",
+   "impr": 22,
+   "pos": 10.2,
    "src": "gsc"
   },
   {
-   "q": "সাদিয়া আয়মান",
+   "q": "sadia jahan prova",
    "impr": 21,
-   "pos": 10.0,
+   "pos": 44.8,
+   "src": "gsc"
+  },
+  {
+   "q": "এমি মার্টিনেজ কোন ক্লাবে খেলে",
+   "impr": 21,
+   "pos": 10.1,
    "src": "gsc"
   },
   {
@@ -140,12 +152,6 @@
    "src": "gsc"
   },
   {
-   "q": "sadia jahan prova",
-   "impr": 18,
-   "pos": 47.2,
-   "src": "gsc"
-  },
-  {
    "q": "ডা এজাজুল ইসলাম",
    "impr": 17,
    "pos": 15.4,
@@ -155,12 +161,6 @@
    "q": "ব্রাহ্মণবাড়িয়া কত বর্গ কিলোমিটার",
    "impr": 16,
    "pos": 9.5,
-   "src": "gsc"
-  },
-  {
-   "q": "লালমোহন পোস্ট কোড",
-   "impr": 16,
-   "pos": 9.4,
    "src": "gsc"
   },
   {
@@ -179,6 +179,12 @@
    "q": "আখাউড়া পোস্ট কোড",
    "impr": 15,
    "pos": 8.5,
+   "src": "gsc"
+  },
+  {
+   "q": "৩৯৪ ধারা কি",
+   "impr": 14,
+   "pos": 9.6,
    "src": "gsc"
   },
   {
@@ -206,27 +212,9 @@
    "src": "gsc"
   },
   {
-   "q": "narayanganj mp",
-   "impr": 13,
-   "pos": 8,
-   "src": "gsc"
-  },
-  {
-   "q": "dhaka 1208",
-   "impr": 12,
-   "pos": 8,
-   "src": "gsc"
-  },
-  {
    "q": "মঠবাড়িয়া পোস্ট কোড",
    "impr": 12,
    "pos": 8,
-   "src": "gsc"
-  },
-  {
-   "q": "৩৯৪ ধারা কি",
-   "impr": 11,
-   "pos": 9.5,
    "src": "gsc"
   },
   {
@@ -254,15 +242,39 @@
    "src": "gsc"
   },
   {
-   "q": "নীলফামারী পোস্ট কোড",
+   "q": "ছাগলনাইয়া পোস্ট কোড",
    "impr": 11,
-   "pos": 8,
+   "pos": 8.1,
+   "src": "gsc"
+  },
+  {
+   "q": "পেনাল কোড ৪৭১ ধারা",
+   "impr": 10,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
    "q": "declan sullivan bangladesh",
    "impr": 10,
    "pos": 11.3,
+   "src": "gsc"
+  },
+  {
+   "q": "জয়া আহসান",
+   "impr": 10,
+   "pos": 19.1,
+   "src": "gsc"
+  },
+  {
+   "q": "ফটিকছড়ি পোস্ট কোড",
+   "impr": 10,
+   "pos": 11,
+   "src": "gsc"
+  },
+  {
+   "q": "dupchanchia postal code",
+   "impr": 10,
+   "pos": 9.4,
    "src": "gsc"
   }
  ]

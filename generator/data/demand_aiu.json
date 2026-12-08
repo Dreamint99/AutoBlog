@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-06..2026-12-05, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-07..2026-12-06, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -63,8 +63,20 @@
   },
   {
    "q": "lisbon airport code",
+   "impr": 24,
+   "pos": 60.2,
+   "src": "gsc"
+  },
+  {
+   "q": "ইন্টারনেট কাকে বলে",
    "impr": 22,
-   "pos": 59.1,
+   "pos": 10.1,
+   "src": "gsc"
+  },
+  {
+   "q": "article a an the এর ব্যবহার",
+   "impr": 21,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
@@ -77,6 +89,12 @@
    "q": "চন্দ্রবোড়া সাপের কামড়ের লক্ষণ",
    "impr": 21,
    "pos": 9.5,
+   "src": "gsc"
+  },
+  {
+   "q": "নতুনদের জন্য ফ্রিল্যান্সিং",
+   "impr": 19,
+   "pos": 21.7,
    "src": "gsc"
   },
   {
@@ -98,15 +116,9 @@
    "src": "gsc"
   },
   {
-   "q": "নতুনদের জন্য ফ্রিল্যান্সিং",
-   "impr": 16,
-   "pos": 22.4,
-   "src": "gsc"
-  },
-  {
-   "q": "article a an the এর ব্যবহার",
-   "impr": 15,
-   "pos": 10.3,
+   "q": "san diego airport code",
+   "impr": 14,
+   "pos": 55.1,
    "src": "gsc"
   },
   {
@@ -134,12 +146,6 @@
    "src": "gsc"
   },
   {
-   "q": "san diego airport code",
-   "impr": 13,
-   "pos": 54.8,
-   "src": "gsc"
-  },
-  {
    "q": "স্পোকেন ইংলিশ বাংলা টু ইংরেজি",
    "impr": 13,
    "pos": 14.1,
@@ -155,6 +161,12 @@
    "q": "কম্পিউটারের বিভিন্ন অংশের নাম ও ছবি",
    "impr": 12,
    "pos": 44.3,
+   "src": "gsc"
+  },
+  {
+   "q": "chennai airport code",
+   "impr": 11,
+   "pos": 47.9,
    "src": "gsc"
   },
   {
@@ -176,9 +188,9 @@
    "src": "gsc"
   },
   {
-   "q": "chennai airport code",
+   "q": "goi airport code",
    "impr": 10,
-   "pos": 47,
+   "pos": 62.7,
    "src": "gsc"
   },
   {
@@ -188,9 +200,21 @@
    "src": "gsc"
   },
   {
+   "q": "কম্পিউটার কিভাবে শিখবো",
+   "impr": 10,
+   "pos": 10.4,
+   "src": "gsc"
+  },
+  {
    "q": "কম্পিউটার এর বিভিন্ন অংশের নাম ও কাজ",
    "impr": 10,
    "pos": 46.1,
+   "src": "gsc"
+  },
+  {
+   "q": "কম্পিউটারের প্রধান তিনটি অংশ কি কি",
+   "impr": 10,
+   "pos": 32.6,
    "src": "gsc"
   },
   {
