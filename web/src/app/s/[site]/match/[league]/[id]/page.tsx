@@ -40,7 +40,7 @@ async function load({ params }: P): Promise<{ m: NmMatch; site: NonNullable<Retu
 
 function titleOf(m: NmMatch): string {
   const vs = `${m.home.full} vs ${m.away.full}`;
-  if (m.state === "pre") return `${vs} live score, line-ups & where to watch — ${new Date(m.date).toISOString().slice(0, 10)}`;
+  if (m.state === "pre") return `${vs} live score, line-ups & where to watch — ${new Date(m.date).toUTCString().slice(5, 16)}`;
   if (m.state === "in") return `LIVE: ${m.home.full} ${m.home.score}-${m.away.score} ${m.away.full} — ${m.leagueLabel} live score`;
   return `${m.home.full} ${m.home.score}-${m.away.score} ${m.away.full}: result, goals & stats — ${m.leagueLabel}`;
 }
