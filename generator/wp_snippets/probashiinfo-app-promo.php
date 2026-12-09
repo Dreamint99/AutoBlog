@@ -61,7 +61,8 @@ add_action( 'wp_footer', function () { if ( ! pba_on() ) return; ?>
 <script>(function(){try{
 if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)){
   var ios=<?php echo json_encode( PBA_IOS ); ?>;
-  [].forEach.call(document.querySelectorAll('a[data-store="play"]'),function(a){a.href=ios;a.setAttribute('data-store','apple');});
+  [].forEach.call(document.querySelectorAll('a[href*="play.google.com/store/apps/details?id=com.probashibondu"]'),function(a){a.href=ios;a.setAttribute('data-store','apple');});
+  document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="play.google.com/store/apps/details?id=com.probashibondu"]');if(a){a.href=ios;a.setAttribute('data-store','apple');}},true);
 }
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('a[href*="play.google.com"],a[href*="apps.apple.com"]');
