@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-07..2026-12-06, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-08..2026-12-07, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "munshiganj district",
@@ -9,8 +9,14 @@
   },
   {
    "q": "jaya ahsan",
-   "impr": 78,
-   "pos": 10.2,
+   "impr": 80,
+   "pos": 10.0,
+   "src": "gsc"
+  },
+  {
+   "q": "apu biswas",
+   "impr": 65,
+   "pos": 8.1,
    "src": "gsc"
   },
   {
@@ -26,27 +32,21 @@
    "src": "gsc"
   },
   {
-   "q": "apu biswas",
-   "impr": 55,
-   "pos": 8.7,
-   "src": "gsc"
-  },
-  {
    "q": "বদিউর রহমান",
    "impr": 52,
    "pos": 9.3,
    "src": "gsc"
   },
   {
-   "q": "অপু বিশ্বাস",
-   "impr": 44,
-   "pos": 22.5,
+   "q": "declan sullivan",
+   "impr": 51,
+   "pos": 9.5,
    "src": "gsc"
   },
   {
-   "q": "declan sullivan",
+   "q": "অপু বিশ্বাস",
    "impr": 44,
-   "pos": 9.5,
+   "pos": 22.5,
    "src": "gsc"
   },
   {
@@ -87,8 +87,20 @@
   },
   {
    "q": "ব্রাহ্মণবাড়িয়া জেলার আয়তন কত",
+   "impr": 29,
+   "pos": 9.3,
+   "src": "gsc"
+  },
+  {
+   "q": "সাদিয়া আয়মান",
+   "impr": 27,
+   "pos": 10.7,
+   "src": "gsc"
+  },
+  {
+   "q": "লালমোহন পোস্ট কোড",
    "impr": 26,
-   "pos": 9.5,
+   "pos": 9.4,
    "src": "gsc"
   },
   {
@@ -104,9 +116,9 @@
    "src": "gsc"
   },
   {
-   "q": "লালমোহন পোস্ট কোড",
-   "impr": 23,
-   "pos": 9.5,
+   "q": "sadia jahan prova",
+   "impr": 22,
+   "pos": 44.3,
    "src": "gsc"
   },
   {
@@ -116,21 +128,15 @@
    "src": "gsc"
   },
   {
-   "q": "সাদিয়া আয়মান",
-   "impr": 22,
-   "pos": 10.2,
-   "src": "gsc"
-  },
-  {
-   "q": "sadia jahan prova",
-   "impr": 21,
-   "pos": 44.8,
-   "src": "gsc"
-  },
-  {
    "q": "এমি মার্টিনেজ কোন ক্লাবে খেলে",
    "impr": 21,
    "pos": 10.1,
+   "src": "gsc"
+  },
+  {
+   "q": "ronan sullivan",
+   "impr": 21,
+   "pos": 13.6,
    "src": "gsc"
   },
   {
@@ -140,15 +146,15 @@
    "src": "gsc"
   },
   {
-   "q": "ronan sullivan",
-   "impr": 20,
-   "pos": 14.2,
-   "src": "gsc"
-  },
-  {
    "q": "চাঁদপুর জেলার জনসংখ্যা কত ২০২৬",
    "impr": 19,
    "pos": 10.2,
+   "src": "gsc"
+  },
+  {
+   "q": "ব্রাহ্মণবাড়িয়া জনসংখ্যা কত",
+   "impr": 18,
+   "pos": 8,
    "src": "gsc"
   },
   {
@@ -160,6 +166,12 @@
   {
    "q": "ব্রাহ্মণবাড়িয়া কত বর্গ কিলোমিটার",
    "impr": 16,
+   "pos": 9.5,
+   "src": "gsc"
+  },
+  {
+   "q": "৩৯৪ ধারা কি",
+   "impr": 15,
    "pos": 9.5,
    "src": "gsc"
   },
@@ -182,12 +194,6 @@
    "src": "gsc"
   },
   {
-   "q": "৩৯৪ ধারা কি",
-   "impr": 14,
-   "pos": 9.6,
-   "src": "gsc"
-  },
-  {
    "q": "কক্সবাজার জেলার আয়তন কত",
    "impr": 14,
    "pos": 8.9,
@@ -200,21 +206,39 @@
    "src": "gsc"
   },
   {
+   "q": "comilla 10 mp",
+   "impr": 14,
+   "pos": 9.8,
+   "src": "gsc"
+  },
+  {
+   "q": "পেনাল কোড ৪৭১ ধারা",
+   "impr": 13,
+   "pos": 9.8,
+   "src": "gsc"
+  },
+  {
    "q": "indefinite imprisonment",
    "impr": 13,
    "pos": 8.5,
    "src": "gsc"
   },
   {
-   "q": "comilla 10 mp",
-   "impr": 13,
-   "pos": 9.8,
+   "q": "ছাগলনাইয়া পোস্ট কোড",
+   "impr": 12,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
    "q": "মঠবাড়িয়া পোস্ট কোড",
    "impr": 12,
    "pos": 8,
+   "src": "gsc"
+  },
+  {
+   "q": "৩৬৫ ধারা",
+   "impr": 11,
+   "pos": 9.6,
    "src": "gsc"
   },
   {
@@ -242,15 +266,21 @@
    "src": "gsc"
   },
   {
-   "q": "ছাগলনাইয়া পোস্ট কোড",
+   "q": "ফটিকছড়ি পোস্ট কোড",
    "impr": 11,
-   "pos": 8.1,
+   "pos": 10.9,
    "src": "gsc"
   },
   {
-   "q": "পেনাল কোড ৪৭১ ধারা",
-   "impr": 10,
-   "pos": 9.7,
+   "q": "ফরিদগঞ্জ পোস্ট কোড",
+   "impr": 11,
+   "pos": 9.2,
+   "src": "gsc"
+  },
+  {
+   "q": "দাউদকান্দি পোস্ট কোড",
+   "impr": 11,
+   "pos": 10.5,
    "src": "gsc"
   },
   {
@@ -266,9 +296,9 @@
    "src": "gsc"
   },
   {
-   "q": "ফটিকছড়ি পোস্ট কোড",
+   "q": "চান্দিনা পোস্ট কোড",
    "impr": 10,
-   "pos": 11,
+   "pos": 10.5,
    "src": "gsc"
   },
   {

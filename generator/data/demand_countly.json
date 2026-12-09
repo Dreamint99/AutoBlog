@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-07..2026-12-06, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-08..2026-12-07, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "richest countries in world",
@@ -701,12 +701,6 @@
    "src": "bing"
   },
   {
-   "q": "highest paid athletes 2026",
-   "impr": 37,
-   "pos": 8.1,
-   "src": "bing"
-  },
-  {
    "q": "global linkedin",
    "impr": 37,
    "pos": 9.0,
@@ -719,9 +713,9 @@
    "src": "bing"
   },
   {
-   "q": "who is the richest person in the world 2026",
+   "q": "highest paid athletes 2026",
    "impr": 34,
-   "pos": 8.4,
+   "pos": 8.1,
    "src": "bing"
   },
   {
@@ -734,6 +728,12 @@
    "q": "tom brady net worth 2026",
    "impr": 29,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "who is the richest person in the world 2026",
+   "impr": 26,
+   "pos": 8.1,
    "src": "bing"
   },
   {
@@ -785,6 +785,12 @@
    "src": "bing"
   },
   {
+   "q": "github most starred repositories",
+   "impr": 13,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
    "q": "how many starbucks in the world",
    "impr": 13,
    "pos": 10.0,
@@ -794,12 +800,6 @@
    "q": "top 10 most visited websites in the world",
    "impr": 13,
    "pos": 10.0,
-   "src": "bing"
-  },
-  {
-   "q": "which is the world's largest company based on the number of employees?",
-   "impr": 12,
-   "pos": 8.8,
    "src": "bing"
   },
   {
@@ -836,12 +836,6 @@
    "q": "richest perosn in argentina",
    "impr": 10,
    "pos": 8.0,
-   "src": "bing"
-  },
-  {
-   "q": "most subscribed youtube channel",
-   "impr": 10,
-   "pos": 8.4,
    "src": "bing"
   },
   {

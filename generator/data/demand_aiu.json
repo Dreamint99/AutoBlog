@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-07..2026-12-06, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-08..2026-12-07, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -57,20 +57,20 @@
   },
   {
    "q": "kochu biggani",
-   "impr": 28,
-   "pos": 9.0,
+   "impr": 29,
+   "pos": 8.9,
+   "src": "gsc"
+  },
+  {
+   "q": "ইন্টারনেট কাকে বলে",
+   "impr": 26,
+   "pos": 10.1,
    "src": "gsc"
   },
   {
    "q": "lisbon airport code",
    "impr": 24,
    "pos": 60.2,
-   "src": "gsc"
-  },
-  {
-   "q": "ইন্টারনেট কাকে বলে",
-   "impr": 22,
-   "pos": 10.1,
    "src": "gsc"
   },
   {
@@ -111,8 +111,14 @@
   },
   {
    "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
-   "impr": 16,
-   "pos": 9,
+   "impr": 18,
+   "pos": 8.9,
+   "src": "gsc"
+  },
+  {
+   "q": "name of chennai international airport",
+   "impr": 15,
+   "pos": 15.9,
    "src": "gsc"
   },
   {
@@ -140,12 +146,6 @@
    "src": "gsc"
   },
   {
-   "q": "name of chennai international airport",
-   "impr": 13,
-   "pos": 18,
-   "src": "gsc"
-  },
-  {
    "q": "স্পোকেন ইংলিশ বাংলা টু ইংরেজি",
    "impr": 13,
    "pos": 14.1,
@@ -158,15 +158,15 @@
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটারের বিভিন্ন অংশের নাম ও ছবি",
+   "q": "chennai airport code",
    "impr": 12,
-   "pos": 44.3,
+   "pos": 49,
    "src": "gsc"
   },
   {
-   "q": "chennai airport code",
-   "impr": 11,
-   "pos": 47.9,
+   "q": "কম্পিউটারের বিভিন্ন অংশের নাম ও ছবি",
+   "impr": 12,
+   "pos": 44.3,
    "src": "gsc"
   },
   {
@@ -185,6 +185,12 @@
    "q": "প্রাথমিক চিকিৎসা কী",
    "impr": 11,
    "pos": 11.9,
+   "src": "gsc"
+  },
+  {
+   "q": "স্পোকেন ইংলিশ কোর্স",
+   "impr": 11,
+   "pos": 54.6,
    "src": "gsc"
   },
   {

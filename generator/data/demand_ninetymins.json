@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-07..2026-12-06, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-08..2026-12-07, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league standings",
@@ -507,7 +507,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 361,
+   "impr": 362,
    "pos": 8.0,
    "src": "bing"
   },
@@ -579,7 +579,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 81,
+   "impr": 77,
    "pos": 9.0,
    "src": "bing"
   },
@@ -824,13 +824,13 @@
    "src": "bing"
   },
   {
-   "q": "fifa 2026 group standings",
+   "q": "world cup 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "world cup 2026 group standings",
+   "q": "fifa 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
@@ -842,13 +842,13 @@
    "src": "bing"
   },
   {
-   "q": "international break fixtures",
+   "q": "international break",
    "impr": 13,
    "pos": 9.0,
    "src": "bing"
   },
   {
-   "q": "international break",
+   "q": "international break fixtures",
    "impr": 13,
    "pos": 9.0,
    "src": "bing"
@@ -932,25 +932,25 @@
    "src": "bing"
   },
   {
-   "q": "saff cup",
-   "impr": 11,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
    "q": "what time are england playing today",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "monaco vs auxerre",
+   "q": "saff cup",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
    "q": "paris saint-germain vs as roma",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "monaco vs auxerre",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
