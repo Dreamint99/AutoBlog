@@ -5,8 +5,9 @@
       at most once per 7 days, never on the first screen of the first visit.
    The old full-screen pba-pop interstitial is gone (it stacked with AdSense / Ezoic
    and the Adsterra popunder and blocked first-screen content).
-   Hidden on iPhone/iPad (Android-only app) and for logged-in editors. */
+   On iPhone/iPad every link goes to the App Store (iOS app live 9 Dec 2026). Hidden for logged-in editors. */
 if ( ! defined( 'PBA_PLAY' ) ) define( 'PBA_PLAY', 'https://play.google.com/store/apps/details?id=com.probashibondu.probashi_bondu' );
+if ( ! defined( 'PBA_IOS' ) ) define( 'PBA_IOS', 'https://apps.apple.com/app/id6841265500' );
 if ( ! defined( 'PBA_ICON' ) ) define( 'PBA_ICON', 'https://play-lh.googleusercontent.com/N_cSEMyLrkO0A9HRwkJeYt5p7hjHnT9BV-r078dBAgdhtxvPbM-DQ4nsMib0B5e8zUxhe9PCQg1p_dRdsu_0Gg=s128-rw' );
 
 if ( ! function_exists( 'pba_on' ) ) {
@@ -39,9 +40,7 @@ add_action( 'wp_head', function () { if ( ! pba_on() ) return; ?>
 .pba-dock button{flex:none;border:0;background:rgba(255,255,255,.22);color:#fff;width:32px;height:32px;border-radius:50%;font-size:18px;cursor:pointer;line-height:1}
 }
 @media(min-width:901px){.pba-dock{display:none!important}}
-.pba-ios .pba-card,.pba-ios .pba-dock{display:none!important}
 </style>
-<script>if(/iPhone|iPad|iPod/.test(navigator.userAgent))document.documentElement.className+=' pba-ios';</script>
 <?php }, 20 );
 
 add_filter( 'the_content', function ( $content ) {
@@ -60,9 +59,12 @@ add_action( 'wp_footer', function () { if ( ! pba_on() ) return; ?>
 	<a href="<?php echo pba_link( 'sticky_bar' ); ?>" target="_blank" rel="noopener" data-google-vignette="false" data-placement="sticky_bar" data-store="play">ডাউনলোড</a>
 </aside>
 <script>(function(){try{
-if(/iPhone|iPad|iPod/.test(navigator.userAgent))return;
+if(/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)){
+  var ios=<?php echo json_encode( PBA_IOS ); ?>;
+  [].forEach.call(document.querySelectorAll('a[data-store="play"]'),function(a){a.href=ios;a.setAttribute('data-store','apple');});
+}
 document.addEventListener('click',function(e){
-  var a=e.target.closest&&e.target.closest('a[href*="play.google.com"]');
+  var a=e.target.closest&&e.target.closest('a[href*="play.google.com"],a[href*="apps.apple.com"]');
   if(!a)return;
   var place=a.getAttribute('data-placement')||'link', store=a.getAttribute('data-store')||'play';
   try{if(typeof gtag==='function')gtag('event','app_download_click',{placement:place,store:store});}catch(err){}
@@ -86,8 +88,8 @@ bar.querySelector('.pba-dock-x').onclick=function(){bar.hidden=true;try{localSto
 <?php }, 30 );
 
 add_action( 'init', function () {
-	if ( get_option( 'pba_purged' ) !== '2' ) {
-		update_option( 'pba_purged', '2', false );
+	if ( get_option( 'pba_purged' ) !== '3' ) {
+		update_option( 'pba_purged', '3', false );
 		do_action( 'litespeed_purge_all' );
 	}
 } );
