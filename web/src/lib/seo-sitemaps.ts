@@ -52,7 +52,11 @@ async function countlySitemap(name: string): Promise<Response> {
   if (name === "sitemap-data.xml") return urls([...(await dataIndex()).filter(p => p.kind !== "embed" && p.kind !== "compare").map(p => ({ url: `${base}/data/${p.kind}/${p.slug}`, lastmod: p.lastmod })), ...(await comparisonLinks()).map(c => ({ url: base + c.path }))]);
   if (name === "sitemap-hubs.xml") {
     const articleUrls = new Set(articles.map(a => `${base}/${a.slug}`));
-    return urls([{ url: base + "/data" }, ...(await legacySitemap()).filter(p => !articleUrls.has(p.url) && indexableLoc(p.url)).map(p => ({ url: indexableLoc(p.url)! }))]);
+    const hubList = [{ url: base + "/data" }, ...(await legacySitemap()).filter(p => !articleUrls.has(p.url) && indexableLoc(p.url)).map(p => ({ url: indexableLoc(p.url)! }))];
+    // 9 Dec 2026: Bing reported indexable pages missing from the sitemap. /about and /disclaimer are live, index,follow and linked in the footer, but were never listed.
+    const have = new Set(hubList.map(h => h.url));
+    for (const extra of ["/about", "/disclaimer"]) if (!have.has(base + extra)) hubList.push({ url: base + extra });
+    return urls(hubList);
   }
   return new Response("Not found", { status: 404 });
 }
