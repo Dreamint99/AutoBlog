@@ -1,9 +1,9 @@
 {
- "source": "Search Console API 2026-09-08..2026-12-07",
+ "source": "Search Console API 2026-09-09..2026-12-08",
  "pages": [
   {
    "url": "https://countly.net/",
-   "impressions": 159,
+   "impressions": 155,
    "clicks": 2,
    "queries": [
     [
@@ -43,8 +43,8 @@
      39
     ]
    ],
-   "position": 11.5,
-   "ctr": 0.0126
+   "position": 11.6,
+   "ctr": 0.0129
   },
   {
    "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-7a5b",
@@ -84,7 +84,7 @@
   },
   {
    "url": "https://countly.net/top-21-richest-people-in-greece-2026",
-   "impressions": 56,
+   "impressions": 46,
    "clicks": 0,
    "queries": [
     [
@@ -94,7 +94,7 @@
      26
     ]
    ],
-   "position": 8.3,
+   "position": 8.2,
    "ctr": 0.0
   },
   {
@@ -201,7 +201,7 @@
   },
   {
    "url": "https://countly.net/best-ai-tools",
-   "impressions": 33,
+   "impressions": 32,
    "clicks": 0,
    "queries": [
     [
@@ -216,7 +216,7 @@
   },
   {
    "url": "https://countly.net/top-25-richest-people-in-bangladesh-2026-estimated-net-worth",
-   "impressions": 33,
+   "impressions": 32,
    "clicks": 0,
    "queries": [
     [
@@ -226,7 +226,7 @@
      58
     ]
    ],
-   "position": 10.7,
+   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -308,27 +308,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-82-richest-people-in-canada-2026",
-   "impressions": 24,
-   "clicks": 0,
-   "queries": [
-    [
-     "richard warke net worth",
-     14,
-     0,
-     18
-    ],
-    [
-     "site:countly.net",
-     2,
-     0,
-     28
-    ]
-   ],
-   "position": 15.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/currency-converter",
    "impressions": 23,
    "clicks": 0,
@@ -374,18 +353,24 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/topic/countries",
-   "impressions": 21,
+   "url": "https://countly.net/top-82-richest-people-in-canada-2026",
+   "impressions": 22,
    "clicks": 0,
    "queries": [
     [
-     "site:countly.net",
-     12,
+     "richard warke net worth",
+     14,
      0,
-     6
+     18
+    ],
+    [
+     "site:countly.net",
+     2,
+     0,
+     28
     ]
    ],
-   "position": 5.0,
+   "position": 16.2,
    "ctr": 0.0
   },
   {
@@ -413,6 +398,21 @@
     ]
    ],
    "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/topic/countries",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     12,
+     0,
+     6
+    ]
+   ],
+   "position": 5.2,
    "ctr": 0.0
   },
   {
@@ -584,69 +584,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-e388",
-   "impressions": 13,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     80.5
-    ],
-    [
-     "how many people are on pinterest",
-     1,
-     0,
-     14
-    ]
-   ],
-   "position": 22.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-roblox-users-are-there-in-2026-global-by-country",
-   "impressions": 13,
-   "clicks": 0,
-   "queries": [
-    [
-     "roblox dau",
-     1,
-     0,
-     23
-    ],
-    [
-     "site:countly.net",
-     1,
-     0,
-     77
-    ]
-   ],
-   "position": 10.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-71-richest-people-in-brazil-2026",
-   "impressions": 13,
-   "clicks": 0,
-   "queries": [
-    [
-     "richest families in brazil",
-     2,
-     0,
-     8.5
-    ],
-    [
-     "site:countly.net",
-     2,
-     0,
-     24
-    ]
-   ],
-   "position": 8.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/top-universities-in-bangladesh-2026-ranking-guide",
    "impressions": 13,
    "clicks": 0,
@@ -719,6 +656,48 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-e388",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     80.5
+    ],
+    [
+     "how many people are on pinterest",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 23.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-roblox-users-are-there-in-2026-global-by-country",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "roblox dau",
+     1,
+     0,
+     23
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     77
+    ]
+   ],
+   "position": 11.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/richest-people-in-the-world-2026-net-worth-rankings-trends",
    "impressions": 12,
    "clicks": 0,
@@ -731,6 +710,27 @@
     ]
    ],
    "position": 10.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-71-richest-people-in-brazil-2026",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "richest families in brazil",
+     2,
+     0,
+     8.5
+    ],
+    [
+     "site:countly.net",
+     2,
+     0,
+     24
+    ]
+   ],
+   "position": 8.8,
    "ctr": 0.0
   },
   {
@@ -890,21 +890,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-romania-2026-billionaires-net-worth",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     37.5
-    ]
-   ],
-   "position": 40.1,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/tiktok-users-by-country-2026-top-rankings-growth-trends",
    "impressions": 9,
    "clicks": 0,
@@ -979,7 +964,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-vietnam-2026-billionaires-net-worth",
+   "url": "https://countly.net/richest-people-in-romania-2026-billionaires-net-worth",
    "impressions": 8,
    "clicks": 0,
    "queries": [
@@ -987,10 +972,10 @@
      "site:countly.net",
      2,
      0,
-     41
+     37.5
     ]
    ],
-   "position": 24.0,
+   "position": 44.9,
    "ctr": 0.0
   },
   {
@@ -1126,27 +1111,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-twitch-streamers-are-there-in-2026-global-by-countr",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "how many streamers are on twitch",
-     2,
-     0,
-     9
-    ],
-    [
-     "site:countly.net",
-     1,
-     0,
-     76
-    ]
-   ],
-   "position": 19.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/richest-people-in-austria-2026-billionaires-net-worth",
    "impressions": 6,
    "clicks": 0,
@@ -1174,6 +1138,21 @@
     ]
    ],
    "position": 15.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-vietnam-2026-billionaires-net-worth",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     41
+    ]
+   ],
+   "position": 29.2,
    "ctr": 0.0
   },
   {
@@ -1270,6 +1249,27 @@
     ]
    ],
    "position": 40.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-twitch-streamers-are-there-in-2026-global-by-countr",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "how many streamers are on twitch",
+     2,
+     0,
+     9
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     76
+    ]
+   ],
+   "position": 22.8,
    "ctr": 0.0
   },
   {
@@ -1518,21 +1518,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-42-richest-people-in-switzerland-2026",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     29
-    ]
-   ],
-   "position": 15.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/top-50-countries-by-gdp-june-2026",
    "impressions": 4,
    "clicks": 0,
@@ -1693,6 +1678,21 @@
     ]
    ],
    "position": 17.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-42-richest-people-in-switzerland-2026",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     29
+    ]
+   ],
+   "position": 20.7,
    "ctr": 0.0
   },
   {
