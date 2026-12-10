@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-09T15:35:06+00:00",
+ "checked": "2026-12-10T17:20:40+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,19 +9,19 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-07T16:47:36.366Z",
+   "lastDownloaded": "2026-12-10T15:14:03.623Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "4351",
+     "submitted": "5125",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 4835,
+ "sitemap_count": 5155,
  "byState": {
   "Submitted and indexed": 39,
   "Page with redirect": 1,
@@ -37,7 +37,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/",
    "userCanonical": "https://aiuniversitybd.com/",
-   "lastCrawlTime": "2026-12-09T15:07:25Z",
+   "lastCrawlTime": "2026-12-09T18:57:28Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/learn?c=solar-system-3d&l=solar-system-3d-1",
@@ -55,7 +55,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/courses",
    "userCanonical": "https://aiuniversitybd.com/courses",
-   "lastCrawlTime": "2026-12-06T20:53:31Z",
+   "lastCrawlTime": "2026-12-10T02:39:07Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -92,6 +92,7 @@
    "lastCrawlTime": "2026-12-04T03:41:07Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/class-9-10/chemistry/rasayaner-dharona-chapter-1",
     "https://aiuniversitybd.com/blog/category/ielts",
     "https://aiuniversitybd.com/"
    ]
@@ -105,9 +106,12 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/community",
    "userCanonical": "https://aiuniversitybd.com/community",
-   "lastCrawlTime": "2026-12-08T19:35:00Z",
+   "lastCrawlTime": "2026-12-09T21:18:57Z",
    "crawledAs": "MOBILE",
-   "referringUrls": null
+   "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math&p=223",
+    "https://aiuniversitybd.com/academy?book=ssc-english-1&p=141"
+   ]
   },
   {
    "url": "https://aiuniversitybd.com/board",
@@ -149,6 +153,7 @@
    "lastCrawlTime": "2026-12-09T05:33:29Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math",
     "https://aiuniversitybd.com/sitemap.xml"
    ]
   },
@@ -161,9 +166,44 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/academy",
    "userCanonical": "https://aiuniversitybd.com/academy",
-   "lastCrawlTime": "2026-12-07T21:38:06Z",
+   "lastCrawlTime": "2026-12-09T19:41:10Z",
    "crawledAs": "MOBILE",
-   "referringUrls": null
+   "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math&p=300",
+    "https://aiuniversitybd.com/academy?s=c7-english",
+    "https://aiuniversitybd.com/academy?book=ssc-english-2&p=238"
+   ]
+  },
+  {
+   "url": "https://aiuniversitybd.com/mission-ssc",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/mission-ssc",
+   "userCanonical": "https://aiuniversitybd.com/mission-ssc",
+   "lastCrawlTime": "2026-12-09T20:54:45Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-english-2&p=282"
+   ]
+  },
+  {
+   "url": "https://aiuniversitybd.com/admission",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/admission",
+   "userCanonical": "https://aiuniversitybd.com/admission",
+   "lastCrawlTime": "2026-12-09T20:55:36Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": [
+    "https://aiuniversitybd.com/academy?s=ssc-higher-math",
+    "https://aiuniversitybd.com/academy?book=ssc-english-2&p=282"
+   ]
   },
   {
    "url": "https://aiuniversitybd.com/guide",
@@ -177,6 +217,7 @@
    "lastCrawlTime": "2026-12-04T09:01:32Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math&p=184",
     "https://aiuniversitybd.com/guide/c/help"
    ]
   },
@@ -192,6 +233,7 @@
    "lastCrawlTime": "2026-12-04T12:53:54Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/class-9-10/higher-math/geometry-pythagoras-triangle-centers",
     "https://www.aiuniversitybd.com/books"
    ]
   },
@@ -207,6 +249,7 @@
    "lastCrawlTime": "2026-12-08T22:58:48Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=282",
     "https://aiuniversitybd.com/"
    ]
   },
@@ -222,6 +265,7 @@
    "lastCrawlTime": "2026-12-04T13:16:18Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=282",
     "https://aiuniversitybd.com/privacy"
    ]
   },
@@ -237,6 +281,7 @@
    "lastCrawlTime": "2026-12-04T10:45:18Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math&p=195",
     "https://aiuniversitybd.com/"
    ]
   },
@@ -264,9 +309,10 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/app",
    "userCanonical": "https://aiuniversitybd.com/app",
-   "lastCrawlTime": "2026-12-03T23:56:08Z",
+   "lastCrawlTime": "2026-12-10T03:00:28Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/blog/category/computer?page=1",
     "https://www.aiuniversitybd.com/app"
    ]
   },
@@ -279,9 +325,10 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/help",
    "userCanonical": "https://aiuniversitybd.com/help",
-   "lastCrawlTime": "2026-12-04T08:34:18Z",
+   "lastCrawlTime": "2026-12-09T23:41:53Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math&p=126",
     "https://www.aiuniversitybd.com/help",
     "https://aiuniversitybd.com/blog/fish-feeding-management-rules"
    ]
@@ -311,9 +358,10 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/kids",
    "userCanonical": "https://aiuniversitybd.com/kids",
-   "lastCrawlTime": "2026-12-04T05:35:41Z",
+   "lastCrawlTime": "2026-12-10T05:29:01Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/class-9-10/chemistry/chemical-bond-chapter-5",
     "https://www.aiuniversitybd.com/kids"
    ]
   },
@@ -357,9 +405,10 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/gds-lab",
    "userCanonical": "https://aiuniversitybd.com/gds-lab",
-   "lastCrawlTime": "2026-12-04T17:40:49Z",
+   "lastCrawlTime": "2026-12-10T02:51:29Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/blog/category/computer?page=1",
     "https://www.aiuniversitybd.com/gds-lab",
     "https://www.aiuniversitybd.com/gds-lab?demo=1"
    ]
@@ -405,7 +454,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/vibe-coding",
    "userCanonical": "https://aiuniversitybd.com/course/vibe-coding",
-   "lastCrawlTime": "2026-12-05T10:21:20Z",
+   "lastCrawlTime": "2026-12-09T20:38:18Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/blog/category/coding",
@@ -498,7 +547,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/prompt-engineering",
    "userCanonical": "https://aiuniversitybd.com/course/prompt-engineering",
-   "lastCrawlTime": "2026-12-05T23:29:21Z",
+   "lastCrawlTime": "2026-12-09T23:02:17Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/prompt-engineering",
@@ -560,7 +609,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/spoken-english",
    "userCanonical": "https://aiuniversitybd.com/course/spoken-english",
-   "lastCrawlTime": "2026-12-04T21:38:19Z",
+   "lastCrawlTime": "2026-12-09T23:11:34Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/spoken-english",
@@ -613,49 +662,18 @@
    ]
   },
   {
-   "url": "https://aiuniversitybd.com/course/cooking-30",
+   "url": "https://aiuniversitybd.com/course/home-chef",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
    "robotsTxtState": "ALLOWED",
    "indexingState": "INDEXING_ALLOWED",
    "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/cooking-30",
-   "userCanonical": "https://aiuniversitybd.com/course/cooking-30",
-   "lastCrawlTime": "2026-11-09T05:29:47Z",
+   "googleCanonical": "https://aiuniversitybd.com/course/home-chef",
+   "userCanonical": "https://aiuniversitybd.com/course/home-chef",
+   "lastCrawlTime": "2026-12-10T15:50:06Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
-    "https://www.aiuniversitybd.com/course/cooking-30",
-    "http://www.aiuniversitybd.com/course/cooking-30"
-   ]
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/food-business",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/food-business",
-   "userCanonical": "https://aiuniversitybd.com/course/food-business",
-   "lastCrawlTime": "2026-11-23T07:51:20Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://www.aiuniversitybd.com/course/food-business"
-   ]
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/first-aid",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/first-aid",
-   "userCanonical": "https://aiuniversitybd.com/course/first-aid",
-   "lastCrawlTime": "2026-11-22T19:49:14Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://www.aiuniversitybd.com/course/first-aid"
+    "https://aiuniversitybd.com/sitemap.xml"
    ]
   }
  ]
