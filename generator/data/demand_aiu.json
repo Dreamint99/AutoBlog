@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-09..2026-12-08, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-10..2026-12-09, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -38,6 +38,12 @@
    "src": "gsc"
   },
   {
+   "q": "kochu biggani",
+   "impr": 32,
+   "pos": 9,
+   "src": "gsc"
+  },
+  {
    "q": "a an the এর ব্যবহার",
    "impr": 31,
    "pos": 9.6,
@@ -50,12 +56,6 @@
    "src": "gsc"
   },
   {
-   "q": "kochu biggani",
-   "impr": 30,
-   "pos": 9.0,
-   "src": "gsc"
-  },
-  {
    "q": "বিষধর সাপ চেনার উপায়",
    "impr": 29,
    "pos": 8,
@@ -63,8 +63,8 @@
   },
   {
    "q": "ইন্টারনেট কাকে বলে",
-   "impr": 28,
-   "pos": 10,
+   "impr": 29,
+   "pos": 10.0,
    "src": "gsc"
   },
   {
@@ -146,6 +146,12 @@
    "src": "gsc"
   },
   {
+   "q": "can airport code",
+   "impr": 13,
+   "pos": 75.2,
+   "src": "gsc"
+  },
+  {
    "q": "chennai airport code",
    "impr": 13,
    "pos": 49.5,
@@ -164,15 +170,15 @@
    "src": "gsc"
   },
   {
-   "q": "can airport code",
-   "impr": 12,
-   "pos": 75.5,
-   "src": "gsc"
-  },
-  {
    "q": "কম্পিউটারের বিভিন্ন অংশের নাম ও ছবি",
    "impr": 12,
    "pos": 44.3,
+   "src": "gsc"
+  },
+  {
+   "q": "goi airport code",
+   "impr": 11,
+   "pos": 62.9,
    "src": "gsc"
   },
   {
@@ -200,12 +206,6 @@
    "src": "gsc"
   },
   {
-   "q": "goi airport code",
-   "impr": 10,
-   "pos": 62.7,
-   "src": "gsc"
-  },
-  {
    "q": "কম্পিউটার কিভাবে শিখবো",
    "impr": 10,
    "pos": 10.4,
@@ -215,6 +215,12 @@
    "q": "কম্পিউটার এর বিভিন্ন অংশের নাম ও কাজ",
    "impr": 10,
    "pos": 46.1,
+   "src": "gsc"
+  },
+  {
+   "q": "কম্পিউটারের প্রধান অংশগুলোর কাজ বর্ণনা করো",
+   "impr": 10,
+   "pos": 9.3,
    "src": "gsc"
   },
   {
