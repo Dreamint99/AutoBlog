@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-10T17:20:40+00:00",
+ "checked": "2026-12-11T18:43:16+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,19 +9,19 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-10T15:14:03.623Z",
+   "lastDownloaded": "2026-12-11T17:00:08.681Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "5125",
+     "submitted": "5439",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 5155,
+ "sitemap_count": 5475,
  "byState": {
   "Submitted and indexed": 39,
   "Page with redirect": 1,
@@ -37,7 +37,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/",
    "userCanonical": "https://aiuniversitybd.com/",
-   "lastCrawlTime": "2026-12-09T18:57:28Z",
+   "lastCrawlTime": "2026-12-11T03:54:34Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/learn?c=solar-system-3d&l=solar-system-3d-1",
@@ -246,7 +246,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/about",
    "userCanonical": "https://aiuniversitybd.com/about",
-   "lastCrawlTime": "2026-12-08T22:58:48Z",
+   "lastCrawlTime": "2026-12-11T17:05:34Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=282",
@@ -262,7 +262,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/refund",
    "userCanonical": "https://aiuniversitybd.com/refund",
-   "lastCrawlTime": "2026-12-04T13:16:18Z",
+   "lastCrawlTime": "2026-12-11T18:16:21Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=282",
@@ -278,9 +278,10 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/privacy",
    "userCanonical": "https://aiuniversitybd.com/privacy",
-   "lastCrawlTime": "2026-12-04T10:45:18Z",
+   "lastCrawlTime": "2026-12-11T18:38:32Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/learn?c=ssc-english-1&l=se1-c15-4",
     "https://aiuniversitybd.com/academy?book=ssc-math&p=195",
     "https://aiuniversitybd.com/"
    ]
@@ -294,7 +295,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/delete-account",
    "userCanonical": "https://aiuniversitybd.com/delete-account",
-   "lastCrawlTime": "2026-11-07T09:15:58Z",
+   "lastCrawlTime": "2026-12-11T15:19:17Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/delete-account"
@@ -312,6 +313,8 @@
    "lastCrawlTime": "2026-12-10T03:00:28Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=c6-career",
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=128&from=boighor",
     "https://aiuniversitybd.com/blog/category/computer?page=1",
     "https://www.aiuniversitybd.com/app"
    ]
@@ -345,6 +348,7 @@
    "lastCrawlTime": "2026-12-04T14:20:47Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-math&p=157&from=boighor",
     "https://www.aiuniversitybd.com/verify",
     "https://aiuniversitybd.com/course/mobile-repair"
    ]
@@ -397,6 +401,40 @@
    "referringUrls": null
   },
   {
+   "url": "https://aiuniversitybd.com/affiliate",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/affiliate",
+   "userCanonical": "https://aiuniversitybd.com/affiliate",
+   "lastCrawlTime": "2026-12-11T01:30:20Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=141&from=boighor",
+    "https://aiuniversitybd.com/academy?book=c6-math",
+    "https://aiuniversitybd.com/?from=AppAgg.com&utm_campaign=AppAgg.com&utm_medium=referral&utm_source=AppAgg.com"
+   ]
+  },
+  {
+   "url": "https://aiuniversitybd.com/school-partner",
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/school-partner",
+   "userCanonical": "https://aiuniversitybd.com/school-partner",
+   "lastCrawlTime": "2026-12-11T13:17:15Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=c7-math",
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=228&from=boighor",
+    "https://aiuniversitybd.com/subscription?course=ielts-prep"
+   ]
+  },
+  {
    "url": "https://aiuniversitybd.com/gds-lab",
    "verdict": "PASS",
    "coverageState": "Submitted and indexed",
@@ -408,6 +446,8 @@
    "lastCrawlTime": "2026-12-10T02:51:29Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=101&from=boighor",
+    "https://aiuniversitybd.com/academy?book=ssc-higher-math&from=boighor",
     "https://aiuniversitybd.com/blog/category/computer?page=1",
     "https://www.aiuniversitybd.com/gds-lab",
     "https://www.aiuniversitybd.com/gds-lab?demo=1"
@@ -422,7 +462,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/computer-basics",
    "userCanonical": "https://aiuniversitybd.com/course/computer-basics",
-   "lastCrawlTime": "2026-12-05T15:45:41Z",
+   "lastCrawlTime": "2026-12-11T18:18:20Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/computer-basics",
@@ -438,7 +478,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/ai-for-everyone",
    "userCanonical": "https://aiuniversitybd.com/course/ai-for-everyone",
-   "lastCrawlTime": "2026-12-06T08:06:21Z",
+   "lastCrawlTime": "2026-12-10T19:51:14Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/ai-for-everyone",
@@ -644,36 +684,6 @@
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/personal-branding"
-   ]
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/youtube-creator",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/youtube-creator",
-   "userCanonical": "https://aiuniversitybd.com/course/youtube-creator",
-   "lastCrawlTime": "2026-11-21T13:12:46Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://www.aiuniversitybd.com/course/youtube-creator"
-   ]
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/home-chef",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/course/home-chef",
-   "userCanonical": "https://aiuniversitybd.com/course/home-chef",
-   "lastCrawlTime": "2026-12-10T15:50:06Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://aiuniversitybd.com/sitemap.xml"
    ]
   }
  ]
