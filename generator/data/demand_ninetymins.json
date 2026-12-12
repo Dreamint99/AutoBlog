@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-10..2026-12-09, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-11..2026-12-10, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league standings",
@@ -489,7 +489,7 @@
   },
   {
    "q": "tennis us open 2026",
-   "impr": 508,
+   "impr": 509,
    "pos": 9.0,
    "src": "bing"
   },
@@ -507,7 +507,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 362,
+   "impr": 357,
    "pos": 8.0,
    "src": "bing"
   },
@@ -579,7 +579,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 77,
+   "impr": 81,
    "pos": 9.0,
    "src": "bing"
   },
@@ -746,6 +746,12 @@
    "src": "bing"
   },
   {
+   "q": "who is in the lead for la liga 2026",
+   "impr": 21,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
    "q": "world cup 2030 location",
    "impr": 20,
    "pos": 8.0,
@@ -824,13 +830,13 @@
    "src": "bing"
   },
   {
-   "q": "fifa 2026 group standings",
+   "q": "world cup 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "world cup 2026 group standings",
+   "q": "fifa 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
@@ -842,13 +848,19 @@
    "src": "bing"
   },
   {
+   "q": "international break fixtures",
+   "impr": 13,
+   "pos": 9.0,
+   "src": "bing"
+  },
+  {
    "q": "international break",
    "impr": 13,
    "pos": 9.0,
    "src": "bing"
   },
   {
-   "q": "international break fixtures",
+   "q": "most red cards in premier league",
    "impr": 13,
    "pos": 9.0,
    "src": "bing"
@@ -890,13 +902,13 @@
    "src": "bing"
   },
   {
-   "q": "bosnia and herzegovina world cup 2026",
+   "q": "switzerland world cup squad",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "switzerland world cup squad",
+   "q": "bosnia and herzegovina world cup 2026",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
@@ -953,6 +965,12 @@
    "q": "monaco vs auxerre",
    "impr": 11,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "isl match fixture 2026",
+   "impr": 10,
+   "pos": 10.0,
    "src": "bing"
   }
  ]

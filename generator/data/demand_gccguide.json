@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-10..2026-12-09, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-11..2026-12-10, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "average dubai salary",
@@ -1076,14 +1076,20 @@
   },
   {
    "q": "uae public holidays 2027",
-   "impr": 59,
+   "impr": 84,
    "pos": 9.0,
    "src": "bing"
   },
   {
    "q": "uae holidays 2027",
-   "impr": 16,
-   "pos": 8.0,
+   "impr": 28,
+   "pos": 8.4,
+   "src": "bing"
+  },
+  {
+   "q": "public holidays uae 2027",
+   "impr": 15,
+   "pos": 8.7,
    "src": "bing"
   },
   {
@@ -1093,9 +1099,15 @@
    "src": "bing"
   },
   {
-   "q": "kuwait public holidays 2027",
-   "impr": 10,
-   "pos": 9.0,
+   "q": "uae holiday 2027",
+   "impr": 14,
+   "pos": 8.4,
+   "src": "bing"
+  },
+  {
+   "q": "ramadan 2027 holidays in uae",
+   "impr": 12,
+   "pos": 8.0,
    "src": "bing"
   }
  ]
