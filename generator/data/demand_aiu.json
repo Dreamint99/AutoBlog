@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-11..2026-12-10, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-12..2026-12-11, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -39,8 +39,8 @@
   },
   {
    "q": "kochu biggani",
-   "impr": 32,
-   "pos": 9,
+   "impr": 33,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
@@ -77,6 +77,12 @@
    "q": "article a an the এর ব্যবহার",
    "impr": 22,
    "pos": 9.1,
+   "src": "gsc"
+  },
+  {
+   "q": "জাপানি ভাষা",
+   "impr": 22,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
@@ -117,14 +123,20 @@
   },
   {
    "q": "name of chennai international airport",
-   "impr": 17,
-   "pos": 14.4,
+   "impr": 18,
+   "pos": 13.8,
    "src": "gsc"
   },
   {
    "q": "san diego airport code",
    "impr": 15,
    "pos": 51.8,
+   "src": "gsc"
+  },
+  {
+   "q": "can airport code",
+   "impr": 14,
+   "pos": 75.1,
    "src": "gsc"
   },
   {
@@ -143,12 +155,6 @@
    "q": "prathomik chikitsa ki",
    "impr": 14,
    "pos": 10.8,
-   "src": "gsc"
-  },
-  {
-   "q": "can airport code",
-   "impr": 13,
-   "pos": 75.2,
    "src": "gsc"
   },
   {
@@ -242,15 +248,15 @@
    "src": "gsc"
   },
   {
-   "q": "জাপানি ভাষা",
-   "impr": 10,
-   "pos": 8.3,
-   "src": "gsc"
-  },
-  {
    "q": "tense এর গঠন",
    "impr": 10,
    "pos": 26.8,
+   "src": "gsc"
+  },
+  {
+   "q": "course phone",
+   "impr": 10,
+   "pos": 19.9,
    "src": "gsc"
   }
  ]
