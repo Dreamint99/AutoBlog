@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-12T17:24:40+00:00",
+ "checked": "2026-12-13T16:43:12+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,23 +9,23 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-12T14:09:20.048Z",
+   "lastDownloaded": "2026-12-13T11:36:45.059Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "5565",
+     "submitted": "5695",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 5565,
+ "sitemap_count": 5730,
  "byState": {
   "Submitted and indexed": 39,
   "Page with redirect": 1,
-  "Discovered - currently not indexed": 1
+  "URL is unknown to Google": 1
  },
  "urls": [
   {
@@ -55,7 +55,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/courses",
    "userCanonical": "https://aiuniversitybd.com/courses",
-   "lastCrawlTime": "2026-12-10T02:39:07Z",
+   "lastCrawlTime": "2026-12-13T14:10:34Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -246,7 +246,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/about",
    "userCanonical": "https://aiuniversitybd.com/about",
-   "lastCrawlTime": "2026-12-12T01:08:33Z",
+   "lastCrawlTime": "2026-12-12T18:18:33Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/academy?book=ssc-higher-math&p=282",
@@ -378,7 +378,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/subscription",
    "userCanonical": "https://aiuniversitybd.com/subscription",
-   "lastCrawlTime": "2026-12-09T06:07:29Z",
+   "lastCrawlTime": "2026-12-13T05:29:28Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/subscription",
@@ -566,17 +566,15 @@
   {
    "url": "https://aiuniversitybd.com/course/ai-video",
    "verdict": "NEUTRAL",
-   "coverageState": "Discovered - currently not indexed",
+   "coverageState": "URL is unknown to Google",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "googleCanonical": null,
    "userCanonical": null,
    "lastCrawlTime": null,
-   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
-   "referringUrls": [
-    "https://www.aiuniversitybd.com/course/ai-video"
-   ]
+   "crawledAs": null,
+   "referringUrls": null
   },
   {
    "url": "https://aiuniversitybd.com/course/prompt-engineering",
