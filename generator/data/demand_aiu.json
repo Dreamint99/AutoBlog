@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-12..2026-12-11, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-13..2026-12-12, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -39,8 +39,8 @@
   },
   {
    "q": "kochu biggani",
-   "impr": 33,
-   "pos": 9.0,
+   "impr": 35,
+   "pos": 9,
    "src": "gsc"
   },
   {
@@ -69,8 +69,14 @@
   },
   {
    "q": "lisbon airport code",
-   "impr": 25,
-   "pos": 61.1,
+   "impr": 26,
+   "pos": 61.0,
+   "src": "gsc"
+  },
+  {
+   "q": "জাপানি ভাষা",
+   "impr": 23,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
@@ -80,9 +86,9 @@
    "src": "gsc"
   },
   {
-   "q": "জাপানি ভাষা",
+   "q": "name of chennai international airport",
    "impr": 22,
-   "pos": 8.2,
+   "pos": 14.2,
    "src": "gsc"
   },
   {
@@ -98,15 +104,15 @@
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
-   "impr": 19,
-   "pos": 9,
+   "q": "নতুনদের জন্য ফ্রিল্যান্সিং",
+   "impr": 20,
+   "pos": 21.6,
    "src": "gsc"
   },
   {
-   "q": "নতুনদের জন্য ফ্রিল্যান্সিং",
+   "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
    "impr": 19,
-   "pos": 21.7,
+   "pos": 9,
    "src": "gsc"
   },
   {
@@ -122,9 +128,9 @@
    "src": "gsc"
   },
   {
-   "q": "name of chennai international airport",
-   "impr": 18,
-   "pos": 13.8,
+   "q": "chennai airport code",
+   "impr": 15,
+   "pos": 43.9,
    "src": "gsc"
   },
   {
@@ -158,9 +164,9 @@
    "src": "gsc"
   },
   {
-   "q": "chennai airport code",
+   "q": "san airport code",
    "impr": 13,
-   "pos": 49.5,
+   "pos": 49.7,
    "src": "gsc"
   },
   {
@@ -191,12 +197,6 @@
    "q": "goi airport code",
    "impr": 12,
    "pos": 63.1,
-   "src": "gsc"
-  },
-  {
-   "q": "san airport code",
-   "impr": 12,
-   "pos": 53.4,
    "src": "gsc"
   },
   {
@@ -236,6 +236,12 @@
    "src": "gsc"
   },
   {
+   "q": "tense এর গঠন",
+   "impr": 11,
+   "pos": 25.3,
+   "src": "gsc"
+  },
+  {
    "q": "কম্পিউটার কিভাবে শিখবো",
    "impr": 10,
    "pos": 10.4,
@@ -248,9 +254,9 @@
    "src": "gsc"
   },
   {
-   "q": "tense এর গঠন",
+   "q": "galileo gds",
    "impr": 10,
-   "pos": 26.8,
+   "pos": 8,
    "src": "gsc"
   },
   {

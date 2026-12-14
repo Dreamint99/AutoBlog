@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-12..2026-12-11, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-13..2026-12-12, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league standings",
@@ -224,6 +224,12 @@
    "src": "bingkw"
   },
   {
+   "q": "where to watch champions league",
+   "impr": 2044,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
    "q": "fifa world cup 2026 schedule",
    "impr": 1967,
    "pos": null,
@@ -308,18 +314,6 @@
    "src": "bingkw"
   },
   {
-   "q": "women's champions league",
-   "impr": 1273,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "fiba world cup 2026",
-   "impr": 1213,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
    "q": "la liga standings 2026",
    "impr": 1188,
    "pos": null,
@@ -356,20 +350,8 @@
    "src": "bingkw"
   },
   {
-   "q": "world cup games",
-   "impr": 1022,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
    "q": "champions league results",
    "impr": 1008,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "uefa women's champions league",
-   "impr": 1007,
    "pos": null,
    "src": "bingkw"
   },
@@ -394,12 +376,6 @@
   {
    "q": "afc champions league",
    "impr": 971,
-   "pos": null,
-   "src": "bingkw"
-  },
-  {
-   "q": "barcelona la liga schedule",
-   "impr": 959,
    "pos": null,
    "src": "bingkw"
   },
@@ -434,8 +410,8 @@
    "src": "bingkw"
   },
   {
-   "q": "world cup schedule",
-   "impr": 791,
+   "q": "champion league today",
+   "impr": 790,
    "pos": null,
    "src": "bingkw"
   },
@@ -458,14 +434,38 @@
    "src": "bingkw"
   },
   {
-   "q": "rvc la liga schedule",
-   "impr": 744,
+   "q": "champions league hoy",
+   "impr": 736,
    "pos": null,
    "src": "bingkw"
   },
   {
-   "q": "champions league hoy",
+   "q": "fifa u17 world cup 2026",
    "impr": 736,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
+   "q": "champions league bracket",
+   "impr": 730,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
+   "q": "champions league matches today",
+   "impr": 725,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
+   "q": "u17 world cup 2026",
+   "impr": 724,
+   "pos": null,
+   "src": "bingkw"
+  },
+  {
+   "q": "premier league soccer",
+   "impr": 701,
    "pos": null,
    "src": "bingkw"
   },
@@ -489,7 +489,7 @@
   },
   {
    "q": "tennis us open 2026",
-   "impr": 508,
+   "impr": 509,
    "pos": 9.0,
    "src": "bing"
   },
@@ -507,7 +507,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 362,
+   "impr": 357,
    "pos": 8.0,
    "src": "bing"
   },
@@ -579,7 +579,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 77,
+   "impr": 81,
    "pos": 9.0,
    "src": "bing"
   },
@@ -824,12 +824,6 @@
    "src": "bing"
   },
   {
-   "q": "isl match fixture 2026",
-   "impr": 15,
-   "pos": 9.9,
-   "src": "bing"
-  },
-  {
    "q": "premier league schedule 2026",
    "impr": 15,
    "pos": 9.0,
@@ -908,13 +902,13 @@
    "src": "bing"
   },
   {
-   "q": "bosnia and herzegovina world cup 2026",
+   "q": "switzerland world cup squad",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "switzerland world cup squad",
+   "q": "bosnia and herzegovina world cup 2026",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
@@ -962,15 +956,21 @@
    "src": "bing"
   },
   {
+   "q": "paris saint-germain vs as roma",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
    "q": "monaco vs auxerre",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "paris saint-germain vs as roma",
-   "impr": 11,
-   "pos": 8.0,
+   "q": "isl match fixture 2026",
+   "impr": 10,
+   "pos": 10.0,
    "src": "bing"
   }
  ]

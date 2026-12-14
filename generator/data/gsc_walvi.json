@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-12..2026-12-11",
+ "source": "Search Console API 2026-09-13..2026-12-12",
  "pages": [
   {
    "url": "https://visapoint.net/visa-check/romania",
@@ -246,7 +246,7 @@
   },
   {
    "url": "https://visapoint.net/passport-index",
-   "impressions": 133,
+   "impressions": 134,
    "clicks": 1,
    "queries": [
     [
@@ -262,16 +262,16 @@
      32.1
     ],
     [
+     "index passport",
+     6,
+     0,
+     40.7
+    ],
+    [
      "index visa",
      6,
      0,
      26.8
-    ],
-    [
-     "index passport",
-     5,
-     0,
-     38.8
     ],
     [
      "passport ranking",
@@ -322,12 +322,12 @@
      10.5
     ]
    ],
-   "position": 36.5,
+   "position": 36.6,
    "ctr": 0.0075
   },
   {
    "url": "https://visapoint.net/",
-   "impressions": 132,
+   "impressions": 133,
    "clicks": 4,
    "queries": [
     [
@@ -403,8 +403,8 @@
      51
     ]
    ],
-   "position": 27.2,
-   "ctr": 0.0303
+   "position": 27.4,
+   "ctr": 0.0301
   },
   {
    "url": "https://visapoint.net/visa-check/moldova",
@@ -3168,6 +3168,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/countries/hungary",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [
+    [
+     "daily commuting and travel reimbursement hungary",
+     4,
+     0,
+     83.2
+    ],
+    [
+     "minimum wage hungary",
+     4,
+     0,
+     76.8
+    ]
+   ],
+   "position": 80.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/how-to-spot-fake-european-job-offers-scam-checklist-for-work",
    "impressions": 8,
    "clicks": 0,
@@ -3235,27 +3256,6 @@
    "clicks": 0,
    "queries": [],
    "position": 6.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/countries/hungary",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "daily commuting and travel reimbursement hungary",
-     4,
-     0,
-     83.2
-    ],
-    [
-     "minimum wage hungary",
-     3,
-     0,
-     76
-    ]
-   ],
-   "position": 80.1,
    "ctr": 0.0
   },
   {
@@ -4154,6 +4154,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/top-10-safest-countries-in-the-world-2026",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "safest country in world 2026",
+     1,
+     0,
+     83
+    ],
+    [
+     "top 10 safest countries in the world",
+     1,
+     0,
+     39
+    ],
+    [
+     "world safest country list 2026",
+     1,
+     0,
+     84
+    ]
+   ],
+   "position": 74.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/truck-driver-salary-romania-2026-real-net-pay-savings",
    "impressions": 4,
    "clicks": 0,
@@ -4838,21 +4865,6 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/top-10-safest-countries-in-the-world-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "top 10 safest countries in the world",
-     1,
-     0,
-     39
-    ]
-   ],
-   "position": 65.0,
    "ctr": 0.0
   },
   {
