@@ -1,15 +1,15 @@
 {
- "accessed": "2026-12-07",
+ "accessed": "2026-12-14",
  "source": "https://raims.oep.gov.bd/agencies",
  "source_note": "RAIMS (Recruiting Agency Information Management System) of BMET, public table.",
  "status_counts": {
-  "Expired": 261,
-  "Active": 2203,
+  "Expired": 258,
+  "Active": 2205,
   "Cancelled": 235,
   "Suspended": 147,
-  "Server Locked": 15
+  "Server Locked": 18
  },
- "count": 2861,
+ "count": 2863,
  "agencies": [
   {
    "rl": "RL2058",
@@ -877,8 +877,8 @@
    "address": "65, Islam Tower, Nayapaltan, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01766793040",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-10-28",
+   "status": "Active",
+   "expiry": "2029-10-29",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -898,7 +898,7 @@
    "phone": "01911380891",
    "email": "",
    "status": "Active",
-   "expiry": "2026-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -3364,7 +3364,7 @@
   {
    "rl": "RL1984",
    "name": "AZ ZAHRA INTERNATIONAL",
-   "address": "36, 0, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
+   "address": "67/1, 68, 70, 70/3, Palton China Town, Room No- E-7/5, dhaka-1000, nayapaltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01772771917",
    "email": "",
    "status": "Active",
@@ -4847,7 +4847,7 @@
    "address": "Shikder Plaza (4th Floor), H#79,B#M1,Chairman Bari,Banani,Dhaka-1213, , Amtali, Davidhar, Comilla, Chattagram, Bangladesh",
    "phone": "+8801718056501",
    "email": "",
-   "status": "Expired",
+   "status": "Server Locked",
    "expiry": "2026-03-15",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -4998,7 +4998,7 @@
    "phone": "+8802222280108",
    "email": "",
    "status": "Active",
-   "expiry": "2026-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -6822,6 +6822,16 @@
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
+   "rl": "RL2989",
+   "name": "FANTASTIC JOB INTERNATIONAL",
+   "address": "67/A, 6th Floor, Bashar Tower, Agrabad, Chattogram, Chattogram GPO, Chattogram Sadar, Chattogram, Chattagram, Bangladesh",
+   "phone": "01626814193",
+   "email": "",
+   "status": "Active",
+   "expiry": "2029-03-08",
+   "source": "https://raims.oep.gov.bd/agencies"
+  },
+  {
    "rl": "RL2814",
    "name": "FANTASTIC OVERSEAS",
    "address": "JOMIDAR PALACE ROOM NO, C8 INNER CIRCULAR ROOD, 291 FOKIRAPOOL MOTIJHEEL, GPO-1000, Motijheel, Dhaka, Dhaka, Bangladesh",
@@ -7357,7 +7367,7 @@
    "address": "66/1, 66/1, Vip Road, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01731666479",
    "email": "",
-   "status": "Active",
+   "status": "Expired",
    "expiry": "2026-12-07",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -8679,6 +8689,16 @@
    "email": "",
    "status": "Active",
    "expiry": "2027-11-16",
+   "source": "https://raims.oep.gov.bd/agencies"
+  },
+  {
+   "rl": "RL2988",
+   "name": "IFS RECRUITING AGENCY",
+   "address": "56(5th)Floor, Bhashani Goli,Shantinagar, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
+   "phone": "01718082236",
+   "email": "",
+   "status": "Active",
+   "expiry": "2029-03-08",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -10357,7 +10377,7 @@
    "address": "292, 292 Inner Circular Road, DilkushaTSO, Motijheel, Dhaka, Dhaka, Bangladesh",
    "phone": "41070230",
    "email": "",
-   "status": "Active",
+   "status": "Expired",
    "expiry": "2026-12-13",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -10547,8 +10567,8 @@
    "address": "66/1, Nayapaltan, 11/B, Sky View, VIP Road, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01718044718",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-10-12",
+   "status": "Active",
+   "expiry": "2029-10-12",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -11543,7 +11563,7 @@
   },
   {
    "rl": "RL0589",
-   "name": "M/S FALAH INTERNATIONAL",
+   "name": "M/S FALAH INTERNATIONAL PVT. LTD.",
    "address": "Aziz Co-Operative Market(1st Floor), Shaheed Syed Nazrul Islam Sarani,Bijoynagor, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01711642251",
    "email": "",
@@ -11667,7 +11687,7 @@
    "address": "116-117, Dit Ext. Road, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01716274906",
    "email": "",
-   "status": "Active",
+   "status": "Server Locked",
    "expiry": "2029-01-09",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -11757,7 +11777,7 @@
    "address": "H-81(3rd FLOOR) BIR UTTAM JIAUR RAHMAN SHARAK BLOCK-G BANANI , DHAKA-1213, , Amtali, Davidhar, Comilla, Chattagram, Bangladesh",
    "phone": "01766435511, 01976435511",
    "email": "",
-   "status": "Active",
+   "status": "Expired",
    "expiry": "2026-12-07",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -14698,7 +14718,7 @@
    "phone": "9336796",
    "email": "",
    "status": "Suspended",
-   "expiry": "2013-12-31",
+   "expiry": "2019-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -14745,7 +14765,7 @@
    "rl": "RL1290",
    "name": "M/S. Dream Visa International",
    "address": "Navana Rahim Ardent, Suit No- D 3, 3rd Floor,, 185 Shahid Najrul Islam Soroni, Ramna, Ramna, Dhaka, Dhaka, Bangladesh",
-   "phone": "01713289235",
+   "phone": "01711924530",
    "email": "",
    "status": "Active",
    "expiry": "2027-11-25",
@@ -15527,7 +15547,7 @@
    "address": "292, Inner Circular Road, Shatabdi Center ( 13th Floor) Suit#13/B, Fokirapool, DilkushaTSO, Motijheel, Dhaka, Dhaka, Bangladesh",
    "phone": "+88027194947",
    "email": "",
-   "status": "Active",
+   "status": "Server Locked",
    "expiry": "2026-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -17387,8 +17407,8 @@
    "address": "House No-54, Road No-11, Block-C, Bir Uttam Khademul Basher Road, Banani C/A, Dhaka-1213, , Amtali, Davidhar, Comilla, Chattagram, Bangladesh",
    "phone": "+88 01717-655424, +88 01919-655424",
    "email": "",
-   "status": "Expired",
-   "expiry": "2025-12-31",
+   "status": "Active",
+   "expiry": "2028-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -19247,8 +19267,8 @@
    "address": "36, PURANA PALTAN LANE, ROKEYA MANSION, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01329722632",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-11-26",
+   "status": "Active",
+   "expiry": "2029-11-26",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -19648,7 +19668,7 @@
    "phone": "48114094",
    "email": "",
    "status": "Active",
-   "expiry": "2031-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -20848,7 +20868,7 @@
    "phone": "01841666993",
    "email": "",
    "status": "Active",
-   "expiry": "2026-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -21757,8 +21777,8 @@
    "address": "37/2, PURANA PALTAN, BOX CULVERT ROAD, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01997833310",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-10-18",
+   "status": "Active",
+   "expiry": "2029-10-18",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -22895,7 +22915,7 @@
    "rl": "RL0343",
    "name": "RAFIQ AND SONS INTERNATIONAL",
    "address": "Paltan Chaina Town 6the Floor Room no 7/10,, 67/1, Nayapaltan,, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
-   "phone": "01779394248",
+   "phone": "01817023247",
    "email": "",
    "status": "Active",
    "expiry": "2028-12-31",
@@ -24887,7 +24907,7 @@
    "address": "70/C, PURANA PALTAN LINE.VIP ROAD, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01841162519",
    "email": "",
-   "status": "Active",
+   "status": "Expired",
    "expiry": "2026-12-11",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -25654,7 +25674,7 @@
   {
    "rl": "RL2460",
    "name": "SWISSLINE OVERSEAS LTD.",
-   "address": "ROAD NO-17, HOUSE NO-21, BLOCK-C, FLAT B-2, BANANI DHAKA-1213, , Amtali, Davidhar, Comilla, Chattagram, Bangladesh",
+   "address": "HOUSE NO-21, BLOCK-C, FLAT B-2, BANANI DHAKA-1213, Road 17, Banani TSO, Banani, Dhaka, Dhaka, Bangladesh",
    "phone": "01302609581",
    "email": "",
    "status": "Active",
@@ -25997,8 +26017,8 @@
    "address": "15, 07, Uttara Model TwonTSO, Uttara, Dhaka, Dhaka, Bangladesh",
    "phone": "01787764055",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-11-23",
+   "status": "Active",
+   "expiry": "2029-11-23",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -26294,7 +26314,7 @@
   {
    "rl": "RL2404",
    "name": "TAJKIA OVERSEAS",
-   "address": "67/1, 67/1, CHINA TOWN (8TH FLOOR), ROOM NO # 9/13, NAYAPALTAN, DHAKA-1000., dhaka-1000, nayapaltan, Dhaka, Dhaka, Bangladesh",
+   "address": "CHINA TOWN, 67/1, NAYAPALTAN, (9TH FLOOR), WEST BUILDING, ROOM - 10/10, NAYAPALTAN, dhaka-1000, nayapaltan, Dhaka, Dhaka, Bangladesh",
    "phone": "01710937083",
    "email": "",
    "status": "Active",
@@ -26464,8 +26484,8 @@
   {
    "rl": "RL2013",
    "name": "TASNIM ENTERPRISE",
-   "address": "R.K Complex (2nd Floor),, M Saifur Road,Moulvibazar, Moulvibazar Sadar, Moulvibazar Sadar, Moulvibazar, Sylhet, Bangladesh",
-   "phone": "+88086163719",
+   "address": "501, 4th Floor, Rangmohal Tower, Bandor Bazar, Sylhe Sadar, Sylhet Sadar, Sylhet, Sylhet, Bangladesh",
+   "phone": "01726080047",
    "email": "",
    "status": "Active",
    "expiry": "2028-03-22",
