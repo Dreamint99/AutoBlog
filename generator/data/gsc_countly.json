@@ -1,9 +1,9 @@
 {
- "source": "Search Console API 2026-09-13..2026-12-12",
+ "source": "Search Console API 2026-09-14..2026-12-13",
  "pages": [
   {
    "url": "https://countly.net/",
-   "impressions": 133,
+   "impressions": 130,
    "clicks": 2,
    "queries": [
     [
@@ -43,8 +43,8 @@
      39
     ]
    ],
-   "position": 12.4,
-   "ctr": 0.015
+   "position": 12.5,
+   "ctr": 0.0154
   },
   {
    "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-7a5b",
@@ -84,7 +84,7 @@
   },
   {
    "url": "https://countly.net/crypto",
-   "impressions": 40,
+   "impressions": 38,
    "clicks": 0,
    "queries": [
     [
@@ -101,15 +101,9 @@
     ],
     [
      "crypto market data",
-     3,
+     2,
      0,
-     99.7
-    ],
-    [
-     "live crypto market",
-     3,
-     0,
-     86
+     100
     ],
     [
      "crypto market live",
@@ -122,6 +116,12 @@
      2,
      0,
      3
+    ],
+    [
+     "live crypto market",
+     2,
+     0,
+     86
     ],
     [
      "crypto count",
@@ -154,7 +154,7 @@
      2
     ]
    ],
-   "position": 44.9,
+   "position": 42.4,
    "ctr": 0.0
   },
   {
@@ -278,21 +278,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-21-richest-people-in-greece-2026",
-   "impressions": 21,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     1,
-     0,
-     26
-    ]
-   ],
-   "position": 8.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/currency-converter",
    "impressions": 20,
    "clicks": 0,
@@ -329,6 +314,21 @@
     ]
    ],
    "position": 18.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-21-richest-people-in-greece-2026",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     26
+    ]
+   ],
+   "position": 8.5,
    "ctr": 0.0
   },
   {
@@ -389,21 +389,6 @@
     ]
    ],
    "position": 18.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-25-richest-people-in-bangladesh-2026-estimated-net-worth",
-   "impressions": 18,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     58
-    ]
-   ],
-   "position": 15.9,
    "ctr": 0.0
   },
   {
@@ -554,6 +539,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/top-25-richest-people-in-bangladesh-2026-estimated-net-worth",
+   "impressions": 14,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     58
+    ]
+   ],
+   "position": 17.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/ai-companies-by-revenue-2026-who-earns-the-most",
    "impressions": 13,
    "clicks": 0,
@@ -587,27 +587,6 @@
     ]
    ],
    "position": 23.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-roblox-users-are-there-in-2026-global-by-country",
-   "impressions": 12,
-   "clicks": 0,
-   "queries": [
-    [
-     "roblox dau",
-     1,
-     0,
-     23
-    ],
-    [
-     "site:countly.net",
-     1,
-     0,
-     77
-    ]
-   ],
-   "position": 11.2,
    "ctr": 0.0
   },
   {
@@ -734,6 +713,27 @@
     ]
    ],
    "position": 8.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-roblox-users-are-there-in-2026-global-by-country",
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    [
+     "roblox dau",
+     1,
+     0,
+     23
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     77
+    ]
+   ],
+   "position": 14.4,
    "ctr": 0.0
   },
   {
@@ -901,21 +901,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-colombia-2026-billionaires-net-worth",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     30.5
-    ]
-   ],
-   "position": 15.9,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/richest-people-in-hungary-2026-billionaires-net-worth",
    "impressions": 7,
    "clicks": 0,
@@ -1054,6 +1039,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/richest-people-in-colombia-2026-billionaires-net-worth",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     30.5
+    ]
+   ],
+   "position": 18.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/richest-people-in-vietnam-2026-billionaires-net-worth",
    "impressions": 6,
    "clicks": 0,
@@ -1069,21 +1069,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-41-richest-people-in-israel-2026",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     12
-    ]
-   ],
-   "position": 11.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/topic/social-media",
    "impressions": 6,
    "clicks": 0,
@@ -1096,21 +1081,6 @@
     ]
    ],
    "position": 11.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/best-hospitals-in-dubai-2026-top-10-ranked-compared",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     55
-    ]
-   ],
-   "position": 44.4,
    "ctr": 0.0
   },
   {
@@ -1152,21 +1122,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-austria-2026-billionaires-net-worth",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     32.5
-    ]
-   ],
-   "position": 20.2,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/richest-people-in-morocco-2026-billionaires-net-worth",
    "impressions": 5,
    "clicks": 0,
@@ -1179,21 +1134,6 @@
     ]
    ],
    "position": 46.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/richest-people-in-nigeria-2026-billionaires-net-worth",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     45.5
-    ]
-   ],
-   "position": 37.4,
    "ctr": 0.0
   },
   {
@@ -1287,6 +1227,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/best-hospitals-in-dubai-2026-top-10-ranked-compared",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     55
+    ]
+   ],
+   "position": 54.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/fastest-growing-companies-2026-top-revenue-growth-leaders",
    "impressions": 4,
    "clicks": 0,
@@ -1368,18 +1323,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-finland-2026-billionaires-net-worth",
+   "url": "https://countly.net/richest-people-in-nigeria-2026-billionaires-net-worth",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     1,
+     2,
      0,
-     35
+     45.5
     ]
    ],
-   "position": 22.5,
+   "position": 46.2,
    "ctr": 0.0
   },
   {
@@ -1476,6 +1431,21 @@
     ]
    ],
    "position": 16.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-41-richest-people-in-israel-2026",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     12
+    ]
+   ],
+   "position": 12.2,
    "ctr": 0.0
   },
   {
@@ -1586,6 +1556,21 @@
     ]
    ],
    "position": 34.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-austria-2026-billionaires-net-worth",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     32.5
+    ]
+   ],
+   "position": 33.0,
    "ctr": 0.0
   },
   {
@@ -1788,6 +1773,21 @@
     ]
    ],
    "position": 30.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-finland-2026-billionaires-net-worth",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     35
+    ]
+   ],
+   "position": 36.0,
    "ctr": 0.0
   },
   {

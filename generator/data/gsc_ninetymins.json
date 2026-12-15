@@ -1,10 +1,10 @@
 {
- "source": "Search Console API 2026-09-13..2026-12-12",
+ "source": "Search Console API 2026-09-14..2026-12-13",
  "pages": [
   {
    "url": "https://ninetymins.com/",
-   "impressions": 39,
-   "clicks": 7,
+   "impressions": 40,
+   "clicks": 8,
    "queries": [
     [
      "ninetymins.com",
@@ -25,8 +25,8 @@
      18
     ]
    ],
-   "position": 17.2,
-   "ctr": 0.1795
+   "position": 16.8,
+   "ctr": 0.2
   },
   {
    "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
@@ -72,6 +72,21 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/fifa-friendly",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "international friendly fifa",
+     1,
+     0,
+     74
+    ]
+   ],
+   "position": 74.0,
    "ctr": 0.0
   },
   {

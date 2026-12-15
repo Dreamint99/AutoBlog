@@ -1,14 +1,14 @@
 {
- "source": "Search Console API 2026-09-13..2026-12-12",
+ "source": "Search Console API 2026-09-14..2026-12-13",
  "pages": [
   {
    "url": "https://aiuniversitybd.com/airport/orf",
-   "impressions": 38816,
+   "impressions": 42274,
    "clicks": 2,
    "queries": [
     [
      "orf",
-     38359,
+     41801,
      0,
      4.8
     ],
@@ -55,6 +55,12 @@
      56
     ],
     [
+     "code for norfolk international airport",
+     1,
+     0,
+     4
+    ],
+    [
      "orf iata code",
      1,
      0,
@@ -71,20 +77,14 @@
      1,
      0,
      5
-    ],
-    [
-     "where is orf",
-     1,
-     0,
-     95
     ]
    ],
    "position": 4.8,
-   "ctr": 0.0001
+   "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/blog/prothomik-chikitsa-kake-bole",
-   "impressions": 1600,
+   "impressions": 1601,
    "clicks": 13,
    "queries": [
     [
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/computer-parts-bangla",
-   "impressions": 1048,
+   "impressions": 1052,
    "clicks": 4,
    "queries": [
     [
@@ -246,16 +246,29 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/computer-basics-for-beginners-bangla",
-   "impressions": 780,
+   "impressions": 786,
    "clicks": 3,
-   "queries": [],
+   "queries": [
+    [
+     "কম্পিউটার চালু ও বন্ধ করার নিয়ম",
+     1,
+     0,
+     11
+    ],
+    [
+     "কিভাবে চালু করব?",
+     1,
+     0,
+     11
+    ]
+   ],
    "position": 6.0,
    "ctr": 0.0038
   },
   {
    "url": "https://aiuniversitybd.com/",
-   "impressions": 733,
-   "clicks": 66,
+   "impressions": 740,
+   "clicks": 68,
    "queries": [
     [
      "ai university",
@@ -331,7 +344,7 @@
     ]
    ],
    "position": 5.9,
-   "ctr": 0.09
+   "ctr": 0.0919
   },
   {
    "url": "https://aiuniversitybd.com/blog/bishadhor-sap-chenar-upay",
@@ -416,7 +429,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/computer-course-learning-guide",
-   "impressions": 602,
+   "impressions": 603,
    "clicks": 8,
    "queries": [
     [
@@ -497,14 +510,14 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/fish-feeding-management-rules",
-   "impressions": 591,
+   "impressions": 593,
    "clicks": 7,
    "queries": [
     [
      "মাছ কখন খাবার গ্রহণ করে",
-     42,
+     44,
      0,
-     9.8
+     9.7
     ],
     [
      "মাছের খাবার দেওয়ার নিয়ম",
@@ -541,60 +554,15 @@
    "ctr": 0.0118
   },
   {
-   "url": "https://aiuniversitybd.com/blog/email-account-opening-rules-bangla",
-   "impressions": 490,
-   "clicks": 2,
-   "queries": [
-    [
-     "ইমেইল ঠিকানা খোলার পদ্ধতি ধারাবাহিকভাবে লেখ",
-     25,
-     0,
-     6.4
-    ],
-    [
-     "ইমেইল খোলার ব্যাপারে সতর্কতা জরুরি কেন",
-     5,
-     0,
-     12
-    ],
-    [
-     "ইমেইল খোলার পদ্ধতি বর্ণনা করো",
-     4,
-     0,
-     8
-    ],
-    [
-     "ই মেইল ঠিকানা খোলার পদ্ধতি",
-     2,
-     0,
-     9.5
-    ],
-    [
-     "ইমেইল খোলার ধাপসমূহ",
-     2,
-     0,
-     5.5
-    ],
-    [
-     "ইমেইল ঠিকানা খুলতে প্রথমে কোন কাজটি করতে হয়",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 7.6,
-   "ctr": 0.0041
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/sdf",
-   "impressions": 481,
+   "impressions": 516,
    "clicks": 0,
    "queries": [
     [
      "sdf",
-     422,
+     454,
      0,
-     9.5
+     9.4
     ],
     [
      "why is louisville airport called sdf?",
@@ -645,43 +613,88 @@
      29.5
     ],
     [
-     "where is sdf airport?",
+     "what airport is sdf",
      2,
-     0,
-     2.5
-    ],
-    [
-     "\"sdf\"",
-     1,
      0,
      2
     ],
     [
-     "airport code for louisville ky",
-     1,
+     "what does sdf stand for airport",
+     2,
      0,
-     1
+     41.5
+    ],
+    [
+     "where is sdf airport?",
+     2,
+     0,
+     2.5
     ]
    ],
    "position": 10.4,
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/email-account-opening-rules-bangla",
+   "impressions": 496,
+   "clicks": 3,
+   "queries": [
+    [
+     "ইমেইল ঠিকানা খোলার পদ্ধতি ধারাবাহিকভাবে লেখ",
+     25,
+     0,
+     6.4
+    ],
+    [
+     "ইমেইল খোলার ব্যাপারে সতর্কতা জরুরি কেন",
+     5,
+     0,
+     12
+    ],
+    [
+     "ইমেইল খোলার পদ্ধতি বর্ণনা করো",
+     4,
+     0,
+     8
+    ],
+    [
+     "ই মেইল ঠিকানা খোলার পদ্ধতি",
+     2,
+     0,
+     9.5
+    ],
+    [
+     "ইমেইল খোলার ধাপসমূহ",
+     2,
+     0,
+     5.5
+    ],
+    [
+     "ইমেইল ঠিকানা খুলতে প্রথমে কোন কাজটি করতে হয়",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 7.6,
+   "ctr": 0.006
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/ms-excel-shekhar-niyom",
-   "impressions": 451,
+   "impressions": 469,
    "clicks": 8,
    "queries": [
+    [
+     "এক্সেল এর শুরু থেকে শেষ",
+     106,
+     4,
+     7.1
+    ],
     [
      "এক্সেল এর কাজ ও শেখার নিয়ম",
      102,
      0,
      9.2
-    ],
-    [
-     "এক্সেল এর শুরু থেকে শেষ",
-     97,
-     4,
-     7.1
     ],
     [
      "মাইক্রোসফট এক্সেল নতুন ফাইল খোলা",
@@ -739,11 +752,92 @@
     ]
    ],
    "position": 7.5,
-   "ctr": 0.0177
+   "ctr": 0.0171
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport",
+   "impressions": 422,
+   "clicks": 1,
+   "queries": [
+    [
+     "vellore airport code",
+     15,
+     0,
+     5.9
+    ],
+    [
+     "has airport code",
+     10,
+     0,
+     5.6
+    ],
+    [
+     "hamad international airport code",
+     8,
+     0,
+     5.2
+    ],
+    [
+     "barisal airport code",
+     7,
+     0,
+     4
+    ],
+    [
+     "otp airport code",
+     6,
+     0,
+     4.2
+    ],
+    [
+     "chinggis khaan international airport code",
+     5,
+     0,
+     3.8
+    ],
+    [
+     "alkasim airport code",
+     4,
+     0,
+     7.5
+    ],
+    [
+     "cox bazar airport code",
+     4,
+     0,
+     4.2
+    ],
+    [
+     "gautam buddha international airport code",
+     3,
+     0,
+     6
+    ],
+    [
+     "jessore airport code",
+     3,
+     0,
+     26.3
+    ],
+    [
+     "king abdulaziz international airport code",
+     3,
+     0,
+     2.7
+    ],
+    [
+     "los angeles international airport code",
+     3,
+     0,
+     5
+    ]
+   ],
+   "position": 11.9,
+   "ctr": 0.0024
   },
   {
    "url": "https://aiuniversitybd.com/blog/prompt-writing-rules-bangla",
-   "impressions": 418,
+   "impressions": 421,
    "clicks": 7,
    "queries": [
     [
@@ -763,6 +857,12 @@
      1,
      0,
      10
+    ],
+    [
+     "prompt meaning in bengali",
+     1,
+     0,
+     54
     ],
     [
      "prompt এর বাংলা অর্থ কি",
@@ -795,93 +895,12 @@
      10
     ]
    ],
-   "position": 6.7,
-   "ctr": 0.0167
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport",
-   "impressions": 403,
-   "clicks": 1,
-   "queries": [
-    [
-     "vellore airport code",
-     15,
-     0,
-     5.9
-    ],
-    [
-     "has airport code",
-     9,
-     0,
-     5.3
-    ],
-    [
-     "hamad international airport code",
-     7,
-     0,
-     5.4
-    ],
-    [
-     "otp airport code",
-     6,
-     0,
-     4.2
-    ],
-    [
-     "chinggis khaan international airport code",
-     5,
-     0,
-     3.8
-    ],
-    [
-     "alkasim airport code",
-     4,
-     0,
-     7.5
-    ],
-    [
-     "cox bazar airport code",
-     4,
-     0,
-     4.2
-    ],
-    [
-     "barisal airport code",
-     3,
-     0,
-     4
-    ],
-    [
-     "gautam buddha international airport code",
-     3,
-     0,
-     6
-    ],
-    [
-     "king abdulaziz international airport code",
-     3,
-     0,
-     2.7
-    ],
-    [
-     "los angeles international airport code",
-     3,
-     0,
-     5
-    ],
-    [
-     "saw airport code",
-     3,
-     0,
-     5.3
-    ]
-   ],
-   "position": 12.2,
-   "ctr": 0.0025
+   "position": 6.8,
+   "ctr": 0.0166
   },
   {
    "url": "https://aiuniversitybd.com/app",
-   "impressions": 383,
+   "impressions": 392,
    "clicks": 3,
    "queries": [
     [
@@ -957,8 +976,8 @@
      4
     ]
    ],
-   "position": 5.0,
-   "ctr": 0.0078
+   "position": 5.1,
+   "ctr": 0.0077
   },
   {
    "url": "https://aiuniversitybd.com/help",
@@ -1043,7 +1062,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/hardware-software-difference-bangla",
-   "impressions": 360,
+   "impressions": 363,
    "clicks": 4,
    "queries": [
     [
@@ -1120,11 +1139,11 @@
     ]
    ],
    "position": 7.6,
-   "ctr": 0.0111
+   "ctr": 0.011
   },
   {
    "url": "https://aiuniversitybd.com/blog/article-a-an-the-rules-bangla",
-   "impressions": 330,
+   "impressions": 337,
    "clicks": 3,
    "queries": [
     [
@@ -1201,7 +1220,7 @@
     ]
    ],
    "position": 9.3,
-   "ctr": 0.0091
+   "ctr": 0.0089
   },
   {
    "url": "https://aiuniversitybd.com/blog/ai-image-creation-guide-bangla",
@@ -1219,8 +1238,89 @@
    "ctr": 0.0094
   },
   {
+   "url": "https://aiuniversitybd.com/course/mobile-repair",
+   "impressions": 315,
+   "clicks": 1,
+   "queries": [
+    [
+     "phone course",
+     127,
+     0,
+     7.4
+    ],
+    [
+     "course phone",
+     10,
+     0,
+     19.9
+    ],
+    [
+     "meaning course phone",
+     7,
+     0,
+     6
+    ],
+    [
+     "phone insurance course",
+     7,
+     0,
+     6.3
+    ],
+    [
+     "fix phone course",
+     6,
+     0,
+     4
+    ],
+    [
+     "learn phone loan",
+     6,
+     0,
+     8
+    ],
+    [
+     "phone course market",
+     6,
+     0,
+     3.3
+    ],
+    [
+     "phone fix course",
+     6,
+     0,
+     4.7
+    ],
+    [
+     "course me phone",
+     5,
+     0,
+     6.4
+    ],
+    [
+     "course phone me",
+     5,
+     0,
+     7
+    ],
+    [
+     "how course phone",
+     5,
+     0,
+     1
+    ],
+    [
+     "course phone to",
+     4,
+     0,
+     2.2
+    ]
+   ],
+   "position": 7.4,
+   "ctr": 0.0032
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/tense-koto-prokar-o-ki-ki",
-   "impressions": 309,
+   "impressions": 311,
    "clicks": 5,
    "queries": [
     [
@@ -1297,92 +1397,11 @@
     ]
    ],
    "position": 10.2,
-   "ctr": 0.0162
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/mobile-repair",
-   "impressions": 308,
-   "clicks": 1,
-   "queries": [
-    [
-     "phone course",
-     122,
-     0,
-     7.5
-    ],
-    [
-     "course phone",
-     10,
-     0,
-     19.9
-    ],
-    [
-     "meaning course phone",
-     7,
-     0,
-     6
-    ],
-    [
-     "phone insurance course",
-     7,
-     0,
-     6.3
-    ],
-    [
-     "fix phone course",
-     6,
-     0,
-     4
-    ],
-    [
-     "learn phone loan",
-     6,
-     0,
-     8
-    ],
-    [
-     "phone course market",
-     6,
-     0,
-     3.3
-    ],
-    [
-     "phone fix course",
-     6,
-     0,
-     4.7
-    ],
-    [
-     "course me phone",
-     5,
-     0,
-     6.4
-    ],
-    [
-     "course phone me",
-     5,
-     0,
-     7
-    ],
-    [
-     "how course phone",
-     5,
-     0,
-     1
-    ],
-    [
-     "course phone to",
-     4,
-     0,
-     2.2
-    ]
-   ],
-   "position": 7.3,
-   "ctr": 0.0032
+   "ctr": 0.0161
   },
   {
    "url": "https://aiuniversitybd.com/blog/biman-ticket-cancel-rules",
-   "impressions": 300,
+   "impressions": 303,
    "clicks": 1,
    "queries": [
     [
@@ -1409,12 +1428,12 @@
   },
   {
    "url": "https://aiuniversitybd.com/courses",
-   "impressions": 289,
+   "impressions": 296,
    "clicks": 0,
    "queries": [
     [
      "artificial intelligence classes near me",
-     68,
+     73,
      0,
      6.5
     ],
@@ -1485,7 +1504,7 @@
      9
     ]
    ],
-   "position": 7.8,
+   "position": 7.7,
    "ctr": 0.0
   },
   {
@@ -1546,6 +1565,33 @@
     ]
    ],
    "position": 4.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/gps",
+   "impressions": 211,
+   "clicks": 0,
+   "queries": [
+    [
+     "seymour airport",
+     207,
+     0,
+     4.5
+    ],
+    [
+     "gps airport code",
+     2,
+     0,
+     77
+    ],
+    [
+     "baltra airport code",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 5.5,
    "ctr": 0.0
   },
   {
@@ -1685,6 +1731,87 @@
    ],
    "position": 9.0,
    "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/san",
+   "impressions": 194,
+   "clicks": 1,
+   "queries": [
+    [
+     "san",
+     47,
+     0,
+     19.6
+    ],
+    [
+     "san diego airport code",
+     16,
+     0,
+     48.8
+    ],
+    [
+     "san airport code",
+     13,
+     0,
+     49.7
+    ],
+    [
+     "airport code san",
+     9,
+     0,
+     48.1
+    ],
+    [
+     "san diego international airport code",
+     9,
+     0,
+     58.3
+    ],
+    [
+     "san diego airport abbreviation",
+     6,
+     0,
+     49.2
+    ],
+    [
+     "airport code for san diego",
+     5,
+     0,
+     51.4
+    ],
+    [
+     "airport code san diego",
+     3,
+     0,
+     29.3
+    ],
+    [
+     "is san diego airport international",
+     3,
+     0,
+     6.3
+    ],
+    [
+     "name of san diego airport",
+     3,
+     0,
+     64.3
+    ],
+    [
+     "san diego airport zip code",
+     3,
+     0,
+     3.7
+    ],
+    [
+     "san diego ca airport code",
+     3,
+     0,
+     53.7
+    ]
+   ],
+   "position": 35.2,
+   "ctr": 0.0052
   },
   {
    "url": "https://aiuniversitybd.com/blog/operating-system-bangla-guide",
@@ -1843,89 +1970,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/san",
-   "impressions": 188,
-   "clicks": 1,
-   "queries": [
-    [
-     "san",
-     47,
-     0,
-     19.6
-    ],
-    [
-     "san diego airport code",
-     15,
-     0,
-     51.8
-    ],
-    [
-     "san airport code",
-     13,
-     0,
-     49.7
-    ],
-    [
-     "airport code san",
-     9,
-     0,
-     48.1
-    ],
-    [
-     "san diego international airport code",
-     9,
-     0,
-     58.3
-    ],
-    [
-     "airport code for san diego",
-     5,
-     0,
-     51.4
-    ],
-    [
-     "san diego airport abbreviation",
-     4,
-     0,
-     37.8
-    ],
-    [
-     "airport code san diego",
-     3,
-     0,
-     29.3
-    ],
-    [
-     "is san diego airport international",
-     3,
-     0,
-     6.3
-    ],
-    [
-     "name of san diego airport",
-     3,
-     0,
-     64.3
-    ],
-    [
-     "san diego airport zip code",
-     3,
-     0,
-     3.7
-    ],
-    [
-     "san diego ca airport code",
-     3,
-     0,
-     53.7
-    ]
-   ],
-   "position": 35.0,
-   "ctr": 0.0053
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/advantages-disadvantages-of-ai-bangla",
-   "impressions": 187,
+   "impressions": 188,
    "clicks": 0,
    "queries": [
     [
@@ -2023,24 +2069,81 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/gps",
+   "url": "https://aiuniversitybd.com/blog/travel-agency-work-bangla",
+   "impressions": 169,
+   "clicks": 3,
+   "queries": [
+    [
+     "ট্রাভেল এজেন্সি কি",
+     9,
+     1,
+     3.7
+    ],
+    [
+     "travel agency ki",
+     5,
+     0,
+     8.8
+    ],
+    [
+     "ট্রাভেল এজেন্সির কাজ কি",
+     4,
+     0,
+     11
+    ],
+    [
+     "ট্রাভেল এজেন্সি মানে কি",
+     3,
+     0,
+     7
+    ],
+    [
+     "travel agency meaning in bengali",
+     1,
+     0,
+     3
+    ],
+    [
+     "এটা কাজ কি",
+     1,
+     0,
+     3
+    ]
+   ],
+   "position": 6.4,
+   "ctr": 0.0178
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/russell-viper-identification-safety",
    "impressions": 165,
    "clicks": 0,
    "queries": [
     [
-     "seymour airport",
-     162,
+     "চন্দ্রবোড়া সাপের কামড়ের লক্ষণ",
+     21,
      0,
-     4.5
+     9.5
     ],
     [
-     "gps airport code",
-     2,
+     "রাসেল ভাইপার",
+     4,
      0,
-     77
+     4
+    ],
+    [
+     "কি সাপ",
+     1,
+     0,
+     6
+    ],
+    [
+     "হ্যাঁ",
+     1,
+     0,
+     3
     ]
    ],
-   "position": 5.7,
+   "position": 8.8,
    "ctr": 0.0
   },
   {
@@ -2113,83 +2216,11 @@
    "ctr": 0.0122
   },
   {
-   "url": "https://aiuniversitybd.com/blog/russell-viper-identification-safety",
-   "impressions": 164,
-   "clicks": 0,
-   "queries": [
-    [
-     "চন্দ্রবোড়া সাপের কামড়ের লক্ষণ",
-     21,
-     0,
-     9.5
-    ],
-    [
-     "রাসেল ভাইপার",
-     4,
-     0,
-     4
-    ],
-    [
-     "কি সাপ",
-     1,
-     0,
-     6
-    ],
-    [
-     "হ্যাঁ",
-     1,
-     0,
-     3
-    ]
-   ],
-   "position": 8.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/how-to-book-flight-ticket-bangla",
    "impressions": 163,
    "clicks": 3,
    "queries": [],
    "position": 7.0,
-   "ctr": 0.0184
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/travel-agency-work-bangla",
-   "impressions": 163,
-   "clicks": 3,
-   "queries": [
-    [
-     "ট্রাভেল এজেন্সি কি",
-     9,
-     1,
-     3.7
-    ],
-    [
-     "travel agency ki",
-     5,
-     0,
-     8.8
-    ],
-    [
-     "ট্রাভেল এজেন্সি মানে কি",
-     3,
-     0,
-     7
-    ],
-    [
-     "ট্রাভেল এজেন্সির কাজ কি",
-     3,
-     0,
-     11
-    ],
-    [
-     "travel agency meaning in bengali",
-     1,
-     0,
-     3
-    ]
-   ],
-   "position": 6.5,
    "ctr": 0.0184
   },
   {
@@ -2227,12 +2258,12 @@
   },
   {
    "url": "https://aiuniversitybd.com/airport/maa",
-   "impressions": 159,
+   "impressions": 162,
    "clicks": 0,
    "queries": [
     [
      "চেন্নাই এয়ারপোর্ট কোড",
-     37,
+     38,
      0,
      6.0
     ],
@@ -2303,7 +2334,7 @@
      9
     ]
    ],
-   "position": 23.9,
+   "position": 23.6,
    "ctr": 0.0
   },
   {
@@ -2419,7 +2450,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/about",
-   "impressions": 146,
+   "impressions": 147,
    "clicks": 15,
    "queries": [
     [
@@ -2442,7 +2473,7 @@
     ]
    ],
    "position": 7.1,
-   "ctr": 0.1027
+   "ctr": 0.102
   },
   {
    "url": "https://aiuniversitybd.com/airport/mdw",
@@ -2608,7 +2639,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/course/spoken-english",
-   "impressions": 116,
+   "impressions": 118,
    "clicks": 1,
    "queries": [
     [
@@ -2625,9 +2656,9 @@
     ],
     [
      "spoken english course in bangladesh",
-     1,
+     3,
      0,
-     63
+     24.3
     ],
     [
      "অনলাইন স্পোকেন ইংলিশ কোর্স ইন বাংলাদেশ",
@@ -2648,8 +2679,47 @@
      48
     ]
    ],
-   "position": 16.6,
-   "ctr": 0.0086
+   "position": 16.4,
+   "ctr": 0.0085
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/internet-ki-class-6",
+   "impressions": 118,
+   "clicks": 0,
+   "queries": [
+    [
+     "ইন্টারনেট কি class 6",
+     44,
+     0,
+     6.3
+    ],
+    [
+     "ইন্টারনেট কাকে বলে class 6",
+     8,
+     0,
+     6.2
+    ],
+    [
+     "ইন্টারনেট কি সহজ ভাষায়",
+     5,
+     0,
+     10.2
+    ],
+    [
+     "ইন্টারনেট কি",
+     1,
+     0,
+     10
+    ],
+    [
+     "ইন্টারনেট কি ব্যাখ্যা কর class 6",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 6.5,
+   "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/blog/file-and-folder-management-rules",
@@ -2682,49 +2752,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/internet-ki-class-6",
-   "impressions": 112,
-   "clicks": 0,
-   "queries": [
-    [
-     "ইন্টারনেট কি class 6",
-     44,
-     0,
-     6.3
-    ],
-    [
-     "ইন্টারনেট কাকে বলে class 6",
-     5,
-     0,
-     7
-    ],
-    [
-     "ইন্টারনেট কি সহজ ভাষায়",
-     5,
-     0,
-     10.2
-    ],
-    [
-     "ইন্টারনেট কি",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 6.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/amadeus-gds-what-is-it",
-   "impressions": 108,
-   "clicks": 5,
-   "queries": [],
-   "position": 5.8,
-   "ctr": 0.0463
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/google-gemini-ai-guide-bangla",
-   "impressions": 108,
+   "impressions": 110,
    "clicks": 0,
    "queries": [
     [
@@ -2794,16 +2823,24 @@
      35
     ]
    ],
-   "position": 13.9,
+   "position": 13.8,
    "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/blog/tense-chenar-upay-bangla",
-   "impressions": 108,
+   "impressions": 109,
    "clicks": 0,
    "queries": [],
    "position": 5.4,
    "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/amadeus-gds-what-is-it",
+   "impressions": 108,
+   "clicks": 5,
+   "queries": [],
+   "position": 5.8,
+   "ctr": 0.0463
   },
   {
    "url": "https://aiuniversitybd.com/airport/tys",
@@ -2842,6 +2879,27 @@
     ]
    ],
    "position": 7.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/bze",
+   "impressions": 102,
+   "clicks": 0,
+   "queries": [
+    [
+     "bze",
+     101,
+     0,
+     6.8
+    ],
+    [
+     "what airport is bze",
+     1,
+     0,
+     5
+    ]
+   ],
+   "position": 6.8,
    "ctr": 0.0
   },
   {
@@ -2891,7 +2949,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/vibe-coding-ki",
-   "impressions": 94,
+   "impressions": 97,
    "clicks": 0,
    "queries": [
     [
@@ -2930,14 +2988,14 @@
   },
   {
    "url": "https://aiuniversitybd.com/course/biggan-velki",
-   "impressions": 92,
+   "impressions": 95,
    "clicks": 2,
    "queries": [
     [
      "kochu biggani",
-     35,
+     37,
      0,
-     9
+     8.9
     ],
     [
      "কচু বিজ্ঞানী",
@@ -2959,11 +3017,125 @@
     ]
    ],
    "position": 6.9,
-   "ctr": 0.0217
+   "ctr": 0.0211
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/gds-ki-amadeus-sabre-travelport",
+   "impressions": 95,
+   "clicks": 1,
+   "queries": [
+    [
+     "galileo gds",
+     6,
+     0,
+     2.8
+    ],
+    [
+     "gds কি",
+     2,
+     0,
+     10.5
+    ],
+    [
+     "arti gds",
+     1,
+     0,
+     39
+    ],
+    [
+     "gds এর পূর্ণরূপ কি?",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 7.5,
+   "ctr": 0.0105
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/country/my",
+   "impressions": 95,
+   "clicks": 0,
+   "queries": [
+    [
+     "মালয়েশিয়া এয়ারপোর্ট কোড",
+     16,
+     0,
+     4.8
+    ],
+    [
+     "malaysia airport code",
+     11,
+     0,
+     75.6
+    ],
+    [
+     "code iata malaisie",
+     2,
+     0,
+     75
+    ],
+    [
+     "كود مطار ماليزيا الدولي",
+     2,
+     0,
+     51.5
+    ],
+    [
+     "মালয়েশিয়া এয়ারপোর্ট",
+     2,
+     0,
+     21.5
+    ],
+    [
+     "airport code",
+     1,
+     0,
+     2
+    ],
+    [
+     "code airport",
+     1,
+     0,
+     5
+    ],
+    [
+     "code iata aeroport malaisie",
+     1,
+     0,
+     68
+    ],
+    [
+     "iata code malaysia",
+     1,
+     0,
+     2
+    ],
+    [
+     "malaysia airport codes",
+     1,
+     0,
+     71
+    ],
+    [
+     "malaysia iata code",
+     1,
+     0,
+     74
+    ],
+    [
+     "port klang airport code",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 22.7,
+   "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/course/air-ticketing",
-   "impressions": 91,
+   "impressions": 92,
    "clicks": 7,
    "queries": [
     [
@@ -3003,41 +3175,8 @@
      1
     ]
    ],
-   "position": 5.5,
-   "ctr": 0.0769
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/gds-ki-amadeus-sabre-travelport",
-   "impressions": 91,
-   "clicks": 1,
-   "queries": [
-    [
-     "galileo gds",
-     6,
-     0,
-     2.8
-    ],
-    [
-     "gds কি",
-     2,
-     0,
-     10.5
-    ],
-    [
-     "arti gds",
-     1,
-     0,
-     39
-    ],
-    [
-     "gds এর পূর্ণরূপ কি?",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 7.7,
-   "ctr": 0.011
+   "position": 5.6,
+   "ctr": 0.0761
   },
   {
    "url": "https://aiuniversitybd.com/blog/ai-tools-types-and-uses",
@@ -3048,110 +3187,29 @@
    "ctr": 0.0225
   },
   {
-   "url": "https://aiuniversitybd.com/airport/country/my",
-   "impressions": 89,
-   "clicks": 0,
-   "queries": [
-    [
-     "মালয়েশিয়া এয়ারপোর্ট কোড",
-     14,
-     0,
-     4.7
-    ],
-    [
-     "malaysia airport code",
-     9,
-     0,
-     70.2
-    ],
-    [
-     "code iata malaisie",
-     2,
-     0,
-     75
-    ],
-    [
-     "كود مطار ماليزيا الدولي",
-     2,
-     0,
-     51.5
-    ],
-    [
-     "মালয়েশিয়া এয়ারপোর্ট",
-     2,
-     0,
-     21.5
-    ],
-    [
-     "airport code",
-     1,
-     0,
-     2
-    ],
-    [
-     "code airport",
-     1,
-     0,
-     5
-    ],
-    [
-     "code iata aeroport malaisie",
-     1,
-     0,
-     68
-    ],
-    [
-     "malaysia airport codes",
-     1,
-     0,
-     71
-    ],
-    [
-     "malaysia iata code",
-     1,
-     0,
-     74
-    ],
-    [
-     "port klang airport code",
-     1,
-     0,
-     9
-    ],
-    [
-     "كود مطار كوالالمبور",
-     1,
-     0,
-     47
-    ]
-   ],
-   "position": 21.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/english-interview-tips-bangla",
-   "impressions": 88,
+   "impressions": 89,
    "clicks": 2,
    "queries": [],
    "position": 6.8,
-   "ctr": 0.0227
+   "ctr": 0.0225
   },
   {
    "url": "https://aiuniversitybd.com/blog/iata-course-air-ticketing-bangla",
-   "impressions": 86,
+   "impressions": 88,
    "clicks": 0,
    "queries": [
+    [
+     "course ticket how",
+     3,
+     0,
+     13.3
+    ],
     [
      "travel ticket course",
      3,
      0,
      4
-    ],
-    [
-     "course ticket how",
-     2,
-     0,
-     19.5
     ],
     [
      "course ticket travel",
@@ -3190,116 +3248,12 @@
      1
     ]
    ],
-   "position": 5.6,
+   "position": 5.5,
    "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/bze",
-   "impressions": 84,
-   "clicks": 0,
-   "queries": [
-    [
-     "bze",
-     84,
-     0,
-     7.2
-    ]
-   ],
-   "position": 7.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/del",
-   "impressions": 81,
-   "clicks": 0,
-   "queries": [
-    [
-     "দিল্লি এয়ারপোর্ট কোড",
-     20,
-     0,
-     4.8
-    ],
-    [
-     "delhi airport name",
-     4,
-     0,
-     43.8
-    ],
-    [
-     "new delhi airport code",
-     3,
-     0,
-     26.7
-    ],
-    [
-     "delhi airport code",
-     2,
-     0,
-     33.5
-    ],
-    [
-     "delhi india airport code",
-     2,
-     0,
-     84
-    ],
-    [
-     "indira gandhi international airport code",
-     2,
-     0,
-     16
-    ],
-    [
-     "new delhi airport name",
-     2,
-     0,
-     42.5
-    ],
-    [
-     "airport area delhi",
-     1,
-     0,
-     86
-    ],
-    [
-     "airport code delhi",
-     1,
-     0,
-     99
-    ],
-    [
-     "airport code for new delhi india",
-     1,
-     0,
-     92
-    ],
-    [
-     "delhi airport code name",
-     1,
-     0,
-     11
-    ],
-    [
-     "delhi airport icao code",
-     1,
-     0,
-     22
-    ]
-   ],
-   "position": 19.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/gds-course-air-ticketing-bangla",
-   "impressions": 80,
-   "clicks": 4,
-   "queries": [],
-   "position": 4.8,
-   "ctr": 0.05
   },
   {
    "url": "https://aiuniversitybd.com/blog/pnr-check-guide-bangla",
-   "impressions": 79,
+   "impressions": 87,
    "clicks": 1,
    "queries": [
     [
@@ -3351,12 +3305,101 @@
      52
     ]
    ],
-   "position": 10.0,
-   "ctr": 0.0127
+   "position": 11.4,
+   "ctr": 0.0115
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/del",
+   "impressions": 86,
+   "clicks": 0,
+   "queries": [
+    [
+     "দিল্লি এয়ারপোর্ট কোড",
+     22,
+     0,
+     4.8
+    ],
+    [
+     "delhi airport name",
+     4,
+     0,
+     43.8
+    ],
+    [
+     "delhi airport code",
+     3,
+     0,
+     23
+    ],
+    [
+     "new delhi airport code",
+     3,
+     0,
+     26.7
+    ],
+    [
+     "delhi india airport code",
+     2,
+     0,
+     84
+    ],
+    [
+     "indira gandhi international airport code",
+     2,
+     0,
+     16
+    ],
+    [
+     "new delhi airport name",
+     2,
+     0,
+     42.5
+    ],
+    [
+     "airport area delhi",
+     1,
+     0,
+     86
+    ],
+    [
+     "airport code delhi",
+     1,
+     0,
+     99
+    ],
+    [
+     "airport code for new delhi india",
+     1,
+     0,
+     92
+    ],
+    [
+     "delhi airport code name",
+     1,
+     0,
+     11
+    ],
+    [
+     "delhi airport icao code",
+     1,
+     0,
+     22
+    ]
+   ],
+   "position": 18.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/gds-course-air-ticketing-bangla",
+   "impressions": 81,
+   "clicks": 4,
+   "queries": [],
+   "position": 4.8,
+   "ctr": 0.0494
   },
   {
    "url": "https://aiuniversitybd.com/airport/clt",
-   "impressions": 78,
+   "impressions": 80,
    "clicks": 0,
    "queries": [
     [
@@ -3432,7 +3475,7 @@
      5
     ]
    ],
-   "position": 25.2,
+   "position": 24.6,
    "ctr": 0.0
   },
   {
@@ -3518,7 +3561,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/airport/shj",
-   "impressions": 76,
+   "impressions": 77,
    "clicks": 0,
    "queries": [
     [
@@ -3576,7 +3619,7 @@
      9
     ]
    ],
-   "position": 13.9,
+   "position": 13.7,
    "ctr": 0.0
   },
   {
@@ -3616,6 +3659,21 @@
     ]
    ],
    "position": 12.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/chatgpt-accuracy-and-verification-bangla",
+   "impressions": 73,
+   "clicks": 0,
+   "queries": [
+    [
+     "chatgpt কি সঠিক তথ্য দেয়",
+     4,
+     0,
+     10
+    ]
+   ],
+   "position": 6.5,
    "ctr": 0.0
   },
   {
@@ -3721,21 +3779,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/chatgpt-accuracy-and-verification-bangla",
-   "impressions": 71,
-   "clicks": 0,
-   "queries": [
-    [
-     "chatgpt কি সঠিক তথ্য দেয়",
-     4,
-     0,
-     10
-    ]
-   ],
-   "position": 6.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/chatgpt-bangla-usage-guide",
    "impressions": 71,
    "clicks": 0,
@@ -3782,7 +3825,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/airport/blr",
-   "impressions": 69,
+   "impressions": 70,
    "clicks": 0,
    "queries": [
     [
@@ -3858,12 +3901,12 @@
      2
     ]
    ],
-   "position": 40.1,
+   "position": 39.7,
    "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/blog/freelancing-how-to-learn",
-   "impressions": 68,
+   "impressions": 69,
    "clicks": 0,
    "queries": [
     [
@@ -3897,7 +3940,7 @@
      9
     ]
    ],
-   "position": 16.5,
+   "position": 16.7,
    "ctr": 0.0
   },
   {
@@ -4051,7 +4094,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-person-who-has-a-successful-business",
-   "impressions": 62,
+   "impressions": 64,
    "clicks": 0,
    "queries": [
     [
@@ -4154,23 +4197,23 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/isk",
-   "impressions": 58,
+   "url": "https://aiuniversitybd.com/airport/xqp",
+   "impressions": 59,
    "clicks": 0,
    "queries": [
     [
-     "nashik airport",
-     56,
+     "xqp",
+     59,
      0,
-     3.8
+     1.3
     ]
    ],
-   "position": 4.3,
+   "position": 1.3,
    "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/airport/fra",
-   "impressions": 57,
+   "impressions": 58,
    "clicks": 0,
    "queries": [
     [
@@ -4181,9 +4224,9 @@
     ],
     [
      "airport code fra",
-     5,
+     6,
      0,
-     71.2
+     71.7
     ],
     [
      "airport code for frankfurt",
@@ -4246,7 +4289,22 @@
      94
     ]
    ],
-   "position": 56.7,
+   "position": 57.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/isk",
+   "impressions": 58,
+   "clicks": 0,
+   "queries": [
+    [
+     "nashik airport",
+     56,
+     0,
+     3.8
+    ]
+   ],
+   "position": 4.3,
    "ctr": 0.0
   },
   {
@@ -4329,7 +4387,7 @@
   },
   {
    "url": "https://aiuniversitybd.com/blog/windows-install-rules-bangla",
-   "impressions": 55,
+   "impressions": 56,
    "clicks": 1,
    "queries": [
     [
@@ -4337,6 +4395,12 @@
      3,
      0,
      9
+    ],
+    [
+     "інав конфігуратор windows",
+     2,
+     0,
+     9.5
     ],
     [
      "ইনস্টলেশন",
@@ -4349,16 +4413,10 @@
      1,
      0,
      1
-    ],
-    [
-     "інав конфігуратор windows",
-     1,
-     0,
-     10
     ]
    ],
    "position": 8.0,
-   "ctr": 0.0182
+   "ctr": 0.0179
   },
   {
    "url": "https://aiuniversitybd.com/airport/las",
@@ -4546,6 +4604,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/country/mv",
+   "impressions": 50,
+   "clicks": 0,
+   "queries": [
+    [
+     "মালদ্বীপ এয়ারপোর্ট কোড",
+     13,
+     0,
+     5.8
+    ],
+    [
+     "كود مطار المالديف",
+     1,
+     0,
+     44
+    ],
+    [
+     "মালদ্বীপ এয়ারপোর্ট",
+     1,
+     0,
+     22
+    ]
+   ],
+   "position": 7.1,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/ord",
    "impressions": 50,
    "clicks": 0,
@@ -4627,31 +4712,43 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/country/mv",
-   "impressions": 49,
-   "clicks": 0,
+   "url": "https://aiuniversitybd.com/blog/ms-excel-ki-bangla",
+   "impressions": 48,
+   "clicks": 1,
    "queries": [
     [
-     "মালদ্বীপ এয়ারপোর্ট কোড",
-     13,
+     "ms excel এর কাজ কি",
+     2,
      0,
-     5.8
+     10.5
     ],
     [
-     "كود مطار المالديف",
+     "excel meaning in bengali with example",
      1,
      0,
-     44
+     7
     ],
     [
-     "মালদ্বীপ এয়ারপোর্ট",
+     "excel কি",
      1,
      0,
-     22
+     5
+    ],
+    [
+     "xcel er kaj ki",
+     1,
+     0,
+     9
+    ],
+    [
+     "এম এস এক্সেল এর কাজ কি",
+     1,
+     0,
+     10
     ]
    ],
-   "position": 7.2,
-   "ctr": 0.0
+   "position": 8.6,
+   "ctr": 0.0208
   },
   {
    "url": "https://aiuniversitybd.com/airport/can",
@@ -4724,6 +4821,95 @@
    "clicks": 0,
    "queries": [],
    "position": 4.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/ai-die-ingreji-shekha",
+   "impressions": 45,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/phone-servicing",
+   "impressions": 45,
+   "clicks": 0,
+   "queries": [
+    [
+     "phone course",
+     12,
+     0,
+     11.7
+    ],
+    [
+     "learn phone",
+     5,
+     0,
+     5.4
+    ],
+    [
+     "course phone",
+     3,
+     0,
+     19.7
+    ],
+    [
+     "learn salary phone",
+     2,
+     0,
+     34.5
+    ],
+    [
+     "android insurance course",
+     1,
+     0,
+     18
+    ],
+    [
+     "cheap phone course",
+     1,
+     0,
+     3
+    ],
+    [
+     "course guide phone",
+     1,
+     0,
+     20
+    ],
+    [
+     "insurance phone learn",
+     1,
+     0,
+     1
+    ],
+    [
+     "learn phone course",
+     1,
+     0,
+     4
+    ],
+    [
+     "learn phone near",
+     1,
+     0,
+     5
+    ],
+    [
+     "login phone course",
+     1,
+     0,
+     13
+    ],
+    [
+     "phone course free",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 11.3,
    "ctr": 0.0
   },
   {
@@ -4826,6 +5012,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/free-computer-course-certificate-bangla",
+   "impressions": 41,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.9,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/gemini-ei-photo-guide",
    "impressions": 41,
    "clicks": 0,
@@ -4853,38 +5047,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/ms-excel-ki-bangla",
-   "impressions": 40,
-   "clicks": 1,
-   "queries": [
-    [
-     "excel কি",
-     1,
-     0,
-     5
-    ],
-    [
-     "ms excel এর কাজ কি",
-     1,
-     0,
-     10
-    ],
-    [
-     "এম এস এক্সেল এর কাজ কি",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 8.9,
-   "ctr": 0.025
+   "url": "https://aiuniversitybd.com/blog/is-chatgpt-safe-bangla",
+   "impressions": 41,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.8,
+   "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/is-chatgpt-safe-bangla",
+   "url": "https://aiuniversitybd.com/blog/computer-delivered-ielts-guide-bangla",
    "impressions": 40,
    "clicks": 0,
    "queries": [],
-   "position": 6.7,
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -4966,45 +5141,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/xqp",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [
-    [
-     "xqp",
-     39,
-     0,
-     1.0
-    ]
-   ],
-   "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/ai-die-ingreji-shekha",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/computer-delivered-ielts-guide-bangla",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/free-computer-course-certificate-bangla",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/pvd",
    "impressions": 37,
    "clicks": 0,
@@ -5062,6 +5198,87 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/sea",
+   "impressions": 37,
+   "clicks": 0,
+   "queries": [
+    [
+     "airport code sea",
+     4,
+     0,
+     36.2
+    ],
+    [
+     "sea airport code",
+     4,
+     0,
+     75.2
+    ],
+    [
+     "seattle airport code",
+     4,
+     0,
+     21.5
+    ],
+    [
+     "airport codes sea",
+     2,
+     0,
+     71.5
+    ],
+    [
+     "airport sea",
+     2,
+     0,
+     68.5
+    ],
+    [
+     "seattle code airport",
+     2,
+     0,
+     5
+    ],
+    [
+     "what is sea airport code",
+     2,
+     0,
+     2
+    ],
+    [
+     "airport code seattle wa",
+     1,
+     0,
+     11
+    ],
+    [
+     "airport code seattle washington",
+     1,
+     0,
+     53
+    ],
+    [
+     "sea airport",
+     1,
+     0,
+     74
+    ],
+    [
+     "seattle airport abbreviation",
+     1,
+     0,
+     7
+    ],
+    [
+     "seattle airport code sea",
+     1,
+     0,
+     70
+    ]
+   ],
+   "position": 32.1,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/course/ielts-prep",
    "impressions": 36,
    "clicks": 1,
@@ -5110,85 +5327,25 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/sea",
-   "impressions": 36,
-   "clicks": 0,
+   "url": "https://aiuniversitybd.com/blog/japanese-language-learning-guide",
+   "impressions": 35,
+   "clicks": 1,
    "queries": [
     [
-     "airport code sea",
-     4,
+     "জাপানি ভাষা",
+     25,
      0,
-     36.2
+     8.1
     ],
     [
-     "sea airport code",
-     4,
-     0,
-     75.2
-    ],
-    [
-     "seattle airport code",
-     4,
-     0,
-     21.5
-    ],
-    [
-     "airport codes sea",
-     2,
-     0,
-     71.5
-    ],
-    [
-     "airport sea",
-     2,
-     0,
-     68.5
-    ],
-    [
-     "seattle code airport",
-     2,
-     0,
-     5
-    ],
-    [
-     "what is sea airport code",
-     2,
-     0,
-     2
-    ],
-    [
-     "airport code seattle washington",
+     "কাজ",
      1,
      0,
-     53
-    ],
-    [
-     "sea airport",
-     1,
-     0,
-     74
-    ],
-    [
-     "seattle airport abbreviation",
-     1,
-     0,
-     7
-    ],
-    [
-     "seattle airport code sea",
-     1,
-     0,
-     70
-    ],
-    [
-     "seattle airport code usa",
-     1,
-     0,
-     2
+     13
     ]
    ],
-   "position": 32.7,
-   "ctr": 0.0
+   "position": 7.8,
+   "ctr": 0.0286
   },
   {
    "url": "https://aiuniversitybd.com/airport/bdl",
@@ -5431,6 +5588,51 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/doh",
+   "impressions": 32,
+   "clicks": 0,
+   "queries": [
+    [
+     "doha airport code",
+     3,
+     0,
+     20.3
+    ],
+    [
+     "doha qatar airport code",
+     3,
+     0,
+     3.3
+    ],
+    [
+     "doh airport code",
+     1,
+     0,
+     8
+    ],
+    [
+     "doha code airport",
+     1,
+     0,
+     2
+    ],
+    [
+     "দোহা এয়ারপোর্ট কোথায় অবস্থিত",
+     1,
+     0,
+     8
+    ],
+    [
+     "হামাদ ইন্টারন্যাশনাল এয়ারপোর্ট",
+     1,
+     0,
+     7
+    ]
+   ],
+   "position": 10.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/gemini-ai-bangla-guide",
    "impressions": 32,
    "clicks": 0,
@@ -5523,74 +5725,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/doh",
-   "impressions": 31,
-   "clicks": 0,
-   "queries": [
-    [
-     "doha airport code",
-     3,
-     0,
-     20.3
-    ],
-    [
-     "doha qatar airport code",
-     3,
-     0,
-     3.3
-    ],
-    [
-     "doh airport code",
-     1,
-     0,
-     8
-    ],
-    [
-     "doha code airport",
-     1,
-     0,
-     2
-    ],
-    [
-     "দোহা এয়ারপোর্ট কোথায় অবস্থিত",
-     1,
-     0,
-     8
-    ],
-    [
-     "হামাদ ইন্টারন্যাশনাল এয়ারপোর্ট",
-     1,
-     0,
-     7
-    ]
-   ],
-   "position": 10.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/japanese-language-learning-guide",
-   "impressions": 30,
-   "clicks": 1,
-   "queries": [
-    [
-     "জাপানি ভাষা",
-     23,
-     0,
-     8.2
-    ],
-    [
-     "কাজ",
-     1,
-     0,
-     13
-    ]
-   ],
-   "position": 8.1,
-   "ctr": 0.0333
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/lko",
-   "impressions": 30,
+   "impressions": 31,
    "clicks": 0,
    "queries": [
     [
@@ -5604,6 +5740,12 @@
      2,
      0,
      71
+    ],
+    [
+     "lko full form",
+     2,
+     0,
+     64.5
     ],
     [
      "lakhnau airport code",
@@ -5624,12 +5766,6 @@
      68
     ],
     [
-     "lko full form",
-     1,
-     0,
-     63
-    ],
-    [
      "lucknow airport name",
      1,
      0,
@@ -5648,7 +5784,46 @@
      90
     ]
    ],
-   "position": 34.3,
+   "position": 35.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/mia",
+   "impressions": 30,
+   "clicks": 0,
+   "queries": [
+    [
+     "miami airport code",
+     2,
+     0,
+     31.5
+    ],
+    [
+     "miami international airport code",
+     2,
+     0,
+     5
+    ],
+    [
+     "airport code for miami",
+     1,
+     0,
+     5
+    ],
+    [
+     "mia airport code",
+     1,
+     0,
+     77
+    ],
+    [
+     "miami airport in which country",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 11.5,
    "ctr": 0.0
   },
   {
@@ -5657,87 +5832,6 @@
    "clicks": 0,
    "queries": [],
    "position": 5.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/phone-servicing",
-   "impressions": 30,
-   "clicks": 0,
-   "queries": [
-    [
-     "phone course",
-     7,
-     0,
-     15.9
-    ],
-    [
-     "course phone",
-     3,
-     0,
-     19.7
-    ],
-    [
-     "learn phone",
-     3,
-     0,
-     5
-    ],
-    [
-     "android insurance course",
-     1,
-     0,
-     18
-    ],
-    [
-     "cheap phone course",
-     1,
-     0,
-     3
-    ],
-    [
-     "learn phone course",
-     1,
-     0,
-     4
-    ],
-    [
-     "learn salary phone",
-     1,
-     0,
-     66
-    ],
-    [
-     "login phone course",
-     1,
-     0,
-     13
-    ],
-    [
-     "phone course free",
-     1,
-     0,
-     2
-    ],
-    [
-     "phone course insurance",
-     1,
-     0,
-     9
-    ],
-    [
-     "phone job course",
-     1,
-     0,
-     4
-    ],
-    [
-     "phone meaning course",
-     1,
-     0,
-     47
-    ]
-   ],
-   "position": 13.9,
    "ctr": 0.0
   },
   {
@@ -5788,47 +5882,8 @@
    "ctr": 0.0345
   },
   {
-   "url": "https://aiuniversitybd.com/airport/mia",
-   "impressions": 29,
-   "clicks": 0,
-   "queries": [
-    [
-     "miami airport code",
-     2,
-     0,
-     31.5
-    ],
-    [
-     "airport code for miami",
-     1,
-     0,
-     5
-    ],
-    [
-     "mia airport code",
-     1,
-     0,
-     77
-    ],
-    [
-     "miami airport in which country",
-     1,
-     0,
-     80
-    ],
-    [
-     "miami international airport code",
-     1,
-     0,
-     2
-    ]
-   ],
-   "position": 11.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/cai",
-   "impressions": 28,
+   "impressions": 29,
    "clicks": 0,
    "queries": [
     [
@@ -5880,8 +5935,41 @@
      1
     ]
    ],
-   "position": 21.4,
+   "position": 20.8,
    "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/vibe-coding",
+   "impressions": 28,
+   "clicks": 1,
+   "queries": [
+    [
+     "vibe coding course bangla",
+     6,
+     1,
+     7.5
+    ],
+    [
+     "vibe coding website",
+     3,
+     0,
+     6.7
+    ],
+    [
+     "learn vibe coding",
+     1,
+     0,
+     12
+    ],
+    [
+     "vibe coding ai",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 11.9,
+   "ctr": 0.0357
   },
   {
    "url": "https://aiuniversitybd.com/blog/chatgpt-english-learning-guide",
@@ -5970,6 +6058,51 @@
     ]
    ],
    "position": 35.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/country/sa",
+   "impressions": 27,
+   "clicks": 0,
+   "queries": [
+    [
+     "saudi airport code",
+     4,
+     0,
+     81
+    ],
+    [
+     "saudi arabia airport code",
+     4,
+     0,
+     75.5
+    ],
+    [
+     "saudi arabia international airport code",
+     2,
+     0,
+     79.5
+    ],
+    [
+     "ksa airport code",
+     1,
+     0,
+     68
+    ],
+    [
+     "saudi arabia airport codes",
+     1,
+     0,
+     65
+    ],
+    [
+     "كود مطار الخبر",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 37.3,
    "ctr": 0.0
   },
   {
@@ -6116,51 +6249,6 @@
    "ctr": 0.1538
   },
   {
-   "url": "https://aiuniversitybd.com/airport/country/sa",
-   "impressions": 26,
-   "clicks": 0,
-   "queries": [
-    [
-     "saudi airport code",
-     4,
-     0,
-     81
-    ],
-    [
-     "saudi arabia airport code",
-     4,
-     0,
-     75.5
-    ],
-    [
-     "saudi arabia international airport code",
-     2,
-     0,
-     79.5
-    ],
-    [
-     "ksa airport code",
-     1,
-     0,
-     68
-    ],
-    [
-     "saudi arabia airport codes",
-     1,
-     0,
-     65
-    ],
-    [
-     "كود مطار الخبر",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 38.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/ixc",
    "impressions": 26,
    "clicks": 0,
@@ -6230,6 +6318,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/dmm",
+   "impressions": 25,
+   "clicks": 1,
+   "queries": [
+    [
+     "dmm",
+     4,
+     0,
+     35.8
+    ],
+    [
+     "dmm dammam",
+     1,
+     0,
+     68
+    ],
+    [
+     "rei fahd aeroporto",
+     1,
+     0,
+     85
+    ]
+   ],
+   "position": 16.4,
+   "ctr": 0.04
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/bbi",
    "impressions": 25,
    "clicks": 0,
@@ -6272,6 +6387,33 @@
     ]
    ],
    "position": 38.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/cmb",
+   "impressions": 25,
+   "clicks": 0,
+   "queries": [
+    [
+     "airport code cmb",
+     1,
+     0,
+     8
+    ],
+    [
+     "cmb airport code",
+     1,
+     0,
+     4
+    ],
+    [
+     "colombo international airport code",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 9.9,
    "ctr": 0.0
   },
   {
@@ -6441,66 +6583,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/dmm",
-   "impressions": 24,
-   "clicks": 1,
-   "queries": [
-    [
-     "dmm",
-     4,
-     0,
-     35.8
-    ],
-    [
-     "dmm dammam",
-     1,
-     0,
-     68
-    ],
-    [
-     "rei fahd aeroporto",
-     1,
-     0,
-     85
-    ]
-   ],
-   "position": 17.0,
-   "ctr": 0.0417
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/vibe-coding",
-   "impressions": 24,
-   "clicks": 1,
-   "queries": [
-    [
-     "vibe coding course bangla",
-     5,
-     1,
-     5.4
-    ],
-    [
-     "vibe coding website",
-     3,
-     0,
-     6.7
-    ],
-    [
-     "learn vibe coding",
-     1,
-     0,
-     12
-    ],
-    [
-     "vibe coding ai",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 12.3,
-   "ctr": 0.0417
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/tir",
    "impressions": 24,
    "clicks": 0,
@@ -6572,33 +6654,6 @@
    "clicks": 0,
    "queries": [],
    "position": 3.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/cmb",
-   "impressions": 23,
-   "clicks": 0,
-   "queries": [
-    [
-     "airport code cmb",
-     1,
-     0,
-     8
-    ],
-    [
-     "cmb airport code",
-     1,
-     0,
-     4
-    ],
-    [
-     "colombo international airport code",
-     1,
-     0,
-     8
-    ]
-   ],
-   "position": 9.9,
    "ctr": 0.0
   },
   {
@@ -6874,6 +6929,114 @@
    "ctr": 0.05
   },
   {
+   "url": "https://aiuniversitybd.com/airport/country/pl",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "international airport",
+     5,
+     0,
+     8.8
+    ],
+    [
+     "international airport of poland",
+     2,
+     0,
+     89
+    ],
+    [
+     "airport international airport",
+     1,
+     0,
+     80
+    ],
+    [
+     "international airports",
+     1,
+     0,
+     80
+    ],
+    [
+     "poland airport",
+     1,
+     0,
+     3
+    ],
+    [
+     "poland airports international",
+     1,
+     0,
+     91
+    ],
+    [
+     "مطار بولندا",
+     1,
+     0,
+     73
+    ],
+    [
+     "مطارات بولندا",
+     1,
+     0,
+     81
+    ]
+   ],
+   "position": 33.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/kmg",
+   "impressions": 20,
+   "clicks": 0,
+   "queries": [
+    [
+     "airport code kmg",
+     1,
+     0,
+     75
+    ],
+    [
+     "kmg airport",
+     1,
+     0,
+     62
+    ],
+    [
+     "kmg airport country",
+     1,
+     0,
+     64
+    ],
+    [
+     "kmg kunming",
+     1,
+     0,
+     59
+    ],
+    [
+     "kunming airport country",
+     1,
+     0,
+     5
+    ],
+    [
+     "kunming changshui (kmg)",
+     1,
+     0,
+     5
+    ],
+    [
+     "kunming china airport code",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 19.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/kmq",
    "impressions": 20,
    "clicks": 0,
@@ -6981,105 +7144,93 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/country/pl",
+   "url": "https://aiuniversitybd.com/airport/gau",
    "impressions": 19,
    "clicks": 0,
    "queries": [
     [
-     "international airport",
-     5,
+     "gau airport code",
+     3,
      0,
-     8.8
+     50.3
     ],
     [
-     "international airport of poland",
+     "guwahati airport code",
      2,
      0,
-     89
+     23
     ],
     [
-     "airport international airport",
-     1,
-     0,
-     80
-    ],
-    [
-     "international airports",
-     1,
-     0,
-     80
-    ],
-    [
-     "poland airport",
-     1,
-     0,
-     3
-    ],
-    [
-     "poland airports international",
-     1,
-     0,
-     91
-    ],
-    [
-     "مطار بولندا",
-     1,
-     0,
-     73
-    ],
-    [
-     "مطارات بولندا",
-     1,
-     0,
-     81
-    ]
-   ],
-   "position": 34.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/kmg",
-   "impressions": 19,
-   "clicks": 0,
-   "queries": [
-    [
-     "kmg airport",
+     "gau airport",
      1,
      0,
      62
     ],
     [
-     "kmg airport country",
+     "gau airport india",
      1,
      0,
-     64
+     3
     ],
     [
-     "kmg kunming",
+     "gau airport name",
      1,
      0,
-     59
+     96
     ],
     [
-     "kunming airport country",
+     "gau full form in airport",
      1,
      0,
-     5
-    ],
-    [
-     "kunming changshui (kmg)",
-     1,
-     0,
-     5
-    ],
-    [
-     "kunming china airport code",
-     1,
-     0,
-     2
+     82
     ]
    ],
-   "position": 16.7,
+   "position": 34.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/trz",
+   "impressions": 19,
+   "clicks": 0,
+   "queries": [
+    [
+     "trichy airport code",
+     4,
+     0,
+     42.8
+    ],
+    [
+     "trichy airport name",
+     2,
+     0,
+     2
+    ],
+    [
+     "trz airport code",
+     2,
+     0,
+     62
+    ],
+    [
+     "tiruchirappalli airport code",
+     1,
+     0,
+     79
+    ],
+    [
+     "trz",
+     1,
+     0,
+     4
+    ],
+    [
+     "trz airport code country",
+     1,
+     0,
+     66
+    ]
+   ],
+   "position": 25.4,
    "ctr": 0.0
   },
   {
@@ -7125,51 +7276,6 @@
    "ctr": 0.1667
   },
   {
-   "url": "https://aiuniversitybd.com/airport/trz",
-   "impressions": 18,
-   "clicks": 0,
-   "queries": [
-    [
-     "trichy airport code",
-     4,
-     0,
-     42.8
-    ],
-    [
-     "trz airport code",
-     2,
-     0,
-     62
-    ],
-    [
-     "tiruchirappalli airport code",
-     1,
-     0,
-     79
-    ],
-    [
-     "trichy airport name",
-     1,
-     0,
-     2
-    ],
-    [
-     "trz",
-     1,
-     0,
-     4
-    ],
-    [
-     "trz airport code country",
-     1,
-     0,
-     66
-    ]
-   ],
-   "position": 26.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/spoken-english-course-bangladesh",
    "impressions": 18,
    "clicks": 0,
@@ -7182,6 +7288,54 @@
     ]
    ],
    "position": 14.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-bangla-2",
+   "impressions": 18,
+   "clicks": 0,
+   "queries": [
+    [
+     "নবম দশম শ্রেণির বাংলা ২য় পত্র বই ২০২৬ pdf",
+     2,
+     0,
+     6.5
+    ],
+    [
+     "৯ম শ্রেণির বাংলা ২য় পত্র বই ২০২৬",
+     2,
+     0,
+     11
+    ]
+   ],
+   "position": 7.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/beekeeping",
+   "impressions": 18,
+   "clicks": 0,
+   "queries": [
+    [
+     "beekeeping classes near me",
+     14,
+     0,
+     4.6
+    ],
+    [
+     "beekeeping courses online",
+     2,
+     0,
+     1
+    ],
+    [
+     "মৌমাছি চাষের ট্রেনিং",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 4.8,
    "ctr": 0.0
   },
   {
@@ -7325,42 +7479,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/gau",
+   "url": "https://aiuniversitybd.com/blog/airport-code-iata-guide-bangla",
    "impressions": 17,
    "clicks": 0,
    "queries": [
     [
-     "gau airport code",
-     3,
-     0,
-     50.3
-    ],
-    [
-     "guwahati airport code",
-     2,
-     0,
-     23
-    ],
-    [
-     "gau airport",
+     "iata airport",
      1,
      0,
-     62
-    ],
-    [
-     "gau airport india",
-     1,
-     0,
-     3
-    ],
-    [
-     "gau full form in airport",
-     1,
-     0,
-     82
+     43
     ]
    ],
-   "position": 32.4,
+   "position": 9.8,
    "ctr": 0.0
   },
   {
@@ -7484,30 +7614,45 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/course/beekeeping",
+   "url": "https://aiuniversitybd.com/blog/preposition-usage-in-on-at-bangla",
    "impressions": 16,
    "clicks": 0,
    "queries": [
     [
-     "beekeeping classes near me",
-     13,
-     0,
-     4.6
-    ],
-    [
-     "beekeeping courses online",
+     "on কখন বসে",
      1,
      0,
-     1
-    ],
-    [
-     "মৌমাছি চাষের ট্রেনিং",
-     1,
-     0,
-     1
+     11
     ]
    ],
-   "position": 5.0,
+   "position": 7.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c6-math",
+   "impressions": 16,
+   "clicks": 0,
+   "queries": [
+    [
+     "৬ষ্ঠ শ্রেণির গণিত বই ২০২৬ pdf",
+     6,
+     0,
+     8
+    ],
+    [
+     "class 6 math book",
+     3,
+     0,
+     56.7
+    ],
+    [
+     "ক্লাস ৬ এর গণিত বই ২০২৬ pdf",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 15.4,
    "ctr": 0.0
   },
   {
@@ -7547,6 +7692,45 @@
    "queries": [],
    "position": 6.0,
    "ctr": 0.0667
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/add",
+   "impressions": 15,
+   "clicks": 0,
+   "queries": [
+    [
+     "add airport",
+     2,
+     0,
+     44.5
+    ],
+    [
+     "airport add",
+     2,
+     0,
+     11
+    ],
+    [
+     "add airport code",
+     1,
+     0,
+     11
+    ],
+    [
+     "add code airport",
+     1,
+     0,
+     56
+    ],
+    [
+     "addis ababa airport code",
+     1,
+     0,
+     17
+    ]
+   ],
+   "position": 21.5,
+   "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/airport/bom",
@@ -7818,45 +8002,6 @@
    "ctr": 0.1429
   },
   {
-   "url": "https://aiuniversitybd.com/airport/add",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [
-    [
-     "add airport",
-     2,
-     0,
-     44.5
-    ],
-    [
-     "add airport code",
-     1,
-     0,
-     11
-    ],
-    [
-     "add code airport",
-     1,
-     0,
-     56
-    ],
-    [
-     "addis ababa airport code",
-     1,
-     0,
-     17
-    ],
-    [
-     "airport add",
-     1,
-     0,
-     5
-    ]
-   ],
-   "position": 21.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/bne",
    "impressions": 14,
    "clicks": 0,
@@ -7995,6 +8140,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/pkx",
+   "impressions": 14,
+   "clicks": 0,
+   "queries": [
+    [
+     "pkx",
+     4,
+     0,
+     73.2
+    ],
+    [
+     "lotnisko pkx",
+     1,
+     0,
+     60
+    ]
+   ],
+   "position": 31.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/ywk",
    "impressions": 14,
    "clicks": 0,
@@ -8015,21 +8181,6 @@
    "clicks": 0,
    "queries": [],
    "position": 9.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/airport-code-iata-guide-bangla",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [
-    [
-     "iata airport",
-     1,
-     0,
-     43
-    ]
-   ],
-   "position": 10.1,
    "ctr": 0.0
   },
   {
@@ -8068,6 +8219,45 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/boighor/c7-science",
+   "impressions": 14,
+   "clicks": 0,
+   "queries": [
+    [
+     "বিজ্ঞান বই ৭ম শ্রেণি ২০২৬",
+     3,
+     0,
+     7.7
+    ],
+    [
+     "science pdf class 7 2026",
+     2,
+     0,
+     7.5
+    ],
+    [
+     "www.nctb.gov.bd 2026 class 7",
+     1,
+     0,
+     10
+    ],
+    [
+     "www.nctb.gov.bd class 7 2023",
+     1,
+     0,
+     25
+    ],
+    [
+     "সপ্তম শ্রেণীর বিজ্ঞান বই ২০২৬",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 8.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/ielts/cue-card/describe-skills-for-resume",
    "impressions": 14,
    "clicks": 0,
@@ -8102,6 +8292,14 @@
    ],
    "position": 12.6,
    "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/vocabulary",
+   "impressions": 13,
+   "clicks": 1,
+   "queries": [],
+   "position": 24.6,
+   "ctr": 0.0769
   },
   {
    "url": "https://aiuniversitybd.com/airport/atl",
@@ -8221,27 +8419,6 @@
     ]
    ],
    "position": 7.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/pkx",
-   "impressions": 13,
-   "clicks": 0,
-   "queries": [
-    [
-     "pkx",
-     3,
-     0,
-     74.7
-    ],
-    [
-     "lotnisko pkx",
-     1,
-     0,
-     60
-    ]
-   ],
-   "position": 28.6,
    "ctr": 0.0
   },
   {
@@ -8380,6 +8557,129 @@
     ]
    ],
    "position": 30.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/travel-agency-business-rules-bangladesh",
+   "impressions": 12,
+   "clicks": 1,
+   "queries": [
+    [
+     "ট্রাভেল এজেন্সি লাইসেন্স",
+     1,
+     1,
+     11
+    ]
+   ],
+   "position": 7.4,
+   "ctr": 0.0833
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-biology",
+   "impressions": 12,
+   "clicks": 1,
+   "queries": [
+    [
+     "দশম শ্রেণির জীববিজ্ঞান গাইড pdf",
+     3,
+     0,
+     9
+    ]
+   ],
+   "position": 7.0,
+   "ctr": 0.0833
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/atq",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "atq full form",
+     2,
+     0,
+     3.5
+    ],
+    [
+     "amritsar airport code",
+     1,
+     0,
+     9
+    ],
+    [
+     "amritsar airport old name",
+     1,
+     0,
+     2
+    ],
+    [
+     "amritsar airport pin code",
+     1,
+     0,
+     3
+    ],
+    [
+     "atq iata",
+     1,
+     0,
+     9
+    ]
+   ],
+   "position": 5.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/cdg",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "cdg 51",
+     1,
+     0,
+     31
+    ],
+    [
+     "paris charles de gaulle airport code",
+     1,
+     0,
+     60
+    ]
+   ],
+   "position": 15.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/cwl",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "cwl cardiff airport",
+     6,
+     0,
+     3
+    ],
+    [
+     "cardiff international airport cwl",
+     4,
+     0,
+     2.8
+    ],
+    [
+     "cardiff airport cwl",
+     1,
+     0,
+     63
+    ],
+    [
+     "cwl cardiff",
+     1,
+     0,
+     86
+    ]
+   ],
+   "position": 14.8,
    "ctr": 0.0
   },
   {
@@ -8553,6 +8853,39 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/class-9-10/math",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "class 10 general math book",
+     1,
+     0,
+     7
+    ],
+    [
+     "class 10 math guide",
+     1,
+     0,
+     2
+    ],
+    [
+     "class 9 10 math in bangla",
+     1,
+     0,
+     5
+    ],
+    [
+     "normal math",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 4.9,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/course/korean-eps",
    "impressions": 12,
    "clicks": 0,
@@ -8589,6 +8922,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/guides/ssc-agriculture/5",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-goal-you-set-for-yourself-and-how-you-achieved-it",
    "impressions": 12,
    "clicks": 0,
@@ -8610,14 +8951,6 @@
    "queries": [],
    "position": 6.9,
    "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/ielts/vocabulary",
-   "impressions": 11,
-   "clicks": 1,
-   "queries": [],
-   "position": 23.7,
-   "ctr": 0.0909
   },
   {
    "url": "https://aiuniversitybd.com/airport/arn",
@@ -8653,39 +8986,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/atq",
-   "impressions": 11,
-   "clicks": 0,
-   "queries": [
-    [
-     "atq full form",
-     2,
-     0,
-     3.5
-    ],
-    [
-     "amritsar airport code",
-     1,
-     0,
-     9
-    ],
-    [
-     "amritsar airport pin code",
-     1,
-     0,
-     3
-    ],
-    [
-     "atq iata",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 5.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/bey",
    "impressions": 11,
    "clicks": 0,
@@ -8704,27 +9004,6 @@
     ]
    ],
    "position": 16.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/cdg",
-   "impressions": 11,
-   "clicks": 0,
-   "queries": [
-    [
-     "cdg 51",
-     1,
-     0,
-     31
-    ],
-    [
-     "paris charles de gaulle airport code",
-     1,
-     0,
-     60
-    ]
-   ],
-   "position": 16.0,
    "ctr": 0.0
   },
   {
@@ -8752,6 +9031,87 @@
     ]
    ],
    "position": 23.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/country/fi",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [
+    [
+     "airport code finland",
+     4,
+     0,
+     83
+    ],
+    [
+     "finland airport code",
+     2,
+     0,
+     77.5
+    ],
+    [
+     "aeroport finlande",
+     1,
+     0,
+     69
+    ],
+    [
+     "finland international airport code",
+     1,
+     0,
+     83
+    ]
+   ],
+   "position": 59.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/dmk",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [
+    [
+     "dmk bangkok",
+     3,
+     0,
+     36.7
+    ],
+    [
+     "dmk thailand",
+     1,
+     0,
+     13
+    ],
+    [
+     "where is dmk airport",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 22.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/hyd",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [
+    [
+     "hyderabad airport pin code",
+     2,
+     0,
+     64
+    ],
+    [
+     "hyd airport code",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 33.5,
    "ctr": 0.0
   },
   {
@@ -8950,6 +9310,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/xiy",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [
+    [
+     "xiy",
+     1,
+     0,
+     53
+    ]
+   ],
+   "position": 14.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/yhm",
    "impressions": 11,
    "clicks": 0,
@@ -9007,6 +9382,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/computer-types-classification",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/how-to-choose-good-ielts-course",
    "impressions": 11,
    "clicks": 0,
@@ -9023,11 +9406,36 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/preposition-usage-in-on-at-bangla",
+   "url": "https://aiuniversitybd.com/boighor/c7-math",
    "impressions": 11,
    "clicks": 0,
-   "queries": [],
-   "position": 6.7,
+   "queries": [
+    [
+     "class 7 math book",
+     2,
+     0,
+     64
+    ],
+    [
+     "class 7 book 2026 math",
+     1,
+     0,
+     8
+    ],
+    [
+     "www.nctb.gov.bd class 7 2023",
+     1,
+     0,
+     23
+    ],
+    [
+     "সপ্তম শ্রেণীর গণিত বই ২০২৬",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 22.4,
    "ctr": 0.0
   },
   {
@@ -9066,18 +9474,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/travel-agency-business-rules-bangladesh",
+   "url": "https://aiuniversitybd.com/ielts/vocabulary/environment-and-pollution",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [],
+   "position": 12.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/sabre-gds-what-is-it-bangla",
    "impressions": 10,
    "clicks": 1,
-   "queries": [
-    [
-     "ট্রাভেল এজেন্সি লাইসেন্স",
-     1,
-     1,
-     11
-    ]
-   ],
-   "position": 7.1,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.1
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/bangla-2nd-paper",
+   "impressions": 10,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.9,
    "ctr": 0.1
   },
   {
@@ -9123,6 +9540,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/bhx",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [
+    [
+     "bhx airport code",
+     1,
+     0,
+     52
+    ],
+    [
+     "birmingham airport code",
+     1,
+     0,
+     47
+    ],
+    [
+     "what does bhx stand for",
+     1,
+     0,
+     85
+    ]
+   ],
+   "position": 30.9,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/cle",
    "impressions": 10,
    "clicks": 0,
@@ -9147,33 +9591,6 @@
     ]
    ],
    "position": 19.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/country/fi",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "airport code finland",
-     4,
-     0,
-     83
-    ],
-    [
-     "finland airport code",
-     2,
-     0,
-     77.5
-    ],
-    [
-     "aeroport finlande",
-     1,
-     0,
-     69
-    ]
-   ],
-   "position": 56.8,
    "ctr": 0.0
   },
   {
@@ -9255,27 +9672,6 @@
     ]
    ],
    "position": 43.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/hyd",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "hyderabad airport pin code",
-     2,
-     0,
-     64
-    ],
-    [
-     "hyd airport code",
-     1,
-     0,
-     97
-    ]
-   ],
-   "position": 36.4,
    "ctr": 0.0
   },
   {
@@ -9372,21 +9768,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/xiy",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "xiy",
-     1,
-     0,
-     53
-    ]
-   ],
-   "position": 15.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/api/*",
    "impressions": 10,
    "clicks": 0,
@@ -9433,27 +9814,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/ssc-bangla-2",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "৯ম শ্রেণির বাংলা ২য় পত্র বই ২০২৬",
-     2,
-     0,
-     11
-    ],
-    [
-     "নবম দশম শ্রেণির বাংলা ২য় পত্র বই ২০২৬ pdf",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 9.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/course/mushroom-farming",
    "impressions": 9,
    "clicks": 6,
@@ -9475,14 +9835,6 @@
    "ctr": 0.6667
   },
   {
-   "url": "https://aiuniversitybd.com/blog/sabre-gds-what-is-it-bangla",
-   "impressions": 9,
-   "clicks": 1,
-   "queries": [],
-   "position": 5.6,
-   "ctr": 0.1111
-  },
-  {
    "url": "https://aiuniversitybd.com/course/japanese-work",
    "impressions": 9,
    "clicks": 1,
@@ -9495,6 +9847,21 @@
     ]
    ],
    "position": 28.8,
+   "ctr": 0.1111
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-chemistry",
+   "impressions": 9,
+   "clicks": 1,
+   "queries": [
+    [
+     "ssc chemistry guide pdf",
+     2,
+     0,
+     5
+    ]
+   ],
+   "position": 5.9,
    "ctr": 0.1111
   },
   {
@@ -9654,6 +10021,33 @@
     ]
    ],
    "position": 28.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/country/jp",
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    [
+     "luchthavens japan",
+     2,
+     0,
+     93
+    ],
+    [
+     "japan airport",
+     1,
+     0,
+     8
+    ],
+    [
+     "japan airport code",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 24.4,
    "ctr": 0.0
   },
   {
@@ -9860,14 +10254,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/computer-types-classification",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/ielts-listening-practice-tips",
    "impressions": 9,
    "clicks": 0,
@@ -9884,24 +10270,33 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/math",
+   "url": "https://aiuniversitybd.com/boighor/c6-science",
    "impressions": 9,
    "clicks": 0,
    "queries": [
     [
-     "class 10 math guide",
+     "class 6 science book",
      1,
      0,
-     2
-    ],
-    [
-     "normal math",
-     1,
-     0,
-     2
+     11
     ]
    ],
-   "position": 4.0,
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/math/circle-theorems-general-math-ch8",
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    [
+     "বৃওের",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 6.4,
    "ctr": 0.0
   },
   {
@@ -9957,33 +10352,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/bhx",
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [
-    [
-     "bhx airport code",
-     1,
-     0,
-     52
-    ],
-    [
-     "birmingham airport code",
-     1,
-     0,
-     47
-    ],
-    [
-     "what does bhx stand for",
-     1,
-     0,
-     85
-    ]
-   ],
-   "position": 26.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/cmn",
    "impressions": 8,
    "clicks": 0,
@@ -10017,33 +10385,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/country/jp",
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [
-    [
-     "luchthavens japan",
-     2,
-     0,
-     93
-    ],
-    [
-     "japan airport",
-     1,
-     0,
-     8
-    ],
-    [
-     "japan airport code",
-     1,
-     0,
-     2
-    ]
-   ],
-   "position": 27.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/cxb",
    "impressions": 8,
    "clicks": 0,
@@ -10056,27 +10397,6 @@
     ]
    ],
    "position": 16.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/dmk",
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [
-    [
-     "dmk bangkok",
-     1,
-     0,
-     36
-    ],
-    [
-     "dmk thailand",
-     1,
-     0,
-     13
-    ]
-   ],
-   "position": 21.8,
    "ctr": 0.0
   },
   {
@@ -10098,6 +10418,27 @@
     ]
    ],
    "position": 12.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/imf",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [
+    [
+     "imphal airport code",
+     2,
+     0,
+     88
+    ],
+    [
+     "imf airport code",
+     1,
+     0,
+     78
+    ]
+   ],
+   "position": 41.0,
    "ctr": 0.0
   },
   {
@@ -10154,6 +10495,21 @@
     ]
    ],
    "position": 4.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/sin",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [
+    [
+     "চাঙ্গি বিমানবন্দর",
+     2,
+     0,
+     9
+    ]
+   ],
+   "position": 5.1,
    "ctr": 0.0
   },
   {
@@ -10255,19 +10611,57 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/boighor/ssc-ict",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [
+    [
+     "class 9 ict book 2026",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-islam",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [
+    [
+     "islam book class 10",
+     1,
+     0,
+     25
+    ]
+   ],
+   "position": 8.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guide",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/ielts/cue-card/describe-an-object-example",
    "impressions": 8,
    "clicks": 0,
    "queries": [],
    "position": 6.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/ielts/vocabulary/environment-and-pollution",
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [],
-   "position": 13.9,
    "ctr": 0.0
   },
   {
@@ -10444,6 +10838,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/gla",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "gla airport code",
+     3,
+     0,
+     61.3
+    ],
+    [
+     "gla glasgow international airport",
+     2,
+     0,
+     9.5
+    ],
+    [
+     "glasgow airport code",
+     1,
+     0,
+     62
+    ]
+   ],
+   "position": 42.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/gru",
    "impressions": 7,
    "clicks": 0,
@@ -10500,27 +10921,6 @@
    "clicks": 0,
    "queries": [],
    "position": 21.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/imf",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "imphal airport code",
-     2,
-     0,
-     88
-    ],
-    [
-     "imf airport code",
-     1,
-     0,
-     78
-    ]
-   ],
-   "position": 46.1,
    "ctr": 0.0
   },
   {
@@ -10638,21 +11038,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/sin",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "চাঙ্গি বিমানবন্দর",
-     2,
-     0,
-     9
-    ]
-   ],
-   "position": 5.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/sna",
    "impressions": 7,
    "clicks": 0,
@@ -10695,6 +11080,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/eps-topik-preparation-guide",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/gemini-ai-photo-editor-guide",
    "impressions": 7,
    "clicks": 0,
@@ -10719,11 +11112,86 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/math/circle-theorems-general-math-ch8",
+   "url": "https://aiuniversitybd.com/blog/primary-teacher-recruitment-preparation",
    "impressions": 7,
    "clicks": 0,
    "queries": [],
-   "position": 7.0,
+   "position": 6.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c6-agriculture",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-bgs",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "bangladesh o bissho porichoy pdf class 9",
+     1,
+     0,
+     16
+    ]
+   ],
+   "position": 5.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-english-1",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "৯ম ১০ শ্রেণীর ইংরেজি ১ম পত্র গাইড pdf ২০২৬",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-math",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [
+    [
+     "math book class 9",
+     1,
+     0,
+     10
+    ],
+    [
+     "ssc math book pdf",
+     1,
+     0,
+     7
+    ]
+   ],
+   "position": 7.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/ghon-jyamiti-solid-geometry",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.9,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/ict/internet-and-web-introduction",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.3,
    "ctr": 0.0
   },
   {
@@ -10735,11 +11203,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guide",
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting",
    "impressions": 7,
    "clicks": 0,
    "queries": [],
-   "position": 7.3,
+   "position": 4.6,
    "ctr": 0.0
   },
   {
@@ -10828,12 +11296,12 @@
    "ctr": 0.1667
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/bangla-2nd-paper",
+   "url": "https://aiuniversitybd.com/academy",
    "impressions": 6,
-   "clicks": 1,
+   "clicks": 0,
    "queries": [],
-   "position": 5.8,
-   "ctr": 0.1667
+   "position": 5.3,
+   "ctr": 0.0
   },
   {
    "url": "https://aiuniversitybd.com/airport/avp",
@@ -10841,6 +11309,33 @@
    "clicks": 0,
    "queries": [],
    "position": 3.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/blq",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "bologna airport code",
+     2,
+     0,
+     66.5
+    ],
+    [
+     "bologna italy airport code",
+     2,
+     0,
+     81.5
+    ],
+    [
+     "blq",
+     1,
+     0,
+     26
+    ]
+   ],
+   "position": 55.0,
    "ctr": 0.0
   },
   {
@@ -10877,33 +11372,6 @@
     ]
    ],
    "position": 17.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/cwl",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "cardiff international airport cwl",
-     4,
-     0,
-     2.8
-    ],
-    [
-     "cardiff airport cwl",
-     1,
-     0,
-     63
-    ],
-    [
-     "cwl cardiff",
-     1,
-     0,
-     86
-    ]
-   ],
-   "position": 26.7,
    "ctr": 0.0
   },
   {
@@ -11177,6 +11645,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/ielts-ki-khub-kothin",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "ielts meaning",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 2.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/ielts-reading-practice-tips",
    "impressions": 6,
    "clicks": 0,
@@ -11185,32 +11668,57 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/c7-science",
+   "url": "https://aiuniversitybd.com/blog/learn-microsoft-excel-bangla",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/ms-excel-formula-guide-bangla",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c6-english",
    "impressions": 6,
    "clicks": 0,
    "queries": [
     [
-     "www.nctb.gov.bd 2026 class 7",
-     1,
-     0,
-     10
-    ],
-    [
-     "বিজ্ঞান বই ৭ম শ্রেণি ২০২৬",
+     "english grammar for class 6 pdf 2026",
      1,
      0,
      9
     ]
    ],
-   "position": 8.3,
+   "position": 7.7,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/ict/internet-and-web-introduction",
+   "url": "https://aiuniversitybd.com/boighor/c7-english",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "nctb books 2026 of class 7",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 5.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/code-literacy",
    "impressions": 6,
    "clicks": 0,
    "queries": [],
-   "position": 4.8,
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -11230,6 +11738,52 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/guides/ssc-agriculture",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "কৃষি শিক্ষা গাইড এসএসসি ২০২৭",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 6.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-islam",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-good-tour-guide",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 18.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-green-building",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "green building",
+     5,
+     0,
+     8.6
+    ]
+   ],
+   "position": 8.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/ielts/cue-card/describe-the-gift-in-your-own-words",
    "impressions": 6,
    "clicks": 0,
@@ -11246,11 +11800,57 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/ssc-preparation-guide-bangla",
+   "impressions": 5,
+   "clicks": 1,
+   "queries": [
+    [
+     "ssc পরীক্ষার প্রস্তুতি",
+     1,
+     0,
+     18
+    ]
+   ],
+   "position": 6.2,
+   "ctr": 0.2
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c7-bangla-rapid",
+   "impressions": 5,
+   "clicks": 1,
+   "queries": [
+    [
+     "www.nctb.gov.bd class 7 2023",
+     1,
+     0,
+     19
+    ]
+   ],
+   "position": 25.8,
+   "ctr": 0.2
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/biology/food-nutrition-digestion",
+   "impressions": 5,
+   "clicks": 1,
+   "queries": [],
+   "position": 6.4,
+   "ctr": 0.2
+  },
+  {
    "url": "https://aiuniversitybd.com/gds-lab",
    "impressions": 5,
    "clicks": 1,
    "queries": [],
    "position": 20.4,
+   "ctr": 0.2
+  },
+  {
+   "url": "https://aiuniversitybd.com/subscription",
+   "impressions": 5,
+   "clicks": 1,
+   "queries": [],
+   "position": 6.2,
    "ctr": 0.2
   },
   {
@@ -11481,27 +12081,6 @@
     ]
    ],
    "position": 65.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/gla",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "gla airport code",
-     3,
-     0,
-     61.3
-    ],
-    [
-     "glasgow airport code",
-     1,
-     0,
-     62
-    ]
-   ],
-   "position": 55.8,
    "ctr": 0.0
   },
   {
@@ -11852,22 +12431,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/eps-topik-preparation-guide",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/blog/ielts-ki-khub-kothin",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/ielts-writing-checker",
    "impressions": 5,
    "clicks": 0,
@@ -11876,7 +12439,15 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/learn-microsoft-excel-bangla",
+   "url": "https://aiuniversitybd.com/blog/online-travel-agency-course-bangla",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 12.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c6-bangla-2",
    "impressions": 5,
    "clicks": 0,
    "queries": [],
@@ -11884,26 +12455,90 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/ms-excel-formula-guide-bangla",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [],
-   "position": 10.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-english-1",
+   "url": "https://aiuniversitybd.com/boighor/c7-bangla-2",
    "impressions": 5,
    "clicks": 0,
    "queries": [
     [
-     "৯ম ১০ শ্রেণীর ইংরেজি ১ম পত্র গাইড pdf ২০২৬",
+     "ক্লাস 7 বাংলা বই 2026",
+     3,
+     0,
+     9
+    ],
+    [
+     "৭ম শ্রেণির বাংলা বই ২০২৬ pdf",
      1,
      0,
-     4
+     1
     ]
    ],
    "position": 7.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c7-english-1",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "www.nctb.gov.bd 2026 class 7",
+     2,
+     0,
+     9
+    ],
+    [
+     "class 7 english book 2026",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 6.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-bangla-1",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-biology",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-geography",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-physics",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "class 10 physics book pdf 2026",
+     1,
+     0,
+     22
+    ],
+    [
+     "ssc physics book pdf",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -11934,6 +12569,37 @@
     ]
    ],
    "position": 16.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/sense-of-self",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "sense of self",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 26.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/world-heritage-english-today",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-ict/6",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.2,
    "ctr": 0.0
   },
   {
@@ -12062,21 +12728,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-green-building",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "green building",
-     4,
-     0,
-     9
-    ]
-   ],
-   "position": 8.4,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/ielts/vocabulary/work-and-jobs",
    "impressions": 5,
    "clicks": 0,
@@ -12153,11 +12804,11 @@
    "ctr": 0.25
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/biology/food-nutrition-digestion",
+   "url": "https://aiuniversitybd.com/class-9-10/chemistry",
    "impressions": 4,
    "clicks": 1,
    "queries": [],
-   "position": 5.2,
+   "position": 2.5,
    "ctr": 0.25
   },
   {
@@ -12169,12 +12820,12 @@
    "ctr": 0.25
   },
   {
-   "url": "https://aiuniversitybd.com/academy",
+   "url": "https://aiuniversitybd.com/class-9-10/math/statistics-mean-median-mode",
    "impressions": 4,
-   "clicks": 0,
+   "clicks": 1,
    "queries": [],
-   "position": 5.2,
-   "ctr": 0.0
+   "position": 4.8,
+   "ctr": 0.25
   },
   {
    "url": "https://aiuniversitybd.com/airport/ajf",
@@ -12727,6 +13378,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/sap",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "san pedro sula airport code",
+     1,
+     0,
+     10
+    ],
+    [
+     "sap airport in which country",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 11.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/stl",
    "impressions": 4,
    "clicks": 0,
@@ -12751,6 +13423,27 @@
     ]
    ],
    "position": 36.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/swf",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "stewart newburgh airport code",
+     1,
+     0,
+     2
+    ],
+    [
+     "swf airport code",
+     1,
+     0,
+     86
+    ]
+   ],
+   "position": 26.0,
    "ctr": 0.0
   },
   {
@@ -12825,6 +13518,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/bcs-preparation-routine-daily-plan",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "বিসিএস দৈনিক পড়ার রুটিন",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/easy-way-to-learn-english",
    "impressions": 4,
    "clicks": 0,
@@ -12864,19 +13572,42 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/online-travel-agency-course-bangla",
+   "url": "https://aiuniversitybd.com/boighor/c6-christian",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 12.5,
+   "position": 3.5,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/c7-english",
+   "url": "https://aiuniversitybd.com/boighor/c7-physical",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 4.5,
+   "position": 13.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-agriculture",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "দশম শ্রেণীর",
+     1,
+     0,
+     3
+    ]
+   ],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/ssc-chemistry",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.8,
    "ctr": 0.0
   },
   {
@@ -12895,6 +13626,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/class-9-10/chemistry/periodic-table-groups-periods",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "porjay saroni ki",
+     1,
+     0,
+     74
+    ]
+   ],
+   "position": 24.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/class-9-10/chemistry/rasayaner-dharona-chapter-1",
    "impressions": 4,
    "clicks": 0,
@@ -12903,11 +13649,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/sense-of-self",
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/coordinate-geometry-distance-slope-area",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 32.0,
+   "position": 8.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/geometry-pythagoras-triangle-centers",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/ict",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.8,
    "ctr": 0.0
   },
   {
@@ -12927,11 +13689,51 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-chemistry",
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting/10",
    "impressions": 4,
    "clicks": 0,
    "queries": [],
-   "position": 9.8,
+   "position": 10.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting/12",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-agriculture/6",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-business",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-business/7",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-chemistry/2",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.2,
    "ctr": 0.0
   },
   {
@@ -12940,14 +13742,6 @@
    "clicks": 0,
    "queries": [],
    "position": 8.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-good-tour-guide",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.2,
    "ctr": 0.0
   },
   {
@@ -13035,14 +13829,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/subscription",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.8,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/ai-video-creation-guide-bangla",
    "impressions": 3,
    "clicks": 1,
@@ -13055,6 +13841,14 @@
     ]
    ],
    "position": 8.0,
+   "ctr": 0.3333
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/english-grammar-for-speaking-bangla",
+   "impressions": 3,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.3333
   },
   {
@@ -13087,11 +13881,11 @@
    "ctr": 0.3333
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/math/statistics-mean-median-mode",
+   "url": "https://aiuniversitybd.com/guides/ssc-bangla-2",
    "impressions": 3,
    "clicks": 1,
    "queries": [],
-   "position": 5.0,
+   "position": 1.7,
    "ctr": 0.3333
   },
   {
@@ -13166,27 +13960,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/blq",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "bologna italy airport code",
-     2,
-     0,
-     81.5
-    ],
-    [
-     "bologna airport code",
-     1,
-     0,
-     64
-    ]
-   ],
-   "position": 75.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/buf",
    "impressions": 3,
    "clicks": 0,
@@ -13250,6 +14023,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/chc",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "christchurch airport code",
+     2,
+     0,
+     4
+    ]
+   ],
+   "position": 4.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/cnc",
    "impressions": 3,
    "clicks": 0,
@@ -13262,6 +14050,29 @@
     ]
    ],
    "position": 46.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/country/kw",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/country/nl",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "netherlands airport code",
+     2,
+     0,
+     79.5
+    ]
+   ],
+   "position": 66.7,
    "ctr": 0.0
   },
   {
@@ -13481,6 +14292,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/airport/kgf",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 30.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/airport/kja",
    "impressions": 3,
    "clicks": 0,
@@ -13604,6 +14423,27 @@
    "clicks": 0,
    "queries": [],
    "position": 8.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/mgm",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "mgm airport code",
+     2,
+     0,
+     41
+    ],
+    [
+     "montgomery al airport code",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 28.7,
    "ctr": 0.0
   },
   {
@@ -13776,24 +14616,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/swf",
+   "url": "https://aiuniversitybd.com/airport/szb",
    "impressions": 3,
    "clicks": 0,
-   "queries": [
-    [
-     "stewart newburgh airport code",
-     1,
-     0,
-     2
-    ],
-    [
-     "swf airport code",
-     1,
-     0,
-     86
-    ]
-   ],
-   "position": 31.0,
+   "queries": [],
+   "position": 2.3,
    "ctr": 0.0
   },
   {
@@ -13850,6 +14677,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/hsc-preparation-guide-bangladesh",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/ielts-band-calculator-guide",
    "impressions": 3,
    "clicks": 0,
@@ -13866,6 +14701,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/medical-admission-preparation-guide",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/present-perfect-tense-usage-bangla",
    "impressions": 3,
    "clicks": 0,
@@ -13874,95 +14717,56 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/ssc-preparation-guide-bangla",
+   "url": "https://aiuniversitybd.com/blog/university-admission-preparation-guide",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/board",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c6-arabic",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c6-english-1",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10",
    "impressions": 3,
    "clicks": 0,
    "queries": [
     [
-     "ssc পরীক্ষার প্রস্তুতি",
+     "biggan boi class 10",
      1,
      0,
-     18
-    ]
-   ],
-   "position": 9.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c6-bangla-2",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c6-english",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
+     24
+    ],
     [
-     "english grammar for class 6 pdf 2026",
+     "দশম শ্রেণির",
      1,
      0,
-     9
+     7
     ]
    ],
-   "position": 5.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c6-math",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c7-bangla-rapid",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 36.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-bgs",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "bangladesh o bissho porichoy pdf class 9",
-     1,
-     0,
-     16
-    ]
-   ],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-math",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-physics",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "class 10 physics book pdf 2026",
-     1,
-     0,
-     22
-    ]
-   ],
-   "position": 10.0,
+   "position": 25.3,
    "ctr": 0.0
   },
   {
@@ -13974,6 +14778,30 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/class-9-10/biology/jiber-bongshogoti-o-joibo-obhibyokti",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/chemistry/acid-base-balance-ph",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/chemistry/padarther-obostha-states-of-matter",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper",
    "impressions": 3,
    "clicks": 0,
@@ -13982,11 +14810,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/world-heritage-english-today",
+   "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/loneliness-english-for-today",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 4.0,
+   "position": 1.7,
    "ctr": 0.0
   },
   {
@@ -14014,27 +14842,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math",
+   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/short-composition-paragraphs",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 7.3,
+   "position": 29.3,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math/ghon-jyamiti-solid-geometry",
+   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/the-preposition",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 5.7,
+   "position": 14.0,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/ict",
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/planar-vector-chapter-12",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 3.3,
+   "position": 1.3,
    "ctr": 0.0
   },
   {
@@ -14043,6 +14871,22 @@
    "clicks": 0,
    "queries": [],
    "position": 5.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/math/ratio-similarity-symmetry",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/hsc-higher-math",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.7,
    "ctr": 0.0
   },
   {
@@ -14062,19 +14906,35 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-accounting/12",
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting/6",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 6.0,
+   "position": 7.3,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-agriculture",
+   "url": "https://aiuniversitybd.com/guides/ssc-biology/10",
    "impressions": 3,
    "clicks": 0,
    "queries": [],
-   "position": 6.7,
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-biology/model-test",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-islam/1",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.3,
    "ctr": 0.0
   },
   {
@@ -14252,6 +15112,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-feel-rain-others-just-get-wet",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-say-that-man-is-made-out-of-mud",
    "impressions": 3,
    "clicks": 0,
@@ -14328,11 +15196,26 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/english-grammar-for-speaking-bangla",
+   "url": "https://aiuniversitybd.com/boighor",
    "impressions": 2,
    "clicks": 1,
    "queries": [],
-   "position": 5.5,
+   "position": 1.0,
+   "ctr": 0.5
+  },
+  {
+   "url": "https://aiuniversitybd.com/boighor/c7-bangla-1",
+   "impressions": 2,
+   "clicks": 1,
+   "queries": [
+    [
+     "nctb book class 7",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 7.5,
    "ctr": 0.5
   },
   {
@@ -14541,29 +15424,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/country/kw",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/country/nl",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "netherlands airport code",
-     1,
-     0,
-     76
-    ]
-   ],
-   "position": 58.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/cov",
    "impressions": 2,
    "clicks": 0,
@@ -14695,6 +15555,14 @@
     ]
    ],
    "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/fjr",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
    "ctr": 0.0
   },
   {
@@ -14940,14 +15808,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/kgf",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 26.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/kgs",
    "impressions": 2,
    "clicks": 0,
@@ -15066,27 +15926,6 @@
     ]
    ],
    "position": 73.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/mgm",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "mgm airport code",
-     1,
-     0,
-     7
-    ],
-    [
-     "montgomery al airport code",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 5.5,
    "ctr": 0.0
   },
   {
@@ -15297,21 +16136,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/sap",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "sap airport in which country",
-     1,
-     0,
-     11
-    ]
-   ],
-   "position": 6.5,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/skg",
    "impressions": 2,
    "clicks": 0,
@@ -15325,6 +16149,21 @@
    "clicks": 0,
    "queries": [],
    "position": 4.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/son",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "airport son",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 20.5,
    "ctr": 0.0
   },
   {
@@ -15354,14 +16193,6 @@
     ]
    ],
    "position": 83.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/airport/szb",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.0,
    "ctr": 0.0
   },
   {
@@ -15528,27 +16359,26 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/primary-teacher-recruitment-preparation",
+   "url": "https://aiuniversitybd.com/boighor/c6-bangla-1",
    "impressions": 2,
    "clicks": 0,
-   "queries": [],
-   "position": 5.5,
+   "queries": [
+    [
+     "চারুপাঠ ষষ্ঠ শ্রেণি ২০২৬",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/university-admission-preparation-guide",
+   "url": "https://aiuniversitybd.com/boighor/c6-music",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/board",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 10.0,
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -15560,51 +16390,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/c7-english-1",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "class 7 english book 2026",
-     1,
-     0,
-     10
-    ],
-    [
-     "www.nctb.gov.bd 2026 class 7",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 9.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c7-math",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "class 7 book 2026 math",
-     1,
-     0,
-     8
-    ]
-   ],
-   "position": 31.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c7-physical",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 17.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-bangla-1",
+   "url": "https://aiuniversitybd.com/boighor/ssc-accounting",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
@@ -15620,49 +16406,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/ssc-islam",
+   "url": "https://aiuniversitybd.com/boighor/ssc-science",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
-     "islam book class 10",
+     "class 10 physics book pdf 2026",
      1,
      0,
-     25
-    ]
-   ],
-   "position": 15.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "biggan boi class 10",
-     1,
-     0,
-     24
+     60
     ]
    ],
    "position": 34.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10/biology/jiber-bongshogoti-o-joibo-obhibyokti",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10/chemistry/acid-base-balance-ph",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.5,
    "ctr": 0.0
   },
   {
@@ -15671,21 +16426,6 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10/chemistry/periodic-table-groups-periods",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "porjay saroni ki",
-     1,
-     0,
-     74
-    ]
-   ],
-   "position": 38.0,
    "ctr": 0.0
   },
   {
@@ -15705,35 +16445,35 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/short-composition-paragraphs",
+   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/adjectives-english-grammar",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 38.5,
+   "position": 6.5,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/the-preposition",
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/exponential-logarithmic-functions",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 1.5,
+   "position": 16.0,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math/coordinate-geometry-distance-slope-area",
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/geometric-drawing-construction",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 9.0,
+   "position": 4.5,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math/planar-vector-chapter-12",
+   "url": "https://aiuniversitybd.com/class-9-10/higher-math/trigonometry-radian-trig-ratios",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 1.0,
+   "position": 7.0,
    "ctr": 0.0
   },
   {
@@ -15742,6 +16482,14 @@
    "clicks": 0,
    "queries": [],
    "position": 1.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/ict/problem-solving-with-programming",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -15761,11 +16509,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/math/ratio-similarity-symmetry",
+   "url": "https://aiuniversitybd.com/class-9-10/math/practical-geometry-construction-ssc",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 4.5,
+   "position": 1.5,
    "ctr": 0.0
   },
   {
@@ -15774,14 +16522,6 @@
    "clicks": 0,
    "queries": [],
    "position": 29.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/hsc-higher-math",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.5,
    "ctr": 0.0
   },
   {
@@ -15798,6 +16538,14 @@
    "clicks": 0,
    "queries": [],
    "position": 2.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/ssc-bgs",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.5,
    "ctr": 0.0
   },
   {
@@ -15825,23 +16573,55 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-biology/10",
+   "url": "https://aiuniversitybd.com/guides/ssc-biology/3",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 10.5,
+   "position": 4.5,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-business",
+   "url": "https://aiuniversitybd.com/guides/ssc-business/11",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 13.5,
+   "position": 8.5,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-chemistry/2",
+   "url": "https://aiuniversitybd.com/guides/ssc-business/8",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-chemistry/11",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-english-2/14",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-ict",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-islam/4",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
@@ -15877,6 +16657,42 @@
     ]
    ],
    "position": 34.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-difficult-situation-and-how-you-handled-it",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "difficult situation",
+     2,
+     0,
+     5
+    ]
+   ],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-good-flight",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "definition flight best",
+     1,
+     0,
+     9
+    ],
+    [
+     "flight best meaning",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 7.5,
    "ctr": 0.0
   },
   {
@@ -16110,6 +16926,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-think-that-all-university-students-should-study",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-think-that-older-school-children-should-learn",
    "impressions": 2,
    "clicks": 0,
@@ -16123,6 +16947,14 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-think-that-public-libraries-are-not-necessary",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.5,
    "ctr": 0.0
   },
   {
@@ -16169,6 +17001,14 @@
    ],
    "position": 3.5,
    "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/bcs-preparation-best-books",
+   "impressions": 1,
+   "clicks": 1,
+   "queries": [],
+   "position": 30.0,
+   "ctr": 1.0
   },
   {
    "url": "https://aiuniversitybd.com/ielts/vocabulary/technology-and-the-internet",
@@ -16554,14 +17394,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/chc",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/cht",
    "impressions": 1,
    "clicks": 0,
@@ -16589,6 +17421,14 @@
     ]
    ],
    "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/cma",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -16812,14 +17652,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/fjr",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/fks",
    "impressions": 1,
    "clicks": 0,
@@ -16855,6 +17687,14 @@
     ]
    ],
    "position": 69.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/fmi",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -17057,6 +17897,14 @@
     ]
    ],
    "position": 50.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/itb",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
    "ctr": 0.0
   },
   {
@@ -17653,14 +18501,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/airport/son",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 37.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/airport/sry",
    "impressions": 1,
    "clicks": 0,
@@ -17790,6 +18630,14 @@
    "clicks": 0,
    "queries": [],
    "position": 74.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/airport/ury",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
    "ctr": 0.0
   },
   {
@@ -18011,11 +18859,50 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/arabic-language-learning-guide-bangla",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/bcs-preparation-book-guide",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/bcs-preparation-coaching-guide",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog/bcs-preparation-guide-bangla",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/bcs-preparation-how-to-start",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "kivabe bcs preparation nibo",
+     1,
+     0,
+     27
+    ]
+   ],
+   "position": 27.0,
    "ctr": 0.0
   },
   {
@@ -18138,14 +19025,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/blog/hsc-preparation-guide-bangladesh",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/blog/ielts-preparation-in-bangla-roadmap",
    "impressions": 1,
    "clicks": 0,
@@ -18158,6 +19037,14 @@
     ]
    ],
    "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/ielts-pronunciation-tips-bangla",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
    "ctr": 0.0
   },
   {
@@ -18185,6 +19072,22 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/blog/primary-teacher-recruitment-prep-book",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/blog/self-introduction-in-english-tips",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/blog?page=3",
    "impressions": 1,
    "clicks": 0,
@@ -18198,22 +19101,6 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c6-christian",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c6-english-1",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -18233,26 +19120,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/c6-science",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "class 6 science book",
-     1,
-     0,
-     11
-    ]
-   ],
-   "position": 11.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/c7-bangla-2",
+   "url": "https://aiuniversitybd.com/boighor/c7-arts",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 10.0,
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -18272,27 +19144,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/ssc-accounting",
+   "url": "https://aiuniversitybd.com/boighor/ssc-economics",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-biology",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/boighor/ssc-chemistry",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.0,
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -18304,34 +19160,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/ssc-geography",
+   "url": "https://aiuniversitybd.com/boighor/ssc-history",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 2.0,
+   "position": 1.0,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/ssc-ict",
+   "url": "https://aiuniversitybd.com/class-9-10/biology",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 5.0,
+   "position": 1.0,
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/boighor/ssc-science",
+   "url": "https://aiuniversitybd.com/class-9-10/biology/cell-and-tissue-ch2",
    "impressions": 1,
    "clicks": 0,
-   "queries": [
-    [
-     "class 10 physics book pdf 2026",
-     1,
-     0,
-     60
-    ]
-   ],
-   "position": 60.0,
+   "queries": [],
+   "position": 19.0,
    "ctr": 0.0
   },
   {
@@ -18340,6 +19189,14 @@
    "clicks": 0,
    "queries": [],
    "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/class-9-10/biology/jibonishakti-photosynthesis-respiration",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
    "ctr": 0.0
   },
   {
@@ -18367,11 +19224,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/chemistry/padarther-obostha-states-of-matter",
+   "url": "https://aiuniversitybd.com/class-9-10/chemistry/padarther-gothon-atom-structure",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 10.0,
+   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -18392,14 +19249,6 @@
   },
   {
    "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/english-for-today-roots",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10/english-1st-paper/loneliness-english-for-today",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -18431,7 +19280,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/adjectives-english-grammar",
+   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/completing-stories",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -18439,11 +19288,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/completing-stories",
+   "url": "https://aiuniversitybd.com/class-9-10/english-2nd-paper/e-mails-how-to-write",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 8.0,
+   "position": 1.0,
    "ctr": 0.0
   },
   {
@@ -18479,35 +19328,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math/exponential-logarithmic-functions",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 25.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math/geometry-pythagoras-triangle-centers",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/class-9-10/higher-math/set-and-function-higher-math",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 6.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/class-9-10/higher-math/trigonometry-radian-trig-ratios",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.0,
    "ctr": 0.0
   },
   {
@@ -18550,6 +19375,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://aiuniversitybd.com/course/c6-math",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://aiuniversitybd.com/course/c7-english",
    "impressions": 1,
    "clicks": 0,
@@ -18563,14 +19396,6 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/course/code-literacy",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -18603,6 +19428,14 @@
    "clicks": 0,
    "queries": [],
    "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/course/ssc-bangla-2",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
    "ctr": 0.0
   },
   {
@@ -18646,7 +19479,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-accounting",
+   "url": "https://aiuniversitybd.com/guides",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -18654,11 +19487,27 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-accounting/10",
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting/2",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 9.0,
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting/5",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-accounting/7",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -18670,47 +19519,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-agriculture/5",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/guides/ssc-biology",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/guides/ssc-biology/3",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/guides/ssc-business/7",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/guides/ssc-business/8",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/guides/ssc-ict/6",
+   "url": "https://aiuniversitybd.com/guides/ssc-agriculture/4",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -18718,7 +19527,103 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/guides/ssc-islam",
+   "url": "https://aiuniversitybd.com/guides/ssc-bangla-2/4",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-bgs",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-bgs/10",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-bgs/2",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-biology/13",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-business/1",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 12.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-business/10",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-chemistry/1",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-english-2/17",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-ict/1",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-ict/3",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-ict/5",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/guides/ssc-islam/3",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -18795,21 +19700,6 @@
    "clicks": 0,
    "queries": [],
    "position": 6.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://aiuniversitybd.com/ielts/cue-card/describe-a-good-flight",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "definition flight best",
-     1,
-     0,
-     9
-    ]
-   ],
-   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -19268,19 +20158,19 @@
    "ctr": 0.0
   },
   {
-   "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-feel-rain-others-just-get-wet",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-say-that-more-money-should-be-invested-in-science",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://aiuniversitybd.com/ielts/writing-task-2/some-people-say-that-music-is-a-good-way",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {

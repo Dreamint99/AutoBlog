@@ -1,10 +1,10 @@
 {
- "_note": "Real queries (Search Console 2026-09-13..2026-12-12, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-14..2026-12-13, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "jaya ahsan",
-   "impr": 143,
-   "pos": 8.0,
+   "impr": 145,
+   "pos": 8,
    "src": "gsc"
   },
   {
@@ -50,15 +50,15 @@
    "src": "gsc"
   },
   {
-   "q": "সাদিয়া আয়মান",
+   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
    "impr": 40,
-   "pos": 11.1,
+   "pos": 8.7,
    "src": "gsc"
   },
   {
-   "q": "বি বাড়িয়া জেলার জনসংখ্যা কত",
-   "impr": 39,
-   "pos": 8.7,
+   "q": "সাদিয়া আয়মান",
+   "impr": 40,
+   "pos": 11.1,
    "src": "gsc"
   },
   {
@@ -164,15 +164,15 @@
    "src": "gsc"
   },
   {
-   "q": "চাঁদপুর জেলার জনসংখ্যা কত ২০২৬",
+   "q": "পেনাল কোড ৪৭১ ধারা",
    "impr": 19,
-   "pos": 10.2,
+   "pos": 9.8,
    "src": "gsc"
   },
   {
-   "q": "পেনাল কোড ৪৭১ ধারা",
-   "impr": 18,
-   "pos": 9.8,
+   "q": "চাঁদপুর জেলার জনসংখ্যা কত ২০২৬",
+   "impr": 19,
+   "pos": 10.2,
    "src": "gsc"
   },
   {
@@ -329,6 +329,12 @@
    "q": "জয়া আহসান",
    "impr": 11,
    "pos": 18.6,
+   "src": "gsc"
+  },
+  {
+   "q": "ব্রয়লার মুরগির আজকের দাম 2026",
+   "impr": 10,
+   "pos": 8.1,
    "src": "gsc"
   },
   {

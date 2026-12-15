@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-13..2026-12-12, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-14..2026-12-13, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -27,8 +27,8 @@
   },
   {
    "q": "মাছ কখন খাবার গ্রহণ করে",
-   "impr": 42,
-   "pos": 9.8,
+   "impr": 44,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
@@ -39,8 +39,8 @@
   },
   {
    "q": "kochu biggani",
-   "impr": 35,
-   "pos": 9,
+   "impr": 37,
+   "pos": 8.9,
    "src": "gsc"
   },
   {
@@ -75,8 +75,8 @@
   },
   {
    "q": "জাপানি ভাষা",
-   "impr": 23,
-   "pos": 8.2,
+   "impr": 25,
+   "pos": 8.1,
    "src": "gsc"
   },
   {
@@ -128,15 +128,15 @@
    "src": "gsc"
   },
   {
-   "q": "chennai airport code",
-   "impr": 15,
-   "pos": 43.9,
+   "q": "san diego airport code",
+   "impr": 16,
+   "pos": 48.8,
    "src": "gsc"
   },
   {
-   "q": "san diego airport code",
+   "q": "chennai airport code",
    "impr": 15,
-   "pos": 51.8,
+   "pos": 43.9,
    "src": "gsc"
   },
   {
@@ -209,6 +209,18 @@
    "q": "কম্পিউটারের প্রধান তিনটি অংশ কি কি",
    "impr": 12,
    "pos": 30.8,
+   "src": "gsc"
+  },
+  {
+   "q": "phone course",
+   "impr": 12,
+   "pos": 11.7,
+   "src": "gsc"
+  },
+  {
+   "q": "malaysia airport code",
+   "impr": 11,
+   "pos": 75.6,
    "src": "gsc"
   },
   {
