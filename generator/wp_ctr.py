@@ -188,6 +188,8 @@ def apply_overrides():
             print("=== RAW BACKUP #%s modified %s" % (post["id"], post.get("modified")))
             print(json.dumps({"id": post["id"], "title": post["title"]["raw"], "content": post["content"]["raw"]}, ensure_ascii=False))
             print("=== END RAW")
+        if o.get("excerpt"):
+            body["excerpt"] = o["excerpt"]
         if o.get("post_title"):
             body["title"] = o["post_title"]
         if o.get("content"):  # branch-only: full fact rewrite
