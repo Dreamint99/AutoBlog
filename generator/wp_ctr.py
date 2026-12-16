@@ -184,7 +184,15 @@ def apply_overrides():
             continue
         meta = {k: v for k, v in (("rank_math_title", o.get("title")), ("rank_math_description", o.get("description"))) if v}
         body = {"meta": meta}
-        if o.get("replace"):  # exact-text corrections in the article itself
+        if o.get("dump"):  # branch-only: print raw content (backup) before any write
+            print("=== RAW BACKUP #%s modified %s" % (post["id"], post.get("modified")))
+            print(json.dumps({"id": post["id"], "title": post["title"]["raw"], "content": post["content"]["raw"]}, ensure_ascii=False))
+            print("=== END RAW")
+        if o.get("post_title"):
+            body["title"] = o["post_title"]
+        if o.get("content"):  # branch-only: full fact rewrite
+            body["content"] = o["content"]
+        elif o.get("replace"):  # exact-text corrections in the article itself
             html = post["content"]["raw"]
             for old, new in o["replace"]:
                 print(("   ✓ " if old in html else "   ✗ not found: ") + old[:60])
