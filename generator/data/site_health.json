@@ -1,2012 +1,6 @@
 {
  "runs": [
   {
-   "date": "2026-10-13",
-   "sites": {
-    "countly": {
-     "lighthouse": [
-      {
-       "url": "https://countly.net/",
-       "performance": 52,
-       "accessibility": 95,
-       "best-practices": 96,
-       "seo": 100,
-       "lcp_s": 10.98,
-       "cls": 0,
-       "tbt_ms": 754,
-       "seo_fails": []
-      },
-      {
-       "url": "https://countly.net/richard-warke-net-worth-2026-1-2-billion-snapshot",
-       "performance": 84,
-       "accessibility": 95,
-       "best-practices": 96,
-       "seo": 100,
-       "lcp_s": 3.81,
-       "cls": 0.04,
-       "tbt_ms": 44,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://countly.net/s/countly/billionaire-wealth-chart-2026.jpg",
-       "status": 404,
-       "on": "https://countly.net/s/countly/how-many-billionaires-in-2026-complete-global-count"
-      },
-      {
-       "url": "https://countly.net/instagram-brand-strategies-2026",
-       "status": 404,
-       "on": "https://countly.net/s/countly/most-followed-instagram-2026-ultimate-top-20-list"
-      },
-      {
-       "url": "https://countly.net/instagram-growth-trends-2026",
-       "status": 404,
-       "on": "https://countly.net/s/countly/most-followed-instagram-2026-ultimate-top-20-list"
-      },
-      {
-       "url": "https://countly.net/richest-tech-billionaires-2025",
-       "status": 404,
-       "on": "https://countly.net/s/countly/richest-tech-billionaires-2026-10-surprising-shifts"
-      },
-      {
-       "url": "https://countly.net/how-billionaire-net-worth-is-calculated",
-       "status": 404,
-       "on": "https://countly.net/s/countly/richest-tech-billionaires-2026-10-surprising-shifts"
-      },
-      {
-       "url": "https://countly.net/bookstore-employment-guide-2026",
-       "status": 404,
-       "on": "https://countly.net/s/countly/bookstore-chains-2026-complete-ranking-global-market-data"
-      },
-      {
-       "url": "https://countly.net/software-engineer-salary-2026",
-       "status": 404,
-       "on": "https://countly.net/s/countly/ai-engineer-salary-2026-top-10-highest-paying-countries"
-      },
-      {
-       "url": "https://countly.net/images/chatgpt-user-statistics-2026.png",
-       "status": 404,
-       "on": "https://countly.net/s/countly/chatgpt-user-statistics-2026-growth-demographics"
-      },
-      {
-       "url": "https://countly.net/ai-billionaire-wealth",
-       "status": 404,
-       "on": "https://countly.net/s/countly/richest-billionaires-2026-updated-top-20-net-worth-ranking"
-      },
-      {
-       "url": "https://countly.net/statistics/social-media-users-by-country",
-       "status": 404,
-       "on": "https://countly.net/s/countly/internet-users-by-country-2026-global-ranking-key-stats"
-      },
-      {
-       "url": "https://countly.net/statistics/mobile-internet-statistics",
-       "status": 404,
-       "on": "https://countly.net/s/countly/internet-users-by-country-2026-global-ranking-key-stats"
-      },
-      {
-       "url": "https://countly.net/blog/best-long-haul-airlines-2026",
-       "status": 404,
-       "on": "https://countly.net/s/countly/top-10-airlines-2026-the-best-carriers-ranked-new-data"
-      },
-      {
-       "url": "https://countly.net/study-in-australia",
-       "status": 404,
-       "on": "https://countly.net/s/countly/top-universities-in-australia-2026-full-rankings-data"
-      },
-      {
-       "url": "https://countly.net/s/countly/top-ecommerce-websites-usa-infographic-2026.jpg",
-       "status": 404,
-       "on": "https://countly.net/s/countly/top-10-e-commerce-websites-in-the-usa-2026-data"
-      },
-      {
-       "url": "https://countly.net/blog/ev-charging-infrastructure-2026",
-       "status": 404,
-       "on": "https://countly.net/s/countly/electric-vehicle-sales-by-country-2026"
-      },
-      {
-       "url": "https://countly.net/images/ev-sales-by-country-2026.png",
-       "status": 404,
-       "on": "https://countly.net/s/countly/electric-vehicle-sales-by-country-2026"
-      },
-      {
-       "url": "https://countly.net/aldi-vs-lidl-store-growth",
-       "status": 404,
-       "on": "https://countly.net/s/countly/aldi-store-count-2026-13500-global-stores-full-list"
-      },
-      {
-       "url": "https://countly.net/gamestop-annual-revenue",
-       "status": 404,
-       "on": "https://countly.net/s/countly/game-store-industry-2026-definitive-market-size-retailer-stats"
-      },
-      {
-       "url": "https://countly.net/aldi-ireland-store-count",
-       "status": 404,
-       "on": "https://countly.net/s/countly/updated-dunnes-stores-statistics-2026-revenue-share"
-      },
-      {
-       "url": "https://countly.net/irish-grocery-market",
-       "status": 404,
-       "on": "https://countly.net/s/countly/updated-dunnes-stores-statistics-2026-revenue-share"
-      },
-      {
-       "url": "https://countly.net/epic-games-store-growth-statistics",
-       "status": 404,
-       "on": "https://countly.net/s/countly/game-store-industry-2026-definitive-market-size-retailer-stats"
-      },
-      {
-       "url": "https://countly.net/tesco-ireland-market-share",
-       "status": 404,
-       "on": "https://countly.net/s/countly/updated-dunnes-stores-statistics-2026-revenue-share"
-      },
-      {
-       "url": "https://countly.net/social-media-platforms-by-monthly-active-users-2026-chart.jpg",
-       "status": 404,
-       "on": "https://countly.net/social-media-platforms-by-monthly-active-users-top-10-2026"
-      },
-      {
-       "url": "https://countly.net/top-ecommerce-websites-usa-infographic-2026.jpg",
-       "status": 404,
-       "on": "https://countly.net/top-10-e-commerce-websites-in-the-usa-2026-data"
-      },
-      {
-       "url": "https://countly.net/billionaire-wealth-chart-2026.jpg",
-       "status": 404,
-       "on": "https://countly.net/how-many-billionaires-in-2026-complete-global-count"
-      }
-     ]
-    },
-    "walvi": {
-     "lighthouse": [
-      {
-       "url": "https://visapoint.net/",
-       "performance": 67,
-       "accessibility": 91,
-       "best-practices": 96,
-       "seo": 100,
-       "lcp_s": 3.88,
-       "cls": 0.343,
-       "tbt_ms": 40,
-       "seo_fails": []
-      },
-      {
-       "url": "https://visapoint.net/spain-digital-nomad-visa-eur80-fee-eur2849-income-2026",
-       "performance": 78,
-       "accessibility": 97,
-       "best-practices": 96,
-       "seo": 100,
-       "lcp_s": 3.94,
-       "cls": 0.157,
-       "tbt_ms": 38,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://visapoint.net/uk-skilled-worker-visa-overview",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/uk-construction-work-visa-2026-essential-guide"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=at",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=ki",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=kz",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=pe",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=ps",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=sg",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=ae",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=gh",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=la",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=mv",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=na",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=lb",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=my",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=pk",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=il&to=ye",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/passport/mexico",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/israel"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=fr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=ie",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=kz",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=ma",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=no",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=ro",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=rw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=tw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=tr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=uz",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=va",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=bd",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=lb",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=la",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=mg",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=mh",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=om",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=qa",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=sn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=sb",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=bf",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=bw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=pg",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=ga",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=in",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=ls",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=tg",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=dz",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=vn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=ug",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=td",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=er",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=gy",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=mm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=na",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ad&to=nr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/andorra"
-      },
-      {
-       "url": "https://visapoint.net/eu-blue-card-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-visa-on-arrival-2026-complete-9-country-guide"
-      },
-      {
-       "url": "https://visapoint.net/images/visa-requirements-for-indian-citizens.jpg",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/visa-requirements-for-indian-citizens-7-essential-steps"
-      },
-      {
-       "url": "https://visapoint.net/europe-cost-of-living-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/e-visa-europe-india-5-top-options-for-2026"
-      },
-      {
-       "url": "https://visapoint.net/saudi-work-visa-application-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/saudi-visa-status-check-2026-complete-guide"
-      },
-      {
-       "url": "https://visapoint.net/skilled-worker-europe/electrician-salary-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/skilled-worker-europe-complete-2026-salary-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/croatia-work-permit-2024-qatar-to-croatia-guide-for-skilled-workers",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/croatia-work-permit-from-india-2026-7-essential-steps-salaries"
-      },
-      {
-       "url": "https://visapoint.net/skilled-worker-europe/truck-driver-salary-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/skilled-worker-europe-complete-2026-salary-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/skilled-worker-europe/welder-salary-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/skilled-worker-europe-complete-2026-salary-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/electrician-jobs-poland-2026-complete-pay-visa-guide",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/electrician-jobs-poland-2026-complete-pay-visa-guide"
-      },
-      {
-       "url": "https://visapoint.net/qatar-visa-status-check-online-2026-step-by-step",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/saudi-visa-status-2026-official-check-guide"
-      },
-      {
-       "url": "https://visapoint.net/images/truck-driver-salary-romania-net-pay-2026.jpg",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/truck-driver-salary-romania-2026-real-net-pay-savings"
-      },
-      {
-       "url": "https://visapoint.net/working-in-croatia-2026",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/cost-of-living-croatia-2026-realistic-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/blog/bulgaria-work-permit-2026",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/truck-driver-salary-bulgaria-2026-net-pay-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/blog/ce-licence-conversion-bulgaria",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/truck-driver-salary-bulgaria-2026-net-pay-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/blog/cost-of-living-bulgaria-2026",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/truck-driver-salary-bulgaria-2026-net-pay-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/blog/truck-driver-jobs-bulgaria-visa-sponsorship",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/truck-driver-salary-bulgaria-2026-net-pay-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/poland-work-permit-for-welders",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/welder-salaries-europe-2026-complete-net-pay-permit-guide"
-      },
-      {
-       "url": "https://visapoint.net/europe-work-permit-for-south-asians",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/welder-salaries-europe-2026-complete-net-pay-permit-guide"
-      },
-      {
-       "url": "https://visapoint.net/cost-of-living-portugal-2026",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/plumber-salary-portugal-2026-complete-pay-and-visa-guide"
-      },
-      {
-       "url": "https://visapoint.net/images/italy-work-permit-process.jpg",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/italy-work-permit-from-bangladesh-2026-cost-process"
-      },
-      {
-       "url": "https://visapoint.net/portugal-work-visa-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/plumber-salary-portugal-2026-complete-pay-and-visa-guide"
-      },
-      {
-       "url": "https://visapoint.net/images/electrician-salary-romania-gross-net.jpg",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/electrician-salary-romania-2026-complete-savings-guide"
-      },
-      {
-       "url": "https://visapoint.net/italy-visa-interview-tips",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/italy-work-permit-from-bangladesh-2026-cost-process"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/welder-croatia-shipyard.jpg",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/welder-jobs-in-croatia-2026-pay-permits-savings"
-      },
-      {
-       "url": "https://visapoint.net/welder-certification-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/welder-jobs-in-croatia-2026-pay-permits-savings"
-      },
-      {
-       "url": "https://visapoint.net/croatia-work-permit-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/welder-jobs-in-croatia-2026-pay-permits-savings"
-      },
-      {
-       "url": "https://visapoint.net/plumber-jobs-europe-2026-complete-guide",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/skilled-trade-jobs-in-europe-for-foreigners-2025-guide"
-      },
-      {
-       "url": "https://visapoint.net/cost-of-living-poland",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/welder-salary-poland-2026-complete-net-pay-savings-work-visa"
-      },
-      {
-       "url": "https://visapoint.net/poland-work-permit",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/country-work-permits",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/bmet-smart-card-check/",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/titles"
-      },
-      {
-       "url": "https://visapoint.net/portugal-work-visa",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/overseas-employment-guide-bangladesh/",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/titles"
-      },
-      {
-       "url": "https://visapoint.net/croatia-work-permit",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/romania-work-permit",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/worker-predeparture-checklist",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/scam-check",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/europe-work-visa-2026-complete-permit-guide-scam-alerts"
-      },
-      {
-       "url": "https://visapoint.net/images/romania-work-permit-2026.jpg",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/romania-work-permit-2026-welders-construction-guide"
-      },
-      {
-       "url": "https://visapoint.net/blog/hungary-guest-worker-quota-2026",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/chef-salary-hungary-2026-net-pay-real-monthly-savings"
-      },
-      {
-       "url": "https://visapoint.net/blog/hungary-work-permit-for-chefs",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/chef-salary-hungary-2026-net-pay-real-monthly-savings"
-      },
-      {
-       "url": "https://visapoint.net/blog/hungary-minimum-wage-2026",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/chef-salary-hungary-2026-net-pay-real-monthly-savings"
-      },
-      {
-       "url": "https://visapoint.net/blog/cost-of-living-budapest-for-workers",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/chef-salary-hungary-2026-net-pay-real-monthly-savings"
-      },
-      {
-       "url": "https://visapoint.net/romania-work-visa-2026-bangladesh-guide-costs",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/romania-work-visa-saudi-arabia-to-romania-guide-2025"
-      },
-      {
-       "url": "https://visapoint.net/serbia-work-permit-2026-complete-guide-from-qatar",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/serbia-work-permit-from-uae-cost-process-timeline-2025"
-      },
-      {
-       "url": "https://visapoint.net/serbia-work-permit-2026-cost-documents-timeline-for-bangladeshi",
-       "status": 404,
-       "on": "https://visapoint.net/s/walvi/serbia-work-permit-from-uae-cost-process-timeline-2025"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ps&to=do",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/palestine"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ps&to=es",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/palestine"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=gy",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=gm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=al",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=ls",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=id",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=pg",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=kn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=ug",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=ae",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=bb",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=cn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=er",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=ee",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=fr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=it",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=ki",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=ml",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=kp&to=tw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/north-korea"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=fm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=dj",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=er",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=gw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ir",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=mv",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ke",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=au",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=bh",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=bs",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=bf",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=et",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=vn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=bn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ba",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=hr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=gy",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=jo",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=lr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=li",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=lu",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=mt",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=mu",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=mk",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=kp",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ro",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=sn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=si",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=tm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ua",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=gb",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=uy",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ve",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=sd&to=ye",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/sudan"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=dm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=my",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=fm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ht",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ir",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=dj",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=la",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=mg",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=np",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=rw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=lk",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=tl",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=tv",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=om",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ss",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=af",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ao",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=cy",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=gm",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ie",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=lr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=mx",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=mn",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=me",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ma",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=mk",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=py",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=lc",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=sr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=ch",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=ye&to=tt",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/yemen"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=bj",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=ke",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=rw",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=dj",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=ec",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=dz",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=by",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=do",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=er",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=ee",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=gr",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=gy",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=in",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=ie",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=ne",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=sk",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      },
-      {
-       "url": "https://visapoint.net/s/walvi/visa-checker?from=so&to=th",
-       "status": 0,
-       "on": "https://visapoint.net/s/walvi/passport/somalia"
-      }
-     ]
-    },
-    "infkey": {
-     "lighthouse": [
-      {
-       "url": "https://infkey.com/",
-       "performance": 69,
-       "accessibility": 92,
-       "best-practices": 96,
-       "seo": 100,
-       "lcp_s": 6.35,
-       "cls": 0.117,
-       "tbt_ms": 75,
-       "seo_fails": []
-      },
-      {
-       "url": "https://infkey.com/best-ai-laptop-2026-lenovo-yoga-slim-7x-at-1149",
-       "performance": 76,
-       "accessibility": 91,
-       "best-practices": 96,
-       "seo": 100,
-       "lcp_s": 5.38,
-       "cls": 0.073,
-       "tbt_ms": 40,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://infkey.com/ai-tools-for-students-2026",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/best-ai-tools-for-teachers-2026-7-essential-cost-saving-picks"
-      },
-      {
-       "url": "https://image\r\r\n<section class='faq'><h2 id=",
-       "status": 0,
-       "on": "https://infkey.com/s/infkey/function-calling-cost-complete-2026-guide-3x-reality"
-      },
-      {
-       "url": "https://infkey.com/tools/llm-api-cost-calculator",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/llm-api-pricing-2026-complete-guide"
-      },
-      {
-       "url": "https://infkey.com/templates/llm-cost-spreadsheet",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/llm-cost-calculator-2026-complete-guide"
-      },
-      {
-       "url": "https://infkey.com/ai-image-marketing",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/ai-side-hustle-7-proven-strategies-for-2026-success"
-      },
-      {
-       "url": "https://infkey.com/guides/edge-ai-with-deno",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/cloudflare-deno-acquisition-2026-complete-edge-ai-guide"
-      },
-      {
-       "url": "https://infkey.com/prompt-compression-tools-2026",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/rag-cost-per-query-2026-real-10k-doc-chatbot-costs"
-      },
-      {
-       "url": "https://infkey.com/ai-saas-pricing",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/ai-side-hustle-7-proven-strategies-for-2026-success"
-      },
-      {
-       "url": "https://infkey.com/blog/openai-api-cost-optimization",
-       "status": 404,
-       "on": "https://infkey.com/post-0cdddd2b8737"
-      },
-      {
-       "url": "https://infkey.com/blog/anthropic-claude-api-best-practices",
-       "status": 404,
-       "on": "https://infkey.com/post-0cdddd2b8737"
-      },
-      {
-       "url": "https://infkey.com/ai-api-cost-calculator",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/llm-api-cost-forecasting-5-steps-to-predict-your-2026-spend"
-      },
-      {
-       "url": "https://image\r\r\n<section class='faq'><h2 id=",
-       "status": 0,
-       "on": "https://infkey.com/function-calling-cost-complete-2026-guide-3x-reality"
-      },
-      {
-       "url": "https://infkey.com/ai-cost-calculator/",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/llm-cost-per-token-2026-complete-14-model-price-table"
-      },
-      {
-       "url": "https://infkey.com/batch-processing-llm-cost-savings",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/context-caching-2026-cut-llm-api-costs-90"
-      },
-      {
-       "url": "https://infkey.com/cost-calculator",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/cheapest-model-for-summarization-at-scale-2025"
-      },
-      {
-       "url": "https://infkey.com/blog/prompt-caching-strategies",
-       "status": 404,
-       "on": "https://infkey.com/rag-cost-breakdown-2026-real-budget-optimizations"
-      },
-      {
-       "url": "https://infkey.com/post-llm-cost-calculator-2026",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/ai-agent-token-burn-5-proven-ways-to-save-1000"
-      },
-      {
-       "url": "https://infkey.com/openai-api-pricing-2026",
-       "status": 404,
-       "on": "https://infkey.com/model-routing-cut-openai-api-costs-60-in-2026"
-      },
-      {
-       "url": "https://infkey.com/blog/embedding-models-compared",
-       "status": 404,
-       "on": "https://infkey.com/rag-cost-breakdown-2026-real-budget-optimizations"
-      },
-      {
-       "url": "https://infkey.com/blog/rag-pipeline-cost-optimization",
-       "status": 404,
-       "on": "https://infkey.com/rag-cost-breakdown-2026-real-budget-optimizations"
-      },
-      {
-       "url": "https://infkey.com/blog/vector-database-pricing",
-       "status": 404,
-       "on": "https://infkey.com/rag-cost-breakdown-2026-real-budget-optimizations"
-      },
-      {
-       "url": "https://infkey.com/llm-cost-calculator",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/ai-api-hidden-fees-11-silent-costs-breaking-your-2026-budget"
-      },
-      {
-       "url": "https://infkey.com/s/infkey/fine-tuning-vs-rag-cost-comparison-chart-2026.png",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/fine-tuning-vs-rag-cost-real-2026-pricing-per-1m-queries"
-      },
-      {
-       "url": "https://infkey.com/fine-tuning-vs-rag-cost-comparison-chart-2026.png",
-       "status": 404,
-       "on": "https://infkey.com/fine-tuning-vs-rag-cost-real-2026-pricing-per-1m-queries"
-      },
-      {
-       "url": "https://infkey.com/llm-api-pricing-tokens-costs-estimation-guide-2026",
-       "status": 404,
-       "on": "https://infkey.com/s/infkey/cheapest-llm-api-for-high-volume-apps-2025-pricing"
-      }
-     ]
-    },
-    "gccguide": {
-     "lighthouse": [
-      {
-       "url": "https://gccguide.com/",
-       "performance": 81,
-       "accessibility": 97,
-       "best-practices": 75,
-       "seo": 100,
-       "lcp_s": 3.84,
-       "cls": 0.121,
-       "tbt_ms": 29,
-       "seo_fails": []
-      },
-      {
-       "url": "https://gccguide.com/dubai-teacher-salary-2026-aed-12800-base-benefits",
-       "performance": 81,
-       "accessibility": 97,
-       "best-practices": 75,
-       "seo": 100,
-       "lcp_s": 4.44,
-       "cls": 0.025,
-       "tbt_ms": 20,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://gccguide.com/dubai-rent-2026",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/dubai-salary-2026-aed-180k-average-usd-49k-cost-of-living-guide"
-      },
-      {
-       "url": "https://gccguide.com/dubai-cost-of-living",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/dubai-salary-2026-aed-180k-average-usd-49k-cost-of-living-guide"
-      },
-      {
-       "url": "https://gccguide.com/uae-gratuity-guide",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/dubai-salary-2026-aed-180k-average-usd-49k-cost-of-living-guide"
-      },
-      {
-       "url": "https://www.gccguide.com/saudi-cost-of-living",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/saudi-weekend-activities-12-free-cheap-ideas-2026"
-      },
-      {
-       "url": "https://gccguide.com/expat-life/gcc-salary-benchmarks",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/gcc-2026-guide-complete-cheat-sheet-for-expats"
-      },
-      {
-       "url": "https://www.gccguide.com/templates/bahrain-school-fees.xlsx",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/bahrain-cost-of-living-2026-guide-full-calculator-salary-index"
-      },
-      {
-       "url": "https://www.gccguide.com/templates/bahrain-single-expat.xlsx",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/bahrain-cost-of-living-2026-guide-full-calculator-salary-index"
-      },
-      {
-       "url": "https://www.gccguide.com/templates/bahrain-cost-of-living.xlsx",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/bahrain-cost-of-living-2026-guide-full-calculator-salary-index"
-      },
-      {
-       "url": "https://gccguide.com/uae-residency-visa-guide-2026",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/uae-free-activities-2026-7-must-do-cheap-weekend-fun"
-      },
-      {
-       "url": "https://www.gccguide.com/downloads/oman-cost-of-living-2026.xlsx",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/oman-cost-of-living-2026-guide-for-singles-families"
-      },
-      {
-       "url": "https://gccguide.com/uae-cost-of-living-2026-expat-guide",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/bahrain-cost-of-living-2026-guide-full-calculator-salary-index"
-      },
-      {
-       "url": "https://gccguide.com/dubai-metro-guide-2026",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/uae-free-activities-2026-7-must-do-cheap-weekend-fun"
-      },
-      {
-       "url": "https://gccguide.com/bahrain-cost-of-living-2026",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/bahrain-work-visa-2026-complete-guide-essential"
-      },
-      {
-       "url": "https://gccguide.com/doha-brunch-2026-10-hidden-gem-cafes-locals-love-with-prices",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/doha-brunch-deals-2025-10-all-you-can-eat-brunches-expats-love"
-      },
-      {
-       "url": "https://gccguide.com/kuwait-day-trips-free",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/kuwait-free-things-10-top-cheap-weekend-spots-2026"
-      },
-      {
-       "url": "https://gccguide.com/kuwait-budget-hotels-weekend",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/kuwait-free-things-10-top-cheap-weekend-spots-2026"
-      },
-      {
-       "url": "https://gccguide.com/uae-residency-renewal-guide",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/uae-visa-status-check-2026-5-step-complete-guide"
-      },
-      {
-       "url": "https://gccguide.com/emirates-id-update-process",
-       "status": 404,
-       "on": "https://gccguide.com/s/gccguide/uae-visa-status-check-2026-5-step-complete-guide"
-      }
-     ]
-    },
-    "ninetymins": {
-     "lighthouse": [
-      {
-       "url": "https://ninetymins.com/",
-       "performance": 90,
-       "accessibility": 95,
-       "best-practices": 75,
-       "seo": 100,
-       "lcp_s": 3.19,
-       "cls": 0.046,
-       "tbt_ms": 61,
-       "seo_fails": []
-      },
-      {
-       "url": "https://ninetymins.com/champions-league-quiz-10-facts-every-2026-fan-needs",
-       "performance": 85,
-       "accessibility": 97,
-       "best-practices": 75,
-       "seo": 100,
-       "lcp_s": 3.63,
-       "cls": 0.083,
-       "tbt_ms": 40,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://ninetymins.com/s/ninetymins/football-streaming.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/champions-league-quarterfinal-streaming-2026-complete-guide"
-      },
-      {
-       "url": "https://ninetymins.com/date-guide-2026-how-to-date-successfully",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/champions-league-quarterfinal-streaming-2026-complete-guide"
-      },
-      {
-       "url": "https://ninetymins.com/sky-sports-f1-uk",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/f1-live-guide-2026-complete-watch-schedule-streaming-start-times"
-      },
-      {
-       "url": "https://ninetymins.com/f1-india-streaming",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/f1-live-guide-2026-complete-watch-schedule-streaming-start-times"
-      },
-      {
-       "url": "https://ninetymins.com/f1-us-streaming",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/f1-live-guide-2026-complete-watch-schedule-streaming-start-times"
-      },
-      {
-       "url": "https://ninetymins.com/f1-uk-broadcast",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/f1-live-guide-2026-complete-watch-schedule-streaming-start-times"
-      },
-      {
-       "url": "https://ninetymins.com/2026-world-cup-final-3-best-ways-to-watch-live",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/cricket-live-guide-2026-ultimate-streaming-guide"
-      },
-      {
-       "url": "https://ninetymins.com/saff-history",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/saff-championship-schedule-2026-essential-complete-guide"
-      },
-      {
-       "url": "https://ninetymins.com/images/premier-league-live-stream-2026-27.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/premier-league-2026-27-live-stream-complete-tv-guide"
-      },
-      {
-       "url": "https://ninetymins.com/nba-streaming-guide",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/nba-finals-2026-free-live-stream-tv-channel-tip-off-time"
-      },
-      {
-       "url": "https://ninetymins.com/cricket-broadcast-rights-2026",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/cricket-live-today-2026-essential-guide-streaming-options"
-      },
-      {
-       "url": "https://ninetymins.com/espn-plus-vs-youtube-tv/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/watch-sports-in-us-2026-complete-streaming-guide"
-      },
-      {
-       "url": "https://ninetymins.com/cricket-streaming-device-guide",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/cricket-live-today-2026-essential-guide-streaming-options"
-      },
-      {
-       "url": "https://ninetymins.com/premier-league-streaming-guide",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/sports-streaming-guide-2026-10-best-ways-to-watch-live"
-      },
-      {
-       "url": "https://ninetymins.com/mls-season-pass/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/watch-sports-in-us-2026-complete-streaming-guide"
-      },
-      {
-       "url": "https://ninetymins.com/premier-league-peacock/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/watch-sports-in-us-2026-complete-streaming-guide"
-      },
-      {
-       "url": "https://ninetymins.com/nfl-sunday-ticket/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/watch-sports-in-us-2026-complete-streaming-guide"
-      },
-      {
-       "url": "https://ninetymins.com/how-to-watch-premier-league-us/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/watch-sports-in-us-2026-complete-streaming-guide"
-      },
-      {
-       "url": "https://ninetymins.com/images/premier-league-live-uk.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/watch-premier-league-live-2026-27-ultimate-guide"
-      },
-      {
-       "url": "https://ninetymins.com/champions-league-streaming",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/live-football-today-2026-essential-schedule-guide"
-      },
-      {
-       "url": "https://ninetymins.com/premier-league-guide",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/live-football-today-2026-essential-schedule-guide"
-      },
-      {
-       "url": "https://ninetymins.com/rugby-world-cup-2027",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/six-nations-2027-complete-fixtures-times-how-to-watch"
-      },
-      {
-       "url": "https://ninetymins.com/how-to-watch-f1/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/sports-streaming-by-country-complete-2026-guide"
-      },
-      {
-       "url": "https://ninetymins.com/how-to-watch-nba/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/sports-streaming-by-country-complete-2026-guide"
-      },
-      {
-       "url": "https://ninetymins.com/how-to-watch-premier-league/",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/sports-streaming-by-country-complete-2026-guide"
-      },
-      {
-       "url": "https://ninetymins.com/football-streaming.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/champions-league-quarterfinal-streaming-2026-complete-guide"
-      },
-      {
-       "url": "https://ninetymins.com/images/ashes-2026-27-schedule.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/ashes-2026-27-full-schedule-start-times-how-to-watch"
-      },
-      {
-       "url": "https://ninetymins.com/s/ninetymins/how-to-watch-champions-league-final.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/2026-champions-league-final-how-to-watch-date-time"
-      },
-      {
-       "url": "https://ninetymins.com/how-to-watch-champions-league-final.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/2026-champions-league-final-how-to-watch-date-time"
-      },
-      {
-       "url": "https://ninetymins.com/masters-2026-tee-times-schedule.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/masters-2026-tee-times-tv-schedule-how-to-watch"
-      },
-      {
-       "url": "https://ninetymins.com/cricket-world-cup-2026-live-tv-schedule-in-pnp.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/cricket-world-cup-2026-live-full-tv-schedule-streaming"
-      },
-      {
-       "url": "https://ninetymins.com/s/ninetymins/masters-2026-tee-times-schedule.jpg",
-       "status": 404,
-       "on": "https://ninetymins.com/s/ninetymins/masters-2026-tee-times-tv-schedule-how-to-watch"
-      }
-     ]
-    },
-    "probashiinfo": {
-     "lighthouse": [
-      {
-       "url": "https://probashiinfo.com/",
-       "performance": 41,
-       "accessibility": 95,
-       "best-practices": 75,
-       "seo": 100,
-       "lcp_s": 10.22,
-       "cls": 0.031,
-       "tbt_ms": 1189,
-       "seo_fails": []
-      },
-      {
-       "url": "https://probashiinfo.com/bmet-report-2026-10-13/",
-       "performance": 59,
-       "accessibility": 97,
-       "best-practices": 75,
-       "seo": 100,
-       "lcp_s": 11.28,
-       "cls": 0.123,
-       "tbt_ms": 262,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://probashiinfo.com/bangladeshi-worker-rights-saudi",
-       "status": 404,
-       "on": "https://probashiinfo.com/saudi-visa-2026-guide/"
-      },
-      {
-       "url": "https://probashiinfo.com/bmet-registration-process/",
-       "status": 404,
-       "on": "https://probashiinfo.com/maldives-work-permit-cost-2026/"
-      },
-      {
-       "url": "https://probashiinfo.com/lebanon-salary-requirements",
-       "status": 404,
-       "on": "https://probashiinfo.com/lebanon-work-permit-2026/"
-      },
-      {
-       "url": "https://probashiinfo.com/lebanon-visa-fees-2026",
-       "status": 404,
-       "on": "https://probashiinfo.com/lebanon-work-permit-2026/"
-      },
-      {
-       "url": "https://commons.wiki<!-- Ezoic - wp_incontent_10 - incontent_10 --><div id=",
-       "status": 0,
-       "on": "https://probashiinfo.com/kuyet-oyaark-bhisaa-2026-betn-khrc-o-aabedner-haalnaagaad-niym/"
-      },
-      {
-       "url": "https://probashiinfo.com/schengen-visa-process/",
-       "status": 404,
-       "on": "https://probashiinfo.com/portugal-work-visa-2026/"
-      },
-      {
-       "url": "https://probashiinfo.com/probashi-health-tips-kuwait",
-       "status": 404,
-       "on": "https://probashiinfo.com/kuyet-bhisaa-cek-2026-paaspeaartt-naambaare-shj-yaacaai-niym/"
-      },
-      {
-       "url": "https://probashiinfo.com/probashi-passport-expiry-checklist",
-       "status": 404,
-       "on": "https://probashiinfo.com/paaspeaartt-nbaayn-2026-shj-anlaain-prkriyaa-o-khrc/"
-      },
-      {
-       "url": "https://probashiinfo.com/bangladesh-passport-renewal-2026",
-       "status": 404,
-       "on": "https://probashiinfo.com/kuyet-bhisaa-cek-2026-paaspeaartt-naambaare-shj-yaacaai-niym/"
-      },
-      {
-       "url": "https://probashiinfo.com/malaysia-work-permit-process/",
-       "status": 404,
-       "on": "https://probashiinfo.com/maalyeshiyaa-bhisaa-cek-2026-paaspeaartt-naambaar-diye-shj-upaay/"
-      },
-      {
-       "url": "https://probashiinfo.com/malaysia-work-permit-fee-2026/",
-       "status": 404,
-       "on": "https://probashiinfo.com/maalyeshiyaa-bhisaa-cek-2026-paaspeaartt-naambaar-diye-shj-upaay/"
-      },
-      {
-       "url": "https://probashiinfo.com/probashi-kallyan-desk",
-       "status": 404,
-       "on": "https://probashiinfo.com/remittyaans-paatthaaneaar-upaay-2026-seraa-5-cyaanel-o-khrc/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/bkash-remittance-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/remittyaans-paatthaaneaar-upaay-2026-5-shj-o-sstaa-maadhym/"
-      },
-      {
-       "url": "https://probashiinfo.com/bkash-remittance-guide-2026",
-       "status": 404,
-       "on": "https://probashiinfo.com/remittyaans-paatthaaneaar-seraa-7-upaay-2026-khrc-o-smyer-tulnaa/"
-      },
-      {
-       "url": "https://probashiinfo.com/dubai-visa-requirements",
-       "status": 404,
-       "on": "https://probashiinfo.com/dubaai-bhisaa-cek-2026-paaspeaartt-nmbr-diye-shj-niym/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/passport-visa-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/bmet-prshikssnn-2026-phri-keaars-bhaataa-o-skill-pass/"
-      },
-      {
-       "url": "https://probashiinfo.com/%E0%A6%AC%E0%A6%BF%E0%A6%8F%E0%A6%AE%E0%A6%87%E0%A6%9F%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%81%E0%A6%AE%E0%A7%8B%E0%A6%A6%E0%A6%BF%E0%A6%A4-%E0%A6%8F%E0%A6%9C%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE",
-       "status": 404,
-       "on": "https://probashiinfo.com/maalyeshiyaa-oyaark-bhisaa-2026-khrc-betn-o-aabedn/"
-      },
-      {
-       "url": "https://probashiinfo.com/%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%87%E0%A6%B8%E0%A6%BF%E0%A6%82-%E0%A6%9F%E0%A6%BE%E0%A6%87%E0%A6%AE",
-       "status": 404,
-       "on": "https://probashiinfo.com/maalyeshiyaa-oyaark-bhisaa-2026-khrc-betn-o-aabedn/"
-      },
-      {
-       "url": "https://probashiinfo.com/%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE-%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%9F-%E0%A6%B0%E0%A6%BF%E0%A6%A8%E0%A6%BF%E0%A6%89",
-       "status": 404,
-       "on": "https://probashiinfo.com/maalyeshiyaa-oyaark-bhisaa-2026-khrc-betn-o-aabedn/"
-      },
-      {
-       "url": "https://probashiinfo.com/remittance-singapore",
-       "status": 404,
-       "on": "https://probashiinfo.com/singgaapure-baanlaadeshi-shrmiker-betn-2026-snycy-hisaab/"
-      },
-      {
-       "url": "https://probashiinfo.com/work-visa-singapore",
-       "status": 404,
-       "on": "https://probashiinfo.com/singgaapure-baanlaadeshi-shrmiker-betn-2026-snycy-hisaab/"
-      },
-      {
-       "url": "https://probashiinfo.com/employment-pass-checklist",
-       "status": 404,
-       "on": "https://probashiinfo.com/singgaapur-oyaark-bhisaa-2026-ntun-niym-betn-o-aabedn/"
-      },
-      {
-       "url": "https://probashiinfo.com/probashi-kallyan-bank-loan",
-       "status": 404,
-       "on": "https://probashiinfo.com/prbaasii-sntaaner-bideshe-pddaasheaanaa-2026-shj-khrc-priklpnaa-o-nira/"
-      },
-      {
-       "url": "https://probashiinfo.com/wage-earners-welfare-board",
-       "status": 404,
-       "on": "https://probashiinfo.com/prbaasii-sntaaner-bideshe-pddaasheaanaa-2026-shj-khrc-priklpnaa-o-nira/"
-      },
-      {
-       "url": "https://probashiinfo.com/%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%95%e0%a7%8b%e0%a6%a8-%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a7%81%e0%a6%a1%e0%a7%87%e0%a6%a8%e0%a7%8d%e0%a6%9f-%e0%a6%ad%e0%a6%bf%e0%a6%b8%e0%a6%be-%e0%a6%aa%e0%a6%be%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be-%e0%a6%b8%e0%a6%b9%e0%a6%9c-%e0%a7%a8%e0%a7%a6%e0%a7%a8%e0%a7%ab/",
-       "status": 404,
-       "on": "https://probashiinfo.com/uk-student-visa-2025-application-cost-work-permit/"
-      },
-      {
-       "url": "https://probashiinfo.com/%E0%A6%95%E0%A7%81%E0%A7%9F%E0%A7%87%E0%A6%A4-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE-%E0%A6%86%E0%A6%87%E0%A6%A8/",
-       "status": 404,
-       "on": "https://probashiinfo.com/kuyete-prbaasii-betn-2026-snycy-o-khrcer-smpuurnn-haalnaagaad-taalikaa/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/bangladesh-bank-remittance-incentive-2026",
-       "status": 404,
-       "on": "https://probashiinfo.com/prbaase-betn-paatthaaneaar-upaay-2026-seraa-7tti-pddhti/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/canada-work-visa-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/jaapaan-oyaark-bhisaa-2026-ntun-niym-betn-o-aabedn-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/images/saudi-construction-workers-2026.jpg",
-       "status": 404,
-       "on": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/"
-      },
-      {
-       "url": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/images/dhaka-airport-departure-2026.jpg",
-       "status": 404,
-       "on": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/"
-      },
-      {
-       "url": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/images/malaysia-plantation-worker-2026.jpg",
-       "status": 404,
-       "on": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/"
-      },
-      {
-       "url": "https://probashiinfo.com/bmet-registration-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/"
-      },
-      {
-       "url": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/images/bmet-training-center-2026.jpg",
-       "status": 404,
-       "on": "https://probashiinfo.com/bideshe-caakri-2026-smpuurnn-gaaidd-o-haalnaagaad-tthy/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/greece-digital-nomad-visa/",
-       "status": 404,
-       "on": "https://probashiinfo.com/gris-oyaark-bhisaa-2026-khrc-betn-o-shj-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/bmet-approved-recruiting-agency/",
-       "status": 404,
-       "on": "https://probashiinfo.com/gris-oyaark-bhisaa-2026-khrc-betn-o-shj-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/skill-training-for-oman",
-       "status": 404,
-       "on": "https://probashiinfo.com/omaan-oyaark-bhisaa-2026-niym-betn-o-khrcer-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/images/bmet-smart-card-2026-front-back.jpg",
-       "status": 404,
-       "on": "https://probashiinfo.com/biemitti-smaartt-kaardd-2026-niym-phi-o-aabedn-pddhti/"
-      },
-      {
-       "url": "https://probashiinfo.com/%E0%A6%9C%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%BF-%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95-%E0%A6%AD%E0%A6%BF%E0%A6%B8%E0%A6%BE/",
-       "status": 404,
-       "on": "https://probashiinfo.com/reaamaaniyaa-oyaark-bhisaa-2026-betn-khrc-o-shj-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/bmet-smart-card-renewal-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/aami-prbaasii-ayaap-2026-smaartt-kaardd-prshikssnn-o-sebaar-smpuurnn-g/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/probashi-income-tax-2026",
-       "status": 404,
-       "on": "https://probashiinfo.com/se-di-theke-ttaakaa-paatthaaneaar-niym-2026-remittyaans-khrc-kmaaneaar/"
-      },
-      {
-       "url": "https://probashiinfo.com/overseas-jobs-bangladesh",
-       "status": 404,
-       "on": "https://probashiinfo.com/biemitti-rejisttreshn-2026-ntun-niym-o-smpuurnn-prkriyaa/"
-      },
-      {
-       "url": "https://probashiinfo.com/%E0%A6%87%E0%A6%89%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%9C%E0%A7%87%E0%A6%A8-%E0%A6%AD%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4-%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE-%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AC",
-       "status": 404,
-       "on": "https://probashiinfo.com/bangladesh-to-europe-work-visa-easy-countries-2025/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/german-language-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/jaarmaani-oyaark-bhisaa-2026-betn-khrc-o-aabedn-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/probashi-kalyan-bank-loan",
-       "status": 404,
-       "on": "https://probashiinfo.com/oyaark-bhisaa-2026-saaler-smpuurnn-gaaidd-o-khrc/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/bmet-clearance",
-       "status": 404,
-       "on": "https://probashiinfo.com/jaarmaani-oyaark-bhisaa-2026-betn-khrc-o-aabedn-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/canada-work-visa",
-       "status": 404,
-       "on": "https://probashiinfo.com/jaarmaani-oyaark-bhisaa-2026-betn-khrc-o-aabedn-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/blog/germany-work-visa-documents",
-       "status": 404,
-       "on": "https://probashiinfo.com/jaarmaani-oyaark-bhisaa-2026-betn-khrc-o-aabedn-gaaidd/"
-      },
-      {
-       "url": "https://probashiinfo.com/bangladesh-overseas-jobs-guide",
-       "status": 404,
-       "on": "https://probashiinfo.com/dkssinn-keaariyaa-oyaark-bhisaa-2026-smpuurnn-eps-lttaari-betn-o-aabed/"
-      },
-      {
-       "url": "https://probashiinfo.com/%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%95%e0%a7%8b%e0%a6%a8-%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a7%81%e0%a6%a1%e0%a7%87%e0%a6%a8%e0%a6%a4-%e0%a6%ad%e0%a6%bf%e0%a6%b8%e0%a6%be-%e0%a6%aa%e0%a6%be%e0%a6%93%e0%a7%9f%e0%a6%be-%e0%a6%b8%e0%a6%b9%e0%a6%9c/",
-       "status": 404,
-       "on": "https://probashiinfo.com/europe-student-visa-bank-balance-2025/"
-      }
-     ]
-    },
-    "cob": {
-     "lighthouse": [
-      {
-       "url": "https://coloursofbangladesh.com/",
-       "performance": 62,
-       "accessibility": 86,
-       "best-practices": 93,
-       "seo": 100,
-       "lcp_s": 9.99,
-       "cls": 0.119,
-       "tbt_ms": 0,
-       "seo_fails": []
-      },
-      {
-       "url": "https://coloursofbangladesh.com/news/pirganj-building-collapse-deaths-el9j",
-       "performance": 65,
-       "accessibility": 83,
-       "best-practices": 93,
-       "seo": 100,
-       "lcp_s": 8.79,
-       "cls": 0.151,
-       "tbt_ms": 0,
-       "seo_fails": []
-      }
-     ],
-     "broken": [
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B6%E0%A6%BE%E0%A6%AE%E0%A6%BE%20%E0%A6%93%E0%A6%AC%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A6%20%E0%A6%87%E0%A6%B8%E0%A6%B2%E0%A6%BE%E0%A6%AE",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B0%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A6%20%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BE%E0%A6%97%E0%A6%B0%E0%A6%BF%E0%A6%95%20%E0%A6%AA%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%9F%E0%A6%BF",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/madaripur-cocktail-blast-judge-residence-dh3w"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8%20%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%B6%E0%A6%A8%E0%A6%BE%E0%A6%B0",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/cockroach-janta-party-arrested-jantar-mantar-cjtk"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A6%AE%E0%A6%B8%20%E0%A6%97%E0%A7%8B%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/gold-iphone-seized-dhaka-chittagong-airports-ayhr"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A6%9C%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%B2%20%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/gold-iphone-seized-dhaka-chittagong-airports-ayhr"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B6%E0%A6%BE%E0%A6%B9%20%E0%A6%86%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%A4%20%E0%A6%AC%E0%A6%BF%E0%A6%AE%E0%A6%BE%E0%A6%A8%E0%A6%AC%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%B0",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/gold-iphone-seized-dhaka-chittagong-airports-ayhr"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B6%E0%A6%BF%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A7%80%20%E0%A6%86%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%B2%E0%A6%A8",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/cuet-vc-chest-pain-doctors-differ-9pl4"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%20%E0%A6%89%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%B0%20%E0%A6%B8%E0%A6%BF%E0%A6%9F%E0%A6%BF%20%E0%A6%95%E0%A6%B0%E0%A7%8D%E0%A6%AA%E0%A7%8B%E0%A6%B0%E0%A7%87%E0%A6%B6%E0%A6%A8",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/dncc-administrator-family-card-0u08"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B8%E0%A6%BE%E0%A6%A8%E0%A6%9C%E0%A6%BF%E0%A6%A6%E0%A6%BE%20%E0%A6%AE%E0%A6%BE%E0%A6%B9%E0%A6%AE%E0%A7%81%E0%A6%A6%20%E0%A6%A8%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A4%E0%A6%BE",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/nandita-shuvendu-sydney-concert-o7fq"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A8%20%E0%A6%AC%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%89%E0%A6%A8%20%E0%A6%A5%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%9F%E0%A6%BE%E0%A6%B0",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/nandita-shuvendu-sydney-concert-o7fq"
-      },
-      {
-       "url": "https://coloursofbangladesh.com/search?q=%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A6%AF%E0%A6%BC%20%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8",
-       "status": 500,
-       "on": "https://coloursofbangladesh.com/news/ncp-to-contest-local-elections-alone"
-      }
-     ]
-    }
-   }
-  },
-  {
    "date": "2026-10-14",
    "sites": {
     "countly": {
@@ -18327,6 +16321,1791 @@
        "url": "https://coloursofbangladesh.com/calendar/2031/january",
        "status": 404,
        "on": "https://coloursofbangladesh.com/calendar/2030/december"
+      }
+     ]
+    }
+   }
+  },
+  {
+   "date": "2026-12-15",
+   "sites": {
+    "countly": {
+     "lighthouse": [
+      {
+       "url": "https://countly.net/",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 2.38,
+       "cls": 0,
+       "tbt_ms": 1982,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/bernie-sanders-net-worth-2026-3m-book-royalties-assets",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0.019,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/",
+       "form": "desktop",
+       "performance": 99,
+       "accessibility": 94,
+       "best-practices": 93,
+       "seo": 75,
+       "lcp_s": 0.87,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://countly.net/bernie-sanders-net-worth-2026-3m-book-royalties-assets",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://countly.net/images/generative-ai-startup-founders-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/generative-ai-startup-founders-12-billionaires-2-9t-total-net-worth"
+      },
+      {
+       "url": "https://countly.net/images/kenya-wealth-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/kenya-richest-people-2026-10-net-worth-rankings"
+      },
+      {
+       "url": "https://countly.net/warren-buffett-berkshire-hathaway.jpg",
+       "status": 404,
+       "on": "https://countly.net/warren-buffett-net-worth-2026-final-157-5b-valuation"
+      },
+      {
+       "url": "https://countly.net/images/ai-inference-leakage-sandbox-escape-diagram.png",
+       "status": 404,
+       "on": "https://countly.net/ai-inference-leakage-40-of-enterprises-hit-4-7m-avg-cost-2026"
+      },
+      {
+       "url": "https://countly.net/images/billboard-hot-100-chart-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/billboard-hot-100-chart-2026-3-key-rules-top-songs"
+      },
+      {
+       "url": "https://countly.net/eight-beer-brand.jpg",
+       "status": 404,
+       "on": "https://countly.net/troy-aikman-net-worth-2026-65m-fortune-espn-salary"
+      },
+      {
+       "url": "https://countly.net/images/richest-people-portugal-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/richest-people-portugal-2026-5-6-billionaires-net-worths"
+      },
+      {
+       "url": "https://countly.net/assets/hayden-panettiere-net-worth-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/hayden-panettiere-net-worth-2026-35m-breakdown-career-earnings"
+      },
+      {
+       "url": "https://countly.net/social-media-platforms-by-monthly-active-users-2026-chart.jpg",
+       "status": 404,
+       "on": "https://countly.net/social-media-platforms-by-monthly-active-users-top-10-2026"
+      },
+      {
+       "url": "https://countly.net/nvidia-stock-price-chart-november-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/nvidia-stock-price-125-53-today"
+      },
+      {
+       "url": "https://countly.net/billionaire-wealth-chart-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/how-many-billionaires-in-2026-complete-global-count"
+      },
+      {
+       "url": "https://countly.net/top-ecommerce-websites-usa-infographic-2026.jpg",
+       "status": 404,
+       "on": "https://countly.net/top-10-e-commerce-websites-in-the-usa-2026-data"
+      }
+     ]
+    },
+    "walvi": {
+     "lighthouse": [
+      {
+       "url": "https://visapoint.net/",
+       "form": "mobile",
+       "performance": 96,
+       "accessibility": 94,
+       "best-practices": 89,
+       "seo": 83,
+       "lcp_s": 1.99,
+       "cls": 0.029,
+       "tbt_ms": 176,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/turkey-visa-status-online-2026-tracking-guide",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 82,
+       "lcp_s": 2.79,
+       "cls": 0.022,
+       "tbt_ms": 29,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0.25,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      },
+      {
+       "url": "https://visapoint.net/turkey-visa-status-online-2026-tracking-guide",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 82,
+       "lcp_s": 0.0,
+       "cls": 0.005,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://visapoint.net/korea-visa-status-check.png",
+       "status": 404,
+       "on": "https://visapoint.net/korea-visa-status-2026-check-e-9-e-7-h-2-work-visas-online"
+      },
+      {
+       "url": "https://visapoint.net/visa-check/korea-visa-status-check.png",
+       "status": 404,
+       "on": "https://visapoint.net/visa-check/south-korea"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/japan-visa-status-tracking-portal.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/visa-check/japan"
+      },
+      {
+       "url": "https://visapoint.net/images/hvac-technician-salary-poland-2026-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/hvac-technician-salary-in-poland-2026-eur2100-pay-permits"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/us-visa-free-europe-map-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-free-europe-2026-50-countries-etias-eur7-job-permits"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/european-job-offer-scam-warning.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/european-job-offer-scam-5-ways-to-spot-fake-jobs-in-2026"
+      },
+      {
+       "url": "https://visapoint.net/images/us-visa-appointment-wait-times-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-visa-appointment-wait-times-2026-vs-europe-which-is-faster"
+      },
+      {
+       "url": "https://visapoint.net/images/hvac-technician-poland-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/hvac-technician-jobs-in-poland-2026-eur2100-salary-visa"
+      },
+      {
+       "url": "https://visapoint.net/images/carpenter-croatia-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/carpenter-jobs-in-croatia-2026-eur1400-gross-eur470-760-savings"
+      },
+      {
+       "url": "https://visapoint.net/images/us-citizens-working-europe-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-citizens-working-in-europe-2026-visa-rules"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1-visa-requirements-checklist.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1-visa-fee-breakdown.png",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/l1a-vs-l1b-comparison.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/l1-visa-requirements-2026-5-steps-fees-695-1385"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/qatar-france-work-visa-vfs-doha.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/qatar-to-france-work-visa-2025-routes-for-skilled-workers"
+      },
+      {
+       "url": "https://visapoint.net/images/moldova-work-permit-process.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/moldova-work-permit-2025-complete-guide-for-bangladeshi-workers"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/serbia-work-visa-documents.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/serbia-work-visa-2025-saudi-arabia-to-serbia-guide"
+      },
+      {
+       "url": "https://visapoint.net/images/passport-index-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/passport-index-2026-199-rankings-india-82nd-62-visa-free"
+      },
+      {
+       "url": "https://visapoint.net/images/tn-visa-requirements-2026.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/tn-visa-requirements-2026-63-professions-185-fee-3-year-limit"
+      },
+      {
+       "url": "https://visapoint.net/assets/images/europe-work-permits-2026-quota-chart.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-permits-2026-82k-italy-65k-croatia-eur520-eur1-2k"
+      },
+      {
+       "url": "https://visapoint.net/images/serbia-work-permit-application.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/serbia-work-permit-2025-complete-guide-from-qatar"
+      },
+      {
+       "url": "https://visapoint.net/images/schengen-visa-photo-example.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/schengen-visa-photo-2026-35x45-mm-digital-upload-vfs-costs"
+      },
+      {
+       "url": "https://visapoint.net/images/europe-work-visa-trades-2026-map.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/europe-work-visa-trades-2026-10-countries-eur600-800-savings"
+      },
+      {
+       "url": "https://visapoint.net/images/european-work-visa-application.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/easiest-countries-to-get-work-visa-6-permits-for-2026"
+      },
+      {
+       "url": "https://visapoint.net/images/us-citizens-europe-visa.jpg",
+       "status": 404,
+       "on": "https://visapoint.net/us-citizens-europe-visa-2026-etias-eur7-work-visas-savings"
+      }
+     ]
+    },
+    "infkey": {
+     "lighthouse": [
+      {
+       "url": "https://infkey.com/",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/nifty-ai-tools-2026-20-vs-16-vs-free-tier-breakdown",
+       "form": "mobile",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 89,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://infkey.com/nifty-ai-tools-2026-20-vs-16-vs-free-tier-breakdown",
+       "form": "desktop",
+       "performance": 0,
+       "accessibility": 77,
+       "best-practices": 93,
+       "seo": 73,
+       "lcp_s": 0.0,
+       "cls": 0,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document doesn't have a `<title>` element",
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://image\r\r\n<section class='faq'><h2 id=",
+       "status": 0,
+       "on": "https://infkey.com/function-calling-cost-complete-2026-guide-3x-reality"
+      },
+      {
+       "url": "https://infkey.com/images/chatgpt-headshot-prompt.jpg",
+       "status": 404,
+       "on": "https://infkey.com/chatgpt-prompt-for-professional-headshot-5-second-formula"
+      },
+      {
+       "url": "https://infkey.com/images/ai-passport-photo-prompts-testing.jpg",
+       "status": 404,
+       "on": "https://infkey.com/ai-passport-photo-prompts-2-of-12-pass-icao-2026-test"
+      },
+      {
+       "url": "https://infkey.com/templates/ai-cost-calculator.csv",
+       "status": 404,
+       "on": "https://infkey.com/deepseek-pricing-2026-0-15-m-input-vs-gpt-4o-mini"
+      },
+      {
+       "url": "https://infkey.com/fine-tuning-vs-rag-cost-comparison-chart-2026.png",
+       "status": 404,
+       "on": "https://infkey.com/fine-tuning-vs-rag-cost-real-2026-pricing-per-1m-queries"
+      }
+     ]
+    },
+    "gccguide": {
+     "lighthouse": [
+      {
+       "url": "https://gccguide.com/",
+       "form": "mobile",
+       "performance": 94,
+       "accessibility": 97,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 2.92,
+       "cls": 0.001,
+       "tbt_ms": 40,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/doha-in-july-10-local-hacks-to-beat-the-heat-2025",
+       "form": "mobile",
+       "performance": 94,
+       "accessibility": 97,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 2.88,
+       "cls": 0.001,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/",
+       "form": "desktop",
+       "performance": 99,
+       "accessibility": 97,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 0.96,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://gccguide.com/doha-in-july-10-local-hacks-to-beat-the-heat-2025",
+       "form": "desktop",
+       "performance": 99,
+       "accessibility": 97,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 0.85,
+       "cls": 0.0,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://gccguide.com/_next/static/chunks/1796-6d9165e2321182c6.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/page-a939b30cc62c8c41.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/webpack-0ade654e8a0f0188.js",
+       "status": 404,
+       "on": "https://gccguide.com/"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/country/%5Bc%5D/page-c36798b3233c7ce7.js",
+       "status": 404,
+       "on": "https://gccguide.com/country/kuwait"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/44-645d710dc50cb9d8.js",
+       "status": 404,
+       "on": "https://gccguide.com/search?q=Renew%20residence%20ID"
+      },
+      {
+       "url": "https://gccguide.com/_next/static/chunks/app/s/%5Bsite%5D/%5Bslug%5D/page-a939b30cc62c8c41.js",
+       "status": 404,
+       "on": "https://gccguide.com/doha-in-july-10-local-hacks-to-beat-the-heat-2025"
+      },
+      {
+       "url": "https://gccguide.com/tools/qatar-grocery-budget-calculator",
+       "status": 404,
+       "on": "https://gccguide.com/qatar-grocery-prices-2025-family-of-four-budget-breakdown"
+      },
+      {
+       "url": "https://www.gccguide.com/downloads/oman-cost-of-living-2026.xlsx",
+       "status": 404,
+       "on": "https://gccguide.com/oman-cost-of-living-2026-guide-for-singles-families"
+      }
+     ]
+    },
+    "ninetymins": {
+     "lighthouse": [
+      {
+       "url": "https://ninetymins.com/",
+       "form": "mobile",
+       "performance": 95,
+       "accessibility": 99,
+       "best-practices": 79,
+       "seo": 92,
+       "lcp_s": 2.07,
+       "cls": 0.023,
+       "tbt_ms": 190,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/premier-league-2026-27-live-stream-complete-tv-guide",
+       "form": "mobile",
+       "performance": 91,
+       "accessibility": 97,
+       "best-practices": 96,
+       "seo": 83,
+       "lcp_s": 3.1,
+       "cls": 0.019,
+       "tbt_ms": 20,
+       "seo_fails": [
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/",
+       "form": "desktop",
+       "performance": 97,
+       "accessibility": 99,
+       "best-practices": 78,
+       "seo": 92,
+       "lcp_s": 0.98,
+       "cls": 0.083,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "robots.txt is not valid"
+       ]
+      },
+      {
+       "url": "https://ninetymins.com/premier-league-2026-27-live-stream-complete-tv-guide",
+       "form": "desktop",
+       "performance": 100,
+       "accessibility": 97,
+       "best-practices": 96,
+       "seo": 83,
+       "lcp_s": 0.69,
+       "cls": 0.001,
+       "tbt_ms": 0,
+       "seo_fails": [
+        "Document does not have a meta description",
+        "robots.txt is not valid"
+       ]
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://ninetymins.com/images/premier-league-live-stream-2026-27.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/premier-league-2026-27-live-stream-complete-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/images/champions-league-trophy.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/champions-league-winners-2026-real-madrid-15-man-city-2-ranked"
+      },
+      {
+       "url": "https://ninetymins.com/images/womens-champions-league-2026-27.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/women-s-champions-league-2026-27-18-teams-16-dec-kickoff"
+      },
+      {
+       "url": "https://ninetymins.com/images/real-madrid-osasuna-live-stream-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-madrid-vs-osasuna-2026-live-stream-tv-channels"
+      },
+      {
+       "url": "https://ninetymins.com/assets/real-madrid-champions-league-fixtures-2026-27.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-madrid-champions-league-fixtures-2026-27-8-dates-tv"
+      },
+      {
+       "url": "https://ninetymins.com/event/psl-2027/team/rawalpindiz",
+       "status": 404,
+       "on": "https://ninetymins.com/event/psl-2027/team/peshawar-zalmi"
+      },
+      {
+       "url": "https://ninetymins.com/premier-league-2026-27-teams.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/premier-league-teams-2026-27-20-clubs-stadiums-managers"
+      },
+      {
+       "url": "https://ninetymins.com/ucl-final-2026-live-stream.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/ucl-final-2026-live-stream-tv-channels-uk-us-india-worldwide"
+      },
+      {
+       "url": "https://ninetymins.com/football-streaming.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/champions-league-quarterfinal-streaming-2026-complete-guide"
+      },
+      {
+       "url": "https://ninetymins.com/images/saff-championship-2026-schedule.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/saff-championship-schedule-2026-essential-complete-guide"
+      },
+      {
+       "url": "https://ninetymins.com/images/fa-cup-third-round-draw-wembley-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/fa-cup-third-round-2026-27-draw-32-ties-tv-live-stream"
+      },
+      {
+       "url": "https://ninetymins.com/images/u19-cricket-scoreboard.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/u19-asia-cup-cricket-live-score-2026-fixtures-points-table-streaming"
+      },
+      {
+       "url": "https://ninetymins.com/soccer-world-cup-2026-stadium.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/soccer-world-cup-2026-48-teams-results-schedule"
+      },
+      {
+       "url": "https://ninetymins.com/images/laliga-today-schedule-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/la-liga-today-2026-kickoff-times-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/real-sociedad-team-training-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-sociedad-fixtures-2026-full-la-liga-schedule-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/images/real-sociedad-schedule-november-2026.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/real-sociedad-schedule-nov-2026-3-fixtures-kickoff-times-tv"
+      },
+      {
+       "url": "https://ninetymins.com/images/rennes-vs-olympicos-preview.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/rennes-vs-olympiacos-4-nov-2026-16-30-cet-kickoff-tv-streams"
+      },
+      {
+       "url": "https://ninetymins.com/assets/isl-2026-27-schedule-banner.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/isl-2026-27-schedule-13-teams-kick-off-times-free-youtube-stream"
+      },
+      {
+       "url": "https://ninetymins.com/basketball-court-tv-broadcast.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/how-to-watch-north-carolina-vs-duke-2026-tv-guide"
+      },
+      {
+       "url": "https://ninetymins.com/masters-2026-tee-times-schedule.jpg",
+       "status": 404,
+       "on": "https://ninetymins.com/masters-2026-tee-times-tv-schedule-how-to-watch"
+      }
+     ]
+    },
+    "probashiinfo": {
+     "lighthouse": [
+      {
+       "url": "https://probashiinfo.com/",
+       "form": "mobile",
+       "performance": 93,
+       "accessibility": 96,
+       "best-practices": 75,
+       "seo": 100,
+       "lcp_s": 2.57,
+       "cls": 0,
+       "tbt_ms": 114,
+       "seo_fails": []
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-report-2026-12-15/",
+       "form": "mobile",
+       "performance": 92,
+       "accessibility": 90,
+       "best-practices": 75,
+       "seo": 100,
+       "lcp_s": 2.91,
+       "cls": 0,
+       "tbt_ms": 94,
+       "seo_fails": []
+      },
+      {
+       "url": "https://probashiinfo.com/",
+       "form": "desktop",
+       "performance": 84,
+       "accessibility": 96,
+       "best-practices": 74,
+       "seo": 100,
+       "lcp_s": 1.77,
+       "cls": 0.154,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-report-2026-12-15/",
+       "form": "desktop",
+       "performance": 91,
+       "accessibility": 90,
+       "best-practices": 74,
+       "seo": 100,
+       "lcp_s": 1.15,
+       "cls": 0.13,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "url": "https://probashiinfo.com/manifest.webmanifest",
+       "status": 404,
+       "on": "https://probashiinfo.com/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/algeria-salary-2026-300x169.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/manifest.webmanifest"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/algeria-salary-2026-1024x576.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/manifest.webmanifest"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/algeria-salary-2026-920x518.jpg",
+       "status": 0,
+       "on": "https://probashiinfo.com/manifest.webmanifest"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG1",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG2",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG8",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG17",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG6",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG15",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG18",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG21",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG25",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG36",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG27",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG26",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG35",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG39",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG44",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG46",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG48",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG49",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG45",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG47",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG51",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG50",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG52",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG56",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG67",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG66",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG60",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG84",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG82",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG88",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG85",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG86",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG89",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG87",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG121",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG97",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG125",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG122",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG126",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG127",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG137",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG138",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG128",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG148",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG147",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG186",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG201",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG187",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG202",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG207",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG208",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG222",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG226",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG227",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG235",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG228",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG237",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG247",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG236",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG305",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG252",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG302",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG321",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG301",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG306",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG327",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG325",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG331",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG335",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG328",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG332",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG336",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG339",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG340",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG342",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG341",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG344",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG343",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG347",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG351",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG350",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG355",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG356",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG364",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG366",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG363",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG372",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG373",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG376",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG377",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG382",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG374",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG383",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG388",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG387",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG389",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG391",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG392",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG395",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG396",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG401",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG418",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG433",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG432",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG435",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG436",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG434",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG438",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG439",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG462",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG461",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG440",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG463",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG464",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG471",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG472",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG473",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG481",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG474",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG482",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG483",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG493",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG494",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG495",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG501",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG492",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG496",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG538",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG537",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG584",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG585",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG536",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG591",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG601",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG603",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG605",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG604",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG602",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG616",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG615",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG612",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG620",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG618",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG694",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG696",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG722",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG1027",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG4035",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG3037",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG4039",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG4037",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/flight-tracker/?f=BG4078",
+       "status": 0,
+       "on": "https://probashiinfo.com/flight-tracker/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-online-registration-2026-1024x538.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-online-registration-2026-768x403.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-online-registration-2026-512x269.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-online-registration-2026-920x483.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-online-registration-2026.png",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/special/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/special/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/2/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-13-1-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-13-1-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-13-1-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-13-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-09-2-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-09-2-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-09-2-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-09-2-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-09-2.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-08-3-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-08-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-08-3.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-08-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/bmet-report-2026-12-07/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-07-3-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-07-3-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-07-3-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/bmet-report-2026-12-07-3.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/9/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/taka-rate-news/page/2/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/category/bmet-report-news/page/3/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/bmet-report-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-13-1-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-13-1-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-13-1-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-13-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-13-1.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-12-1-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-12-1-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-12-1-512x269.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-12-1-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-12-1.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/ajker-takar-rate-2026-12-08/",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-08-300x158.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-08-1024x538.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-08-768x403.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-08.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      },
+      {
+       "url": "https://probashiinfo.com/wp-content/uploads/2026/12/ajker-takar-rate-2026-12-08-920x483.webp",
+       "status": 0,
+       "on": "https://probashiinfo.com/category/taka-rate-news/"
+      }
+     ]
+    },
+    "cob": {
+     "lighthouse": [
+      {
+       "url": "https://coloursofbangladesh.com/",
+       "form": "mobile",
+       "performance": 81,
+       "accessibility": 82,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 4.87,
+       "cls": 0.006,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://coloursofbangladesh.com/news/pabna-awami-league-motorcycle-procession-dispersed-two-arres-743i",
+       "form": "mobile",
+       "performance": 68,
+       "accessibility": 87,
+       "best-practices": 96,
+       "seo": 100,
+       "lcp_s": 8.32,
+       "cls": 0.148,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://coloursofbangladesh.com/",
+       "form": "desktop",
+       "performance": 90,
+       "accessibility": 92,
+       "best-practices": 93,
+       "seo": 100,
+       "lcp_s": 1.91,
+       "cls": 0.003,
+       "tbt_ms": 0,
+       "seo_fails": []
+      },
+      {
+       "url": "https://coloursofbangladesh.com/news/pabna-awami-league-motorcycle-procession-dispersed-two-arres-743i",
+       "form": "desktop",
+       "performance": 84,
+       "accessibility": 96,
+       "best-practices": 93,
+       "seo": 100,
+       "lcp_s": 2.16,
+       "cls": 0.116,
+       "tbt_ms": 0,
+       "seo_fails": []
+      }
+     ],
+     "broken": [
+      {
+       "error": "Command '['npx', '-y', 'linkinator@6', 'https://coloursofbangladesh.com/', '--recurse', '--format', 'json', '--concurrency', '10', '--timeout', '15000', '--retry', '--skip', '^(?!https?://(www\\\\.)?col"
       }
      ]
     }
