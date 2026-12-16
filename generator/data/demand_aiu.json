@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-14..2026-12-13, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-15..2026-12-14, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
@@ -45,7 +45,7 @@
   },
   {
    "q": "a an the এর ব্যবহার",
-   "impr": 31,
+   "impr": 32,
    "pos": 9.6,
    "src": "gsc"
   },
@@ -75,20 +75,20 @@
   },
   {
    "q": "জাপানি ভাষা",
-   "impr": 25,
+   "impr": 26,
    "pos": 8.1,
+   "src": "gsc"
+  },
+  {
+   "q": "name of chennai international airport",
+   "impr": 23,
+   "pos": 13.8,
    "src": "gsc"
   },
   {
    "q": "article a an the এর ব্যবহার",
    "impr": 22,
    "pos": 9.1,
-   "src": "gsc"
-  },
-  {
-   "q": "name of chennai international airport",
-   "impr": 22,
-   "pos": 14.2,
    "src": "gsc"
   },
   {
@@ -128,15 +128,21 @@
    "src": "gsc"
   },
   {
-   "q": "san diego airport code",
-   "impr": 16,
-   "pos": 48.8,
+   "q": "phone course",
+   "impr": 17,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
    "q": "chennai airport code",
-   "impr": 15,
-   "pos": 43.9,
+   "impr": 16,
+   "pos": 44.8,
+   "src": "gsc"
+  },
+  {
+   "q": "san diego airport code",
+   "impr": 16,
+   "pos": 48.8,
    "src": "gsc"
   },
   {
@@ -212,9 +218,9 @@
    "src": "gsc"
   },
   {
-   "q": "phone course",
+   "q": "course phone",
    "impr": 12,
-   "pos": 11.7,
+   "pos": 19.4,
    "src": "gsc"
   },
   {
@@ -233,6 +239,12 @@
    "q": "কম্পিউটারের মূল অংশ কয়টি ও কি কি",
    "impr": 11,
    "pos": 30.5,
+   "src": "gsc"
+  },
+  {
+   "q": "galileo gds",
+   "impr": 11,
+   "pos": 8.1,
    "src": "gsc"
   },
   {
@@ -263,18 +275,6 @@
    "q": "কম্পিউটারের প্রধান অংশগুলোর কাজ বর্ণনা করো",
    "impr": 10,
    "pos": 9.3,
-   "src": "gsc"
-  },
-  {
-   "q": "galileo gds",
-   "impr": 10,
-   "pos": 8,
-   "src": "gsc"
-  },
-  {
-   "q": "course phone",
-   "impr": 10,
-   "pos": 19.9,
    "src": "gsc"
   }
  ]

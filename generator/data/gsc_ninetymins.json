@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-14..2026-12-13",
+ "source": "Search Console API 2026-09-15..2026-12-14",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -67,6 +67,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/league/fifa-friendly",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "international friendly fifa",
+     1,
+     0,
+     74
+    ],
+    [
+     "world cup friendlies results",
+     1,
+     0,
+     76
+    ]
+   ],
+   "position": 75.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/en/product/twist-go-hair-spray-120ml/",
    "impressions": 1,
    "clicks": 0,
@@ -75,18 +96,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/league/fifa-friendly",
+   "url": "https://ninetymins.com/league/nfl",
    "impressions": 1,
    "clicks": 0,
-   "queries": [
-    [
-     "international friendly fifa",
-     1,
-     0,
-     74
-    ]
-   ],
-   "position": 74.0,
+   "queries": [],
+   "position": 9.0,
    "ctr": 0.0
   },
   {

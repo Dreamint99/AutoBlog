@@ -1,14 +1,14 @@
 {
- "source": "Search Console API 2026-09-14..2026-12-13",
+ "source": "Search Console API 2026-09-15..2026-12-14",
  "pages": [
   {
    "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
-   "impressions": 1170,
+   "impressions": 1173,
    "clicks": 0,
    "queries": [
     [
      "jamuna bridge",
-     1123,
+     1125,
      0,
      5.9
     ],
@@ -61,13 +61,19 @@
      70
     ],
     [
+     "যমুনা সেতু কত সালে উদ্বোধন হয়েছে",
+     1,
+     0,
+     62
+    ],
+    [
      "যমুনা সেতু কে তৈরি করেছে",
      1,
      0,
      10
     ]
    ],
-   "position": 6.6,
+   "position": 6.7,
    "ctr": 0.0
   },
   {
@@ -210,7 +216,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/bazar/murgi",
-   "impressions": 715,
+   "impressions": 716,
    "clicks": 12,
    "queries": [
     [
@@ -357,7 +363,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/chandpur",
-   "impressions": 451,
+   "impressions": 452,
    "clicks": 4,
    "queries": [
     [
@@ -434,7 +440,7 @@
     ]
    ],
    "position": 7.4,
-   "ctr": 0.0089
+   "ctr": 0.0088
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/satkhira",
@@ -867,14 +873,14 @@
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/sadia-ayman",
-   "impressions": 287,
+   "impressions": 288,
    "clicks": 2,
    "queries": [
     [
      "sadia ayman",
-     113,
+     114,
      0,
-     4.4
+     4.3
     ],
     [
      "সাদিয়া আয়মান",
@@ -944,7 +950,7 @@
     ]
    ],
    "position": 8.2,
-   "ctr": 0.007
+   "ctr": 0.0069
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/declan-sullivan",
@@ -1455,7 +1461,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/ain/75/151",
-   "impressions": 230,
+   "impressions": 232,
    "clicks": 7,
    "queries": [
     [
@@ -1471,16 +1477,16 @@
      4.2
     ],
     [
+     "সিআরপিসি ১৫১ ধারা",
+     15,
+     0,
+     5.6
+    ],
+    [
      "ফৌজদারি কার্যবিধি ১৫১ ধারা",
      14,
      0,
      3
-    ],
-    [
-     "সিআরপিসি ১৫১ ধারা",
-     14,
-     0,
-     5.9
     ],
     [
      "ফৌজদারী কার্যবিধি ১৫১ ধারা",
@@ -1532,7 +1538,7 @@
     ]
    ],
    "position": 4.7,
-   "ctr": 0.0304
+   "ctr": 0.0302
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/panchagarh",
@@ -1637,6 +1643,87 @@
    "ctr": 0.0221
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/zila/narayanganj",
+   "impressions": 223,
+   "clicks": 3,
+   "queries": [
+    [
+     "narayanganj mp",
+     19,
+     0,
+     6.8
+    ],
+    [
+     "নারায়ণগঞ্জ এমপি",
+     9,
+     0,
+     8.9
+    ],
+    [
+     "নারায়ণগঞ্জ আসন কয়টি",
+     4,
+     0,
+     16
+    ],
+    [
+     "নারায়ণগঞ্জ এমপি কে",
+     4,
+     0,
+     8.5
+    ],
+    [
+     "নারায়ণগঞ্জ বর্তমান এমপি কে",
+     4,
+     0,
+     8.8
+    ],
+    [
+     "নারায়ণগঞ্জের এমপি",
+     3,
+     0,
+     8.7
+    ],
+    [
+     "নারায়ণগঞ্জ সংসদীয় আসন কয়টি",
+     2,
+     1,
+     5
+    ],
+    [
+     "mp of narayanganj",
+     2,
+     0,
+     9
+    ],
+    [
+     "নারায়ণগঞ্জের এমপি কে",
+     2,
+     0,
+     13.5
+    ],
+    [
+     "politician in narayanganj",
+     1,
+     0,
+     69
+    ],
+    [
+     "নারায়ণগঞ্জ ২ আসনের এমপি",
+     1,
+     0,
+     28
+    ],
+    [
+     "নারায়ণগঞ্জ ৪ আসনের এমপি",
+     1,
+     0,
+     33
+    ]
+   ],
+   "position": 8.7,
+   "ctr": 0.0135
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/people/apu-biswas",
    "impressions": 223,
    "clicks": 1,
@@ -1716,87 +1803,6 @@
    ],
    "position": 12.1,
    "ctr": 0.0045
-  },
-  {
-   "url": "https://coloursofbangladesh.com/seat/zila/narayanganj",
-   "impressions": 221,
-   "clicks": 3,
-   "queries": [
-    [
-     "narayanganj mp",
-     19,
-     0,
-     6.8
-    ],
-    [
-     "নারায়ণগঞ্জ এমপি",
-     9,
-     0,
-     8.9
-    ],
-    [
-     "নারায়ণগঞ্জ আসন কয়টি",
-     4,
-     0,
-     16
-    ],
-    [
-     "নারায়ণগঞ্জ এমপি কে",
-     4,
-     0,
-     8.5
-    ],
-    [
-     "নারায়ণগঞ্জ বর্তমান এমপি কে",
-     4,
-     0,
-     8.8
-    ],
-    [
-     "নারায়ণগঞ্জের এমপি",
-     3,
-     0,
-     8.7
-    ],
-    [
-     "নারায়ণগঞ্জ সংসদীয় আসন কয়টি",
-     2,
-     1,
-     5
-    ],
-    [
-     "mp of narayanganj",
-     2,
-     0,
-     9
-    ],
-    [
-     "নারায়ণগঞ্জের এমপি কে",
-     2,
-     0,
-     13.5
-    ],
-    [
-     "politician in narayanganj",
-     1,
-     0,
-     69
-    ],
-    [
-     "নারায়ণগঞ্জ ২ আসনের এমপি",
-     1,
-     0,
-     28
-    ],
-    [
-     "নারায়ণগঞ্জ ৪ আসনের এমপি",
-     1,
-     0,
-     33
-    ]
-   ],
-   "position": 8.8,
-   "ctr": 0.0136
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/jaya-ahsan",
@@ -3562,6 +3568,63 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat",
+   "impressions": 101,
+   "clicks": 3,
+   "queries": [
+    [
+     "৩০০ আসনের এমপি তালিকা ২০২৬",
+     3,
+     0,
+     4
+    ],
+    [
+     "বাংলাদেশের সংসদীয় আসন কয়টি",
+     1,
+     1,
+     12
+    ],
+    [
+     "national mp list 2026",
+     1,
+     0,
+     72
+    ],
+    [
+     "জাতীয় সংসদ আসন তালিকা",
+     1,
+     0,
+     68
+    ],
+    [
+     "জাতীয় সংসদ সদস্য তালিকা ২০২৪",
+     1,
+     0,
+     40
+    ],
+    [
+     "ঢাকা জেলার সংসদীয় আসন কয়টি",
+     1,
+     0,
+     29
+    ],
+    [
+     "নরসিংদী আসন কয়টি",
+     1,
+     0,
+     59
+    ],
+    [
+     "নাটোর জেলার সংসদীয় আসন কয়টি",
+     1,
+     0,
+     67
+    ]
+   ],
+   "position": 18.1,
+   "ctr": 0.0297
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/4212",
    "impressions": 100,
    "clicks": 3,
@@ -3596,57 +3659,6 @@
    ],
    "position": 6.6,
    "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/seat",
-   "impressions": 99,
-   "clicks": 3,
-   "queries": [
-    [
-     "৩০০ আসনের এমপি তালিকা ২০২৬",
-     3,
-     0,
-     4
-    ],
-    [
-     "বাংলাদেশের সংসদীয় আসন কয়টি",
-     1,
-     1,
-     12
-    ],
-    [
-     "national mp list 2026",
-     1,
-     0,
-     72
-    ],
-    [
-     "জাতীয় সংসদ সদস্য তালিকা ২০২৪",
-     1,
-     0,
-     40
-    ],
-    [
-     "ঢাকা জেলার সংসদীয় আসন কয়টি",
-     1,
-     0,
-     29
-    ],
-    [
-     "নরসিংদী আসন কয়টি",
-     1,
-     0,
-     59
-    ],
-    [
-     "নাটোর জেলার সংসদীয় আসন কয়টি",
-     1,
-     0,
-     67
-    ]
-   ],
-   "position": 16.8,
-   "ctr": 0.0303
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/khagrachhari",
@@ -8570,6 +8582,14 @@
    "ctr": 0.0556
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/361",
+   "impressions": 18,
+   "clicks": 1,
+   "queries": [],
+   "position": 14.4,
+   "ctr": 0.0556
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/86/47",
    "impressions": 18,
    "clicks": 0,
@@ -8582,6 +8602,39 @@
     ]
    ],
    "position": 9.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/a-k-m-hasan",
+   "impressions": 18,
+   "clicks": 0,
+   "queries": [
+    [
+     "akm hasan",
+     2,
+     0,
+     17
+    ],
+    [
+     "আ খ ম হাসান",
+     2,
+     0,
+     25.5
+    ],
+    [
+     "a kh m hasan",
+     1,
+     0,
+     15
+    ],
+    [
+     "a kha ma hasan",
+     1,
+     0,
+     39
+    ]
+   ],
+   "position": 17.0,
    "ctr": 0.0
   },
   {
@@ -8692,39 +8745,6 @@
    ],
    "position": 10.8,
    "ctr": 0.0588
-  },
-  {
-   "url": "https://coloursofbangladesh.com/data/people/a-k-m-hasan",
-   "impressions": 17,
-   "clicks": 0,
-   "queries": [
-    [
-     "akm hasan",
-     2,
-     0,
-     17
-    ],
-    [
-     "a kh m hasan",
-     1,
-     0,
-     15
-    ],
-    [
-     "a kha ma hasan",
-     1,
-     0,
-     39
-    ],
-    [
-     "আ খ ম হাসান",
-     1,
-     0,
-     13
-    ]
-   ],
-   "position": 15.8,
-   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/benazir-ahmed",
@@ -8892,14 +8912,6 @@
     ]
    ],
    "position": 5.1,
-   "ctr": 0.0625
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/75/361",
-   "impressions": 16,
-   "clicks": 1,
-   "queries": [],
-   "position": 15.4,
    "ctr": 0.0625
   },
   {
@@ -12571,6 +12583,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/181",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/191",
    "impressions": 6,
    "clicks": 0,
@@ -13388,14 +13408,6 @@
    "clicks": 0,
    "queries": [],
    "position": 17.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/75/181",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.4,
    "ctr": 0.0
   },
   {
@@ -14364,6 +14376,14 @@
     ]
    ],
    "position": 2.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/24/48",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.8,
    "ctr": 0.0
   },
   {
@@ -20474,14 +20494,6 @@
    "clicks": 0,
    "queries": [],
    "position": 36.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/24/48",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.0,
    "ctr": 0.0
   },
   {
