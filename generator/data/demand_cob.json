@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-15..2026-12-14, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-16..2026-12-15, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "jaya ahsan",
@@ -341,6 +341,12 @@
    "q": "declan sullivan bangladesh",
    "impr": 10,
    "pos": 11.3,
+   "src": "gsc"
+  },
+  {
+   "q": "joya ahsan",
+   "impr": 10,
+   "pos": 27.7,
    "src": "gsc"
   },
   {

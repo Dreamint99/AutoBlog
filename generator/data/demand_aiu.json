@@ -1,6 +1,12 @@
 {
- "_note": "Real queries (Search Console 2026-09-15..2026-12-14, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-16..2026-12-15, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
+  {
+   "q": "গোখরা সাপ চেনার উপায়",
+   "impr": 152,
+   "pos": 8.1,
+   "src": "gsc"
+  },
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
    "impr": 102,
@@ -45,8 +51,8 @@
   },
   {
    "q": "a an the এর ব্যবহার",
-   "impr": 32,
-   "pos": 9.6,
+   "impr": 33,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
@@ -69,20 +75,20 @@
   },
   {
    "q": "lisbon airport code",
-   "impr": 26,
-   "pos": 61.0,
+   "impr": 28,
+   "pos": 61.4,
+   "src": "gsc"
+  },
+  {
+   "q": "name of chennai international airport",
+   "impr": 27,
+   "pos": 12.4,
    "src": "gsc"
   },
   {
    "q": "জাপানি ভাষা",
    "impr": 26,
    "pos": 8.1,
-   "src": "gsc"
-  },
-  {
-   "q": "name of chennai international airport",
-   "impr": 23,
-   "pos": 13.8,
    "src": "gsc"
   },
   {
@@ -129,8 +135,14 @@
   },
   {
    "q": "phone course",
+   "impr": 19,
+   "pos": 9.6,
+   "src": "gsc"
+  },
+  {
+   "q": "san diego airport code",
    "impr": 17,
-   "pos": 9.7,
+   "pos": 49.1,
    "src": "gsc"
   },
   {
@@ -140,15 +152,15 @@
    "src": "gsc"
   },
   {
-   "q": "san diego airport code",
-   "impr": 16,
-   "pos": 48.8,
+   "q": "can airport code",
+   "impr": 15,
+   "pos": 75.1,
    "src": "gsc"
   },
   {
-   "q": "can airport code",
+   "q": "san airport code",
    "impr": 14,
-   "pos": 75.1,
+   "pos": 46.4,
    "src": "gsc"
   },
   {
@@ -170,9 +182,9 @@
    "src": "gsc"
   },
   {
-   "q": "san airport code",
-   "impr": 13,
-   "pos": 49.7,
+   "q": "course phone",
+   "impr": 14,
+   "pos": 18,
    "src": "gsc"
   },
   {
@@ -218,12 +230,6 @@
    "src": "gsc"
   },
   {
-   "q": "course phone",
-   "impr": 12,
-   "pos": 19.4,
-   "src": "gsc"
-  },
-  {
    "q": "malaysia airport code",
    "impr": 11,
    "pos": 75.6,
@@ -233,6 +239,12 @@
    "q": "কম্পিউটারের কয়টি অংশ ও কি কি",
    "impr": 11,
    "pos": 29.2,
+   "src": "gsc"
+  },
+  {
+   "q": "কম্পিউটারের প্রধান অংশগুলোর কাজ বর্ণনা করো",
+   "impr": 11,
+   "pos": 9,
    "src": "gsc"
   },
   {
@@ -266,15 +278,15 @@
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটার কিভাবে শিখবো",
+   "q": "san diego international airport code",
    "impr": 10,
-   "pos": 10.4,
+   "pos": 58.2,
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটারের প্রধান অংশগুলোর কাজ বর্ণনা করো",
+   "q": "কম্পিউটার কিভাবে শিখবো",
    "impr": 10,
-   "pos": 9.3,
+   "pos": 10.4,
    "src": "gsc"
   }
  ]

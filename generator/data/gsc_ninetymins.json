@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-15..2026-12-14",
+ "source": "Search Console API 2026-09-16..2026-12-15",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -59,18 +59,16 @@
    "ctr": 0.2857
   },
   {
-   "url": "https://ninetymins.com/s/ninetymins/real-betis-vs-barcelona-2026-oct-17-tv-stream-guide",
+   "url": "https://ninetymins.com/league/fifa-friendly",
    "impressions": 3,
    "clicks": 0,
-   "queries": [],
-   "position": 3.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/league/fifa-friendly",
-   "impressions": 2,
-   "clicks": 0,
    "queries": [
+    [
+     "fifa international friendly match",
+     1,
+     0,
+     84
+    ],
     [
      "international friendly fifa",
      1,
@@ -84,7 +82,30 @@
      76
     ]
    ],
-   "position": 75.0,
+   "position": 78.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/s/ninetymins/real-betis-vs-barcelona-2026-oct-17-tv-stream-guide",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/ind-1",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "indian super league match",
+     1,
+     0,
+     96
+    ]
+   ],
+   "position": 88.5,
    "ctr": 0.0
   },
   {
@@ -96,11 +117,79 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/league/nba",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/league/nfl",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/uefa-europa",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "uefa europa",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910103-kings-vs-pelicans",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "pelicans vs kings",
+     1,
+     0,
+     77
+    ]
+   ],
+   "position": 77.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910134-heat-vs-clippers",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "la clippers vs miami heat timeline",
+     1,
+     0,
+     91
+    ]
+   ],
+   "position": 91.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910157-bucks-vs-warriors",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "warriors vs bucks",
+     1,
+     0,
+     98
+    ]
+   ],
+   "position": 98.0,
    "ctr": 0.0
   },
   {
@@ -116,6 +205,36 @@
     ]
    ],
    "position": 37.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/eagles-nfl-21",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "eagles score",
+     1,
+     0,
+     76
+    ]
+   ],
+   "position": 76.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/lecce-football-113",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "lecce result",
+     1,
+     0,
+     62
+    ]
+   ],
+   "position": 62.0,
    "ctr": 0.0
   }
  ]
