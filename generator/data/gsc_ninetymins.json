@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-16..2026-12-15",
+ "source": "Search Console API 2026-09-17..2026-12-16",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -27,6 +27,21 @@
    ],
    "position": 16.8,
    "ctr": 0.2
+  },
+  {
+   "url": "https://ninetymins.com/league/nba",
+   "impressions": 17,
+   "clicks": 0,
+   "queries": [
+    [
+     "nba scores yesterday",
+     16,
+     0,
+     9.1
+    ]
+   ],
+   "position": 9.2,
+   "ctr": 0.0
   },
   {
    "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
@@ -109,19 +124,19 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/en/product/twist-go-hair-spray-120ml/",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/league/nba",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -205,6 +220,14 @@
     ]
    ],
    "position": 37.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/capitals-hockey-23",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
    "ctr": 0.0
   },
   {

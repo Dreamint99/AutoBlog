@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-16..2026-12-15, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-17..2026-12-16, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league hall of fame",
@@ -470,6 +470,12 @@
    "src": "bingkw"
   },
   {
+   "q": "nba scores yesterday",
+   "impr": 16,
+   "pos": 9.1,
+   "src": "gsc"
+  },
+  {
    "q": "us open tennis 2026 schedule",
    "impr": 2438,
    "pos": 9.4,
@@ -507,7 +513,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 362,
+   "impr": 361,
    "pos": 8.0,
    "src": "bing"
   },
@@ -567,7 +573,7 @@
   },
   {
    "q": "pep chavarria",
-   "impr": 95,
+   "impr": 99,
    "pos": 9.0,
    "src": "bing"
   },
@@ -579,7 +585,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 81,
+   "impr": 77,
    "pos": 9.0,
    "src": "bing"
   },

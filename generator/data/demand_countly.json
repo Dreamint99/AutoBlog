@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-16..2026-12-15, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-17..2026-12-16, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "richest countries in world",
@@ -755,15 +755,15 @@
    "src": "bing"
   },
   {
-   "q": "most starred github repo",
-   "impr": 34,
-   "pos": 8.2,
-   "src": "bing"
-  },
-  {
    "q": "countries with the most roblox players",
    "impr": 33,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "most starred github repo",
+   "impr": 32,
+   "pos": 8.2,
    "src": "bing"
   },
   {
@@ -781,6 +781,12 @@
   {
    "q": "languages with over 10 million speakers",
    "impr": 20,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "top 10 richest people 2026",
+   "impr": 19,
    "pos": 8.0,
    "src": "bing"
   },
@@ -827,12 +833,6 @@
    "src": "bing"
   },
   {
-   "q": "which is the world's largest company based on the number of employees?",
-   "impr": 12,
-   "pos": 8.8,
-   "src": "bing"
-  },
-  {
    "q": "german software company",
    "impr": 12,
    "pos": 8.0,
@@ -866,6 +866,12 @@
    "q": "richest perosn in argentina",
    "impr": 10,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "most subscribed youtube channel",
+   "impr": 10,
+   "pos": 8.4,
    "src": "bing"
   },
   {
