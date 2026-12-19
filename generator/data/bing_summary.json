@@ -2,86 +2,131 @@
  "sites": {
   "probashiinfo": {
    "weeks": [
-    "2026-10-23",
     "2026-10-30",
     "2026-11-06",
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
+    "clicks": 24,
+    "impr": 209,
+    "pos": 5.8
+   },
+   "prevWeek": {
     "clicks": 13,
     "impr": 159,
     "pos": 4.9
    },
-   "prevWeek": {
-    "clicks": 8,
-    "impr": 155,
-    "pos": 4.7
-   },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
     {
-     "key": "সৌদি আরবে একামা বানাতে কতো টাকা খরচ হয়।",
+     "key": "bangladesh embassy bangkok",
+     "clicks": 4,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "ওমানের ভিসা 2026 12/12/ডিসেম্বর",
      "clicks": 3,
      "clicksPrev": 0,
-     "impr": 3,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "বর্তমানে বাংলাদেশ থেকে কোন দেশে য়াওয়া সহজ",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "bmet registration fees",
-     "clicks": 1,
-     "clicksPrev": 0,
      "impr": 4,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "টাকলাওরাশিয়া",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "বিএমইটি রেজিস্ট্রেশন করতে কি কি লাগবে",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "কোয়েত এর কম্পানি ভিসা কেমন",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
      "imprPrev": 0,
      "pos": 2.0,
      "posPrev": null
     },
     {
-     "key": "lithunia job from bd",
+     "key": "bangladesh consalate usa ny contact",
+     "clicks": 3,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 6.0,
+     "posPrev": null
+    },
+    {
+     "key": "বিমানের লাইভ অবস্থান",
+     "clicks": 2,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "প্রবাসী কার্ড আবেদন",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 11,
+     "imprPrev": 1,
+     "pos": 4.0,
+     "posPrev": 1.0
+    },
+    {
+     "key": "প্রবাসী কল্যাণ বা কার্ডের আবেদন",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "গ্রিস সাইপাস",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "প্রবাসী কার জন্য নিবন্ধন",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "বিএমইটি কি ওয়ার্ড",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "প্রবাসী কাড আবেদনের প্রসেস",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "আইসল্যান্ড কি সেনজেন ভুক্ত",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "বাংলাদেশ টু মালেশিয়া যাওয়ার ভিসা কত টাকা",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
@@ -90,7 +135,7 @@
      "posPrev": null
     },
     {
-     "key": "sarvia to itali",
+     "key": "probashi card bangladesh consulate new york",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
@@ -99,7 +144,7 @@
      "posPrev": null
     },
     {
-     "key": "সিঙ্গাপুর যেতে ফাইটের ভাড়া কত হতে পারে?",
+     "key": "probashi remittance",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
@@ -108,146 +153,101 @@
      "posPrev": null
     },
     {
-     "key": "অনলাইনে ইটালিতে যাওয়ার জন্য আবেদন",
+     "key": "bangladesh biman ফ্লাইট স্ট্যাটাস লাইভ ম্যাপ",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
-     "key": "www.epassportbd poland",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 7,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "কাতার ইয়ারলেস এিশ কেজি সাবান দশ কেজি সাবান কি বাড়ানো সম্ভব",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 6,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "মালিসিয়ার ভিসা চেক",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 4,
-     "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
-     "key": "মালয়েশিয়া জেতে কত বছর বয়স লাগে। শেষ কত বছর",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 4,
-     "imprPrev": 0,
-     "pos": 10.0,
-     "posPrev": null
-    },
-    {
-     "key": "করমি ভিসা মালায়সিয়া",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 4,
-     "imprPrev": 0,
-     "pos": 4.0,
+     "pos": 8.0,
      "posPrev": null
     }
    ],
    "risingQueries": [
     {
-     "key": "www.epassportbd poland",
+     "key": "কাতার ভিসা চেক",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 7,
+     "impr": 33,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 5.0,
      "posPrev": null
     },
     {
-     "key": "কাতার ইয়ারলেস এিশ কেজি সাবান দশ কেজি সাবান কি বাড়ানো সম্ভব",
-     "clicks": 0,
+     "key": "প্রবাসী কার্ড আবেদন",
+     "clicks": 1,
      "clicksPrev": 0,
-     "impr": 6,
+     "impr": 11,
+     "imprPrev": 1,
+     "pos": 4.0,
+     "posPrev": 1.0
+    },
+    {
+     "key": "বিমানের লাইভ অবস্থান",
+     "clicks": 2,
+     "clicksPrev": 0,
+     "impr": 5,
      "imprPrev": 0,
-     "pos": 1.0,
+     "pos": 2.0,
      "posPrev": null
     }
    ]
   },
   "countly": {
    "weeks": [
-    "2026-10-23",
     "2026-10-30",
     "2026-11-06",
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
+    "clicks": 81,
+    "impr": 1163,
+    "pos": 6.6
+   },
+   "prevWeek": {
     "clicks": 94,
     "impr": 1518,
     "pos": 6.9
    },
-   "prevWeek": {
-    "clicks": 103,
-    "impr": 1575,
-    "pos": 7.3
-   },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
     {
-     "key": "world contrey wise mobile total",
-     "clicks": 6,
+     "key": "fastest car in the world 2026 top speed",
+     "clicks": 3,
      "clicksPrev": 0,
-     "impr": 1,
+     "impr": 4,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 1.0,
      "posPrev": null
     },
     {
      "key": "fastest car in the world 2026",
-     "clicks": 3,
-     "clicksPrev": 1,
-     "impr": 48,
-     "imprPrev": 49,
-     "pos": 1.0,
-     "posPrev": 2.0
-    },
-    {
-     "key": "world fastest car 2026",
-     "clicks": 3,
-     "clicksPrev": 1,
-     "impr": 23,
-     "imprPrev": 17,
+     "clicks": 2,
+     "clicksPrev": 3,
+     "impr": 24,
+     "imprPrev": 48,
      "pos": 1.0,
      "posPrev": 1.0
     },
     {
-     "key": "list of 100 wealthiest americans",
-     "clicks": 3,
-     "clicksPrev": 0,
-     "impr": 6,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
+     "key": "world fastest car 2026",
+     "clicks": 2,
+     "clicksPrev": 3,
+     "impr": 8,
+     "imprPrev": 23,
+     "pos": 1.0,
+     "posPrev": 1.0
     },
     {
-     "key": "có bao nhiêu quán subway trên thế giới",
-     "clicks": 3,
+     "key": "fastest ice car in the world top speed",
+     "clicks": 2,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
@@ -255,52 +255,43 @@
      "posPrev": null
     },
     {
-     "key": "how many billionaires are there 2026",
+     "key": "asian richman rank top 100",
      "clicks": 2,
      "clicksPrev": 0,
-     "impr": 16,
+     "impr": 2,
      "imprPrev": 0,
-     "pos": 4.0,
+     "pos": 5.0,
      "posPrev": null
     },
     {
-     "key": "tiktok instagram and snapchat monthly users",
+     "key": "top 10 high rise buildings of the world",
      "clicks": 2,
      "clicksPrev": 0,
-     "impr": 6,
+     "impr": 2,
      "imprPrev": 0,
      "pos": 6.0,
      "posPrev": null
     },
     {
-     "key": "asia's top 100 billionet data",
+     "key": "the fastest car in the world 2026",
      "clicks": 2,
-     "clicksPrev": 0,
+     "clicksPrev": 2,
      "impr": 2,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
+     "imprPrev": 1,
+     "pos": 1.0,
+     "posPrev": 1.0
     },
     {
-     "key": "aldi store count",
+     "key": "find top repositories in github 2026",
      "clicks": 2,
      "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
-     "key": "world tallest building 2026",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 2,
+     "impr": 1,
      "imprPrev": 0,
      "pos": 1.0,
      "posPrev": null
     },
     {
-     "key": "most stars repo github",
+     "key": "50 richest asian-americans 2026",
      "clicks": 2,
      "clicksPrev": 0,
      "impr": 1,
@@ -309,235 +300,7 @@
      "posPrev": null
     },
     {
-     "key": "the fastest car in the world 2026",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "barnes and noble bookstore market share",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "news bay world best hospital 2026 list in india",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "how many  restraunts mcdonaldsc havw",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    }
-   ],
-   "risingQueries": [
-    {
-     "key": "russell brand net worth",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 278,
-     "imprPrev": 135,
-     "pos": 8.0,
-     "posPrev": 8.0
-    },
-    {
-     "key": "kimi antonelli net worth",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 101,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "youngest billionaire",
-     "clicks": 0,
-     "clicksPrev": 1,
-     "impr": 51,
-     "imprPrev": 3,
-     "pos": 8.0,
-     "posPrev": 8.0
-    },
-    {
-     "key": "how many public charge points are now available worldwide?",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 45,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "most starred repos on github",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 41,
-     "imprPrev": 0,
-     "pos": 11.0,
-     "posPrev": null
-    },
-    {
-     "key": "openai earnings",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 38,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "world richest person nov 2026",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 31,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
-     "key": "how many mcdonalds are there in the world",
-     "clicks": 0,
-     "clicksPrev": 1,
-     "impr": 25,
-     "imprPrev": 3,
-     "pos": 6.0,
-     "posPrev": 9.0
-    },
-    {
-     "key": "github most starred repositories",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 22,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "how many mcdonald's in the world",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 19,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    }
-   ]
-  },
-  "walvi": {
-   "weeks": [
-    "2026-10-23",
-    "2026-10-30",
-    "2026-11-06",
-    "2026-11-13",
-    "2026-11-20",
-    "2026-11-27",
-    "2026-12-04",
-    "2026-12-11"
-   ],
-   "week": {
-    "clicks": 41,
-    "impr": 226,
-    "pos": 6.1
-   },
-   "prevWeek": {
-    "clicks": 30,
-    "impr": 255,
-    "pos": 6.9
-   },
-   "range": [
-    "2026-12-11",
-    "2026-12-04"
-   ],
-   "topQueries": [
-    {
-     "key": "italy work permit visa from bangladesh 2026",
-     "clicks": 3,
-     "clicksPrev": 0,
-     "impr": 3,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "how can check status of serbia visa",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 6,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "working payment in latvia",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "netherlands work permit processing time",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "what the basic salary for chefs in croatia 2026",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "working in the eu wihtoiut work visa what are the conditions for the us cictizen",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "romania work permit oman resident card holder",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "kuwait visa chek",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "kuwait visa check by passport number",
+     "key": "美国亚马逊prime会员占比",
      "clicks": 2,
      "clicksPrev": 0,
      "impr": 1,
@@ -546,8 +309,254 @@
      "posPrev": null
     },
     {
-     "key": "europe careers.de scam fraud alert",
+     "key": "who has the most subscribers on youtube",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 110,
+     "imprPrev": 31,
+     "pos": 7.0,
+     "posPrev": 8.0
+    },
+    {
+     "key": "popular mobile apps",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 35,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "the fastest car in the world",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 29,
+     "imprPrev": 16,
+     "pos": 7.0,
+     "posPrev": 7.0
+    },
+    {
+     "key": "count ly",
+     "clicks": 1,
+     "clicksPrev": 1,
+     "impr": 12,
+     "imprPrev": 16,
+     "pos": 2.0,
+     "posPrev": 2.0
+    },
+    {
+     "key": "richest person in asia 2026",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 4,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    }
+   ],
+   "risingQueries": [
+    {
+     "key": "websites in the world",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 96,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "who has the most subscribers on youtube",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 110,
+     "imprPrev": 31,
+     "pos": 7.0,
+     "posPrev": 8.0
+    },
+    {
+     "key": "popular mobile apps",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 35,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "bloomberg richest families world 2026",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 21,
+     "imprPrev": 0,
+     "pos": 6.0,
+     "posPrev": null
+    },
+    {
+     "key": "troy aikman net worth",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 18,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "warren buffett net worth",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 14,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "top 10 youtube channels",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 14,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "the fastest car in the world",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 29,
+     "imprPrev": 16,
+     "pos": 7.0,
+     "posPrev": 7.0
+    },
+    {
+     "key": "how many mcdonald's in the world",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 29,
+     "imprPrev": 19,
+     "pos": 5.0,
+     "posPrev": 6.0
+    },
+    {
+     "key": "tallest building in the world 2026",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 17,
+     "imprPrev": 7,
+     "pos": 6.0,
+     "posPrev": 5.0
+    }
+   ]
+  },
+  "walvi": {
+   "weeks": [
+    "2026-10-30",
+    "2026-11-06",
+    "2026-11-13",
+    "2026-11-20",
+    "2026-11-27",
+    "2026-12-04",
+    "2026-12-11",
+    "2026-12-18"
+   ],
+   "week": {
+    "clicks": 23,
+    "impr": 219,
+    "pos": 6.8
+   },
+   "prevWeek": {
+    "clicks": 41,
+    "impr": 226,
+    "pos": 6.1
+   },
+   "range": [
+    "2026-12-18",
+    "2026-12-11"
+   ],
+   "topQueries": [
+    {
+     "key": "malta working visa dispatch time after start under process",
      "clicks": 2,
+     "clicksPrev": 0,
+     "impr": 3,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "oman visa cheker",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 3,
+     "imprPrev": 0,
+     "pos": 6.0,
+     "posPrev": null
+    },
+    {
+     "key": "how can check status of serbia visa",
+     "clicks": 1,
+     "clicksPrev": 2,
+     "impr": 2,
+     "imprPrev": 6,
+     "pos": 4.0,
+     "posPrev": 3.0
+    },
+    {
+     "key": "how do i know when my omani  visa is done",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "omani visa status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "how to check korean visa status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "check korean visa status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "how to check korean visa application status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 9.0,
+     "posPrev": null
+    },
+    {
+     "key": "korean visa portal not working 2026",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "checking for italian work visa",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
@@ -555,63 +564,63 @@
      "posPrev": null
     },
     {
-     "key": "kuwait visa check",
+     "key": "visa.go.kr i want to check my application status but it's asking me to log in",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 9,
-     "imprPrev": 5,
-     "pos": 8.0,
-     "posPrev": 7.0
-    },
-    {
-     "key": "kuwait e visa check",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 3,
+     "impr": 1,
      "imprPrev": 0,
-     "pos": 5.0,
+     "pos": 8.0,
      "posPrev": null
     },
     {
-     "key": "how check italy visa approved",
+     "key": "czech consulate how do i know what type of visa i applied for sydn202611250001",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 2,
+     "impr": 1,
      "imprPrev": 0,
      "pos": 4.0,
      "posPrev": null
     },
     {
-     "key": "visa.mofa.gov.sa sa visa application status",
+     "key": "how to check korea visa status",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 2,
-     "pos": 8.0,
-     "posPrev": 8.0
-    },
-    {
-     "key": "welders rate in europe 2026",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    }
-   ],
-   "risingQueries": [
-    {
-     "key": "oman short work visa check online",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 13,
+     "impr": 1,
      "imprPrev": 0,
      "pos": 5.0,
      "posPrev": null
     },
     {
-     "key": "korea visa check",
+     "key": "korea visa portal check",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "how do i know if my german visa has expired",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    }
+   ],
+   "risingQueries": [
+    {
+     "key": "visa.mofa.gov.sa sa visa application status",
+     "clicks": 0,
+     "clicksPrev": 1,
+     "impr": 19,
+     "imprPrev": 2,
+     "pos": 7.0,
+     "posPrev": 8.0
+    },
+    {
+     "key": "korea visa status check online",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 10,
@@ -620,25 +629,25 @@
      "posPrev": null
     },
     {
-     "key": "oman rop visa status",
+     "key": "serbia visa check online",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 9,
+     "impr": 8,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 6.0,
      "posPrev": null
     },
     {
-     "key": "how can check status of serbia visa",
-     "clicks": 2,
+     "key": "www.mofa.gov.sa visa checking",
+     "clicks": 0,
      "clicksPrev": 0,
-     "impr": 6,
+     "impr": 7,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 8.0,
      "posPrev": null
     },
     {
-     "key": "oman short work visa chek",
+     "key": "czech ministry visa status",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 5,
@@ -647,89 +656,98 @@
      "posPrev": null
     },
     {
-     "key": "kuwait visa check",
-     "clicks": 1,
+     "key": "south korea visa status check online",
+     "clicks": 0,
      "clicksPrev": 0,
-     "impr": 9,
-     "imprPrev": 5,
-     "pos": 8.0,
-     "posPrev": 7.0
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "mofa.gov.sa visa application status",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 3,
+     "pos": 7.0,
+     "posPrev": 6.0
     }
    ]
   },
   "infkey": {
    "weeks": [
-    "2026-10-23",
     "2026-10-30",
     "2026-11-06",
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
+    "clicks": 0,
+    "impr": 32,
+    "pos": 6.3
+   },
+   "prevWeek": {
     "clicks": 0,
     "impr": 44,
     "pos": 7.0
    },
-   "prevWeek": {
-    "clicks": 0,
-    "impr": 29,
-    "pos": 6.1
-   },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
     {
-     "key": "provider-specific cost models for openai function calling",
+     "key": "infkey.com new models december 2026",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
-     "key": "ai models released this week december 2026",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "\"inferbase.ai/pricing\" \"50 requests\" \"1,024\" \"5,000\" free plan",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 10.0,
-     "posPrev": null
-    },
-    {
-     "key": "best new ai models for rtx 3080 10gb",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "openrouter latency overhead vs direct api markup",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
      "imprPrev": 0,
      "pos": 2.0,
      "posPrev": null
     },
     {
-     "key": "what ai models can rtx 3060 run",
+     "key": "how much does the muse app cost",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "is it cheaper to use openrouter vs kim2 directly",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "new insanemodel",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 6.0,
+     "posPrev": null
+    },
+    {
+     "key": "openrouter fees vs direct api",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "can gpt-2 run on a 3080 10gb",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -738,7 +756,25 @@
      "posPrev": null
     },
     {
-     "key": "gpt-6 pro(gpt-6 astra) $10.00 $1.00 $50.00 한국돈으로",
+     "key": "vertex ai batch api cost saving /",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "ink abbey closed models openai claude model provider -site:linkedin.com",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "openrouter auto:flex vs direct api cost comparison",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -747,16 +783,34 @@
      "posPrev": null
     },
     {
-     "key": "gemma 4 31b official pricing per 1m tokens",
+     "key": "ai api cost reduction batch processing 2026",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 3.0,
      "posPrev": null
     },
     {
-     "key": "is it good to download muse ai app",
+     "key": "newest model improves while holding prices api western chinese",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "machine learning model release",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "fal.ai vs replicate comparison pricing speed cold starts",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -765,57 +819,21 @@
      "posPrev": null
     },
     {
-     "key": "rtx3080 what ai models can it run",
+     "key": "1m_pricing_data_sierra_ai_gpt.json",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 10.0,
+     "pos": 5.0,
      "posPrev": null
     },
     {
-     "key": "deepseek v3.2 vs deepseek flash model comparison 2026 benchmarks",
+     "key": "glm flash bulk purchase",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 10.0,
-     "posPrev": null
-    },
-    {
-     "key": "openrouter vs direct api cost agentic coding",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "passport size biometric photo ai prompt",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "chat gpt command don't change face",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "📢 looking to acquire various official ai model k resources. if you have stock, dm me with your price!  #r##n##r##n#🔹 claude: original factory, aws bedrock, azure, vertex. if supporting fable series, please specify. fast accounts and enterprise accounts, please specify.  #r##n#🔹 gpt: openai original high-level accounts and free keys, please specify clearly. for azure enterprise accounts, specify which t-tier account.  #r##n#🔹 gemini: ai studio, vertex enterprise, gcp300  #r##n#🔹 domestic models: deepseek, seedance, kimi, glm, etc., official k  #r##n##r##n#buyout or pay-per-use can be discussed. public and secured payments preferred. long-term cooperation possible with stable supply.  #r##n##r##n#payment methods:  #r##n#① public payment, need vat special invoice, can go through contract;  #r##n#② private u (usdt) settlement, must use our chosen escrow (not a small platform). if you mind, please don’t bother.  #r##n##r##n#direct sourcing from top domestic data company, meituo intelligence.",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 8.0,
      "posPrev": null
     }
    ],
@@ -829,71 +847,27 @@
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
+    "clicks": 37,
+    "impr": 755,
+    "pos": 7.1
+   },
+   "prevWeek": {
     "clicks": 41,
     "impr": 1000,
     "pos": 6.2
    },
-   "prevWeek": {
-    "clicks": 44,
-    "impr": 555,
-    "pos": 6.1
-   },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
     {
-     "key": "big ticket abu dhabi buy online",
-     "clicks": 3,
-     "clicksPrev": 1,
-     "impr": 7,
-     "imprPrev": 9,
-     "pos": 3.0,
-     "posPrev": 4.0
-    },
-    {
-     "key": "big ticket",
-     "clicks": 2,
-     "clicksPrev": 2,
-     "impr": 404,
-     "imprPrev": 129,
-     "pos": 6.0,
-     "posPrev": 6.0
-    },
-    {
-     "key": "kuwait public holidays 2027",
-     "clicks": 2,
-     "clicksPrev": 1,
-     "impr": 78,
-     "imprPrev": 10,
-     "pos": 5.0,
-     "posPrev": 9.0
-    },
-    {
-     "key": "holidays in kuwait 2027",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 28,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "big ticket purchase",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 8,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "oman done esta",
-     "clicks": 2,
+     "key": "anu basic salary ng katulog sa qatar",
+     "clicks": 4,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
@@ -901,227 +875,308 @@
      "posPrev": null
     },
     {
-     "key": "2027 holidays observance in kuwait",
+     "key": "kuwait holidays 2027",
      "clicks": 2,
      "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "big ticket abu dhabi",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 59,
-     "imprPrev": 63,
-     "pos": 7.0,
+     "impr": 119,
+     "imprPrev": 134,
+     "pos": 8.0,
      "posPrev": 7.0
     },
     {
-     "key": "big ticket abu dhabi online",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 6,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
+     "key": "big ticket abu dhabi buy online",
+     "clicks": 2,
+     "clicksPrev": 3,
+     "impr": 10,
+     "imprPrev": 7,
+     "pos": 3.0,
+     "posPrev": 3.0
     },
     {
-     "key": "oman visa online status",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 5,
-     "imprPrev": 12,
-     "pos": 6.0,
-     "posPrev": 5.0
-    },
-    {
-     "key": "uae public holidays 2027 calendar",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 5,
-     "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
-     "key": "qatar salary per month",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 4,
-     "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
-     "key": "sharjah rental cap 2026",
-     "clicks": 1,
+     "key": "etraffic bh",
+     "clicks": 2,
      "clicksPrev": 0,
      "impr": 2,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "kuwait holiday schedule 2027",
+     "clicks": 2,
+     "clicksPrev": 0,
+     "impr": 1,
      "imprPrev": 0,
      "pos": 2.0,
      "posPrev": null
     },
     {
-     "key": "qatar vij chak",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "big ticket online purchase",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    }
-   ],
-   "risingQueries": [
-    {
      "key": "big ticket",
-     "clicks": 2,
+     "clicks": 1,
      "clicksPrev": 2,
-     "impr": 404,
-     "imprPrev": 129,
-     "pos": 6.0,
+     "impr": 297,
+     "imprPrev": 404,
+     "pos": 8.0,
      "posPrev": 6.0
     },
     {
-     "key": "kuwait holidays 2027",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 134,
-     "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
      "key": "kuwait public holidays 2027",
-     "clicks": 2,
-     "clicksPrev": 1,
-     "impr": 78,
-     "imprPrev": 10,
+     "clicks": 1,
+     "clicksPrev": 2,
+     "impr": 36,
+     "imprPrev": 78,
      "pos": 5.0,
-     "posPrev": 9.0
+     "posPrev": 5.0
     },
     {
-     "key": "holidays in kuwait 2027",
-     "clicks": 2,
+     "key": "abu dhabi big ticket online purchase",
+     "clicks": 1,
      "clicksPrev": 0,
-     "impr": 28,
+     "impr": 10,
      "imprPrev": 0,
-     "pos": 5.0,
+     "pos": 6.0,
      "posPrev": null
     },
     {
-     "key": "public holidays in kuwait 2027",
-     "clicks": 0,
+     "key": "kuwait holiday calendar 2027",
+     "clicks": 1,
      "clicksPrev": 0,
-     "impr": 12,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "ramadan 2027 holidays in uae",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 12,
-     "imprPrev": 0,
-     "pos": 8.0,
-     "posPrev": null
-    },
-    {
-     "key": "public holidays uae 2027",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 11,
+     "impr": 9,
      "imprPrev": 0,
      "pos": 9.0,
      "posPrev": null
     },
     {
-     "key": "mid rate exchange rate",
+     "key": "oman visa statues chek by passport",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 9.0,
+     "posPrev": null
+    },
+    {
+     "key": "where to get latest iqama valodity",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "qatar manormal salery ka ha",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 4,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "gcc exchange rate today india",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 3,
+     "imprPrev": 1,
+     "pos": 3.0,
+     "posPrev": 2.0
+    },
+    {
+     "key": "big ticket purchase",
+     "clicks": 1,
+     "clicksPrev": 2,
+     "impr": 2,
+     "imprPrev": 8,
+     "pos": 3.0,
+     "posPrev": 5.0
+    },
+    {
+     "key": "big ticket price this month",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    }
+   ],
+   "risingQueries": [
+    {
+     "key": "public holidays in kuwait 2027",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 36,
+     "imprPrev": 12,
+     "pos": 7.0,
+     "posPrev": 5.0
+    },
+    {
+     "key": "rera calculator 2026",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 11,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "abu dhabi big ticket online purchase",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 10,
      "imprPrev": 0,
      "pos": 6.0,
      "posPrev": null
     },
     {
-     "key": "kuwait 2027 holidays",
-     "clicks": 0,
+     "key": "kuwait holiday calendar 2027",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 9,
      "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 9.0,
      "posPrev": null
     },
     {
-     "key": "abu dhabi big ticket",
+     "key": "buy big ticket",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 9,
+     "impr": 8,
      "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 4.0,
      "posPrev": null
+    },
+    {
+     "key": "www.bigticket.ae buy online",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 7,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "oman visa statues chek by passport",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 9.0,
+     "posPrev": null
+    },
+    {
+     "key": "where to get latest iqama valodity",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "big ticket abu dhabi raffle draw",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 13,
+     "imprPrev": 8,
+     "pos": 6.0,
+     "posPrev": 7.0
+    },
+    {
+     "key": "oman visa online status",
+     "clicks": 0,
+     "clicksPrev": 1,
+     "impr": 8,
+     "imprPrev": 5,
+     "pos": 6.0,
+     "posPrev": 6.0
     }
    ]
   },
   "ninetymins": {
    "weeks": [
-    "2026-10-23",
     "2026-10-30",
     "2026-11-06",
     "2026-11-13",
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
-    "clicks": 62,
-    "impr": 1193,
-    "pos": 6.7
+    "clicks": 25,
+    "impr": 4050,
+    "pos": 8.7
    },
    "prevWeek": {
-    "clicks": 65,
-    "impr": 789,
-    "pos": 6.3
+    "clicks": 62,
+    "impr": 1193,
+    "pos": 6.6
    },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
     {
-     "key": "fa cup 3rd round tv games 2026",
-     "clicks": 3,
+     "key": "broadcasting of matches in other counties not uk",
+     "clicks": 2,
      "clicksPrev": 0,
-     "impr": 3,
+     "impr": 1,
      "imprPrev": 0,
-     "pos": 8.0,
+     "pos": 2.0,
      "posPrev": null
     },
     {
-     "key": "fiba world cup 2026 berlin event information",
-     "clicks": 3,
+     "key": "life foot ball tv today 2026",
+     "clicks": 2,
      "clicksPrev": 0,
      "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "u19 asia cup 2026 live score",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 26,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "ashes 2026",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 10,
+     "imprPrev": 54,
+     "pos": 7.0,
+     "posPrev": 7.0
+    },
+    {
+     "key": "gambia vs mali 12 dec",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 10,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "where to watch lucrezie stefanini vs jenny lim",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
      "imprPrev": 0,
      "pos": 3.0,
      "posPrev": null
     },
     {
-     "key": "fide world cup salesforce recap game 12",
-     "clicks": 2,
+     "key": "quentin pasley live score",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
@@ -1129,17 +1184,17 @@
      "posPrev": null
     },
     {
-     "key": "ashes tests 2026 fixtures",
-     "clicks": 2,
+     "key": "stream sports membership#tab#£5/month",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 19.0,
      "posPrev": null
     },
     {
-     "key": "ashes started",
-     "clicks": 2,
+     "key": "ufc pay per view schedule",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
@@ -1147,26 +1202,8 @@
      "posPrev": null
     },
     {
-     "key": "all sports live tv streaming sites",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
-     "key": "ashes 26 27",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "epl log standings on 5th december 2026",
-     "clicks": 2,
+     "key": "football tv live 2026",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
@@ -1174,64 +1211,46 @@
      "posPrev": null
     },
     {
-     "key": "when does the cricket ashes start",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
-     "key": "cricket ashes 2026",
-     "clicks": 2,
-     "clicksPrev": 1,
-     "impr": 1,
-     "imprPrev": 1,
-     "pos": 2.0,
-     "posPrev": 5.0
-    },
-    {
-     "key": "ashes cricket 2026",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 5,
-     "pos": 2.0,
-     "posPrev": 3.0
-    },
-    {
-     "key": "when does the ashes start",
+     "key": "the ashes 2026 schedule",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 15,
+     "impr": 1,
      "imprPrev": 0,
      "pos": 1.0,
      "posPrev": null
     },
     {
-     "key": "the ashes 2026",
-     "clicks": 1,
-     "clicksPrev": 2,
-     "impr": 6,
-     "imprPrev": 3,
-     "pos": 7.0,
-     "posPrev": 5.0
-    },
-    {
-     "key": "peshawar blues vs islamabad region 6 dec",
+     "key": "when is the ashes",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 5,
+     "impr": 1,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 2.0,
      "posPrev": null
     },
     {
-     "key": "india today match streaming online free websites list full",
+     "key": "wta 125 limoges 2027 video qualif boulard vs hotzic",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 4,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "ashes series 2026 2027",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "which channel has the ashes",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
      "imprPrev": 0,
      "pos": 2.0,
      "posPrev": null
@@ -1239,93 +1258,93 @@
    ],
    "risingQueries": [
     {
-     "key": "premier league most red cards players",
+     "key": "premier league hall of fame",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 605,
-     "imprPrev": 134,
-     "pos": 8.0,
-     "posPrev": 8.0
+     "impr": 2566,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
     },
     {
-     "key": "chennaiyin fc vs churchill brothers at jawaharlal nehru stadium: chennai chennai on 10th december",
+     "key": "harvey barnes",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 44,
+     "impr": 149,
      "imprPrev": 0,
      "pos": 6.0,
      "posPrev": null
     },
     {
-     "key": "streaming platforms for sports events",
+     "key": "ivan smolcic",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 62,
-     "imprPrev": 33,
-     "pos": 2.0,
+     "impr": 80,
+     "imprPrev": 4,
+     "pos": 1.0,
      "posPrev": 2.0
     },
     {
-     "key": "football match today bangladesh time",
+     "key": "mikel oyarzabal",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 24,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
+     "impr": 70,
+     "imprPrev": 10,
+     "pos": 5.0,
+     "posPrev": 6.0
     },
     {
-     "key": "hyderabad defeated delhi superheroes to climb to the top of the ispl season 4 points table! a crucial victory for the falcons",
+     "key": "james trafford",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 22,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
+     "impr": 57,
+     "imprPrev": 6,
+     "pos": 3.0,
+     "posPrev": 4.0
     },
     {
-     "key": "who is in the lead for la liga 2026",
+     "key": "lewis cook",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 21,
+     "impr": 51,
      "imprPrev": 0,
      "pos": 8.0,
      "posPrev": null
     },
     {
-     "key": "désiré doué",
+     "key": "ott platforms for sports",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 19,
+     "impr": 37,
      "imprPrev": 0,
      "pos": 5.0,
      "posPrev": null
     },
     {
-     "key": "roque conceição vs nilson rojas line movement or steam or handle or \"sharp money\" or \"public betting\" or \"betting odds\" ufc or mma",
+     "key": "sporting club delhi v/s churchill brothers at jawaharlal nehru stadium: delhi delhi on 20th december",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 17,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
-     "key": "when does the ashes start",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 15,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "most red cards in premier league",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 13,
+     "impr": 37,
      "imprPrev": 0,
      "pos": 9.0,
+     "posPrev": null
+    },
+    {
+     "key": "u19 asia cup 2026 live score",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 26,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "johan manzambi",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 23,
+     "imprPrev": 0,
+     "pos": 8.0,
      "posPrev": null
     }
    ]
@@ -1337,61 +1356,62 @@
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
+    "clicks": 0,
+    "impr": 44,
+    "pos": 6.7
+   },
+   "prevWeek": {
     "clicks": 1,
     "impr": 44,
     "pos": 6.5
    },
-   "prevWeek": {
-    "clicks": 0,
-    "impr": 27,
-    "pos": 6.0
-   },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
-    {
-     "key": "দিরাই সুনামগঞ্জ transport ki  dhaka teke",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
     {
      "key": "আদিতমারী উপজেলা",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 4,
-     "imprPrev": 1,
-     "pos": 8.0,
+     "imprPrev": 4,
+     "pos": 9.0,
      "posPrev": 8.0
     },
     {
-     "key": "ইন্সপেক্টর অব পোস্ট অফিস পোস্টের কাজ কি",
+     "key": "জামালপুর কোন বিভাগে",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 3,
      "imprPrev": 0,
-     "pos": 6.0,
+     "pos": 7.0,
      "posPrev": null
     },
     {
-     "key": "তারাগঞ্জ সদর উপজেলা কোন মৌজায় অবস্থিত",
+     "key": "কিশোরগঞ্জ কোন  জেলায় অবস্থিত",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 3,
+     "impr": 2,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 7.0,
      "posPrev": null
     },
     {
-     "key": "kabori sarwar",
+     "key": "মাধবপুর,হবিগঞ্জ",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "তারা মসজিদ এলাকা",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
@@ -1400,43 +1420,16 @@
      "posPrev": null
     },
     {
-     "key": "কোম্পানীগঞ্জ উপজেলা সিলেট",
+     "key": "jamal nazrul islam",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 7.0,
      "posPrev": null
     },
     {
-     "key": "রাজশাহী বিভাগ এর জেলা ভিত্তিক জনসংখ্যা",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
-     "key": "রাজশাহী এর জেলা ভিত্তিল জনসংখ্যা",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
-     "key": "মোহনগঞ্জ উপজেলা",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "ধর্মপাশা সুনামগঞ্জ",
+     "key": "গাইবান্ধা কোন বিভাগে",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
@@ -1445,7 +1438,16 @@
      "posPrev": null
     },
     {
-     "key": "ইন্সপেক্টর অব পোস্ট অফিসেস/ইন্সপেক্টর অব রেলওয়ে মেইল সার্ভিস/ইন্সপেক্টর অব পিএলআই/ইন্সট্রাক্টর, পিটিসি (ইন্সপেক্টর অব পোস্ট অফিসেস)/ইন্সট্রাক্টর, পিটিসি (ইন্সপেক্টর অব আরএমএস)] আবেদন ফি",
+     "key": "নোয়াখলা ইউনিয়ন চাটখিল উপজেলা",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 23.0,
+     "posPrev": null
+    },
+    {
+     "key": "sylhet postcode",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -1454,7 +1456,7 @@
      "posPrev": null
     },
     {
-     "key": "ঢাকা হতে কাপ্তাই উপজেলার দূরত্ব কত কিলোমিটার ২০২৬",
+     "key": "নোয়াখালী জেলা আয়তন বর্গকিলোমিটার নরসিংদী জেলা আয়তন বর্গকিলোমিটার",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -1463,16 +1465,7 @@
      "posPrev": null
     },
     {
-     "key": "বরগুনা কোন বিভাগে",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "রাজশাহী বরেন্দ্রভূমি উপজেলা গোদাগাড়ী তানোর পবা মোহনপুর দুর্গাপুর",
+     "key": "বাংলাদেশের zip code",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -1481,12 +1474,39 @@
      "posPrev": null
     },
     {
-     "key": "দেওয়ানগঞ্জ পৌরসভা, জামালপুর",
+     "key": "akhteruzzaman elias",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "জামাল নজরুল ইসলাম, বাংলাদেশের অন্যতম শ্রেষ্ঠ তাত্ত্বিক পদার্থবিজ্ঞানী এর বই",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "রংপুর বিভাগে কতটি জেলা",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
+     "key": "দিনাজপুর জেলা বাংলাদেশের উত্তর-পশ্চিমাঞ্চলের রংপুর বিভাগের একটি অন্যতম প্রাচীন ও বৃহৎ জেলা। উপজেলার সংখ্যানুসারে দিনাজপুর বাংলাদেশের একটি “এ” শ্রেণীভুক্ত জেলা।[১] দিনাজপুর জেলা আয়তনে উত্তরবঙ্গের ১৬টি জেলার মধ্যে বৃহত্তম এবং পুরো বাংলাদেশে ১১ তম।",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
      "posPrev": null
     }
    ],
@@ -1500,88 +1520,134 @@
     "2026-11-20",
     "2026-11-27",
     "2026-12-04",
-    "2026-12-11"
+    "2026-12-11",
+    "2026-12-18"
    ],
    "week": {
+    "clicks": 5,
+    "impr": 53,
+    "pos": 5.9
+   },
+   "prevWeek": {
     "clicks": 5,
     "impr": 33,
     "pos": 4.8
    },
-   "prevWeek": {
-    "clicks": 0,
-    "impr": 60,
-    "pos": 6.7
-   },
    "range": [
-    "2026-12-11",
-    "2026-12-04"
+    "2026-12-18",
+    "2026-12-11"
    ],
    "topQueries": [
     {
-     "key": "কম্পিউটার স্লো হলে করনিয় কি",
-     "clicks": 2,
+     "key": "https://aiuniversitybd.com/",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 2.0,
+     "posPrev": null
+    },
+    {
+     "key": "কোন জায়গা কম্পিউটারে প্রপার্টিস আছে।এই পয়েন্টটার।",
+     "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 2.0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "gds ল্যাব",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "galileo bd",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "এইচ এস সি তথ্য ও যোগাযোগ প্রযুক্তি",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 8.0,
      "posPrev": null
     },
     {
      "key": "এআই কোর্স",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 4,
+     "clicks": 0,
+     "clicksPrev": 1,
+     "impr": 6,
+     "imprPrev": 2,
      "pos": 2.0,
      "posPrev": 2.0
     },
     {
-     "key": "online course bd",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "ইংরেজিতে লেখার  জন্য গ্রামারের কোন কোন অংশ বেশি পড়া প্রয়োজন",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "\"ভাইব কোডিংয়ের ধারণা ও অনুশীলন",
+     "key": "https://aicoursehome.pages.dev",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 2,
+     "impr": 6,
      "imprPrev": 0,
-     "pos": 6.0,
+     "pos": 9.0,
      "posPrev": null
     },
     {
-     "key": "টিকেট ইস্যু করা হয়েছে এর ইংরেজী কি",
+     "key": "চ্যাটজিপিটি ai",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 2,
+     "impr": 4,
      "imprPrev": 0,
      "pos": 8.0,
      "posPrev": null
     },
     {
-     "key": "এআই এজন্ট কিভাবে বানোনো যায়",
+     "key": "প্রত্যয় দিয়ে গঠিত হয়েছে কোন শব্দ? (a) উত্তম (b) স্বল্প (c) চতুর্ভুজ (d) দোকান",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 3,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "কোষের কোন অঙ্গাণুটি লাইসোসোমের মতোই একক আবরণীবেষ্টিত এবং গ্লাইঅক্সিলেট চক্রের মাধ্যমে স্নেহ পদার্থকে শর্করায় রূপান্তর করে?",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 3,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "এক্সল এ  গড় এর formula দাও",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 10.0,
      "posPrev": null
     },
     {
-     "key": "কম্পিউটার এসিও কাজ কি",
+     "key": "subject to  দিয়ে  বাক্য তৈরি",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "orb airport bd",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
@@ -1590,70 +1656,44 @@
      "posPrev": null
     },
     {
-     "key": "ফোনে কথা বলা",
+     "key": "bangladesh ai universitys",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "aiun",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 1,
-     "pos": 5.0,
-     "posPrev": 5.0
-    },
-    {
-     "key": "সীমান্ত কোর্স চালু",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
+     "impr": 2,
      "imprPrev": 0,
      "pos": 4.0,
      "posPrev": null
     },
     {
-     "key": "অপারেটিং সিস্টেম কি",
+     "key": "gemini bangla laka bangla bangla",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 8.0,
-     "posPrev": null
-    },
-    {
-     "key": "\"srimangal\" \"ai\" \"bootcamp\" bangladesh",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "অনলাইন কম্পিউটার কোর্স",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
-     "key": "প্রাথমিক চিকিৎসা কাকে বলে",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 4.0,
      "posPrev": null
     }
    ],
-   "risingQueries": []
+   "risingQueries": [
+    {
+     "key": "https://aicoursehome.pages.dev",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 6,
+     "imprPrev": 0,
+     "pos": 9.0,
+     "posPrev": null
+    },
+    {
+     "key": "এআই কোর্স",
+     "clicks": 0,
+     "clicksPrev": 1,
+     "impr": 6,
+     "imprPrev": 2,
+     "pos": 2.0,
+     "posPrev": 2.0
+    }
+   ]
   }
  }
 }

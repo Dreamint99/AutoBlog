@@ -1,10 +1,10 @@
 {
- "source": "Search Console API 2026-09-17..2026-12-16",
+ "source": "Search Console API 2026-09-18..2026-12-17",
  "pages": [
   {
    "url": "https://ninetymins.com/",
-   "impressions": 40,
-   "clicks": 8,
+   "impressions": 41,
+   "clicks": 9,
    "queries": [
     [
      "ninetymins.com",
@@ -25,12 +25,12 @@
      18
     ]
    ],
-   "position": 16.8,
-   "ctr": 0.2
+   "position": 16.4,
+   "ctr": 0.2195
   },
   {
    "url": "https://ninetymins.com/league/nba",
-   "impressions": 17,
+   "impressions": 22,
    "clicks": 0,
    "queries": [
     [
@@ -40,7 +40,7 @@
      9.1
     ]
    ],
-   "position": 9.2,
+   "position": 7.7,
    "ctr": 0.0
   },
   {
@@ -59,6 +59,33 @@
    "ctr": 0.125
   },
   {
+   "url": "https://ninetymins.com/league/nfl",
+   "impressions": 9,
+   "clicks": 1,
+   "queries": [
+    [
+     "nfl schedule tomorrow",
+     5,
+     0,
+     11.2
+    ],
+    [
+     "friday nfl games today",
+     1,
+     0,
+     26
+    ],
+    [
+     "nfl schedule this weekend",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 10.7,
+   "ctr": 0.1111
+  },
+  {
    "url": "https://ninetymins.com/players/dan-burn",
    "impressions": 7,
    "clicks": 2,
@@ -75,8 +102,8 @@
   },
   {
    "url": "https://ninetymins.com/league/fifa-friendly",
-   "impressions": 3,
-   "clicks": 0,
+   "impressions": 5,
+   "clicks": 1,
    "queries": [
     [
      "fifa international friendly match",
@@ -91,13 +118,50 @@
      74
     ],
     [
+     "soccer friendlies matches",
+     1,
+     0,
+     86
+    ],
+    [
      "world cup friendlies results",
      1,
      0,
      76
     ]
    ],
-   "position": 78.0,
+   "position": 65.6,
+   "ctr": 0.2
+  },
+  {
+   "url": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/ind-1",
+   "impressions": 3,
+   "clicks": 1,
+   "queries": [
+    [
+     "indian super league match",
+     1,
+     0,
+     96
+    ]
+   ],
+   "position": 62.3,
+   "ctr": 0.3333
+  },
+  {
+   "url": "https://ninetymins.com/match/wta/187606-aneta-kucmova-vs-jenny-lim",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.3,
    "ctr": 0.0
   },
   {
@@ -109,27 +173,74 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/league/ind-1",
+   "url": "https://ninetymins.com/league/uefa-europa",
    "impressions": 2,
-   "clicks": 0,
+   "clicks": 1,
    "queries": [
     [
-     "indian super league match",
+     "uefa europa",
      1,
      0,
-     96
+     1
     ]
    ],
-   "position": 88.5,
-   "ctr": 0.0
+   "position": 5.0,
+   "ctr": 0.5
   },
   {
-   "url": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
+   "url": "https://ninetymins.com/match/nba/401910139-raptors-vs-warriors",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
    "position": 3.5,
    "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/eagles-nfl-21",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "eagles score",
+     2,
+     0,
+     74
+    ]
+   ],
+   "position": 74.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/cricket-1560145",
+   "impressions": 1,
+   "clicks": 1,
+   "queries": [],
+   "position": 6.0,
+   "ctr": 1.0
+  },
+  {
+   "url": "https://ninetymins.com/league/cricket-24901",
+   "impressions": 1,
+   "clicks": 1,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 1.0
+  },
+  {
+   "url": "https://ninetymins.com/league/ksa-1",
+   "impressions": 1,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 1.0
+  },
+  {
+   "url": "https://ninetymins.com/league/ned-1",
+   "impressions": 1,
+   "clicks": 1,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 1.0
   },
   {
    "url": "https://ninetymins.com/en/product/twist-go-hair-spray-120ml/",
@@ -140,26 +251,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/league/nfl",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/league/uefa-europa",
+   "url": "https://ninetymins.com/match/eng-2/401880092-sheffield-utd-vs-burnley",
    "impressions": 1,
    "clicks": 0,
    "queries": [
     [
-     "uefa europa",
+     "united v burnley",
      1,
      0,
-     1
+     85
     ]
    ],
-   "position": 1.0,
+   "position": 85.0,
    "ctr": 0.0
   },
   {
@@ -208,6 +311,29 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nfl/401873125-eagles-vs-seahawks",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nhl/401892954-sabres-vs-canadiens",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "montreal buffalo game tonight",
+     1,
+     0,
+     62
+    ]
+   ],
+   "position": 62.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/s/ninetymins/isl-2026-schedule-163-matches-free-youtube-streaming",
    "impressions": 1,
    "clicks": 0,
@@ -228,21 +354,6 @@
    "clicks": 0,
    "queries": [],
    "position": 3.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/team/eagles-nfl-21",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "eagles score",
-     1,
-     0,
-     76
-    ]
-   ],
-   "position": 76.0,
    "ctr": 0.0
   },
   {

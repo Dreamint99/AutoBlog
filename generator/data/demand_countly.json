@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-17..2026-12-16, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-18..2026-12-17, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "richest countries in world",
@@ -624,8 +624,8 @@
   },
   {
    "q": "who has the most subscribers on youtube",
-   "impr": 513,
-   "pos": 8.2,
+   "impr": 623,
+   "pos": 8.0,
    "src": "bing"
   },
   {
@@ -659,12 +659,6 @@
    "src": "bing"
   },
   {
-   "q": "what is the fastest car",
-   "impr": 110,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
    "q": "which language has the most native speakers worldwide",
    "impr": 109,
    "pos": 8.0,
@@ -689,9 +683,21 @@
    "src": "bing"
   },
   {
+   "q": "youngest billionaire",
+   "impr": 70,
+   "pos": 8.2,
+   "src": "bing"
+  },
+  {
    "q": "world's richest people",
    "impr": 58,
    "pos": 9.0,
+   "src": "bing"
+  },
+  {
+   "q": "most popular github projects",
+   "impr": 56,
+   "pos": 14.6,
    "src": "bing"
   },
   {
@@ -704,18 +710,6 @@
    "q": "who is the highest paid athlete",
    "impr": 54,
    "pos": 8.7,
-   "src": "bing"
-  },
-  {
-   "q": "youngest billionaire",
-   "impr": 54,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
-   "q": "most popular github projects",
-   "impr": 51,
-   "pos": 14.0,
    "src": "bing"
   },
   {
@@ -761,12 +755,6 @@
    "src": "bing"
   },
   {
-   "q": "most starred github repo",
-   "impr": 32,
-   "pos": 8.2,
-   "src": "bing"
-  },
-  {
    "q": "tom brady net worth 2026",
    "impr": 29,
    "pos": 8.0,
@@ -781,12 +769,6 @@
   {
    "q": "languages with over 10 million speakers",
    "impr": 20,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
-   "q": "top 10 richest people 2026",
-   "impr": 19,
    "pos": 8.0,
    "src": "bing"
   },
@@ -866,12 +848,6 @@
    "q": "richest perosn in argentina",
    "impr": 10,
    "pos": 8.0,
-   "src": "bing"
-  },
-  {
-   "q": "most subscribed youtube channel",
-   "impr": 10,
-   "pos": 8.4,
    "src": "bing"
   },
   {
