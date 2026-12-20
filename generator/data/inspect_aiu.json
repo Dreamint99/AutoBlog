@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-19T08:40:50+00:00",
+ "checked": "2026-12-20T08:47:04+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,23 +9,23 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-19T05:18:33.660Z",
+   "lastDownloaded": "2026-12-20T06:29:04.048Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "6061",
+     "submitted": "6083",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 6066,
+ "sitemap_count": 6084,
  "byState": {
   "Submitted and indexed": 39,
   "Page with redirect": 1,
-  "URL is unknown to Google": 1
+  "Discovered - currently not indexed": 1
  },
  "urls": [
   {
@@ -37,7 +37,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/",
    "userCanonical": "https://aiuniversitybd.com/",
-   "lastCrawlTime": "2026-12-19T04:23:48Z",
+   "lastCrawlTime": "2026-12-20T06:55:47Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -103,7 +103,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/community",
    "userCanonical": "https://aiuniversitybd.com/community",
-   "lastCrawlTime": "2026-12-12T05:00:56Z",
+   "lastCrawlTime": "2026-12-20T03:20:57Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/academy?book=ssc-math&p=223",
@@ -258,7 +258,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/about",
    "userCanonical": "https://aiuniversitybd.com/about",
-   "lastCrawlTime": "2026-12-18T19:23:32Z",
+   "lastCrawlTime": "2026-12-19T12:28:35Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -500,7 +500,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/computer-basics",
    "userCanonical": "https://aiuniversitybd.com/course/computer-basics",
-   "lastCrawlTime": "2026-12-11T18:18:20Z",
+   "lastCrawlTime": "2026-12-20T00:50:58Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/computer-basics",
@@ -604,15 +604,17 @@
   {
    "url": "https://aiuniversitybd.com/course/ai-video",
    "verdict": "NEUTRAL",
-   "coverageState": "URL is unknown to Google",
+   "coverageState": "Discovered - currently not indexed",
    "robotsTxtState": "ROBOTS_TXT_STATE_UNSPECIFIED",
    "indexingState": "INDEXING_STATE_UNSPECIFIED",
    "pageFetchState": "PAGE_FETCH_STATE_UNSPECIFIED",
    "googleCanonical": null,
    "userCanonical": null,
    "lastCrawlTime": null,
-   "crawledAs": null,
-   "referringUrls": null
+   "crawledAs": "CRAWLING_USER_AGENT_UNSPECIFIED",
+   "referringUrls": [
+    "https://www.aiuniversitybd.com/course/ai-video"
+   ]
   },
   {
    "url": "https://aiuniversitybd.com/course/prompt-engineering",
@@ -623,7 +625,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/prompt-engineering",
    "userCanonical": "https://aiuniversitybd.com/course/prompt-engineering",
-   "lastCrawlTime": "2026-12-09T23:02:17Z",
+   "lastCrawlTime": "2026-12-19T22:20:57Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/prompt-engineering",
