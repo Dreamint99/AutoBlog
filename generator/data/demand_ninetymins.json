@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-18..2026-12-17, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-19..2026-12-18, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league hall of fame",
@@ -495,7 +495,7 @@
   },
   {
    "q": "tennis us open 2026",
-   "impr": 509,
+   "impr": 508,
    "pos": 9.0,
    "src": "bing"
   },
@@ -585,7 +585,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 77,
+   "impr": 81,
    "pos": 9.0,
    "src": "bing"
   },
@@ -872,12 +872,6 @@
    "src": "bing"
   },
   {
-   "q": "isl match fixture 2026",
-   "impr": 14,
-   "pos": 10.0,
-   "src": "bing"
-  },
-  {
    "q": "switzerland world cup squad 2026",
    "impr": 13,
    "pos": 8.0,
@@ -980,13 +974,19 @@
    "src": "bing"
   },
   {
+   "q": "what time are england playing today",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
    "q": "saff cup",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "what time are england playing today",
+   "q": "paris saint-germain vs as roma",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
@@ -998,9 +998,9 @@
    "src": "bing"
   },
   {
-   "q": "paris saint-germain vs as roma",
-   "impr": 11,
-   "pos": 8.0,
+   "q": "isl match fixture 2026",
+   "impr": 10,
+   "pos": 10.0,
    "src": "bing"
   }
  ]

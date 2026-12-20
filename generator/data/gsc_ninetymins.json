@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-18..2026-12-17",
+ "source": "Search Console API 2026-09-19..2026-12-18",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://ninetymins.com/league/nba",
-   "impressions": 22,
+   "impressions": 25,
    "clicks": 0,
    "queries": [
     [
@@ -40,7 +40,7 @@
      9.1
     ]
    ],
-   "position": 7.7,
+   "position": 6.9,
    "ctr": 0.0
   },
   {
@@ -86,30 +86,27 @@
    "ctr": 0.1111
   },
   {
-   "url": "https://ninetymins.com/players/dan-burn",
-   "impressions": 7,
-   "clicks": 2,
-   "queries": [
-    [
-     "ninetymins.com",
-     4,
-     0,
-     66
-    ]
-   ],
-   "position": 39.1,
-   "ctr": 0.2857
-  },
-  {
    "url": "https://ninetymins.com/league/fifa-friendly",
-   "impressions": 5,
+   "impressions": 8,
    "clicks": 1,
    "queries": [
     [
      "fifa international friendly match",
+     2,
+     0,
+     81
+    ],
+    [
+     "fifa friendly match",
      1,
      0,
-     84
+     76
+    ],
+    [
+     "friendly match football",
+     1,
+     0,
+     94
     ],
     [
      "international friendly fifa",
@@ -130,8 +127,23 @@
      76
     ]
    ],
-   "position": 65.6,
-   "ctr": 0.2
+   "position": 72.0,
+   "ctr": 0.125
+  },
+  {
+   "url": "https://ninetymins.com/players/dan-burn",
+   "impressions": 7,
+   "clicks": 2,
+   "queries": [
+    [
+     "ninetymins.com",
+     4,
+     0,
+     66
+    ]
+   ],
+   "position": 39.1,
+   "ctr": 0.2857
   },
   {
    "url": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
@@ -173,6 +185,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/team/eagles-nfl-21",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "eagles score",
+     2,
+     0,
+     74
+    ],
+    [
+     "필라델피아 이글스 일정",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 51.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/league/uefa-europa",
    "impressions": 2,
    "clicks": 1,
@@ -188,6 +221,50 @@
    "ctr": 0.5
   },
   {
+   "url": "https://ninetymins.com/match/eng-2/401880078-west-brom-vs-sheffield-utd",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401880092-sheffield-utd-vs-burnley",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "united v burnley",
+     2,
+     0,
+     89
+    ]
+   ],
+   "position": 89.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910103-kings-vs-pelicans",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "pelicans vs kings",
+     1,
+     0,
+     77
+    ],
+    [
+     "sacramento kings vs new orleans pelicans",
+     1,
+     0,
+     98
+    ]
+   ],
+   "position": 87.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401910139-raptors-vs-warriors",
    "impressions": 2,
    "clicks": 0,
@@ -196,18 +273,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/team/eagles-nfl-21",
+   "url": "https://ninetymins.com/team/dolphins-cricket-3199",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
-     "eagles score",
+     "dolphins results",
      2,
      0,
-     74
+     60
     ]
    ],
-   "position": 74.0,
+   "position": 60.0,
    "ctr": 0.0
   },
   {
@@ -251,33 +328,94 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/eng-2/401880092-sheffield-utd-vs-burnley",
+   "url": "https://ninetymins.com/league/cricket-24198",
    "impressions": 1,
    "clicks": 0,
-   "queries": [
-    [
-     "united v burnley",
-     1,
-     0,
-     85
-    ]
-   ],
-   "position": 85.0,
+   "queries": [],
+   "position": 11.0,
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/nba/401910103-kings-vs-pelicans",
+   "url": "https://ninetymins.com/match/eng-2/401880083-millwall-vs-charlton",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/ger-1/401884703-cologne-vs-rb-leipzig",
    "impressions": 1,
    "clicks": 0,
    "queries": [
     [
-     "pelicans vs kings",
+     "cologne v rb leipzig",
+     1,
+     0,
+     73
+    ]
+   ],
+   "position": 73.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401909991-wizards-vs-rockets",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "washington wizards houston rockets",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 80.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910031-wizards-vs-magic",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "wizards vs magic",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 97.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs memphis grizzlies",
      1,
      0,
      77
     ]
    ],
    "position": 77.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "milwaukee bucks vs san antonio spurs match player stats",
+     1,
+     0,
+     78
+    ]
+   ],
+   "position": 78.0,
    "ctr": 0.0
   },
   {
@@ -308,6 +446,21 @@
     ]
    ],
    "position": 98.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401938765-mavericks-vs-trail-blazers",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "dallas mavericks vs portland trail blazers",
+     1,
+     0,
+     94
+    ]
+   ],
+   "position": 94.0,
    "ctr": 0.0
   },
   {
@@ -369,6 +522,36 @@
     ]
    ],
    "position": 62.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/maldives-cricket-113",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "maldives vs",
+     1,
+     0,
+     76
+    ]
+   ],
+   "position": 76.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/saints-nfl-18",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "saints score today",
+     1,
+     0,
+     86
+    ]
+   ],
+   "position": 86.0,
    "ctr": 0.0
   }
  ]
