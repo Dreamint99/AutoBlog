@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-19..2026-12-18",
+ "source": "Search Console API 2026-09-20..2026-12-19",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -30,7 +30,7 @@
   },
   {
    "url": "https://ninetymins.com/league/nba",
-   "impressions": 25,
+   "impressions": 26,
    "clicks": 0,
    "queries": [
     [
@@ -40,7 +40,7 @@
      9.1
     ]
    ],
-   "position": 6.9,
+   "position": 6.7,
    "ctr": 0.0
   },
   {
@@ -57,6 +57,69 @@
    ],
    "position": 21.5,
    "ctr": 0.125
+  },
+  {
+   "url": "https://ninetymins.com/league/fifa-friendly",
+   "impressions": 11,
+   "clicks": 1,
+   "queries": [
+    [
+     "fifa international friendly match",
+     2,
+     0,
+     81
+    ],
+    [
+     "fifa friendlies",
+     1,
+     0,
+     71
+    ],
+    [
+     "fifa friendly match",
+     1,
+     0,
+     76
+    ],
+    [
+     "friendly match football",
+     1,
+     0,
+     94
+    ],
+    [
+     "inter friendlies",
+     1,
+     0,
+     95
+    ],
+    [
+     "international friendly fifa",
+     1,
+     0,
+     74
+    ],
+    [
+     "international friendly football match",
+     1,
+     0,
+     100
+    ],
+    [
+     "soccer friendlies matches",
+     1,
+     0,
+     86
+    ],
+    [
+     "world cup friendlies results",
+     1,
+     0,
+     76
+    ]
+   ],
+   "position": 76.5,
+   "ctr": 0.0909
   },
   {
    "url": "https://ninetymins.com/league/nfl",
@@ -86,51 +149,6 @@
    "ctr": 0.1111
   },
   {
-   "url": "https://ninetymins.com/league/fifa-friendly",
-   "impressions": 8,
-   "clicks": 1,
-   "queries": [
-    [
-     "fifa international friendly match",
-     2,
-     0,
-     81
-    ],
-    [
-     "fifa friendly match",
-     1,
-     0,
-     76
-    ],
-    [
-     "friendly match football",
-     1,
-     0,
-     94
-    ],
-    [
-     "international friendly fifa",
-     1,
-     0,
-     74
-    ],
-    [
-     "soccer friendlies matches",
-     1,
-     0,
-     86
-    ],
-    [
-     "world cup friendlies results",
-     1,
-     0,
-     76
-    ]
-   ],
-   "position": 72.0,
-   "ctr": 0.125
-  },
-  {
    "url": "https://ninetymins.com/players/dan-burn",
    "impressions": 7,
    "clicks": 2,
@@ -146,16 +164,8 @@
    "ctr": 0.2857
   },
   {
-   "url": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/league/ind-1",
-   "impressions": 3,
+   "impressions": 6,
    "clicks": 1,
    "queries": [
     [
@@ -163,10 +173,24 @@
      1,
      0,
      96
+    ],
+    [
+     "today isl match",
+     1,
+     0,
+     99
     ]
    ],
-   "position": 62.3,
-   "ctr": 0.3333
+   "position": 72.0,
+   "ctr": 0.1667
+  },
+  {
+   "url": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
   },
   {
    "url": "https://ninetymins.com/match/wta/187606-aneta-kucmova-vs-jenny-lim",
@@ -221,6 +245,14 @@
    "ctr": 0.5
   },
   {
+   "url": "https://ninetymins.com/highlights/KQ3NY5amG2U-t20-series-highlights-west-indies-v",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 69.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/eng-2/401880078-west-brom-vs-sheffield-utd",
    "impressions": 2,
    "clicks": 0,
@@ -241,6 +273,42 @@
     ]
    ],
    "position": 89.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401909991-wizards-vs-rockets",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "washington wizards houston rockets",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 90.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs memphis grizzlies",
+     1,
+     0,
+     77
+    ],
+    [
+     "memphis grizzlies vs charlotte hornets",
+     1,
+     0,
+     91
+    ]
+   ],
+   "position": 84.0,
    "ctr": 0.0
   },
   {
@@ -336,11 +404,98 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/league/cricket-8890",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 68.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-1/401879203-brentford-vs-newcastle",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-1/401879204-arsenal-vs-man-utd",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401880080-swansea-vs-preston",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/eng-2/401880083-millwall-vs-charlton",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401880085-derby-vs-lincoln-city",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/esp-1/401882757-valencia-vs-espanyol",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 15.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/esp-1/401882758-sevilla-vs-racing",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/esp-1/401882760-osasuna-vs-villarreal",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 15.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/esp-1/401882776-atletico-vs-valencia",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "atletico madrid vs valencia",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 80.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/fra-1/401876370-psg-vs-paris-fc",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 74.0,
    "ctr": 0.0
   },
   {
@@ -359,21 +514,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/nba/401909991-wizards-vs-rockets",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "washington wizards houston rockets",
-     1,
-     0,
-     80
-    ]
-   ],
-   "position": 80.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/match/nba/401910031-wizards-vs-magic",
    "impressions": 1,
    "clicks": 0,
@@ -386,21 +526,6 @@
     ]
    ],
    "position": 97.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "charlotte hornets vs memphis grizzlies",
-     1,
-     0,
-     77
-    ]
-   ],
-   "position": 77.0,
    "ctr": 0.0
   },
   {
@@ -434,6 +559,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910142-timberwolves-vs-lakers",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401910157-bucks-vs-warriors",
    "impressions": 1,
    "clicks": 0,
@@ -449,6 +582,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401937104-raptors-vs-hornets",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs raptors",
+     1,
+     0,
+     67
+    ]
+   ],
+   "position": 67.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401938765-mavericks-vs-trail-blazers",
    "impressions": 1,
    "clicks": 0,
@@ -461,6 +609,14 @@
     ]
    ],
    "position": 94.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/ned-1/401875508-fortuna-vs-sparta",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -487,6 +643,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/por-1/401885366-alverca-vs-gil-vicente",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 15.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/s/ninetymins/isl-2026-schedule-163-matches-free-youtube-streaming",
    "impressions": 1,
    "clicks": 0,
@@ -507,6 +671,29 @@
    "clicks": 0,
    "queries": [],
    "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/desert-vipers-cricket-1346066",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "dv today match",
+     1,
+     0,
+     65
+    ]
+   ],
+   "position": 65.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/excelsior-football-2566",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -552,6 +739,14 @@
     ]
    ],
    "position": 86.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/warriors-cricket-3353",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 73.0,
    "ctr": 0.0
   }
  ]

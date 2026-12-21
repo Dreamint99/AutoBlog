@@ -1,22 +1,22 @@
 {
- "_note": "Real queries (Search Console 2026-09-19..2026-12-18, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-20..2026-12-19, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "কুয়েত ভিসা চেক",
-   "impr": 678,
+   "impr": 663,
    "pos": 8.6,
    "src": "gsc"
   },
   {
    "q": "কানাডা ওয়ার্ক পারমিট ভিসা 2026",
-   "impr": 610,
+   "impr": 606,
    "pos": 8.5,
    "src": "gsc"
   },
   {
    "q": "annesa air international",
-   "impr": 463,
-   "pos": 8.1,
+   "impr": 472,
+   "pos": 8,
    "src": "gsc"
   },
   {
@@ -27,19 +27,19 @@
   },
   {
    "q": "বুলগেরিয়া দেশ কেমন",
-   "impr": 413,
+   "impr": 407,
    "pos": 8.6,
    "src": "gsc"
   },
   {
    "q": "neighbour associates ltd",
-   "impr": 388,
-   "pos": 9.4,
+   "impr": 398,
+   "pos": 9.3,
    "src": "gsc"
   },
   {
    "q": "সার্বিয়া কি ইউরোপ",
-   "impr": 376,
+   "impr": 369,
    "pos": 8.7,
    "src": "gsc"
   },
@@ -51,14 +51,8 @@
   },
   {
    "q": "সার্বিয়া কি ইউরোপ কান্ট্রি",
-   "impr": 324,
+   "impr": 322,
    "pos": 8.1,
-   "src": "gsc"
-  },
-  {
-   "q": "ইউরোপ ওয়ার্ক পারমিট ভিসা আবেদন",
-   "impr": 301,
-   "pos": 8.8,
    "src": "gsc"
   },
   {
@@ -68,20 +62,20 @@
    "src": "gsc"
   },
   {
+   "q": "ইউরোপ ওয়ার্ক পারমিট ভিসা আবেদন",
+   "impr": 296,
+   "pos": 8.8,
+   "src": "gsc"
+  },
+  {
    "q": "কাতার যেতে কত টাকা লাগে 2026",
-   "impr": 284,
+   "impr": 274,
    "pos": 8.2,
    "src": "gsc"
   },
   {
-   "q": "মালয়েশিয়া ভিসা চেক 2026",
-   "impr": 271,
-   "pos": 10.7,
-   "src": "gsc"
-  },
-  {
    "q": "vely trade international",
-   "impr": 258,
+   "impr": 266,
    "pos": 10.0,
    "src": "gsc"
   },
@@ -92,50 +86,56 @@
    "src": "gsc"
   },
   {
-   "q": "গ্রিক সাইপ্রাস",
-   "impr": 202,
-   "pos": 10.7,
+   "q": "মালয়েশিয়া ভিসা চেক 2026",
+   "impr": 209,
+   "pos": 11.2,
    "src": "gsc"
   },
   {
    "q": "মরিশাস ১ টাকা বাংলাদেশের কত টাকা ২০২৫",
-   "impr": 201,
+   "impr": 204,
    "pos": 8.6,
    "src": "gsc"
   },
   {
    "q": "chandpur international",
-   "impr": 196,
+   "impr": 197,
    "pos": 8.2,
    "src": "gsc"
   },
   {
    "q": "rl 1433",
-   "impr": 195,
+   "impr": 197,
    "pos": 9.8,
    "src": "gsc"
   },
   {
+   "q": "গ্রিক সাইপ্রাস",
+   "impr": 196,
+   "pos": 10.7,
+   "src": "gsc"
+  },
+  {
    "q": "alliance overseas rl 1433",
-   "impr": 192,
+   "impr": 195,
    "pos": 9.6,
    "src": "gsc"
   },
   {
    "q": "rl 2088",
-   "impr": 191,
+   "impr": 194,
    "pos": 8.6,
    "src": "gsc"
   },
   {
    "q": "সিঙ্গাপুর কাজের ভিসা কত টাকা",
-   "impr": 182,
+   "impr": 183,
    "pos": 8.8,
    "src": "gsc"
   },
   {
    "q": "আরবি ভাষা বাংলা উচ্চারণ",
-   "impr": 173,
+   "impr": 172,
    "pos": 8.1,
    "src": "gsc"
   },
@@ -147,7 +147,7 @@
   },
   {
    "q": "mohammadi trade international",
-   "impr": 166,
+   "impr": 168,
    "pos": 8.7,
    "src": "gsc"
   },
@@ -158,15 +158,21 @@
    "src": "gsc"
   },
   {
+   "q": "rifa international rl",
+   "impr": 164,
+   "pos": 9.0,
+   "src": "gsc"
+  },
+  {
    "q": "মরিশাস ওয়ার্ক পারমিট ভিসা কত টাকা",
    "impr": 161,
    "pos": 8.7,
    "src": "gsc"
   },
   {
-   "q": "rifa international rl",
-   "impr": 157,
-   "pos": 9.0,
+   "q": "singapore dollar",
+   "impr": 148,
+   "pos": 9.4,
    "src": "gsc"
   },
   {
@@ -177,8 +183,14 @@
   },
   {
    "q": "কাজের ভিসায় সিঙ্গাপুর যেতে কত টাকা লাগে",
-   "impr": 136,
+   "impr": 137,
    "pos": 8.1,
+   "src": "gsc"
+  },
+  {
+   "q": "sm enterprise rl 1987",
+   "impr": 135,
+   "pos": 8.0,
    "src": "gsc"
   },
   {
@@ -188,21 +200,15 @@
    "src": "gsc"
   },
   {
-   "q": "কুয়েতের ভিসা চেক",
-   "impr": 132,
-   "pos": 8.8,
-   "src": "gsc"
-  },
-  {
    "q": "ভিসা নাম্বার দিয়ে ভিসা চেক কুয়েত",
-   "impr": 131,
-   "pos": 8.2,
+   "impr": 132,
+   "pos": 8.4,
    "src": "gsc"
   },
   {
-   "q": "singapore dollar",
-   "impr": 127,
-   "pos": 9.4,
+   "q": "কুয়েতের ভিসা চেক",
+   "impr": 126,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
@@ -218,21 +224,15 @@
    "src": "gsc"
   },
   {
-   "q": "sm enterprise rl 1987",
-   "impr": 124,
-   "pos": 8.1,
+   "q": "রোমানিয়া সর্বনিম্ন বেতন কত",
+   "impr": 122,
+   "pos": 8.7,
    "src": "gsc"
   },
   {
    "q": "কুয়েত ভিসা চেক অনলাইন",
-   "impr": 122,
+   "impr": 121,
    "pos": 8.2,
-   "src": "gsc"
-  },
-  {
-   "q": "রোমানিয়া সর্বনিম্ন বেতন কত",
-   "impr": 122,
-   "pos": 8.7,
    "src": "gsc"
   },
   {
@@ -242,8 +242,14 @@
    "src": "gsc"
   },
   {
+   "q": "rifa international",
+   "impr": 114,
+   "pos": 10.8,
+   "src": "gsc"
+  },
+  {
    "q": "মালদ্বীপের সর্বনিম্ন বেতন কত",
-   "impr": 113,
+   "impr": 112,
    "pos": 8.3,
    "src": "gsc"
   },
@@ -260,9 +266,9 @@
    "src": "gsc"
   },
   {
-   "q": "দুবাই থেকে ইউরোপ যাওয়ার সহজ উপায়",
-   "impr": 102,
-   "pos": 8.4,
+   "q": "motherland overseas ltd",
+   "impr": 103,
+   "pos": 9.2,
    "src": "gsc"
   },
   {
@@ -273,14 +279,20 @@
   },
   {
    "q": "নিউজিল্যান্ড বেতন কত",
-   "impr": 101,
-   "pos": 9.1,
+   "impr": 99,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
-   "q": "rifa international",
+   "q": "দুবাই থেকে ইউরোপ যাওয়ার সহজ উপায়",
    "impr": 98,
-   "pos": 10.9,
+   "pos": 8.4,
+   "src": "gsc"
+  },
+  {
+   "q": "rl 2068",
+   "impr": 97,
+   "pos": 10.4,
    "src": "gsc"
   },
   {
@@ -290,27 +302,21 @@
    "src": "gsc"
   },
   {
+   "q": "গিস সাইপ্রাস",
+   "impr": 94,
+   "pos": 8.1,
+   "src": "gsc"
+  },
+  {
    "q": "আমেরিকা যাওয়ার সহজ উপায়",
-   "impr": 96,
+   "impr": 94,
    "pos": 8.6,
    "src": "gsc"
   },
   {
-   "q": "motherland overseas ltd",
-   "impr": 95,
-   "pos": 9.4,
-   "src": "gsc"
-  },
-  {
-   "q": "rl 2068",
-   "impr": 94,
-   "pos": 10.4,
-   "src": "gsc"
-  },
-  {
-   "q": "গিস সাইপ্রাস",
-   "impr": 94,
-   "pos": 8.1,
+   "q": "brothers trading & contracting ltd",
+   "impr": 93,
+   "pos": 10.2,
    "src": "gsc"
   },
   {
@@ -320,15 +326,15 @@
    "src": "gsc"
   },
   {
-   "q": "সিঙ্গাপুর সর্বনিম্ন বেতন কত ২০২৬",
-   "impr": 87,
-   "pos": 8.4,
+   "q": "ইউরোপের সেনজেন ভুক্ত দেশের তালিকা",
+   "impr": 88,
+   "pos": 8.1,
    "src": "gsc"
   },
   {
-   "q": "brothers trading & contracting ltd",
-   "impr": 86,
-   "pos": 10.1,
+   "q": "সিঙ্গাপুর সর্বনিম্ন বেতন কত ২০২৬",
+   "impr": 87,
+   "pos": 8.4,
    "src": "gsc"
   },
   {
@@ -362,6 +368,12 @@
    "src": "gsc"
   },
   {
+   "q": "bmet রেজিস্ট্রেশন করতে কি কি লাগে",
+   "impr": 79,
+   "pos": 8.1,
+   "src": "gsc"
+  },
+  {
    "q": "fly far overseas",
    "impr": 77,
    "pos": 9.7,
@@ -381,14 +393,26 @@
   },
   {
    "q": "বুলগেরিয়া কেমন দেশ",
-   "impr": 76,
+   "impr": 75,
    "pos": 9.4,
    "src": "gsc"
   },
   {
    "q": "rl 1721",
-   "impr": 67,
+   "impr": 69,
    "pos": 10.2,
+   "src": "gsc"
+  },
+  {
+   "q": "prantik travels & tourism ltd",
+   "impr": 67,
+   "pos": 9.9,
+   "src": "gsc"
+  },
+  {
+   "q": "দুবাই বাংলাদেশ এম্বাসি লোকেশন",
+   "impr": 67,
+   "pos": 10.1,
    "src": "gsc"
   },
   {
@@ -398,21 +422,21 @@
    "src": "gsc"
   },
   {
-   "q": "সার্বিয়া যেতে কত টাকা লাগে 2026",
+   "q": "tania trade international",
    "impr": 66,
-   "pos": 8.5,
+   "pos": 8.6,
    "src": "gsc"
   },
   {
    "q": "পর্তুগাল যেতে কত টাকা লাগে ২০২৬",
-   "impr": 65,
+   "impr": 66,
    "pos": 8.2,
    "src": "gsc"
   },
   {
-   "q": "vfs global কি",
-   "impr": 65,
-   "pos": 10.2,
+   "q": "সার্বিয়া যেতে কত টাকা লাগে 2026",
+   "impr": 66,
+   "pos": 8.5,
    "src": "gsc"
   },
   {
@@ -428,21 +452,27 @@
    "src": "gsc"
   },
   {
-   "q": "দুবাই বাংলাদেশ এম্বাসি লোকেশন",
-   "impr": 64,
-   "pos": 10.0,
-   "src": "gsc"
-  },
-  {
    "q": "কাতারের ভিসা চালু আছে কি ২০২৬",
    "impr": 64,
    "pos": 8.7,
    "src": "gsc"
   },
   {
-   "q": "tania trade international",
+   "q": "rl 2452",
    "impr": 63,
-   "pos": 8.7,
+   "pos": 9,
+   "src": "gsc"
+  },
+  {
+   "q": "rl 1743",
+   "impr": 63,
+   "pos": 8.6,
+   "src": "gsc"
+  },
+  {
+   "q": "vfs global কি",
+   "impr": 63,
+   "pos": 10.2,
    "src": "gsc"
   },
   {
@@ -452,27 +482,15 @@
    "src": "gsc"
   },
   {
-   "q": "rl 1743",
-   "impr": 61,
-   "pos": 8.7,
-   "src": "gsc"
-  },
-  {
-   "q": "সৌদি আরব ভিসা চেক অনলাইন বাংলাদেশ",
-   "impr": 60,
-   "pos": 11.7,
-   "src": "gsc"
-  },
-  {
    "q": "সৌদি আরবে বাংলাদেশি প্রবাসীর সংখ্যা কত ২০২৬",
-   "impr": 60,
-   "pos": 9.1,
+   "impr": 61,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
-   "q": "rl 2452",
-   "impr": 59,
-   "pos": 9.0,
+   "q": "crx recruiting agency ltd",
+   "impr": 60,
+   "pos": 10.7,
    "src": "gsc"
   },
   {
@@ -488,9 +506,9 @@
    "src": "gsc"
   },
   {
-   "q": "crx recruiting agency ltd",
+   "q": "সৌদি আরব ভিসা চেক অনলাইন বাংলাদেশ",
    "impr": 58,
-   "pos": 10.7,
+   "pos": 11.7,
    "src": "gsc"
   },
   {
@@ -512,7 +530,25 @@
    "src": "gsc"
   },
   {
+   "q": "french passport",
+   "impr": 56,
+   "pos": 8.5,
+   "src": "gsc"
+  },
+  {
+   "q": "bangladesh one overseas ltd rl 1781",
+   "impr": 55,
+   "pos": 8.1,
+   "src": "gsc"
+  },
+  {
    "q": "সৌদি আরব থেকে ইতালি যাওয়ার উপায়",
+   "impr": 55,
+   "pos": 9.0,
+   "src": "gsc"
+  },
+  {
+   "q": "rl 1667",
    "impr": 55,
    "pos": 9.0,
    "src": "gsc"
@@ -530,33 +566,33 @@
    "src": "gsc"
   },
   {
-   "q": "bangladesh one overseas ltd rl 1781",
+   "q": "টিআরসি মানে কি",
    "impr": 54,
-   "pos": 8.1,
-   "src": "gsc"
-  },
-  {
-   "q": "rl 1667",
-   "impr": 54,
-   "pos": 9.0,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
    "q": "fame overseas ltd",
-   "impr": 53,
+   "impr": 54,
    "pos": 10.6,
+   "src": "gsc"
+  },
+  {
+   "q": "indian visa status check",
+   "impr": 54,
+   "pos": 48.5,
+   "src": "gsc"
+  },
+  {
+   "q": "matco enterprise rl 250",
+   "impr": 53,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
    "q": "ফিজি কাজের বেতন",
    "impr": 53,
    "pos": 9.4,
-   "src": "gsc"
-  },
-  {
-   "q": "matco enterprise rl 250",
-   "impr": 52,
-   "pos": 9.7,
    "src": "gsc"
   },
   {
@@ -572,44 +608,20 @@
    "src": "gsc"
   },
   {
-   "q": "টিআরসি মানে কি",
-   "impr": 52,
-   "pos": 9.1,
-   "src": "gsc"
-  },
-  {
    "q": "পোল্যান্ড সর্বনিম্ন বেতন কত",
    "impr": 52,
    "pos": 9.0,
    "src": "gsc"
   },
   {
-   "q": "indian visa status check",
-   "impr": 52,
-   "pos": 48.1,
-   "src": "gsc"
-  },
-  {
-   "q": "prantik travels & tourism ltd",
-   "impr": 51,
-   "pos": 10.5,
-   "src": "gsc"
-  },
-  {
    "q": "rl 2847",
-   "impr": 50,
+   "impr": 51,
    "pos": 8.6,
    "src": "gsc"
   },
   {
-   "q": "ইতালি ওয়ার্ক ভিসা অনলাইন আবেদন 2026",
-   "impr": 50,
-   "pos": 8.1,
-   "src": "gsc"
-  },
-  {
    "q": "rl 1185",
-   "impr": 49,
+   "impr": 51,
    "pos": 8.7,
    "src": "gsc"
   },
@@ -617,6 +629,12 @@
    "q": "niloy international ltd",
    "impr": 49,
    "pos": 9.8,
+   "src": "gsc"
+  },
+  {
+   "q": "ইতালি ওয়ার্ক ভিসা অনলাইন আবেদন 2026",
+   "impr": 49,
+   "pos": 8.1,
    "src": "gsc"
   },
   {
@@ -639,13 +657,13 @@
   },
   {
    "q": "রিক্রুটিং এজেন্সির লাইসেন্স চেক",
-   "impr": 46,
-   "pos": 9.6,
+   "impr": 47,
+   "pos": 9.7,
    "src": "gsc"
   },
   {
    "q": "ssb global overseas ltd",
-   "impr": 46,
+   "impr": 47,
    "pos": 9.3,
    "src": "gsc"
   },
@@ -656,20 +674,20 @@
    "src": "gsc"
   },
   {
-   "q": "ইউরোপের ওয়ার্ক পারমিট ভিসা আবেদন",
+   "q": "sk global overseas ltd",
    "impr": 46,
-   "pos": 8.8,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
    "q": "rl 2129",
-   "impr": 45,
-   "pos": 9.2,
+   "impr": 46,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
    "q": "কাতার বাংলাদেশ এম্বাসি",
-   "impr": 45,
+   "impr": 46,
    "pos": 9.5,
    "src": "gsc"
   },
@@ -680,9 +698,9 @@
    "src": "gsc"
   },
   {
-   "q": "sk global overseas ltd",
-   "impr": 43,
-   "pos": 8.5,
+   "q": "ইউরোপের ওয়ার্ক পারমিট ভিসা আবেদন",
+   "impr": 44,
+   "pos": 8.9,
    "src": "gsc"
   },
   {
@@ -692,14 +710,32 @@
    "src": "gsc"
   },
   {
+   "q": "m/s satkhira international",
+   "impr": 42,
+   "pos": 8.6,
+   "src": "gsc"
+  },
+  {
    "q": "টিআরসি কার্ড কি",
    "impr": 42,
    "pos": 8.6,
    "src": "gsc"
   },
   {
-   "q": "সিঙ্গাপুরের বেসিক বেতন কত",
+   "q": "peace air overseas",
    "impr": 42,
+   "pos": 8.0,
+   "src": "gsc"
+  },
+  {
+   "q": "পোল্যান্ড কাজের বেতন কত",
+   "impr": 41,
+   "pos": 9.1,
+   "src": "gsc"
+  },
+  {
+   "q": "সিঙ্গাপুরের বেসিক বেতন কত",
+   "impr": 41,
    "pos": 8.4,
    "src": "gsc"
   },
@@ -707,6 +743,18 @@
    "q": "vfs কি",
    "impr": 41,
    "pos": 9.0,
+   "src": "gsc"
+  },
+  {
+   "q": "indian visa check bd",
+   "impr": 41,
+   "pos": 46.7,
+   "src": "gsc"
+  },
+  {
+   "q": "track indian visa application",
+   "impr": 41,
+   "pos": 38.2,
    "src": "gsc"
   },
   {
@@ -728,9 +776,9 @@
    "src": "gsc"
   },
   {
-   "q": "সার্বিয়া কি ইউরোপের দেশ",
+   "q": "m/s. masud jamil overseas",
    "impr": 40,
-   "pos": 8.7,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
@@ -740,31 +788,19 @@
    "src": "gsc"
   },
   {
-   "q": "কাতার ভিসা চেক 2026",
+   "q": "বাংলাদেশ এম্বাসি পর্তুগাল",
    "impr": 40,
    "pos": 8,
    "src": "gsc"
   },
   {
-   "q": "সার্বিয়া থেকে ইতালি যাওয়া যায়",
+   "q": "indian visa check status bd",
    "impr": 40,
-   "pos": 9.8,
+   "pos": 42.5,
    "src": "gsc"
   },
   {
-   "q": "সার্বিয়া থেকে ইতালি যাওয়ার সহজ উপায়",
-   "impr": 40,
-   "pos": 8.8,
-   "src": "gsc"
-  },
-  {
-   "q": "indian visa check bd",
-   "impr": 40,
-   "pos": 46.9,
-   "src": "gsc"
-  },
-  {
-   "q": "m/s satkhira international",
+   "q": "সার্বিয়া কি ইউরোপের দেশ",
    "impr": 39,
    "pos": 8.6,
    "src": "gsc"
@@ -776,39 +812,21 @@
    "src": "gsc"
   },
   {
-   "q": "পোল্যান্ড কাজের বেতন কত",
+   "q": "সার্বিয়া থেকে ইতালি যাওয়া যায়",
    "impr": 39,
-   "pos": 9.4,
+   "pos": 9.8,
    "src": "gsc"
   },
   {
-   "q": "indian visa check status bd",
+   "q": "indian visa status check bangladesh",
    "impr": 39,
-   "pos": 42.5,
-   "src": "gsc"
-  },
-  {
-   "q": "track indian visa application",
-   "impr": 39,
-   "pos": 38.7,
+   "pos": 47.9,
    "src": "gsc"
   },
   {
    "q": "সার্বিয়া ওয়ার্ক পারমিট ভিসা 2026",
    "impr": 38,
    "pos": 8.9,
-   "src": "gsc"
-  },
-  {
-   "q": "peace air overseas",
-   "impr": 38,
-   "pos": 8.1,
-   "src": "gsc"
-  },
-  {
-   "q": "m/s. masud jamil overseas",
-   "impr": 38,
-   "pos": 8.3,
    "src": "gsc"
   },
   {
@@ -824,12 +842,6 @@
    "src": "gsc"
   },
   {
-   "q": "কাতার ভিসা কবে খুলবে 2026",
-   "impr": 38,
-   "pos": 9.5,
-   "src": "gsc"
-  },
-  {
    "q": "পাসপোর্ট রেনু করতে কত টাকা লাগে ২০২৬",
    "impr": 38,
    "pos": 8.8,
@@ -842,32 +854,32 @@
    "src": "gsc"
   },
   {
-   "q": "indian visa status check bangladesh",
-   "impr": 38,
-   "pos": 47.9,
-   "src": "gsc"
-  },
-  {
-   "q": "আমি প্রবাসী অ্যাপ ডাউনলোড",
-   "impr": 37,
-   "pos": 9.6,
-   "src": "gsc"
-  },
-  {
    "q": "সাইপ্রাস ভিসা",
    "impr": 37,
    "pos": 8.4,
    "src": "gsc"
   },
   {
-   "q": "french passport",
+   "q": "ব্রুনাই যেতে কত টাকা লাগে",
    "impr": 37,
-   "pos": 8.8,
+   "pos": 9.3,
    "src": "gsc"
   },
   {
-   "q": "বর্তমানে কোন কোন দেশের ভিসা চালু আছে ২০২৬",
+   "q": "rl 2428",
    "impr": 36,
+   "pos": 8.2,
+   "src": "gsc"
+  },
+  {
+   "q": "কাতার ভিসা কবে খুলবে 2026",
+   "impr": 36,
+   "pos": 9.6,
+   "src": "gsc"
+  },
+  {
+   "q": "আমি প্রবাসী অ্যাপ ডাউনলোড",
+   "impr": 35,
    "pos": 9.7,
    "src": "gsc"
   },
@@ -878,27 +890,15 @@
    "src": "gsc"
   },
   {
+   "q": "বর্তমানে কোন কোন দেশের ভিসা চালু আছে ২০২৬",
+   "impr": 35,
+   "pos": 9.7,
+   "src": "gsc"
+  },
+  {
    "q": "বাংলাদেশ থেকে কোন কোন দেশের কাজের ভিসা চালু আছে ২০২৬",
    "impr": 35,
    "pos": 9.5,
-   "src": "gsc"
-  },
-  {
-   "q": "মালয়েশিয়া ভিসা চেক",
-   "impr": 34,
-   "pos": 11.1,
-   "src": "gsc"
-  },
-  {
-   "q": "বাংলাদেশের সবচেয়ে বেশি প্রবাসী কোন জেলায় ২০২৬",
-   "impr": 34,
-   "pos": 8.4,
-   "src": "gsc"
-  },
-  {
-   "q": "কানাডা ওয়ার্ক পারমিট ভিসার খরচ কত",
-   "impr": 34,
-   "pos": 8.5,
    "src": "gsc"
   },
   {

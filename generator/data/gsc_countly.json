@@ -1,16 +1,16 @@
 {
- "source": "Search Console API 2026-09-19..2026-12-18",
+ "source": "Search Console API 2026-09-20..2026-12-19",
  "pages": [
   {
    "url": "https://countly.net/",
-   "impressions": 124,
+   "impressions": 126,
    "clicks": 2,
    "queries": [
     [
      "countly",
-     22,
+     23,
      0,
-     29.0
+     28.2
     ],
     [
      "site:countly.net",
@@ -31,8 +31,8 @@
      90
     ]
    ],
-   "position": 11.7,
-   "ctr": 0.0161
+   "position": 11.6,
+   "ctr": 0.0159
   },
   {
    "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-7a5b",
@@ -147,7 +147,7 @@
   },
   {
    "url": "https://countly.net/contact",
-   "impressions": 36,
+   "impressions": 37,
    "clicks": 0,
    "queries": [
     [
@@ -389,6 +389,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/top10",
+   "impressions": 18,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     12,
+     0,
+     2
+    ],
+    [
+     "top 1 in world",
+     1,
+     0,
+     84
+    ],
+    [
+     "top 10 lists",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 7.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/starbucks-stores-worldwide-2026-count-by-country",
    "impressions": 17,
    "clicks": 0,
@@ -425,33 +452,6 @@
     ]
    ],
    "position": 19.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top10",
-   "impressions": 17,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     12,
-     0,
-     2
-    ],
-    [
-     "top 1 in world",
-     1,
-     0,
-     84
-    ],
-    [
-     "top 10 lists",
-     1,
-     0,
-     14
-    ]
-   ],
-   "position": 7.5,
    "ctr": 0.0
   },
   {
@@ -644,21 +644,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-54-richest-people-in-singapore-2026",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     7,
-     0,
-     10
-    ]
-   ],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/top-71-richest-people-in-brazil-2026",
    "impressions": 10,
    "clicks": 0,
@@ -692,6 +677,21 @@
     ]
    ],
    "position": 22.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-54-richest-people-in-singapore-2026",
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     7,
+     0,
+     10
+    ]
+   ],
+   "position": 10.0,
    "ctr": 0.0
   },
   {
@@ -838,27 +838,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-discord-users-are-there-in-2026-global-by-country",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     75
-    ],
-    [
-     "discord mau",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 25.1,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/how-many-roblox-users-are-there-in-2026-global-by-country",
    "impressions": 7,
    "clicks": 0,
@@ -934,6 +913,27 @@
     ]
    ],
    "position": 28.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-discord-users-are-there-in-2026-global-by-country",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     75
+    ],
+    [
+     "discord mau",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 27.7,
    "ctr": 0.0
   },
   {
@@ -1627,21 +1627,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-42-richest-people-in-switzerland-2026",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     29
-    ]
-   ],
-   "position": 20.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://countly.net/digital-adoption-index-2026-top-10-countries-leading-internet-mobile-u",
    "impressions": 2,
    "clicks": 0,
@@ -1778,11 +1763,42 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/top-42-richest-people-in-switzerland-2026",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     2,
+     0,
+     29
+    ]
+   ],
+   "position": 29.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/topic/ai-chatgpt",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/anthropic-revenue-2026-claude-maker-earnings-funding",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/data",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
    "ctr": 0.0
   },
   {
@@ -1970,6 +1986,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/search?q=richest",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/time-spent-on-social-media-by-country-2026-daily-minutes-ranked",
    "impressions": 1,
    "clicks": 0,
@@ -2028,14 +2052,6 @@
     ]
    ],
    "position": 58.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/topic/ai-chatgpt",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.0,
    "ctr": 0.0
   }
  ]
