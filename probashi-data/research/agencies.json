@@ -1,15 +1,15 @@
 {
- "accessed": "2026-12-14",
+ "accessed": "2026-12-21",
  "source": "https://raims.oep.gov.bd/agencies",
  "source_note": "RAIMS (Recruiting Agency Information Management System) of BMET, public table.",
  "status_counts": {
-  "Expired": 258,
-  "Active": 2205,
+  "Expired": 259,
+  "Active": 2200,
   "Cancelled": 235,
-  "Suspended": 147,
-  "Server Locked": 18
+  "Server Locked": 20,
+  "Suspended": 147
  },
- "count": 2863,
+ "count": 2861,
  "agencies": [
   {
    "rl": "RL2058",
@@ -257,7 +257,7 @@
    "address": "292, Inner Circular Road, DilkushaTSO, Motijheel, Dhaka, Dhaka, Bangladesh",
    "phone": "01715013119",
    "email": "",
-   "status": "Active",
+   "status": "Server Locked",
    "expiry": "2026-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -457,7 +457,7 @@
    "address": "H-79,Tarik Mansion(6th Floor), Bir Uttam Ziaur Rahman Road, Banani TSO, Banani, Dhaka, Dhaka, Bangladesh",
    "phone": "01714403489",
    "email": "",
-   "status": "Active",
+   "status": "Expired",
    "expiry": "2026-12-17",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -1128,7 +1128,7 @@
    "phone": "222224038",
    "email": "",
    "status": "Active",
-   "expiry": "2026-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -3127,7 +3127,7 @@
    "address": "177, 177, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "0248321011",
    "email": "",
-   "status": "Active",
+   "status": "Server Locked",
    "expiry": "2027-12-04",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -6397,8 +6397,8 @@
    "address": "H-87 (7TH FLOOR), BIR UTTAM ZIAUR RAHMAN ROAD, Banani TSO, Banani, Dhaka, Dhaka, Bangladesh",
    "phone": "01713004025",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-01-11",
+   "status": "Active",
+   "expiry": "2029-01-11",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -10008,7 +10008,7 @@
    "phone": "01777553041",
    "email": "",
    "status": "Active",
-   "expiry": "2028-12-08",
+   "expiry": "2029-11-06",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -11602,16 +11602,6 @@
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
-   "rl": "RL2852",
-   "name": "M/S G-9 OVERSEAS",
-   "address": "H-98/1, 2nd FLOOR,BANANI, DHAKA, NEW AIRPORT ROAD, Banani TSO, Banani, Dhaka, Dhaka, Bangladesh",
-   "phone": "01731909410",
-   "email": "",
-   "status": "Active",
-   "expiry": "2029-02-09",
-   "source": "https://raims.oep.gov.bd/agencies"
-  },
-  {
    "rl": "RL2318",
    "name": "M/S G-MAC OVERSEAS LTD",
    "address": "51, 51 nayapaltan, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
@@ -12518,7 +12508,7 @@
    "phone": "01712620961",
    "email": "",
    "status": "Active",
-   "expiry": "2026-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -19427,7 +19417,7 @@
    "address": "78, SANJARI TOWER, NAYAPALTAN, MOSJID GOLI, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
    "phone": "028319878",
    "email": "",
-   "status": "Active",
+   "status": "Expired",
    "expiry": "2026-12-20",
    "source": "https://raims.oep.gov.bd/agencies"
   },
@@ -21018,7 +21008,7 @@
    "phone": "01721755155",
    "email": "",
    "status": "Active",
-   "expiry": "2026-12-31",
+   "expiry": "2029-12-31",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -21277,8 +21267,8 @@
    "address": "House-79, Block- H, 5th Floor, New Airport Road, Chairman Bari, Banani Dhaka-1213, House-79, Block- H, 5th Floor, New Airport Road, Chairman Bari, Banani Dhaka-1213, Banani TSO, Banani, Dhaka, Dhaka, Bangladesh",
    "phone": "01711027149",
    "email": "",
-   "status": "Active",
-   "expiry": "2027-02-19",
+   "status": "Expired",
+   "expiry": "2026-09-19",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
@@ -25672,16 +25662,6 @@
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
-   "rl": "RL2460",
-   "name": "SWISSLINE OVERSEAS LTD.",
-   "address": "HOUSE NO-21, BLOCK-C, FLAT B-2, BANANI DHAKA-1213, Road 17, Banani TSO, Banani, Dhaka, Dhaka, Bangladesh",
-   "phone": "01302609581",
-   "email": "",
-   "status": "Active",
-   "expiry": "2029-05-23",
-   "source": "https://raims.oep.gov.bd/agencies"
-  },
-  {
    "rl": "RL2515",
    "name": "SYDNEY BANGLA OVERSEAS LTD",
    "address": "11, 00, Dhaka GPO, Paltan, Dhaka, Dhaka, Bangladesh",
@@ -27317,8 +27297,8 @@
    "address": "Ka-85/3, Shahjadpur, Gulshan Model Town, Gulshan, Dhaka, Dhaka, Bangladesh",
    "phone": "01711060585",
    "email": "",
-   "status": "Expired",
-   "expiry": "2026-01-05",
+   "status": "Active",
+   "expiry": "2029-01-05",
    "source": "https://raims.oep.gov.bd/agencies"
   },
   {
