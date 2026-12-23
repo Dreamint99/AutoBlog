@@ -81,30 +81,12 @@
      "posPrev": null
     },
     {
-     "key": "বিএমইটি কি ওয়ার্ড",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 8.0,
-     "posPrev": null
-    },
-    {
      "key": "প্রবাসী কল্যাণ বা কার্ডের আবেদন",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
      "pos": 4.0,
-     "posPrev": null
-    },
-    {
-     "key": "গ্রিস সাইপাস",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 5.0,
      "posPrev": null
     },
     {
@@ -117,34 +99,25 @@
      "posPrev": null
     },
     {
-     "key": "ভিমেটটি রেজিস্ট্রেশন",
+     "key": "গ্রিস সাইপাস",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "বাংলাদেশ টু মালেশিয়া যাওয়ার ভিসা কত টাকা",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
+     "impr": 2,
      "imprPrev": 0,
      "pos": 5.0,
      "posPrev": null
     },
     {
-     "key": "probashi card bangladesh consulate new york",
+     "key": "বিএমইটি কি ওয়ার্ড",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 1,
+     "impr": 2,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 8.0,
      "posPrev": null
     },
     {
-     "key": "probashi remittance",
+     "key": "ভিমেটটি রেজিস্ট্রেশন",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
@@ -159,6 +132,33 @@
      "impr": 1,
      "imprPrev": 0,
      "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "বাংলাদেশ টু মালেশিয়া যাওয়ার ভিসা কত টাকা",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "probashi remittance",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "probashi card bangladesh consulate new york",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
      "posPrev": null
     }
    ],
@@ -206,7 +206,7 @@
    "week": {
     "clicks": 81,
     "impr": 1163,
-    "pos": 6.5
+    "pos": 6.6
    },
    "prevWeek": {
     "clicks": 94,
@@ -246,15 +246,6 @@
      "posPrev": 1.0
     },
     {
-     "key": "asian richman rank top 100",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
      "key": "the fastest car in the world 2026",
      "clicks": 2,
      "clicksPrev": 2,
@@ -262,15 +253,6 @@
      "imprPrev": 1,
      "pos": 1.0,
      "posPrev": 1.0
-    },
-    {
-     "key": "fastest ice car in the world top speed",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
     },
     {
      "key": "top 10 high rise buildings of the world",
@@ -282,12 +264,21 @@
      "posPrev": null
     },
     {
-     "key": "find top repositories in github 2026",
+     "key": "fastest ice car in the world top speed",
      "clicks": 2,
      "clicksPrev": 0,
-     "impr": 1,
+     "impr": 2,
      "imprPrev": 0,
-     "pos": 1.0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "asian richman rank top 100",
+     "clicks": 2,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 5.0,
      "posPrev": null
     },
     {
@@ -297,6 +288,15 @@
      "impr": 1,
      "imprPrev": 0,
      "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "find top repositories in github 2026",
+     "clicks": 2,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
      "posPrev": null
     },
     {
@@ -428,15 +428,6 @@
      "posPrev": 7.0
     },
     {
-     "key": "tallest building in the world 2026",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 17,
-     "imprPrev": 7,
-     "pos": 6.0,
-     "posPrev": 5.0
-    },
-    {
      "key": "how many mcdonald's in the world",
      "clicks": 0,
      "clicksPrev": 0,
@@ -444,6 +435,15 @@
      "imprPrev": 19,
      "pos": 5.0,
      "posPrev": 6.0
+    },
+    {
+     "key": "tallest building in the world 2026",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 17,
+     "imprPrev": 7,
+     "pos": 6.0,
+     "posPrev": 5.0
     }
    ]
   },
@@ -461,7 +461,7 @@
    "week": {
     "clicks": 23,
     "impr": 219,
-    "pos": 6.8
+    "pos": 6.7
    },
    "prevWeek": {
     "clicks": 41,
@@ -492,39 +492,12 @@
      "posPrev": null
     },
     {
-     "key": "how do i know when my omani  visa is done",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 3.0,
-     "posPrev": null
-    },
-    {
-     "key": "how to check korean visa status",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 10.0,
-     "posPrev": null
-    },
-    {
      "key": "omani visa status",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
      "pos": 10.0,
-     "posPrev": null
-    },
-    {
-     "key": "how to check korean visa application status",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 9.0,
      "posPrev": null
     },
     {
@@ -546,6 +519,51 @@
      "posPrev": 3.0
     },
     {
+     "key": "how do i know when my omani  visa is done",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "how to check korean visa application status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 9.0,
+     "posPrev": null
+    },
+    {
+     "key": "how to check korean visa status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 10.0,
+     "posPrev": null
+    },
+    {
+     "key": "checking for italian work visa",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "south korea visa check application status",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7.0,
+     "posPrev": null
+    },
+    {
      "key": "romania work visa online check",
      "clicks": 1,
      "clicksPrev": 0,
@@ -555,30 +573,30 @@
      "posPrev": null
     },
     {
-     "key": "enter hungary how i see my aplication status",
+     "key": "kazakh pasport strength map",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 9.0,
      "posPrev": null
     },
     {
-     "key": "view thai visa status",
+     "key": "korean visa portal not working 2026",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 4.0,
      "posPrev": null
     },
     {
-     "key": "how do i know if my german visa has expired",
+     "key": "thai e visa status check",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 1.0,
+     "pos": 7.0,
      "posPrev": null
     },
     {
@@ -588,24 +606,6 @@
      "impr": 1,
      "imprPrev": 0,
      "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "visa.go.kr i want to check my application status but it's asking me to log in",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 8.0,
-     "posPrev": null
-    },
-    {
-     "key": "how to check work visa status ksa",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 10.0,
      "posPrev": null
     }
    ],
@@ -647,21 +647,21 @@
      "posPrev": null
     },
     {
-     "key": "south korea visa status check online",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 5,
-     "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
      "key": "czech ministry visa status",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 5,
      "imprPrev": 0,
      "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "south korea visa status check online",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 7.0,
      "posPrev": null
     },
     {
@@ -702,15 +702,6 @@
    ],
    "topQueries": [
     {
-     "key": "infkey.com new models december 2026",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
      "key": "how much does the muse app cost",
      "clicks": 0,
      "clicksPrev": 0,
@@ -720,48 +711,21 @@
      "posPrev": null
     },
     {
-     "key": "how much cost the muse app",
+     "key": "infkey.com new models december 2026",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 1,
+     "impr": 2,
      "imprPrev": 0,
-     "pos": 9.0,
+     "pos": 2.0,
      "posPrev": null
     },
     {
-     "key": "vertex ai batch api cost saving /",
+     "key": "is openrouter more expensive than direct subscriptions ?",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
-     "key": "open source ai model released today developers api availability announcement",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "batch api agent overnight jobs cost saving reddit 2026",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "ai api cost reduction batch processing 2026",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 8.0,
      "posPrev": null
     },
     {
@@ -774,7 +738,34 @@
      "posPrev": null
     },
     {
-     "key": "price 1m tokens in nano banana",
+     "key": "openrouter auto:flex vs direct api cost comparison",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "machine learning model release",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "best cheap llm api for reading pdfs",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "ai api cost reduction batch processing 2026",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -783,30 +774,12 @@
      "posPrev": null
     },
     {
-     "key": "new insanemodel",
+     "key": "openrouter fees vs direct api",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 6.0,
-     "posPrev": null
-    },
-    {
-     "key": "how many free images can canva generate?",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
-     "key": "fal.ai vs replicate comparison pricing speed cold starts",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 6.0,
+     "pos": 7.0,
      "posPrev": null
     },
     {
@@ -819,21 +792,48 @@
      "posPrev": null
     },
     {
-     "key": "anthropic prompt caching pricing latency savings",
+     "key": "fal.ai vs replicate comparison pricing speed cold starts",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 6.0,
      "posPrev": null
     },
     {
-     "key": "machine learning model release",
+     "key": "new insanemodel",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 4.0,
+     "pos": 6.0,
+     "posPrev": null
+    },
+    {
+     "key": "ai model release december 2026 pricing api",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "ornith 1.5 9b mlx 4bit memory usage qpu how much ram needed run",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "how many free images can canva generate?",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 9.0,
      "posPrev": null
     }
    ],
@@ -992,12 +992,12 @@
      "posPrev": null
     },
     {
-     "key": "kuwait official calendar 2027",
+     "key": "what happened to the al kharsaah",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 5.0,
+     "pos": 2.0,
      "posPrev": null
     }
    ],
@@ -1057,15 +1057,6 @@
      "posPrev": null
     },
     {
-     "key": "oman visa statues chek by passport",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 5,
-     "imprPrev": 0,
-     "pos": 9.0,
-     "posPrev": null
-    },
-    {
      "key": "big ticket abu dhabi raffle draw",
      "clicks": 0,
      "clicksPrev": 0,
@@ -1073,6 +1064,15 @@
      "imprPrev": 8,
      "pos": 6.0,
      "posPrev": 7.0
+    },
+    {
+     "key": "oman visa statues chek by passport",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 5,
+     "imprPrev": 0,
+     "pos": 9.0,
+     "posPrev": null
     },
     {
      "key": "where to get latest iqama valodity",
@@ -1148,15 +1148,6 @@
      "posPrev": null
     },
     {
-     "key": "gambia vs mali 12 dec",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 10,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
      "key": "ashes 2026",
      "clicks": 1,
      "clicksPrev": 0,
@@ -1166,21 +1157,12 @@
      "posPrev": 7.0
     },
     {
-     "key": "quentin pasley live score",
+     "key": "gambia vs mali 12 dec",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 2,
+     "impr": 10,
      "imprPrev": 0,
      "pos": 4.0,
-     "posPrev": null
-    },
-    {
-     "key": "where to watch lucrezie stefanini vs jenny lim",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 3.0,
      "posPrev": null
     },
     {
@@ -1193,12 +1175,48 @@
      "posPrev": null
     },
     {
-     "key": "ashes series 2026 2027",
+     "key": "where to watch lucrezie stefanini vs jenny lim",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "quentin pasley live score",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 4.0,
+     "posPrev": null
+    },
+    {
+     "key": "nba finals 2026 watch free",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "ashes 2026 dates",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "wta 125 limoges 2027 video qualif boulard vs hotzic",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
      "posPrev": null
     },
     {
@@ -1220,39 +1238,21 @@
      "posPrev": null
     },
     {
-     "key": "f1 tv schedule 2026",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "football tv live 2026",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "when is the ashes",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 2.0,
-     "posPrev": null
-    },
-    {
      "key": "borna sosa cologne",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
      "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "champoin language 2026\\2027 all matches",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
      "posPrev": null
     }
    ],
@@ -1393,7 +1393,7 @@
      "posPrev": null
     },
     {
-     "key": "কিশোরগঞ্জ কোন  জেলায় অবস্থিত",
+     "key": "jamal nazrul islam",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
@@ -1402,7 +1402,25 @@
      "posPrev": null
     },
     {
-     "key": "jamal nazrul islam",
+     "key": "গাইবান্ধা কোন বিভাগে",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 8.0,
+     "posPrev": null
+    },
+    {
+     "key": "তারা মসজিদ এলাকা",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "কিশোরগঞ্জ কোন  জেলায় অবস্থিত",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
@@ -1420,30 +1438,12 @@
      "posPrev": null
     },
     {
-     "key": "তারা মসজিদ এলাকা",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 5.0,
-     "posPrev": null
-    },
-    {
-     "key": "গাইবান্ধা কোন বিভাগে",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 8.0,
-     "posPrev": null
-    },
-    {
-     "key": "জামাল নজরুল ইসলাম, বাংলাদেশের অন্যতম শ্রেষ্ঠ তাত্ত্বিক পদার্থবিজ্ঞানী এর বই",
+     "key": "লালন এর জন্ম মিতু",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 10.0,
+     "pos": 2.0,
      "posPrev": null
     },
     {
@@ -1456,33 +1456,6 @@
      "posPrev": null
     },
     {
-     "key": "নোয়াখালী জেলা আয়তন বর্গকিলোমিটার নরসিংদী জেলা আয়তন বর্গকিলোমিটার",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 1.0,
-     "posPrev": null
-    },
-    {
-     "key": "বাংলাদেশের zip code",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 7.0,
-     "posPrev": null
-    },
-    {
-     "key": "লালন শাহ জন্ম ইতিহাস শিক্ষা",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
      "key": "ঢাকা থেকে  দোহার  দূরত্ব",
      "clicks": 0,
      "clicksPrev": 0,
@@ -1492,21 +1465,48 @@
      "posPrev": null
     },
     {
-     "key": "দিনাজপুর জেলা বাংলাদেশের উত্তর-পশ্চিমাঞ্চলের রংপুর বিভাগের একটি অন্যতম প্রাচীন ও বৃহৎ জেলা। উপজেলার সংখ্যানুসারে দিনাজপুর বাংলাদেশের একটি “এ” শ্রেণীভুক্ত জেলা।[১] দিনাজপুর জেলা আয়তনে উত্তরবঙ্গের ১৬টি জেলার মধ্যে বৃহত্তম এবং পুরো বাংলাদেশে ১১ তম।",
+     "key": "akhteruzzaman elias",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 7.0,
+     "pos": 10.0,
      "posPrev": null
     },
     {
-     "key": "নোয়াখলা ইউনিয়ন চাটখিল উপজেলা",
+     "key": "রাজবাড়ী জেলার উপজেলাসমূহ",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 23.0,
+     "pos": 6.0,
+     "posPrev": null
+    },
+    {
+     "key": "অর্চিতা স্পর্শিয়া",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
+     "posPrev": null
+    },
+    {
+     "key": "নোয়াখালী জেলা আয়তন বর্গকিলোমিটার নরসিংদী জেলা আয়তন বর্গকিলোমিটার",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "মাশরাফী বিন মোর্ত্তজা er bortoman abostha",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 5.0,
      "posPrev": null
     }
    ],
@@ -1548,12 +1548,12 @@
      "posPrev": null
     },
     {
-     "key": "কোন জায়গা কম্পিউটারে প্রপার্টিস আছে।এই পয়েন্টটার।",
+     "key": "এইচ এস সি তথ্য ও যোগাযোগ প্রযুক্তি",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 3.0,
+     "pos": 8.0,
      "posPrev": null
     },
     {
@@ -1566,21 +1566,21 @@
      "posPrev": null
     },
     {
-     "key": "এইচ এস সি তথ্য ও যোগাযোগ প্রযুক্তি",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 8.0,
-     "posPrev": null
-    },
-    {
      "key": "gds ল্যাব",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
      "pos": 1.0,
+     "posPrev": null
+    },
+    {
+     "key": "কোন জায়গা কম্পিউটারে প্রপার্টিস আছে।এই পয়েন্টটার।",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3.0,
      "posPrev": null
     },
     {
@@ -1638,21 +1638,21 @@
      "posPrev": null
     },
     {
-     "key": "bangladesh ai universitys",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 4.0,
-     "posPrev": null
-    },
-    {
      "key": "subject to  দিয়ে  বাক্য তৈরি",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
      "pos": 5.0,
+     "posPrev": null
+    },
+    {
+     "key": "bangladesh ai universitys",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 4.0,
      "posPrev": null
     },
     {
@@ -1665,12 +1665,12 @@
      "posPrev": null
     },
     {
-     "key": "aion ielts",
+     "key": "mx exal e gun kibhabe",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 10.0,
+     "pos": 7.0,
      "posPrev": null
     }
    ],

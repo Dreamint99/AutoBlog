@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-21..2026-12-20",
+ "source": "Search Console API 2026-09-22..2026-12-21",
  "pages": [
   {
    "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
@@ -5814,6 +5814,33 @@
    "ctr": 0.0417
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/19",
+   "impressions": 48,
+   "clicks": 1,
+   "queries": [
+    [
+     "dara 19",
+     1,
+     0,
+     1
+    ],
+    [
+     "penal code 19",
+     1,
+     0,
+     4
+    ],
+    [
+     "who can fire a judge",
+     1,
+     0,
+     96
+    ]
+   ],
+   "position": 5.9,
+   "ctr": 0.0208
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/upazila/nazirpur",
    "impressions": 48,
    "clicks": 1,
@@ -5910,33 +5937,6 @@
    ],
    "position": 6.8,
    "ctr": 0.0426
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/19",
-   "impressions": 47,
-   "clicks": 1,
-   "queries": [
-    [
-     "dara 19",
-     1,
-     0,
-     1
-    ],
-    [
-     "penal code 19",
-     1,
-     0,
-     4
-    ],
-    [
-     "who can fire a judge",
-     1,
-     0,
-     96
-    ]
-   ],
-   "position": 5.8,
-   "ctr": 0.0213
   },
   {
    "url": "https://coloursofbangladesh.com/seat/jamalpur-5",
@@ -6678,6 +6678,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/431",
+   "impressions": 37,
+   "clicks": 1,
+   "queries": [],
+   "position": 4.4,
+   "ctr": 0.027
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/86/35",
    "impressions": 37,
    "clicks": 1,
@@ -6715,14 +6723,6 @@
    ],
    "position": 9.4,
    "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/431",
-   "impressions": 36,
-   "clicks": 1,
-   "queries": [],
-   "position": 4.2,
-   "ctr": 0.0278
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/samira-khan-mahi",
@@ -7463,6 +7463,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/507",
+   "impressions": 28,
+   "clicks": 1,
+   "queries": [
+    [
+     "৫০৭ ধারা মামলা কি",
+     8,
+     1,
+     5.2
+    ],
+    [
+     "dhara 507",
+     1,
+     0,
+     1
+    ]
+   ],
+   "position": 5.1,
+   "ctr": 0.0357
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/90/52a",
    "impressions": 28,
    "clicks": 1,
@@ -7581,27 +7602,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/75/507",
-   "impressions": 27,
-   "clicks": 1,
-   "queries": [
-    [
-     "৫০৭ ধারা মামলা কি",
-     8,
-     1,
-     5.2
-    ],
-    [
-     "dhara 507",
-     1,
-     0,
-     1
-    ]
-   ],
-   "position": 4.9,
-   "ctr": 0.037
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/91",
    "impressions": 27,
    "clicks": 0,
@@ -7670,6 +7670,21 @@
    "ctr": 0.0385
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/gaibandha-3",
+   "impressions": 26,
+   "clicks": 1,
+   "queries": [
+    [
+     "গাইবান্ধা ৩ আসনের এমপি",
+     3,
+     0,
+     9.3
+    ]
+   ],
+   "position": 9.9,
+   "ctr": 0.0385
+  },
+  {
    "url": "https://coloursofbangladesh.com/seat/zila/moulvibazar",
    "impressions": 26,
    "clicks": 1,
@@ -7731,19 +7746,12 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/gaibandha-3",
+   "url": "https://coloursofbangladesh.com/ain/75/195",
    "impressions": 25,
-   "clicks": 1,
-   "queries": [
-    [
-     "গাইবান্ধা ৩ আসনের এমপি",
-     3,
-     0,
-     9.3
-    ]
-   ],
-   "position": 10.0,
-   "ctr": 0.04
+   "clicks": 0,
+   "queries": [],
+   "position": 4.8,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/data/people/fazlul-qadir-chaudhry",
@@ -7790,14 +7798,6 @@
    "clicks": 0,
    "queries": [],
    "position": 4.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/75/195",
-   "impressions": 24,
-   "clicks": 0,
-   "queries": [],
-   "position": 4.5,
    "ctr": 0.0
   },
   {
@@ -9497,6 +9497,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/tangail-5",
+   "impressions": 15,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/seat/zila/magura",
    "impressions": 15,
    "clicks": 0,
@@ -9693,14 +9701,6 @@
    "clicks": 0,
    "queries": [],
    "position": 4.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/seat/tangail-5",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.4,
    "ctr": 0.0
   },
   {
@@ -19154,6 +19154,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/jessor-1",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/seat/jhalokhati-2",
    "impressions": 2,
    "clicks": 0,
@@ -19691,6 +19699,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/306",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "306 ধারা আসামি খালাস পাই কি",
+     1,
+     0,
+     37
+    ]
+   ],
+   "position": 37.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/11/307",
    "impressions": 1,
    "clicks": 0,
@@ -19727,6 +19750,14 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/365",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 11.0,
    "ctr": 0.0
   },
   {
@@ -21364,6 +21395,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/227",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/417a",
    "impressions": 1,
    "clicks": 0,
@@ -21372,7 +21411,23 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/529",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/539b",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/544",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -23279,6 +23334,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/dhaka-19",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/seat/dhaka-20",
    "impressions": 1,
    "clicks": 0,
@@ -23310,14 +23373,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/seat/jessor-1",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/seat/jessor-4",
    "impressions": 1,
    "clicks": 0,
@@ -23346,6 +23401,14 @@
     ]
    ],
    "position": 34.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/khulna-2",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
    "ctr": 0.0
   },
   {

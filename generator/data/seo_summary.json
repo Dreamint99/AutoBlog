@@ -1,25 +1,19 @@
 {
- "updatedAt": "2026-12-22",
- "dataTo": "2026-12-20",
+ "updatedAt": "2026-12-23",
+ "dataTo": "2026-12-21",
  "sites": {
   "probashiinfo": {
    "week": {
-    "clicks": 2115,
-    "impr": 56210,
+    "clicks": 2102,
+    "impr": 54580,
     "pos": 5.8
    },
    "prevWeek": {
-    "clicks": 2587,
-    "impr": 68028,
-    "pos": 6.1
+    "clicks": 2580,
+    "impr": 68711,
+    "pos": 6.0
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 209,
-     "impr": 5670,
-     "pos": 5.7
-    },
     {
      "t": "2026-11-24",
      "clicks": 232,
@@ -181,101 +175,107 @@
      "clicks": 394,
      "impr": 9316,
      "pos": 6.0
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 385,
+     "impr": 8832,
+     "pos": 5.8
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [
     {
-     "key": "https://probashiinfo.com/latvia-jete-koto-taka-lage-2026/",
-     "clicks": 11,
-     "clicksPrev": 3,
-     "impr": 478,
-     "imprPrev": 279,
-     "pos": 5.0,
-     "posPrev": 4.8
-    },
-    {
-     "key": "https://probashiinfo.com/agency/",
-     "clicks": 26,
-     "clicksPrev": 14,
-     "impr": 385,
-     "imprPrev": 309,
-     "pos": 5.9,
-     "posPrev": 6.4
-    },
-    {
-     "key": "https://probashiinfo.com/indian-visa-status-check/",
-     "clicks": 5,
+     "key": "https://probashiinfo.com/remittance/mauritian-rupee/",
+     "clicks": 3,
      "clicksPrev": 0,
-     "impr": 239,
-     "imprPrev": 66,
-     "pos": 31.7,
-     "posPrev": 24.9
+     "impr": 402,
+     "imprPrev": 132,
+     "pos": 7.1,
+     "posPrev": 7.6
     },
     {
      "key": "https://probashiinfo.com/agency/rl-2688/",
-     "clicks": 8,
+     "clicks": 9,
      "clicksPrev": 0,
-     "impr": 113,
+     "impr": 126,
      "imprPrev": 0,
      "pos": 4.9,
      "posPrev": null
     },
     {
-     "key": "https://probashiinfo.com/remittance/mauritian-rupee/",
-     "clicks": 2,
-     "clicksPrev": 0,
-     "impr": 364,
-     "imprPrev": 139,
-     "pos": 7.5,
-     "posPrev": 7.5
-    },
-    {
-     "key": "https://probashiinfo.com/armenia-salary-2026/",
-     "clicks": 20,
-     "clicksPrev": 25,
-     "impr": 900,
-     "imprPrev": 563,
-     "pos": 4.6,
-     "posPrev": 3.3
-    },
-    {
      "key": "https://probashiinfo.com/agency/rl-1667/",
-     "clicks": 8,
+     "clicks": 10,
+     "clicksPrev": 1,
+     "impr": 138,
+     "imprPrev": 60,
+     "pos": 5.6,
+     "posPrev": 7.7
+    },
+    {
+     "key": "https://probashiinfo.com/agency/rl-2232/",
+     "clicks": 7,
      "clicksPrev": 0,
-     "impr": 114,
-     "imprPrev": 46,
-     "pos": 5.4,
-     "posPrev": 8.5
+     "impr": 158,
+     "imprPrev": 65,
+     "pos": 4.6,
+     "posPrev": 5.0
     },
     {
      "key": "https://probashiinfo.com/agency/rl-2908/",
      "clicks": 7,
      "clicksPrev": 0,
-     "impr": 66,
+     "impr": 85,
      "imprPrev": 0,
-     "pos": 4.4,
+     "pos": 4.7,
      "posPrev": null
-    },
-    {
-     "key": "https://probashiinfo.com/agency/rl-2511/",
-     "clicks": 10,
-     "clicksPrev": 1,
-     "impr": 43,
-     "imprPrev": 18,
-     "pos": 2.8,
-     "posPrev": 4.9
     },
     {
      "key": "https://probashiinfo.com/agency/rl-2069/",
      "clicks": 4,
      "clicksPrev": 0,
-     "impr": 112,
+     "impr": 138,
      "imprPrev": 0,
      "pos": 6.2,
+     "posPrev": null
+    },
+    {
+     "key": "https://probashiinfo.com/agency/",
+     "clicks": 27,
+     "clicksPrev": 17,
+     "impr": 359,
+     "imprPrev": 349,
+     "pos": 6.0,
+     "posPrev": 6.1
+    },
+    {
+     "key": "https://probashiinfo.com/agency/rl-2428/",
+     "clicks": 10,
+     "clicksPrev": 2,
+     "impr": 105,
+     "imprPrev": 76,
+     "pos": 5.8,
+     "posPrev": 7.4
+    },
+    {
+     "key": "https://probashiinfo.com/agency/rl-1463/",
+     "clicks": 9,
+     "clicksPrev": 0,
+     "impr": 13,
+     "imprPrev": 5,
+     "pos": 5.6,
+     "posPrev": 4.4
+    },
+    {
+     "key": "https://probashiinfo.com/agency/rl-2380/",
+     "clicks": 3,
+     "clicksPrev": 0,
+     "impr": 119,
+     "imprPrev": 0,
+     "pos": 5.9,
      "posPrev": null
     }
    ],
@@ -283,184 +283,184 @@
     {
      "key": "https://probashiinfo.com/oman-visa-2026/",
      "clicks": 3,
-     "clicksPrev": 24,
-     "impr": 255,
-     "imprPrev": 660,
-     "pos": 5.2,
+     "clicksPrev": 23,
+     "impr": 191,
+     "imprPrev": 688,
+     "pos": 4.9,
      "posPrev": 5.1
     },
     {
-     "key": "https://probashiinfo.com/itaali-oyaark-bhisaa-2026-khrc-betn-o-aabedner-shj-gaaidd/",
-     "clicks": 3,
+     "key": "https://probashiinfo.com/bangladeshi-migrant-population-2026/",
+     "clicks": 5,
      "clicksPrev": 12,
-     "impr": 199,
-     "imprPrev": 603,
-     "pos": 5.7,
+     "impr": 300,
+     "imprPrev": 718,
+     "pos": 5.1,
+     "posPrev": 5.2
+    },
+    {
+     "key": "https://probashiinfo.com/itaali-oyaark-bhisaa-2026-khrc-betn-o-aabedner-shj-gaaidd/",
+     "clicks": 2,
+     "clicksPrev": 12,
+     "impr": 147,
+     "imprPrev": 563,
+     "pos": 6.1,
      "posPrev": 4.8
+    },
+    {
+     "key": "https://probashiinfo.com/mauritius-work-permit-visa-cost-2026/",
+     "clicks": 25,
+     "clicksPrev": 25,
+     "impr": 972,
+     "imprPrev": 1377,
+     "pos": 5.1,
+     "posPrev": 5.0
     },
     {
      "key": "https://probashiinfo.com/bmet-registration-fee-step-by-step-guide/",
      "clicks": 8,
-     "clicksPrev": 20,
-     "impr": 452,
-     "imprPrev": 855,
-     "pos": 5.5,
-     "posPrev": 4.9
-    },
-    {
-     "key": "https://probashiinfo.com/bangladeshi-migrant-population-2026/",
-     "clicks": 3,
-     "clicksPrev": 15,
-     "impr": 377,
-     "imprPrev": 736,
-     "pos": 5.5,
-     "posPrev": 5.2
-    },
-    {
-     "key": "https://probashiinfo.com/রোমানিয়া-যেতে-কত-টাকা-লা/",
-     "clicks": 0,
-     "clicksPrev": 6,
-     "impr": 0,
-     "imprPrev": 332,
-     "pos": null,
-     "posPrev": 4.8
+     "clicksPrev": 14,
+     "impr": 404,
+     "imprPrev": 798,
+     "pos": 5.4,
+     "posPrev": 5.0
     }
    ],
    "topQueries": [
     {
      "key": "rl1398",
-     "clicks": 13,
-     "clicksPrev": 3,
-     "impr": 41,
-     "imprPrev": 30,
-     "pos": 2.5,
+     "clicks": 10,
+     "clicksPrev": 6,
+     "impr": 29,
+     "imprPrev": 42,
+     "pos": 2.4,
      "posPrev": 2.9
     },
     {
      "key": "khan jahan ali overseas",
-     "clicks": 8,
-     "clicksPrev": 14,
-     "impr": 297,
-     "imprPrev": 379,
-     "pos": 5.5,
+     "clicks": 9,
+     "clicksPrev": 16,
+     "impr": 276,
+     "imprPrev": 408,
+     "pos": 5.9,
      "posPrev": 4.2
     },
     {
-     "key": "মালদ্বীপ ওয়ার্ক পারমিট ভিসা কত টাকা লাগে",
-     "clicks": 7,
+     "key": "rl 1297",
+     "clicks": 8,
      "clicksPrev": 4,
-     "impr": 196,
-     "imprPrev": 219,
-     "pos": 3.6,
-     "posPrev": 2.2
+     "impr": 53,
+     "imprPrev": 42,
+     "pos": 5.1,
+     "posPrev": 4.8
     },
     {
      "key": "rl 1398",
      "clicks": 6,
      "clicksPrev": 9,
-     "impr": 50,
-     "imprPrev": 68,
-     "pos": 3.8,
-     "posPrev": 3.0
+     "impr": 43,
+     "imprPrev": 74,
+     "pos": 3.9,
+     "posPrev": 3.1
+    },
+    {
+     "key": "মালদ্বীপ ওয়ার্ক পারমিট ভিসা কত টাকা লাগে",
+     "clicks": 5,
+     "clicksPrev": 6,
+     "impr": 180,
+     "imprPrev": 245,
+     "pos": 4.0,
+     "posPrev": 2.2
     },
     {
      "key": "ইউরোপের কোন কোন দেশের ভিসা চালু আছে 2026",
      "clicks": 5,
      "clicksPrev": 5,
-     "impr": 165,
-     "imprPrev": 188,
-     "pos": 4.4,
-     "posPrev": 4.4
+     "impr": 150,
+     "imprPrev": 205,
+     "pos": 4.1,
+     "posPrev": 4.5
+    },
+    {
+     "key": "খান জাহান আলী ওভারসিজ",
+     "clicks": 4,
+     "clicksPrev": 11,
+     "impr": 77,
+     "imprPrev": 104,
+     "pos": 3.8,
+     "posPrev": 3.5
     },
     {
      "key": "সার্বিয়া থেকে কোন কোন দেশে যাওয়া যায়",
-     "clicks": 5,
-     "clicksPrev": 0,
-     "impr": 82,
-     "imprPrev": 98,
-     "pos": 2.5,
-     "posPrev": 2.5
-    },
-    {
-     "key": "rl 1297",
-     "clicks": 5,
-     "clicksPrev": 4,
-     "impr": 51,
-     "imprPrev": 32,
-     "pos": 5.1,
-     "posPrev": 4.8
-    },
-    {
-     "key": "কানাডা ওয়ার্ক পারমিট ভিসার খরচ কত",
-     "clicks": 5,
-     "clicksPrev": 2,
-     "impr": 51,
-     "imprPrev": 53,
-     "pos": 4.8,
-     "posPrev": 5.0
-    },
-    {
-     "key": "rl1786",
-     "clicks": 5,
-     "clicksPrev": 6,
-     "impr": 27,
-     "imprPrev": 36,
-     "pos": 3.2,
-     "posPrev": 4.1
-    },
-    {
-     "key": "chandpur international ltd",
      "clicks": 4,
      "clicksPrev": 1,
-     "impr": 80,
-     "imprPrev": 81,
-     "pos": 6.6,
-     "posPrev": 5.9
+     "impr": 74,
+     "imprPrev": 96,
+     "pos": 2.6,
+     "posPrev": 2.3
     },
     {
      "key": "rl1297",
      "clicks": 4,
      "clicksPrev": 1,
      "impr": 30,
-     "imprPrev": 10,
-     "pos": 3,
-     "posPrev": 3.4
+     "imprPrev": 11,
+     "pos": 3.0,
+     "posPrev": 3.2
     },
     {
-     "key": "brothers trading & contracting ltd",
+     "key": "rl1786",
+     "clicks": 4,
+     "clicksPrev": 7,
+     "impr": 28,
+     "imprPrev": 32,
+     "pos": 3.2,
+     "posPrev": 3.8
+    },
+    {
+     "key": "rl 1486",
      "clicks": 4,
      "clicksPrev": 1,
-     "impr": 26,
-     "imprPrev": 26,
-     "pos": 9.9,
-     "posPrev": 10.7
+     "impr": 28,
+     "imprPrev": 30,
+     "pos": 3.2,
+     "posPrev": 3.2
+    },
+    {
+     "key": "rl0693",
+     "clicks": 4,
+     "clicksPrev": 1,
+     "impr": 22,
+     "imprPrev": 20,
+     "pos": 2.1,
+     "posPrev": 2.3
     },
     {
      "key": "rl1351",
      "clicks": 4,
      "clicksPrev": 7,
-     "impr": 22,
-     "imprPrev": 31,
-     "pos": 3.5,
-     "posPrev": 3.6
-    },
-    {
-     "key": "rl1082",
-     "clicks": 4,
-     "clicksPrev": 1,
-     "impr": 22,
-     "imprPrev": 14,
-     "pos": 4.2,
-     "posPrev": 4.2
+     "impr": 20,
+     "imprPrev": 37,
+     "pos": 3.2,
+     "posPrev": 3.7
     },
     {
      "key": "rl 1265",
      "clicks": 4,
      "clicksPrev": 2,
      "impr": 20,
-     "imprPrev": 24,
-     "pos": 4,
-     "posPrev": 3.3
+     "imprPrev": 27,
+     "pos": 4.2,
+     "posPrev": 3.4
+    },
+    {
+     "key": "rl1781",
+     "clicks": 4,
+     "clicksPrev": 0,
+     "impr": 17,
+     "imprPrev": 17,
+     "pos": 3.9,
+     "posPrev": 4.9
     }
    ],
    "risingQueries": [
@@ -468,112 +468,106 @@
      "key": "মরিশাস ১ টাকা বাংলাদেশের কত টাকা ২০২৬",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 209,
-     "imprPrev": 35,
-     "pos": 6.6,
-     "posPrev": 5.6
-    },
-    {
-     "key": "pakistani passport",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 101,
-     "imprPrev": 0,
-     "pos": 6.7,
-     "posPrev": null
+     "impr": 248,
+     "imprPrev": 36,
+     "pos": 6.0,
+     "posPrev": 6.1
     },
     {
      "key": "paris visa requirements",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 94,
-     "imprPrev": 4,
+     "impr": 96,
+     "imprPrev": 8,
      "pos": 3.7,
-     "posPrev": 2
+     "posPrev": 2.5
     },
     {
-     "key": "লাটভিয়া কাজের ভিসা কত টাকা লাগে",
-     "clicks": 2,
-     "clicksPrev": 2,
-     "impr": 128,
-     "imprPrev": 62,
-     "pos": 4.9,
-     "posPrev": 4.9
+     "key": "pakistani passport",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 90,
+     "imprPrev": 11,
+     "pos": 6.9,
+     "posPrev": 4.8
     },
     {
      "key": "french passport",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 65,
-     "imprPrev": 0,
+     "impr": 67,
+     "imprPrev": 1,
      "pos": 8.5,
-     "posPrev": null
-    },
-    {
-     "key": "rifa international",
-     "clicks": 3,
-     "clicksPrev": 1,
-     "impr": 80,
-     "imprPrev": 22,
-     "pos": 10.7,
-     "posPrev": 10.7
+     "posPrev": 10
     },
     {
      "key": "serbia visa requirements",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 65,
-     "imprPrev": 7,
+     "impr": 60,
+     "imprPrev": 6,
      "pos": 3.6,
-     "posPrev": 2.3
+     "posPrev": 3
     },
     {
      "key": "portugal visa requirements",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 94,
-     "imprPrev": 44,
-     "pos": 2.7,
+     "impr": 90,
+     "imprPrev": 46,
+     "pos": 2.8,
      "posPrev": 1.9
     },
     {
-     "key": "japan visa requirements",
+     "key": "ফিজি ওয়ার্ক পারমিট ভিসা কত টাকা লাগে",
      "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 46,
-     "imprPrev": 8,
-     "pos": 2.9,
-     "posPrev": 2.4
+     "clicksPrev": 1,
+     "impr": 125,
+     "imprPrev": 83,
+     "pos": 5.9,
+     "posPrev": 4.5
+    },
+    {
+     "key": "লাটভিয়া কাজের ভিসা কত টাকা লাগে",
+     "clicks": 2,
+     "clicksPrev": 1,
+     "impr": 112,
+     "imprPrev": 73,
+     "pos": 4.8,
+     "posPrev": 5.1
     },
     {
      "key": "madagascar visa requirements",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 89,
-     "imprPrev": 52,
+     "impr": 92,
+     "imprPrev": 53,
      "pos": 5.1,
      "posPrev": 4.5
+    },
+    {
+     "key": "japan visa requirements",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 49,
+     "imprPrev": 14,
+     "pos": 2.8,
+     "posPrev": 2.2
     }
    ]
   },
   "countly": {
    "week": {
     "clicks": 0,
-    "impr": 19,
-    "pos": 28.8
+    "impr": 22,
+    "pos": 23.8
    },
    "prevWeek": {
     "clicks": 0,
-    "impr": 15,
-    "pos": 54.7
+    "impr": 11,
+    "pos": 60.5
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 0,
-     "impr": 2,
-     "pos": 8.5
-    },
     {
      "t": "2026-11-24",
      "clicks": 0,
@@ -735,21 +729,27 @@
      "clicks": 0,
      "impr": 1,
      "pos": 93
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 0,
+     "impr": 5,
+     "pos": 13.4
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [
     {
      "key": "https://countly.net/",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 11,
-     "imprPrev": 5,
-     "pos": 14.2,
-     "posPrev": 25.2
+     "impr": 12,
+     "imprPrev": 4,
+     "pos": 13.5,
+     "posPrev": 24
     },
     {
      "key": "https://countly.net/best-ai-tools",
@@ -797,12 +797,30 @@
      "posPrev": null
     },
     {
-     "key": "https://countly.net/topic/countries",
+     "key": "https://countly.net/richest-people-in-the-world-2026-net-worth-rankings-trends",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 84,
+     "pos": 5,
+     "posPrev": null
+    },
+    {
+     "key": "https://countly.net/how-many-electric-vehicle-charging-stations-are-there-in-202",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1,
+     "posPrev": null
+    },
+    {
+     "key": "https://countly.net/topic/rankings",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 4,
      "posPrev": null
     },
     {
@@ -813,15 +831,6 @@
      "imprPrev": 0,
      "pos": 2,
      "posPrev": null
-    },
-    {
-     "key": "https://countly.net/richest-people-in-the-world-2026-net-worth-rankings-trends",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 5,
-     "posPrev": null
     }
    ],
    "fallingPages": [
@@ -830,27 +839,18 @@
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
-     "imprPrev": 6,
+     "imprPrev": 5,
      "pos": null,
-     "posPrev": 81.7
+     "posPrev": 78.2
     },
     {
-     "key": "https://countly.net/topic/social-media",
+     "key": "https://countly.net/topic/countries",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
      "imprPrev": 1,
      "pos": null,
-     "posPrev": 29
-    },
-    {
-     "key": "https://countly.net/topic/rankings",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 0,
-     "imprPrev": 1,
-     "pos": null,
-     "posPrev": 7
+     "posPrev": 84
     },
     {
      "key": "https://countly.net/top-10-travel-agencies-in-dhaka-2026-updated",
@@ -860,15 +860,6 @@
      "imprPrev": 1,
      "pos": null,
      "posPrev": 95
-    },
-    {
-     "key": "https://countly.net/smartphone-users-by-country-2026-top-10-global-penetration",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 0,
-     "imprPrev": 1,
-     "pos": null,
-     "posPrev": 73
     }
    ],
    "topQueries": [
@@ -876,9 +867,9 @@
      "key": "countly",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 8,
+     "impr": 9,
      "imprPrev": 2,
-     "pos": 17.6,
+     "pos": 16.3,
      "posPrev": 20.5
     },
     {
@@ -889,6 +880,15 @@
      "imprPrev": 0,
      "pos": 50.3,
      "posPrev": null
+    },
+    {
+     "key": "how many countries use facebook",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 49,
+     "posPrev": null
     }
    ],
    "risingQueries": [
@@ -896,9 +896,9 @@
      "key": "countly",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 8,
+     "impr": 9,
      "imprPrev": 2,
-     "pos": 17.6,
+     "pos": 16.3,
      "posPrev": 20.5
     },
     {
@@ -915,21 +915,15 @@
   "walvi": {
    "week": {
     "clicks": 0,
-    "impr": 32,
-    "pos": 20.8
+    "impr": 31,
+    "pos": 21.1
    },
    "prevWeek": {
     "clicks": 0,
-    "impr": 58,
-    "pos": 49.7
+    "impr": 53,
+    "pos": 45.4
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 0,
-     "impr": 3,
-     "pos": 32.7
-    },
     {
      "t": "2026-11-24",
      "clicks": 0,
@@ -1091,38 +1085,35 @@
      "clicks": 0,
      "impr": 7,
      "pos": 35.9
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 0,
+     "impr": 4,
+     "pos": 7
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [
-    {
-     "key": "https://visapoint.net/",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 15,
-     "imprPrev": 9,
-     "pos": 26.3,
-     "posPrev": 19.6
-    },
     {
      "key": "https://visapoint.net/visa-check/south-korea",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 12,
-     "imprPrev": 7,
-     "pos": 15.8,
-     "posPrev": 7.7
+     "impr": 13,
+     "imprPrev": 8,
+     "pos": 15,
+     "posPrev": 7.8
     },
     {
-     "key": "https://visapoint.net/visa-check/turkey",
+     "key": "https://visapoint.net/lithuania-work-visa-2024-complete-guide-for-bangladeshis",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 3,
+     "impr": 1,
      "imprPrev": 0,
-     "pos": 3.3,
+     "pos": 5,
      "posPrev": null
     },
     {
@@ -1133,6 +1124,24 @@
      "imprPrev": 0,
      "pos": 66,
      "posPrev": null
+    },
+    {
+     "key": "https://visapoint.net/",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 13,
+     "imprPrev": 12,
+     "pos": 29.1,
+     "posPrev": 16.8
+    },
+    {
+     "key": "https://visapoint.net/visa-check/turkey",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 1,
+     "pos": 3.5,
+     "posPrev": 3
     }
    ],
    "fallingPages": [
@@ -1141,18 +1150,18 @@
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
-     "imprPrev": 14,
+     "imprPrev": 9,
      "pos": null,
-     "posPrev": 43
+     "posPrev": 47.1
     },
     {
      "key": "https://visapoint.net/countries/hungary",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
-     "imprPrev": 8,
+     "imprPrev": 7,
      "pos": null,
-     "posPrev": 80.5
+     "posPrev": 79.4
     },
     {
      "key": "https://visapoint.net/top-10-safest-countries-in-the-world-2026",
@@ -1164,22 +1173,22 @@
      "posPrev": 86
     },
     {
-     "key": "https://visapoint.net/jobs/welder",
+     "key": "https://visapoint.net/cleaner-salary-in-germany-2026-gross-net-savings-guide",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
      "imprPrev": 2,
      "pos": null,
-     "posPrev": 47
+     "posPrev": 83
     },
     {
-     "key": "https://visapoint.net/nepal-to-bulgaria-work-permit-2026-step-by-step-guide-salary",
+     "key": "https://visapoint.net/jobs/carpenter",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
-     "imprPrev": 2,
+     "imprPrev": 1,
      "pos": null,
-     "posPrev": 75.5
+     "posPrev": 81
     }
    ],
    "topQueries": [
@@ -1188,9 +1197,9 @@
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 4,
-     "imprPrev": 4,
+     "imprPrev": 5,
      "pos": 10.5,
-     "posPrev": 19
+     "posPrev": 17
     },
     {
      "key": "visa point",
@@ -1206,36 +1215,9 @@
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 3,
-     "imprPrev": 0,
-     "pos": 8.3,
-     "posPrev": null
-    },
-    {
-     "key": "abroad visa point",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 55,
-     "posPrev": null
-    },
-    {
-     "key": "korean visa checking",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 10,
-     "posPrev": null
-    },
-    {
-     "key": "visa korea check",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 7,
-     "posPrev": null
+     "imprPrev": 1,
+     "pos": 8.7,
+     "posPrev": 8
     },
     {
      "key": "verify turkey online",
@@ -1244,42 +1226,6 @@
      "impr": 1,
      "imprPrev": 0,
      "pos": 4,
-     "posPrev": null
-    },
-    {
-     "key": "visaindex",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 2,
-     "pos": 49,
-     "posPrev": 20.5
-    },
-    {
-     "key": "www.visa.go.kr check application status",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 7,
-     "posPrev": null
-    },
-    {
-     "key": "vfs south korea visa tracking",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 65,
-     "posPrev": null
-    },
-    {
-     "key": "check korean visa status online",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 45,
      "posPrev": null
     },
     {
@@ -1301,13 +1247,31 @@
      "posPrev": 24
     },
     {
-     "key": "japan visa check",
+     "key": "check korean visa status online",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 66,
+     "pos": 45,
      "posPrev": null
+    },
+    {
+     "key": "hikorea visa check",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7,
+     "posPrev": null
+    },
+    {
+     "key": "visaindex",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 2,
+     "pos": 49,
+     "posPrev": 20.5
     },
     {
      "key": "the visa point",
@@ -1317,6 +1281,51 @@
      "imprPrev": 0,
      "pos": 76,
      "posPrev": null
+    },
+    {
+     "key": "vfs south korea visa tracking",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 65,
+     "posPrev": null
+    },
+    {
+     "key": "abroad visa point",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 55,
+     "posPrev": null
+    },
+    {
+     "key": "www.visa.go.kr check application status",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7,
+     "posPrev": null
+    },
+    {
+     "key": "visa korea check",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7,
+     "posPrev": null
+    },
+    {
+     "key": "japan visa check",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 66,
+     "posPrev": null
     }
    ],
    "risingQueries": []
@@ -1324,21 +1333,15 @@
   "infkey": {
    "week": {
     "clicks": 0,
-    "impr": 3,
-    "pos": 2.3
+    "impr": 2,
+    "pos": 2.0
    },
    "prevWeek": {
     "clicks": 0,
-    "impr": 2,
-    "pos": 27.5
+    "impr": 3,
+    "pos": 19.3
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 0,
-     "impr": 0,
-     "pos": 0
-    },
     {
      "t": "2026-11-24",
      "clicks": 0,
@@ -1500,45 +1503,45 @@
      "clicks": 0,
      "impr": 0,
      "pos": 0
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 0,
+     "impr": 0,
+     "pos": 0
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
-   "growingPages": [
+   "growingPages": [],
+   "fallingPages": [
     {
      "key": "https://infkey.com/",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 3,
-     "imprPrev": 2,
-     "pos": 2.3,
-     "posPrev": 27.5
+     "impr": 2,
+     "imprPrev": 3,
+     "pos": 2,
+     "posPrev": 19.3
     }
    ],
-   "fallingPages": [],
    "topQueries": [],
    "risingQueries": []
   },
   "gccguide": {
    "week": {
     "clicks": 0,
-    "impr": 6,
-    "pos": 24.7
+    "impr": 8,
+    "pos": 18.9
    },
    "prevWeek": {
     "clicks": 0,
-    "impr": 11,
-    "pos": 24.6
+    "impr": 9,
+    "pos": 29.0
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 0,
-     "impr": 0,
-     "pos": 0
-    },
     {
      "t": "2026-11-24",
      "clicks": 0,
@@ -1700,11 +1703,17 @@
      "clicks": 0,
      "impr": 1,
      "pos": 5
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 0,
+     "impr": 2,
+     "pos": 1.5
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [],
    "fallingPages": [
@@ -1712,10 +1721,10 @@
      "key": "https://gccguide.com/",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 6,
-     "imprPrev": 11,
-     "pos": 24.7,
-     "posPrev": 24.6
+     "impr": 8,
+     "imprPrev": 9,
+     "pos": 18.9,
+     "posPrev": 29
     }
    ],
    "topQueries": [
@@ -1729,21 +1738,21 @@
      "posPrev": null
     },
     {
-     "key": "gcc id meaning",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 70,
-     "posPrev": null
-    },
-    {
      "key": "gcc residents",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
      "pos": 52,
+     "posPrev": null
+    },
+    {
+     "key": "gcc id meaning",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 70,
      "posPrev": null
     }
    ],
@@ -1752,21 +1761,15 @@
   "ninetymins": {
    "week": {
     "clicks": 1,
-    "impr": 126,
-    "pos": 42.1
+    "impr": 150,
+    "pos": 45.0
    },
    "prevWeek": {
     "clicks": 2,
-    "impr": 8,
-    "pos": 48.4
+    "impr": 9,
+    "pos": 52.3
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 0,
-     "impr": 0,
-     "pos": 0
-    },
     {
      "t": "2026-11-24",
      "clicks": 0,
@@ -1928,48 +1931,54 @@
      "clicks": 0,
      "impr": 20,
      "pos": 66.3
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 0,
+     "impr": 26,
+     "pos": 58.9
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [
     {
      "key": "https://ninetymins.com/league/fifa-friendly",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 15,
-     "imprPrev": 1,
-     "pos": 83.1,
-     "posPrev": 74
-    },
-    {
-     "key": "https://ninetymins.com/league/nfl",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 9,
-     "imprPrev": 0,
-     "pos": 10.7,
-     "posPrev": null
+     "impr": 18,
+     "imprPrev": 2,
+     "pos": 83.7,
+     "posPrev": 75
     },
     {
      "key": "https://ninetymins.com/league/nba",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 29,
+     "impr": 30,
      "imprPrev": 0,
-     "pos": 6.1,
+     "pos": 6.0,
      "posPrev": null
     },
     {
      "key": "https://ninetymins.com/league/ind-1",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 7,
+     "impr": 8,
      "imprPrev": 0,
-     "pos": 73.7,
+     "pos": 74,
      "posPrev": null
+    },
+    {
+     "key": "https://ninetymins.com/league/nfl",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 8,
+     "imprPrev": 1,
+     "pos": 10.9,
+     "posPrev": 9
     },
     {
      "key": "https://ninetymins.com/league/uefa-europa",
@@ -1978,15 +1987,6 @@
      "impr": 3,
      "imprPrev": 0,
      "pos": 4,
-     "posPrev": null
-    },
-    {
-     "key": "https://ninetymins.com/league/ned-1",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 7,
      "posPrev": null
     },
     {
@@ -2017,12 +2017,21 @@
      "posPrev": null
     },
     {
-     "key": "https://ninetymins.com/match/cricket-24889/1563765-gambia-vs-mali",
+     "key": "https://ninetymins.com/league/ned-1",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7,
+     "posPrev": null
+    },
+    {
+     "key": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 4,
+     "impr": 5,
      "imprPrev": 0,
-     "pos": 3,
+     "pos": 91.8,
      "posPrev": null
     }
    ],
@@ -2032,9 +2041,9 @@
      "clicks": 1,
      "clicksPrev": 2,
      "impr": 1,
-     "imprPrev": 7,
+     "imprPrev": 6,
      "pos": 1,
-     "posPrev": 44.7
+     "posPrev": 52
     }
    ],
    "topQueries": [
@@ -2057,30 +2066,30 @@
      "posPrev": null
     },
     {
-     "key": "dolphins results",
+     "key": "fifa international friendly match",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 2,
+     "impr": 3,
      "imprPrev": 0,
-     "pos": 60,
+     "pos": 79,
      "posPrev": null
     },
     {
-     "key": "eagles score",
+     "key": "dallas mavericks vs portland trail blazers",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 2,
+     "impr": 3,
      "imprPrev": 0,
-     "pos": 74,
+     "pos": 95.3,
      "posPrev": null
     },
     {
-     "key": "united v burnley",
+     "key": "orlando magic vs charlotte hornets timeline",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 89,
+     "pos": 82,
      "posPrev": null
     },
     {
@@ -2093,61 +2102,70 @@
      "posPrev": null
     },
     {
-     "key": "fifa international friendly match",
+     "key": "dolphins results",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 81,
+     "pos": 60,
      "posPrev": null
     },
     {
-     "key": "world cup friendlies results",
+     "key": "united v burnley",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 89,
+     "posPrev": null
+    },
+    {
+     "key": "san antonio spurs vs milwaukee bucks match player stats",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 93,
+     "posPrev": null
+    },
+    {
+     "key": "milwaukee bucks vs san antonio spurs match player stats",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 88,
+     "posPrev": null
+    },
+    {
+     "key": "eagles score",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 0,
+     "pos": 74,
+     "posPrev": null
+    },
+    {
+     "key": "indian super league match",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 76,
+     "pos": 96,
      "posPrev": null
     },
     {
-     "key": "bucks vs spurs",
+     "key": "uefa europa",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 97,
+     "pos": 1,
      "posPrev": null
     },
     {
-     "key": "today isl match",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 99,
-     "posPrev": null
-    },
-    {
-     "key": "atletico madrid vs valencia",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 80,
-     "posPrev": null
-    },
-    {
-     "key": "leeds fulham",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 57,
-     "posPrev": null
-    },
-    {
-     "key": "memphis grizzlies vs charlotte hornets",
+     "key": "la clippers vs miami heat timeline",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
@@ -2156,21 +2174,12 @@
      "posPrev": null
     },
     {
-     "key": "nfl schedule this weekend",
+     "key": "charlotte hornets vs raptors",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 2,
-     "posPrev": null
-    },
-    {
-     "key": "score vijay hazare trophy",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 66,
+     "pos": 67,
      "posPrev": null
     }
    ],
@@ -2198,21 +2207,15 @@
   "cob": {
    "week": {
     "clicks": 2,
-    "impr": 114,
-    "pos": 17.3
+    "impr": 109,
+    "pos": 16.2
    },
    "prevWeek": {
-    "clicks": 113,
-    "impr": 11247,
-    "pos": 7.6
+    "clicks": 94,
+    "impr": 9136,
+    "pos": 7.7
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 8,
-     "impr": 726,
-     "pos": 7.5
-    },
     {
      "t": "2026-11-24",
      "clicks": 7,
@@ -2374,11 +2377,17 @@
      "clicks": 0,
      "impr": 21,
      "pos": 31.5
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 0,
+     "impr": 14,
+     "pos": 10.4
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [
     {
@@ -2400,21 +2409,21 @@
      "posPrev": 13
     },
     {
-     "key": "https://coloursofbangladesh.com/reels",
-     "clicks": 1,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 3,
-     "posPrev": null
-    },
-    {
      "key": "https://coloursofbangladesh.com/postcode/3875",
      "clicks": 1,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
      "pos": 10,
+     "posPrev": null
+    },
+    {
+     "key": "https://coloursofbangladesh.com/reels",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 3,
      "posPrev": null
     },
     {
@@ -2427,12 +2436,21 @@
      "posPrev": null
     },
     {
-     "key": "https://coloursofbangladesh.com/ain/24/48",
+     "key": "https://coloursofbangladesh.com/seat/rajbari-1",
+     "clicks": 1,
+     "clicksPrev": 0,
+     "impr": 2,
+     "imprPrev": 1,
+     "pos": 5.5,
+     "posPrev": 9
+    },
+    {
+     "key": "https://coloursofbangladesh.com/ain/11/322",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 3,
+     "impr": 2,
      "imprPrev": 0,
-     "pos": 9,
+     "pos": 7.5,
      "posPrev": null
     },
     {
@@ -2445,30 +2463,21 @@
      "posPrev": null
     },
     {
-     "key": "https://coloursofbangladesh.com/ain/75/410",
+     "key": "https://coloursofbangladesh.com/ain/1106/125",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 8.5,
+     "pos": 9,
      "posPrev": null
     },
     {
-     "key": "https://coloursofbangladesh.com/ain/11/322",
+     "key": "https://coloursofbangladesh.com/data/people/ruhul-kabir-rizvi",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
      "imprPrev": 0,
-     "pos": 7.5,
-     "posPrev": null
-    },
-    {
-     "key": "https://coloursofbangladesh.com/ain/11/290",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 10.5,
+     "pos": 7,
      "posPrev": null
     }
    ],
@@ -2477,46 +2486,46 @@
      "key": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 4,
-     "imprPrev": 581,
-     "pos": 37.2,
+     "impr": 1,
+     "imprPrev": 528,
+     "pos": 68,
      "posPrev": 6.1
     },
     {
      "key": "https://coloursofbangladesh.com/bazar/murgi",
      "clicks": 0,
      "clicksPrev": 8,
-     "impr": 7,
-     "imprPrev": 435,
-     "pos": 8.3,
+     "impr": 6,
+     "imprPrev": 433,
+     "pos": 9.5,
      "posPrev": 3.1
     },
     {
      "key": "https://coloursofbangladesh.com/postcode/chandpur",
      "clicks": 0,
      "clicksPrev": 1,
-     "impr": 1,
-     "imprPrev": 331,
-     "pos": 4,
-     "posPrev": 7.4
+     "impr": 0,
+     "imprPrev": 275,
+     "pos": null,
+     "posPrev": 7.3
     },
     {
      "key": "https://coloursofbangladesh.com/postcode/bhola",
      "clicks": 0,
      "clicksPrev": 3,
      "impr": 0,
-     "imprPrev": 232,
+     "imprPrev": 194,
      "pos": null,
-     "posPrev": 7.6
+     "posPrev": 7.2
     },
     {
      "key": "https://coloursofbangladesh.com/postcode/cumilla",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 0,
-     "imprPrev": 213,
+     "imprPrev": 162,
      "pos": null,
-     "posPrev": 8.2
+     "posPrev": 8.0
     }
    ],
    "topQueries": [
@@ -2528,24 +2537,6 @@
      "imprPrev": 0,
      "pos": 28.5,
      "posPrev": null
-    },
-    {
-     "key": "সিআরপিসি ১৫১ ধারা",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 0,
-     "pos": 1,
-     "posPrev": null
-    },
-    {
-     "key": "jamuna bridge",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 2,
-     "imprPrev": 578,
-     "pos": 9.5,
-     "posPrev": 5.7
     },
     {
      "key": "চাঁপাইনবাবগঞ্জ ৩ আসনের এমপি",
@@ -2561,53 +2552,26 @@
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 2,
-     "imprPrev": 9,
+     "imprPrev": 8,
      "pos": 5,
-     "posPrev": 9.8
+     "posPrev": 7.5
     },
     {
-     "key": "jhenaidah kaliganj post code",
+     "key": "নুরুল ইসলাম নাহিদ",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 1,
+     "pos": 87,
      "posPrev": null
     },
     {
-     "key": "1340",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 6,
-     "pos": 10,
-     "posPrev": 8.8
-    },
-    {
-     "key": "hurt guideline online",
+     "key": "colorism in bangladesh",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 7,
-     "posPrev": null
-    },
-    {
-     "key": "ফেনী ২ আসনের এমপি",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 69,
-     "posPrev": null
-    },
-    {
-     "key": "যমুনা সেতু কে উদ্বোধন করেন কোন সরকার",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 1,
-     "imprPrev": 0,
-     "pos": 68,
+     "pos": 3,
      "posPrev": null
     },
     {
@@ -2620,39 +2584,84 @@
      "posPrev": null
     },
     {
-     "key": "নুরুল ইসলাম নাহিদ",
+     "key": "statute of limitations in bangladesh",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 87,
+     "pos": 8,
      "posPrev": null
     },
     {
-     "key": "section 307 of penal code bangladesh",
+     "key": "যমুনা সেতু কে উদ্বোধন করেন কোন সরকার",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 5,
+     "pos": 68,
      "posPrev": null
     },
     {
-     "key": "মির্জাপুর থানা ইউনিয়ন কয়টি",
+     "key": "বাঞ্ছারামপুর ইউনিয়ন কয়টি",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 5,
+     "pos": 59,
      "posPrev": null
     },
     {
-     "key": "আসিফ মহিউদ্দিন",
+     "key": "bangladesh colours",
      "clicks": 0,
      "clicksPrev": 0,
      "impr": 1,
      "imprPrev": 0,
-     "pos": 32,
+     "pos": 57,
+     "posPrev": null
+    },
+    {
+     "key": "mahmudullah",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 76,
+     "posPrev": null
+    },
+    {
+     "key": "jhenaidah kaliganj post code",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 1,
+     "posPrev": null
+    },
+    {
+     "key": "dhara 408",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 7,
+     "posPrev": null
+    },
+    {
+     "key": "joya ahsan",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 4,
+     "pos": 89,
+     "posPrev": 15
+    },
+    {
+     "key": "কিশোরগঞ্জ ২ আসনের এমপি",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 1,
+     "imprPrev": 0,
+     "pos": 69,
      "posPrev": null
     }
    ],
@@ -2660,22 +2669,16 @@
   },
   "aiu": {
    "week": {
-    "clicks": 252,
-    "impr": 19005,
-    "pos": 6.5
+    "clicks": 275,
+    "impr": 17696,
+    "pos": 6.8
    },
    "prevWeek": {
-    "clicks": 57,
-    "impr": 24006,
-    "pos": 6.4
+    "clicks": 77,
+    "impr": 25789,
+    "pos": 6.2
    },
    "series": [
-    {
-     "t": "2026-11-23",
-     "clicks": 2,
-     "impr": 3292,
-     "pos": 5.1
-    },
     {
      "t": "2026-11-24",
      "clicks": 6,
@@ -2837,48 +2840,72 @@
      "clicks": 47,
      "impr": 2443,
      "pos": 7.3
+    },
+    {
+     "t": "2026-12-21",
+     "clicks": 45,
+     "impr": 2644,
+     "pos": 6.9
     }
    ],
    "range": [
-    "2026-12-14",
-    "2026-12-20"
+    "2026-12-15",
+    "2026-12-21"
    ],
    "growingPages": [
     {
      "key": "https://aiuniversitybd.com/blog/computer-parts-bangla",
      "clicks": 4,
      "clicksPrev": 0,
-     "impr": 919,
-     "imprPrev": 81,
-     "pos": 8.0,
+     "impr": 1101,
+     "imprPrev": 79,
+     "pos": 7.9,
      "posPrev": 12.2
+    },
+    {
+     "key": "https://aiuniversitybd.com/blog/tense-koto-prokar-o-ki-ki",
+     "clicks": 5,
+     "clicksPrev": 0,
+     "impr": 482,
+     "imprPrev": 19,
+     "pos": 7.4,
+     "posPrev": 9.1
     },
     {
      "key": "https://aiuniversitybd.com/boighor/c7-math",
      "clicks": 9,
-     "clicksPrev": 0,
-     "impr": 343,
-     "imprPrev": 11,
-     "pos": 8.1,
-     "posPrev": 22.4
-    },
-    {
-     "key": "https://aiuniversitybd.com/blog/tense-koto-prokar-o-ki-ki",
-     "clicks": 4,
-     "clicksPrev": 0,
-     "impr": 397,
-     "imprPrev": 17,
-     "pos": 7.3,
-     "posPrev": 8.9
+     "clicksPrev": 1,
+     "impr": 420,
+     "imprPrev": 20,
+     "pos": 8.0,
+     "posPrev": 15.4
     },
     {
      "key": "https://aiuniversitybd.com/guides/ssc-history",
-     "clicks": 14,
+     "clicks": 15,
      "clicksPrev": 0,
-     "impr": 117,
+     "impr": 158,
      "imprPrev": 0,
      "pos": 5.2,
      "posPrev": null
+    },
+    {
+     "key": "https://aiuniversitybd.com/blog/computer-course-learning-guide",
+     "clicks": 5,
+     "clicksPrev": 1,
+     "impr": 373,
+     "imprPrev": 30,
+     "pos": 6.0,
+     "posPrev": 7.9
+    },
+    {
+     "key": "https://aiuniversitybd.com/blog/google-gemini-ai-guide-bangla",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 436,
+     "imprPrev": 17,
+     "pos": 8.2,
+     "posPrev": 9
     },
     {
      "key": "https://aiuniversitybd.com/guides/hsc-bangla-sp/54",
@@ -2890,49 +2917,31 @@
      "posPrev": null
     },
     {
-     "key": "https://aiuniversitybd.com/",
-     "clicks": 29,
-     "clicksPrev": 12,
-     "impr": 133,
-     "imprPrev": 90,
-     "pos": 4.6,
-     "posPrev": 9.8
-    },
-    {
-     "key": "https://aiuniversitybd.com/blog/computer-course-learning-guide",
-     "clicks": 5,
-     "clicksPrev": 1,
-     "impr": 305,
-     "imprPrev": 28,
-     "pos": 6.4,
-     "posPrev": 5.6
-    },
-    {
-     "key": "https://aiuniversitybd.com/blog/google-gemini-ai-guide-bangla",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 351,
-     "imprPrev": 16,
-     "pos": 8.5,
-     "posPrev": 7.6
-    },
-    {
-     "key": "https://aiuniversitybd.com/guides/ssc-bangla-1",
-     "clicks": 7,
+     "key": "https://aiuniversitybd.com/guides/ssc-finance",
+     "clicks": 12,
      "clicksPrev": 0,
      "impr": 101,
      "imprPrev": 0,
-     "pos": 5.7,
+     "pos": 4.7,
      "posPrev": null
     },
     {
-     "key": "https://aiuniversitybd.com/guides/ssc-agriculture",
-     "clicks": 9,
-     "clicksPrev": 0,
-     "impr": 57,
-     "imprPrev": 6,
+     "key": "https://aiuniversitybd.com/",
+     "clicks": 28,
+     "clicksPrev": 15,
+     "impr": 147,
+     "imprPrev": 85,
      "pos": 4.8,
-     "posPrev": 6.2
+     "posPrev": 9.1
+    },
+    {
+     "key": "https://aiuniversitybd.com/blog/ms-excel-shekhar-niyom",
+     "clicks": 8,
+     "clicksPrev": 2,
+     "impr": 276,
+     "imprPrev": 74,
+     "pos": 5.9,
+     "posPrev": 7.9
     }
    ],
    "fallingPages": [
@@ -2940,110 +2949,110 @@
      "key": "https://aiuniversitybd.com/airport/orf",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 6774,
-     "imprPrev": 19665,
-     "pos": 5.2,
+     "impr": 3660,
+     "imprPrev": 21134,
+     "pos": 5.1,
      "posPrev": 5.1
-    },
-    {
-     "key": "https://aiuniversitybd.com/airport/sdf",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 66,
-     "imprPrev": 207,
-     "pos": 12.1,
-     "posPrev": 13.2
     },
     {
      "key": "https://aiuniversitybd.com/airport/gps",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 82,
-     "imprPrev": 209,
-     "pos": 3.4,
-     "posPrev": 5.5
+     "impr": 8,
+     "imprPrev": 265,
+     "pos": 4.5,
+     "posPrev": 4.2
+    },
+    {
+     "key": "https://aiuniversitybd.com/airport/sdf",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 38,
+     "imprPrev": 218,
+     "pos": 14.4,
+     "posPrev": 12.6
+    },
+    {
+     "key": "https://aiuniversitybd.com/airport",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 29,
+     "imprPrev": 113,
+     "pos": 11.9,
+     "posPrev": 16.8
     },
     {
      "key": "https://aiuniversitybd.com/courses",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 12,
-     "imprPrev": 97,
-     "pos": 8.7,
-     "posPrev": 8.5
-    },
-    {
-     "key": "https://aiuniversitybd.com/blog/internet-kake-bole-guide",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 0,
-     "imprPrev": 82,
-     "pos": null,
-     "posPrev": 9.7
+     "impr": 8,
+     "imprPrev": 85,
+     "pos": 9.8,
+     "posPrev": 9.1
     }
    ],
    "topQueries": [
     {
      "key": "ai university bangladesh",
-     "clicks": 7,
+     "clicks": 8,
      "clicksPrev": 0,
-     "impr": 8,
+     "impr": 9,
      "imprPrev": 0,
-     "pos": 1.6,
+     "pos": 1.8,
      "posPrev": null
     },
     {
      "key": "ai university",
      "clicks": 5,
-     "clicksPrev": 2,
+     "clicksPrev": 3,
      "impr": 10,
-     "imprPrev": 7,
-     "pos": 1.6,
-     "posPrev": 4.4
-    },
-    {
-     "key": "৭ম শ্রেণির গণিত বই ২০২৬ pdf",
-     "clicks": 3,
-     "clicksPrev": 0,
-     "impr": 74,
-     "imprPrev": 0,
-     "pos": 8.9,
-     "posPrev": null
+     "imprPrev": 6,
+     "pos": 1,
+     "posPrev": 4.2
     },
     {
      "key": "class 7 math book",
-     "clicks": 2,
+     "clicks": 3,
      "clicksPrev": 0,
-     "impr": 48,
+     "impr": 55,
      "imprPrev": 2,
-     "pos": 9.4,
+     "pos": 9.1,
      "posPrev": 64
     },
     {
      "key": "এক্সেল এর শুরু থেকে শেষ",
-     "clicks": 2,
+     "clicks": 3,
      "clicksPrev": 2,
-     "impr": 45,
-     "imprPrev": 46,
-     "pos": 5.2,
+     "impr": 52,
+     "imprPrev": 40,
+     "pos": 4.4,
+     "posPrev": 7.9
+    },
+    {
+     "key": "৭ম শ্রেণির গণিত বই ২০২৬ pdf",
+     "clicks": 2,
+     "clicksPrev": 1,
+     "impr": 79,
+     "imprPrev": 7,
+     "pos": 9.3,
      "posPrev": 7.4
     },
     {
      "key": "class 10 math guide",
      "clicks": 2,
      "clicksPrev": 0,
-     "impr": 7,
+     "impr": 11,
      "imprPrev": 1,
-     "pos": 6.1,
+     "pos": 7.5,
      "posPrev": 2
     },
     {
      "key": "class 7 math book pdf 2026",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 48,
+     "impr": 58,
      "imprPrev": 0,
-     "pos": 7.9,
+     "pos": 7.8,
      "posPrev": null
     },
     {
@@ -3059,9 +3068,9 @@
      "key": "ssc কৃষি শিক্ষা গাইড pdf 2027",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 8,
+     "impr": 9,
      "imprPrev": 0,
-     "pos": 2.2,
+     "pos": 2.4,
      "posPrev": null
     },
     {
@@ -3077,9 +3086,9 @@
      "key": "এক্সেল এর কাজ ও শেখার নিয়ম",
      "clicks": 1,
      "clicksPrev": 1,
-     "impr": 6,
+     "impr": 8,
      "imprPrev": 1,
-     "pos": 8.5,
+     "pos": 9,
      "posPrev": 12
     },
     {
@@ -3095,19 +3104,19 @@
      "key": "travel agency mane ki",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 3,
+     "impr": 4,
      "imprPrev": 0,
-     "pos": 2.7,
+     "pos": 2.2,
      "posPrev": null
     },
     {
-     "key": "ব্ল্যাক আউটের পূর্ণিমায় কবিতা",
+     "key": "ssc chemistry guide pdf",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 3,
-     "imprPrev": 0,
-     "pos": 7.3,
-     "posPrev": null
+     "impr": 4,
+     "imprPrev": 2,
+     "pos": 14.5,
+     "posPrev": 5
     },
     {
      "key": "হিসাববিজ্ঞান গাইড",
@@ -3122,45 +3131,45 @@
    "risingQueries": [
     {
      "key": "৭ম শ্রেণির গণিত বই ২০২৬ pdf",
-     "clicks": 3,
-     "clicksPrev": 0,
-     "impr": 74,
-     "imprPrev": 0,
-     "pos": 8.9,
-     "posPrev": null
+     "clicks": 2,
+     "clicksPrev": 1,
+     "impr": 79,
+     "imprPrev": 7,
+     "pos": 9.3,
+     "posPrev": 7.4
     },
     {
      "key": "class 7 math book pdf 2026",
      "clicks": 1,
      "clicksPrev": 0,
-     "impr": 48,
+     "impr": 58,
      "imprPrev": 0,
-     "pos": 7.9,
+     "pos": 7.8,
      "posPrev": null
     },
     {
      "key": "class 7 math book",
-     "clicks": 2,
+     "clicks": 3,
      "clicksPrev": 0,
-     "impr": 48,
+     "impr": 55,
      "imprPrev": 2,
-     "pos": 9.4,
+     "pos": 9.1,
      "posPrev": 64
     },
     {
      "key": "general math class 9-10 pdf",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 28,
+     "impr": 53,
      "imprPrev": 0,
-     "pos": 8.9,
+     "pos": 8.8,
      "posPrev": null
     },
     {
      "key": "হার্ডওয়্যার ও সফটওয়্যার এর মধ্যে পার্থক্য",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 27,
+     "impr": 36,
      "imprPrev": 0,
      "pos": 9.9,
      "posPrev": null
@@ -3169,46 +3178,46 @@
      "key": "aiu",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 26,
+     "impr": 34,
      "imprPrev": 0,
-     "pos": 7.6,
+     "pos": 7.9,
+     "posPrev": null
+    },
+    {
+     "key": "কম্পিউটারের প্রধান অংশ কয়টি ও কি কি",
+     "clicks": 0,
+     "clicksPrev": 0,
+     "impr": 32,
+     "imprPrev": 0,
+     "pos": 10.4,
      "posPrev": null
     },
     {
      "key": "কম্পিউটার এর বিভিন্ন অংশের নাম ও কাজ",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 26,
+     "impr": 34,
      "imprPrev": 2,
-     "pos": 9.4,
+     "pos": 9.6,
      "posPrev": 34.5
     },
     {
-     "key": "কম্পিউটারের প্রধান অংশ কয়টি ও কি কি",
+     "key": "সাহিত্যে খেলা সৃজনশীল প্রশ্ন ও উত্তর",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 23,
+     "impr": 27,
      "imprPrev": 0,
-     "pos": 10.4,
+     "pos": 9.9,
      "posPrev": null
     },
     {
      "key": "কম্পিউটারের কয়টি অংশ ও কি কি",
      "clicks": 0,
      "clicksPrev": 0,
-     "impr": 22,
+     "impr": 28,
      "imprPrev": 2,
-     "pos": 10.4,
+     "pos": 10.3,
      "posPrev": 29.5
-    },
-    {
-     "key": "সাহিত্যে খেলা সৃজনশীল প্রশ্ন ও উত্তর",
-     "clicks": 0,
-     "clicksPrev": 0,
-     "impr": 16,
-     "imprPrev": 0,
-     "pos": 9.8,
-     "posPrev": null
     }
    ]
   }
