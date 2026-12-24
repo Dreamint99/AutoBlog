@@ -86,19 +86,13 @@
    "pos": 9.0
   },
   {
-   "q": "openrouter pricing vs direct providers",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
    "q": "cheapest llm for news summarization 2026 pricing",
    "impr": 4,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "cost of llm invoice parsing per document 2026",
+   "q": "openrouter pricing vs direct providers",
    "impr": 4,
    "clicks": 0,
    "pos": 5.0
@@ -108,6 +102,18 @@
    "impr": 4,
    "clicks": 0,
    "pos": 6.0
+  },
+  {
+   "q": "openrouter aur xai ke direct api me cost ka kitna bada antar hota hai",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "cost of llm invoice parsing per document 2026",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "openrouter vs direct api pricing markup 2026",
@@ -122,16 +128,10 @@
    "pos": 5.0
   },
   {
-   "q": "openrouter aur xai ke direct api me cost ka kitna bada antar hota hai",
+   "q": "best cost-effective llm for audit rag pipeline",
    "impr": 4,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "how does openrouter billing work compared to direct apis",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 1.0
+   "pos": 6.0
   },
   {
    "q": "cheapest ai apis for function calling and data summarization",
@@ -140,16 +140,22 @@
    "pos": 2.0
   },
   {
+   "q": "how does openrouter billing work compared to direct apis",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
    "q": "openrouter pricing vs direct api cost comparison 2026",
    "impr": 4,
    "clicks": 0,
    "pos": 1.0
   },
   {
-   "q": "best cost-effective llm for audit rag pipeline",
+   "q": "openrouter pricing margin vs direct api provider rates",
    "impr": 4,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 1.0
   },
   {
    "q": "cheapest model for full video analysis",
@@ -164,10 +170,16 @@
    "pos": 1.0
   },
   {
-   "q": "openrouter pricing margin vs direct api provider rates",
+   "q": "llm ocr ingestion cost per document approximate",
    "impr": 4,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 5.0
+  },
+  {
+   "q": "how much does it cost to clone midjourney or dall-e",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "ai video generation pricing 2026 per second 4k upscaling",
@@ -182,37 +194,7 @@
    "pos": 3.0
   },
   {
-   "q": "llm ocr ingestion cost per document approximate",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "how much does it cost to clone midjourney or dall-e",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "open source llm rag stack cost estimate 2025 2026",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "typical input output tokens per query rag chatbot banking procedures",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "rag system latency budget breakdown embedding retrieval generation 2026",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "rag retrieval api pricing usage based monthly subscription",
    "impr": 4,
    "clicks": 0,
    "pos": 1.0
@@ -222,6 +204,24 @@
    "impr": 4,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "typical input output tokens per query rag chatbot banking procedures",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "open source llm rag stack cost estimate 2025 2026",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "rag retrieval api pricing usage based monthly subscription",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 1.0
   },
   {
    "q": "api precios stable diffusion flux.2 midjourney api dall-e 3 costo por imagen 2026",
@@ -260,18 +260,6 @@
    "pos": 1.0
   },
   {
-   "q": "cheapest live voice transcription apis for interviews",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "llm token cost ocr pipeline automation 2026",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "ocr api cost per token 2026",
    "impr": 3,
    "clicks": 0,
@@ -284,13 +272,25 @@
    "pos": 6.0
   },
   {
-   "q": "neuralspace ai video generation pricing 2026",
+   "q": "cheapest live voice transcription apis for interviews",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "llm token cost ocr pipeline automation 2026",
    "impr": 3,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "llm api subscription vs self-hosted cost comparison 2026",
+   "q": "cost comparison llm api vs self-hosted model moderation",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "selfhosted is cheaper ?? really the cost of  gpus/server is cheaper ??",
    "impr": 3,
    "clicks": 0,
    "pos": 6.0
@@ -302,13 +302,13 @@
    "pos": 7.0
   },
   {
-   "q": "cost comparison llm api vs self-hosted model moderation",
+   "q": "neuralspace ai video generation pricing 2026",
    "impr": 3,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 4.0
   },
   {
-   "q": "selfhosted is cheaper ?? really the cost of  gpus/server is cheaper ??",
+   "q": "llm api subscription vs self-hosted cost comparison 2026",
    "impr": 3,
    "clicks": 0,
    "pos": 6.0
@@ -374,28 +374,28 @@
    "pos": 6.0
   },
   {
-   "q": "lit-opencode custos",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
    "q": "agent37 pricing",
    "impr": 3,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "opencode unlimited",
+   "q": "lit-opencode custos",
    "impr": 3,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 8.0
   },
   {
    "q": "should i download muse",
    "impr": 3,
    "clicks": 0,
    "pos": 9.0
+  },
+  {
+   "q": "opencode unlimited",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "copy of copy of rag budget 2026 versus current november 2026",
@@ -410,16 +410,16 @@
    "pos": 4.0
   },
   {
-   "q": "new ai model released",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
    "q": "copy of copy of rag budget 2026 versus current actual expense",
    "impr": 3,
    "clicks": 0,
    "pos": 3.0
+  },
+  {
+   "q": "new ai model released",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "copy of copy of rag budget 2026 versus  actual  rag current 2026",
@@ -446,13 +446,13 @@
    "pos": 1.0
   },
   {
-   "q": "cheapest llm for whatsapp chatbot 2026",
+   "q": "llm custom instructions token cost",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "llm custom instructions token cost",
+   "q": "cheapest llm for whatsapp chatbot 2026",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
@@ -462,6 +462,12 @@
    "impr": 2,
    "clicks": 0,
    "pos": 4.0
+  },
+  {
+   "q": "ai image generation api cost comparison midjourney dalle stable diffusion 2025 2026 pricing",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "the price for a 30-second ai-generated video depends on the complexity, quality, and what's included (script, voiceover, revisions, etc.). here are typical market rates in malaysia:",
@@ -476,22 +482,10 @@
    "pos": 1.0
   },
   {
-   "q": "ai image generation api cost comparison midjourney dalle stable diffusion 2025 2026 pricing",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
    "q": "i q earlier i was classifying using llm in my node but now i want   to reduce the token usages so i want it to classidfy question and verify if its a foloowup .",
    "impr": 2,
    "clicks": 0,
    "pos": 4.0
-  },
-  {
-   "q": "www,googe.comcheapest llm to summarise thousands of supabase lines",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "cheapest voice ai tts api pricing elevenlabs playht cartesia deepgram google cloud amazon polly azure 2026",
@@ -500,13 +494,19 @@
    "pos": 6.0
   },
   {
-   "q": "low-cost hosted mid-tier llm for rag",
+   "q": "www,googe.comcheapest llm to summarise thousands of supabase lines",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "ai video generation pricing 2026 subtitles editing freelance",
+   "q": "cheapest llm ocr",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "low-cost hosted mid-tier llm for rag",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
@@ -518,7 +518,13 @@
    "pos": 7.0
   },
   {
-   "q": "cheapest llm ocr",
+   "q": "ai video generation pricing 2026 subtitles editing freelance",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "does openrouter save you money",
    "impr": 2,
    "clicks": 0,
    "pos": 3.0
@@ -530,22 +536,10 @@
    "pos": 7.0
   },
   {
-   "q": "does openrouter save you money",
+   "q": "purchase tokens for llm-based apis",
    "impr": 2,
    "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "cheapest vision language model api pricing per image 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "cheap llm api generate title from text summarize",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
+   "pos": 10.0
   },
   {
    "q": "cheapest llm api for email classification 2026",
@@ -554,10 +548,16 @@
    "pos": 3.0
   },
   {
-   "q": "purchase tokens for llm-based apis",
+   "q": "cheap llm api generate title from text summarize",
    "impr": 2,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 4.0
+  },
+  {
+   "q": "cheapest vision language model api pricing per image 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "best llm for pdf parsing cheapest",
@@ -566,10 +566,10 @@
    "pos": 2.0
   },
   {
-   "q": "stable diffusion midjourney image generation cost per image api",
+   "q": "rag total cost of ownership hidden costs vector database maintenance optimization token api cost",
    "impr": 2,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 6.0
   },
   {
    "q": "cost per page pdf table extraction llm production accounting validation retry 2026",
@@ -578,22 +578,82 @@
    "pos": 4.0
   },
   {
-   "q": "rag total cost of ownership hidden costs vector database maintenance optimization token api cost",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
    "q": "ai video summarization api pricing 2026",
    "impr": 2,
    "clicks": 0,
    "pos": 3.0
   },
   {
+   "q": "stable diffusion midjourney image generation cost per image api",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
    "q": "rag total cost ownership hidden costs vector database maintenance token usage",
    "impr": 2,
    "clicks": 0,
    "pos": 3.0
+  },
+  {
+   "q": "rag system cost breakdown vector database embedding",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "ai anime video generation cost per minute",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "cheapest ai api for pdf read gemini 1.5 flash",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "prompt engineering vs fine tuning cost compute data comparison",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "price of 1 min ai video in india",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "cheapest language model api low latency chatbot 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "rag document qa api cost per query",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "whats the average price for a 1 minute ai cineamtic video ad",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "cheapest llm api with tool use function calling 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "llm tokens cost for consuming aem apis",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "ai image generation api price per image 2026 midjourney dalle leonardo",
@@ -608,81 +668,9 @@
    "pos": 5.0
   },
   {
-   "q": "whats the average price for a 1 minute ai cineamtic video ad",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "rag document qa api cost per query",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "cheapest ai api for pdf read gemini 1.5 flash",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "llm tokens cost for consuming aem apis",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "cheapest llm api with tool use function calling 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "ai anime video generation cost per minute",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "price of 1 min ai video in india",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "prompt engineering vs fine tuning cost compute data comparison",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "rag system cost breakdown vector database embedding",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "cheapest language model api low latency chatbot 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "llm api cost for form scan or pdf document data extraction",
    "impr": 2,
    "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "stability ai dall-e 3 midjourney api pricing per image 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "openrouter pricing vs direct api cost",
-   "impr": 2,
-   "clicks": 0,
    "pos": 2.0
   },
   {
@@ -690,48 +678,6 @@
    "impr": 2,
    "clicks": 0,
    "pos": 4.0
-  },
-  {
-   "q": "redmi 9t to buy",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "openai vector database embedding cost rag infrastructure costs 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "low cost llm hosting vllm tgi budget options",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "if i want to generate 1 1080p video of duration 1 min everyday. what would be my costs with comfy ui cloud vs serverless runpod.",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "commission 1 minuteai video",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "what is the cost of an expert doing me an ai video for one minute",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "rag cost breakdown embedding reranking llm 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
   },
   {
    "q": "aws cost small llm rag hosting 2026 pricing",
@@ -752,10 +698,70 @@
    "pos": 2.0
   },
   {
+   "q": "commission 1 minuteai video",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "redmi 9t to buy",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "openai vector database embedding cost rag infrastructure costs 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": "cheapest model that supports image llm",
    "impr": 2,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "if i want to generate 1 1080p video of duration 1 min everyday. what would be my costs with comfy ui cloud vs serverless runpod.",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "stability ai dall-e 3 midjourney api pricing per image 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "low cost llm hosting vllm tgi budget options",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "what is the cost of an expert doing me an ai video for one minute",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "openrouter pricing vs direct api cost",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "rag cost breakdown embedding reranking llm 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "openrouter vs direct llm provider cost comparison 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
   },
   {
    "q": "stable diffusion api pricing vs dall-e vs midjourney cost",
@@ -764,10 +770,10 @@
    "pos": 3.0
   },
   {
-   "q": "openrouter vs direct llm provider cost comparison 2026",
+   "q": "what is the pricing for midjourney ai and dalle 3",
    "impr": 2,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 10.0
   },
   {
    "q": "low cost invoice text extraction: comparative evaluation of ai models/ products along with resource efficient ensemble approach",
@@ -782,7 +788,7 @@
    "pos": 4.0
   },
   {
-   "q": "what is the pricing for midjourney ai and dalle 3",
+   "q": "openrouter api key is cheaper?",
    "impr": 2,
    "clicks": 0,
    "pos": 10.0
@@ -800,16 +806,10 @@
    "pos": 6.0
   },
   {
-   "q": "openrouter api key is cheaper?",
+   "q": "best vision llm api for ocr handwriting 2026 per-token pricing benchmark claude gpt gemini qwen-vl",
    "impr": 2,
    "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "claude hacks nsa",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "otter ai minutes will reset?",
@@ -818,10 +818,10 @@
    "pos": 8.0
   },
   {
-   "q": "best vision llm api for ocr handwriting 2026 per-token pricing benchmark claude gpt gemini qwen-vl",
+   "q": "claude hacks nsa",
    "impr": 2,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 6.0
   },
   {
    "q": "best model for invoices read",
@@ -836,22 +836,16 @@
    "pos": 7.0
   },
   {
-   "q": "gpu d270 price",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
    "q": "intel d270 kosten",
    "impr": 2,
    "clicks": 1,
    "pos": 4.5
   },
   {
-   "q": "github copilot vs opencode pricing",
+   "q": "gpu d270 price",
    "impr": 2,
-   "clicks": 1,
-   "pos": 6.0
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "intel arc d270 price",
@@ -860,28 +854,16 @@
    "pos": 2.0
   },
   {
-   "q": "opencode pricing how does it work",
+   "q": "github copilot vs opencode pricing",
    "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
+   "clicks": 1,
+   "pos": 6.0
   },
   {
-   "q": "agent37 sandbox",
+   "q": "is opencode free unlimited",
    "impr": 2,
    "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "rag cost breakdown llm inference percentage vector search reranking",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "opencode pay teirs",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
+   "pos": 6.0
   },
   {
    "q": "text to speech api pricing 2026",
@@ -890,7 +872,7 @@
    "pos": 7.0
   },
   {
-   "q": "is opencode free unlimited",
+   "q": "opencode premium",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
@@ -902,10 +884,10 @@
    "pos": 6.0
   },
   {
-   "q": "cheapest ai video generation api 2026 price comparison per second",
+   "q": "is rag still costly",
    "impr": 2,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 2.0
   },
   {
    "q": "cheapest vision llm api 2026 image ocr table document openrouter gemini flash gpt-4o-mini pricing",
@@ -914,28 +896,46 @@
    "pos": 7.0
   },
   {
+   "q": "opencode pay teirs",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "opencode pricing how does it work",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "cheapest ai video generation api 2026 price comparison per second",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "rag cost breakdown llm inference percentage vector search reranking",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
    "q": "opencode price",
    "impr": 2,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "is rag still costly",
+   "q": "agent37 sandbox",
    "impr": 2,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 8.0
   },
   {
    "q": "as rag light tank cost per",
    "impr": 2,
    "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "opencode premium",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "intel d270 msrp",
@@ -950,46 +950,10 @@
    "pos": 2.0
   },
   {
-   "q": "opencode pricing messages limits",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "https://opencode.ai price",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "should i download muse ai",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "opencode pricing opencode.uk com",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "opencode tiers",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
    "q": "intel d270 tflops",
    "impr": 2,
    "clicks": 0,
    "pos": 3.0
-  },
-  {
-   "q": "inaccess api key cost",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 1.0
   },
   {
    "q": "pricing opencode",
@@ -998,10 +962,10 @@
    "pos": 4.0
   },
   {
-   "q": "ai video api pricing failed",
+   "q": "opencode tiers",
    "impr": 2,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 9.0
   },
   {
    "q": "bing zero cost of",
@@ -1010,10 +974,52 @@
    "pos": 8.0
   },
   {
+   "q": "inaccess api key cost",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "https://opencode.ai price",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "opencode pricing opencode.uk com",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "opencode pricing messages limits",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "ai video api pricing failed",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "should i download muse ai",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
    "q": "intel ex39p d270 price",
    "impr": 2,
    "clicks": 1,
    "pos": 4.0
+  },
+  {
+   "q": "ai video api batch discount",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "how to create 4k ai video cost",
@@ -1046,16 +1052,10 @@
    "pos": 2.0
   },
   {
-   "q": "ai video api batch discount",
+   "q": "text summarization api pricing per token",
    "impr": 2,
    "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "copy of copy of rag budget 2026 versus  actual 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 10.0
+   "pos": 3.0
   },
   {
    "q": "cost per 1000 pages pdf extraction gemini flash claude haiku gpt mini 2025 2026",
@@ -1064,28 +1064,10 @@
    "pos": 4.0
   },
   {
-   "q": "text summarization api pricing per token",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
    "q": "cheap ocr llm",
    "impr": 2,
    "clicks": 0,
    "pos": 8.0
-  },
-  {
-   "q": "llm api image audio token pricing multimodal",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "what does it cost to use an ner api at scale",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
   },
   {
    "q": "baidu ernie new ai model",
@@ -1094,16 +1076,34 @@
    "pos": 3.0
   },
   {
-   "q": "canva free image generator limit",
+   "q": "what does it cost to use an ner api at scale",
    "impr": 2,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 4.0
+  },
+  {
+   "q": "llm api image audio token pricing multimodal",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "copy of copy of rag budget 2026 versus  actual 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "machine learning model release",
    "impr": 2,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "canva free image generator limit",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "\"inferbase.ai/pricing\" \"50 requests\" \"1,024\" \"5,000\" free plan",
@@ -1118,16 +1118,16 @@
    "pos": 4.0
   },
   {
-   "q": "how much does the muse app cost",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
    "q": "infkey.com new models december 2026",
    "impr": 2,
    "clicks": 0,
    "pos": 2.0
+  },
+  {
+   "q": "how much does the muse app cost",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "kling ai vs veo cost",
@@ -1142,12 +1142,6 @@
    "pos": 7.0
   },
   {
-   "q": "cheapest intent",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "what is the apt per minute video pricing of a fully ai generated animation movie?",
    "impr": 1,
    "clicks": 0,
@@ -1160,28 +1154,16 @@
    "pos": 6.0
   },
   {
-   "q": "openrouter markup vs direct api pricing comparison",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "ai api pricing quality chatbot latest",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "fal.ai replicate image generation pricing latency",
+   "q": "cheapest intent",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "ai image generation api pricing 2025 2026 dall-e midjourney stable diffusion api cost per image comparison",
+   "q": "openrouter markup vs direct api pricing comparison",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 1.0
   },
   {
    "q": "understanding llm cost per token: a 2026 practical guide",
@@ -1190,22 +1172,16 @@
    "pos": 10.0
   },
   {
-   "q": "cheapest ai api for content moderation and text classification",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "cheapest llm for image generation or modification of web images",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
    "q": "how to control token usage without losing quality",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
+  },
+  {
+   "q": "ai image generation api pricing 2025 2026 dall-e midjourney stable diffusion api cost per image comparison",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "ai image generation api pricing dall-e 3 stable diffusion midjourney 2026",
@@ -1214,16 +1190,28 @@
    "pos": 3.0
   },
   {
-   "q": "openrouter is lsower than direct api",
+   "q": "cheapest ai api for content moderation and text classification",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 7.0
   },
   {
-   "q": "openrouter cheap api models cheaper than direct provider reason markup reseller",
+   "q": "ai api pricing quality chatbot latest",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 6.0
+  },
+  {
+   "q": "cheapest llm for image generation or modification of web images",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "fal.ai replicate image generation pricing latency",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "c;auder.ai price of video minute",
@@ -1232,16 +1220,16 @@
    "pos": 3.0
   },
   {
-   "q": "openrouter markup fee percentage vs direct provider pricing 2026",
+   "q": "replicate fal.ai sound effects generation model pricing per second 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "rag monthly cost 20 pdfs 50 pages",
+   "q": "openrouter markup fee percentage vs direct provider pricing 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 8.0
   },
   {
    "q": "open router vs direct api reddit",
@@ -1256,16 +1244,16 @@
    "pos": 4.0
   },
   {
-   "q": "replicate fal.ai sound effects generation model pricing per second 2026",
+   "q": "openrouter cheap api models cheaper than direct provider reason markup reseller",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 3.0
   },
   {
-   "q": "video ai pay per minute",
+   "q": "openrouter is lsower than direct api",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 5.0
   },
   {
    "q": "reduce llm loop iterations without losing quality",
@@ -1274,7 +1262,19 @@
    "pos": 7.0
   },
   {
-   "q": "openrouter pricing markups 2026 llm api cheaper than direct",
+   "q": "rag monthly cost 20 pdfs 50 pages",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "video ai pay per minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "cheap ai video 1 minute episode 60 minutes month credits 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
@@ -1286,22 +1286,10 @@
    "pos": 2.0
   },
   {
-   "q": "llm extraction pricing per page",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "cheap ai video 1 minute episode 60 minutes month credits 2026",
+   "q": "openrouter pricing markups 2026 llm api cheaper than direct",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
-  },
-  {
-   "q": "pika labs kling ai video generation pricing per minute cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
   },
   {
    "q": "llm document extraction cost per page benchmark",
@@ -1310,58 +1298,28 @@
    "pos": 5.0
   },
   {
+   "q": "pika labs kling ai video generation pricing per minute cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "llm extraction pricing per page",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
    "q": "cheapest llm for video analysis",
    "impr": 1,
    "clicks": 1,
    "pos": 2.0
   },
   {
-   "q": "realistically how much does it cost to make a 30 minute ai animation in 1080p reddit",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "pricing for 60-second commercial video created with ai technology in 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "ai video generation cost per minute gpu compute synthetic data training robotics 2025",
+   "q": "sora 2 veo 3 api pricing per second video generation cost 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
-  },
-  {
-   "q": "cost per second video generation platforms pricing comparison",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "openrouter vs direct api pricing comparison 2026 markup fee",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "cheap saas summarization api: chunk long text before estimating cost alternative tool saas pricing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "pika api pricing 2026 video generation cost per second",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "llm api cost real product case study tokens per month startup agent 2025 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
   },
   {
    "q": "how llm token pricing works",
@@ -1376,40 +1334,58 @@
    "pos": 6.0
   },
   {
+   "q": "cost per second video generation platforms pricing comparison",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "ai video generation cost per minute gpu compute synthetic data training robotics 2025",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "cheap saas summarization api: chunk long text before estimating cost alternative tool saas pricing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "openrouter vs direct api pricing comparison 2026 markup fee",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "pika api pricing 2026 video generation cost per second",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "llm api cost real product case study tokens per month startup agent 2025 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
    "q": "pavi.video cost",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
   },
   {
-   "q": "sora 2 veo 3 api pricing per second video generation cost 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "openrouter vs direct provider pricing difference 2026 how much cheaper",
+   "q": "pricing for 60-second commercial video created with ai technology in 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "replicate fal pricing per second gpu software competitor",
+   "q": "realistically how much does it cost to make a 30 minute ai animation in 1080p reddit",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "openrouter slow latency compared to direct api why",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "which models are quickest for function calling api calls which are logical latency wise as well",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
+   "pos": 6.0
   },
   {
    "q": "gemini 1.5 flash gpt-4o-mini",
@@ -1418,7 +1394,25 @@
    "pos": 6.0
   },
   {
-   "q": "do i have to pay for tokens on llm",
+   "q": "cheapes llm api for agentic tasks",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "openrouter slow latency compared to direct api why",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "replicate fal pricing per second gpu software competitor",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "cheapest ai video generation model 2026 pricing per second credits",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
@@ -1430,16 +1424,22 @@
    "pos": 4.0
   },
   {
-   "q": "cheapest ai video generation model 2026 pricing per second credits",
+   "q": "which models are quickest for function calling api calls which are logical latency wise as well",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "do i have to pay for tokens on llm",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "cheapes llm api for agentic tasks",
+   "q": "openrouter vs direct provider pricing difference 2026 how much cheaper",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 4.0
   },
   {
    "q": "how much a 1 minute ai video cost",
@@ -1448,19 +1448,7 @@
    "pos": 1.0
   },
   {
-   "q": "openrouter pricing vs direct api savings",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
    "q": "openrouter pricing vs direct",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "ai video generation api price drop 2026 per second cost",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
@@ -1484,7 +1472,19 @@
    "pos": 9.0
   },
   {
-   "q": "average cost per message sent to llm",
+   "q": "will gemini be better than sonnet for extraction and validation of invoices task",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "cheapest way to generate good image llm",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "tokenkosten van llm's, leg uit",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
@@ -1502,28 +1502,16 @@
    "pos": 7.0
   },
   {
+   "q": "openrouter pricing vs direct api savings",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": ", practical guide on how to purchase tokens for llm-based apis in 2026, based on how most major providers (openai, anthropic, google, mistral, etc.) operate.#n##n#1. understand what “tokens” mean#n#tokens are chunks of text (words, subwords, or characters) that the model processes.",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
-  },
-  {
-   "q": "tokenkosten van llm's, leg uit",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "cheapest way to generate good image llm",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "will gemini be better than sonnet for extraction and validation of invoices task",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
   },
   {
    "q": "fastest cheapest llm api function calling low latency 2026",
@@ -1532,19 +1520,85 @@
    "pos": 3.0
   },
   {
-   "q": "batch pricing 50% off",
+   "q": "ai video generation api price drop 2026 per second cost",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 8.0
   },
   {
-   "q": "prompt caching system prompt api cost savings anthropic openai",
+   "q": "average cost per message sent to llm",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "ai video generation 30 minute film cost pricing 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "llm api pricing agentic workflows cheapest tool calling 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "cheapest multimodal llm api vision ocr benchmark 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "human+llm vs human+rag coordination cost and throughput analysis 2026",
+   "q": "cheapest decent multimodal models",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "how much credit does it take to generate 1 minute video in ai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "which action reduces avoidable token use while preserving quality? provide only relevant context and request a clear output format always request the longest possible answer paste every related document into each prompt use vague instructions to let the model decide",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "omniroute vs direct api cost comparison",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "fal.ai replicate inference speed comparison diffusion models latency benchmark throughput",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "prompt engineering vs fine-tuning small app llm cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "how much to quote for an ai trailer of one minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "ai image generation api cheapest pricing comparison fal.ai replicate together flux 2025",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "has anyone calculated the real cost of ai animation per minute",
    "impr": 1,
    "clicks": 0,
    "pos": 3.0
@@ -1556,16 +1610,22 @@
    "pos": 5.0
   },
   {
-   "q": "minirag resource consumption vs vector database llm inference cost comparison",
+   "q": "human+llm vs human+rag coordination cost and throughput analysis 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 3.0
   },
   {
-   "q": "how much credit does it take to generate 1 minute video in ai",
+   "q": "how much does it cost to do a 3 minute video on super cool",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 9.0
+  },
+  {
+   "q": "llm api file upload context tokens pricing entire file vs messages",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "why ai girlfriend video production cost per minute breakdown",
@@ -1586,124 +1646,10 @@
    "pos": 1.0
   },
   {
-   "q": "openrouter vs direct api agent coding cheap",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "gpt-4o mini vs gemini 1.5 flash vision api pricing benchmark",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "llm inference cost monitoring dashboard tool 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "ai image generation api cheapest pricing comparison fal.ai replicate together flux 2025",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "cheapest multimodal llm api vision ocr benchmark 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "cheapest decent multimodal models",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "llm api file upload context tokens pricing entire file vs messages",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "rag vector search cost per query analysis vs llm inference cost enterprise",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "video file analysis ai cost per minute",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "prompt caching 90% savings reddit real numbers",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "prompt engineering vs fine-tuning small app llm cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "which action reduces avoidable token use while preserving quality? provide only relevant context and request a clear output format always request the longest possible answer paste every related document into each prompt use vague instructions to let the model decide",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "how much does it cost to do a 3 minute video on super cool",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "llm charges on generation of tokens or rethrning tokens if we set limit of tokens will still charge same ?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "how much to quote for an ai trailer of one minute",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "fal.ai replicate inference speed comparison diffusion models latency benchmark throughput",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "omniroute vs direct api cost comparison",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "has anyone calculated the real cost of ai animation per minute",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
    "q": "cost generate 1 minute ai video credits price 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
-  },
-  {
-   "q": "ai video generation 30 minute film cost pricing 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "how much a fully ai generated video up to 1 min cost in average",
@@ -1712,28 +1658,76 @@
    "pos": 5.0
   },
   {
-   "q": "llm api pricing agentic workflows cheapest tool calling 2026",
+   "q": "openrouter vs direct api agent coding cheap",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 5.0
   },
   {
-   "q": "smallest ai single clip howmuch cost",
+   "q": "batch pricing 50% off",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "helicone langfuse openllmetry llm cost tracking per session self-hosted pricing",
+   "q": "rag vector search cost per query analysis vs llm inference cost enterprise",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "prompt caching 90% savings reddit real numbers",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "video file analysis ai cost per minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "llm inference cost monitoring dashboard tool 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "prompt caching system prompt api cost savings anthropic openai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "llm charges on generation of tokens or rethrning tokens if we set limit of tokens will still charge same ?",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "ai video generation pricing runway ml per minute output breakdown",
+   "q": "gpt-4o mini vs gemini 1.5 flash vision api pricing benchmark",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 4.0
+  },
+  {
+   "q": "minirag resource consumption vs vector database llm inference cost comparison",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "cost comparison openrouter vs direct ai apis 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "enterprise rag chatbot tokens per query benchmark average cost 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "雲端資料庫 查詢 api 費用 vector database embedding cost",
@@ -1742,16 +1736,10 @@
    "pos": 1.0
   },
   {
-   "q": "go development cost comparison of hundred million token rag solution vs competitor cloud providers",
+   "q": "how to shorten llm reasoning tokens without losing output quality",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "ai video generation cost per minute benchmark",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
+   "pos": 6.0
   },
   {
    "q": "free embedding api 2026 openai cohere jina nomic limits",
@@ -1772,28 +1760,40 @@
    "pos": 1.0
   },
   {
-   "q": "how to shorten llm reasoning tokens without losing output quality",
+   "q": "ai video generation pricing runway ml per minute output breakdown",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "cost comparison openrouter vs direct ai apis 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "enterprise rag chatbot tokens per query benchmark average cost 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 8.0
   },
   {
    "q": "cost of ai video per minute",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "smallest ai single clip howmuch cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "helicone langfuse openllmetry llm cost tracking per session self-hosted pricing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "go development cost comparison of hundred million token rag solution vs competitor cloud providers",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "ai video generation cost per minute benchmark",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "how much doesnit cost to male a one minute video from ai",
@@ -1808,19 +1808,25 @@
    "pos": 2.0
   },
   {
-   "q": "openrouter fees markup vs direct api pricing 2026",
+   "q": "cheapest tts api for games 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 5.0
   },
   {
-   "q": "credit cost for 1 minute video ai",
+   "q": "cheapest llm api free tier function calling 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 7.0
   },
   {
    "q": "batch api vs standard token pricing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "video production cost per minute ai generated",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
@@ -1838,16 +1844,16 @@
    "pos": 3.0
   },
   {
+   "q": "cost per minute ai generated video 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
    "q": "compare to direct api costs",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
-  },
-  {
-   "q": "qwen thinking model should i use it for invoice extraction?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "current average price of ai generated video per minute",
@@ -1856,22 +1862,10 @@
    "pos": 7.0
   },
   {
-   "q": "cheapest tts api for games 2026",
+   "q": "multimodal api image input token pricing how images counted tokens official documentation",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "rag token cost savings embedding vs llm",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "image captioning vision model cost efficient api 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
+   "pos": 7.0
   },
   {
    "q": "cost for developing content and 3d ai video for 1 minute for a us client",
@@ -1880,16 +1874,28 @@
    "pos": 1.0
   },
   {
-   "q": "multimodal api image input token pricing how images counted tokens official documentation",
+   "q": "image captioning vision model cost efficient api 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 6.0
   },
   {
-   "q": "cheapest llm api free tier function calling 2026",
+   "q": "openrouter fees markup vs direct api pricing 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 4.0
+  },
+  {
+   "q": "qwen thinking model should i use it for invoice extraction?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "credit cost for 1 minute video ai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "site:reddit.com \"vendor lock-in\" or \"api costs\" or \"multiple apis\" llm 2026",
@@ -1898,46 +1904,10 @@
    "pos": 9.0
   },
   {
-   "q": "cost per minute ai generated video 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "video production cost per minute ai generated",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "cheapest vision model api image understanding cost per image benchmark",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "rag process llmdoes open ai cost money",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "gigaam v3 fal.ai replicate цена доллары за час или за запрос",
+   "q": "rag token cost savings embedding vs llm",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
-  },
-  {
-   "q": "enterprise llm spend monitoring open source tools",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "h100 a100 dedicated server monthly cost germany colocation self hosted llm",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
   },
   {
    "q": "openrouter vs api direta custo total 2026",
@@ -1946,10 +1916,10 @@
    "pos": 4.0
   },
   {
-   "q": "text to speech bot discord voice chat which llm api is cheapest",
+   "q": "which is the cheapest voice transciption model",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 3.0
   },
   {
    "q": "retrieval costs in rag",
@@ -1958,10 +1928,64 @@
    "pos": 10.0
   },
   {
-   "q": "openai devday routing model pricing update september 2026",
+   "q": "enterprise llm spend monitoring open source tools",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "openrouter vs direct api pricing comparison markup fee 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "rag workload cost estimate 2 million queries per month 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "cheapest llm api fast low latency function calling home assistant",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "cheapest tts api pricing comparison 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "which action reduces avoidable token use while preserving quality?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "which frontier model is best to analysis pdf invoices and create and validate an excel list of expenses",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
+  },
+  {
+   "q": "cheapest vision api 1000 images per month 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "ai tools generate children's animated video pricing per minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "what is the cost if i use this model but for a short video that is 35 seconds to 1 minute?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
   },
   {
    "q": "cheap bulk embedding api 2026",
@@ -1982,19 +2006,31 @@
    "pos": 2.0
   },
   {
+   "q": "rag process llmdoes open ai cost money",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "openai devday routing model pricing update september 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
    "q": "runway gen-3 api pricing cost per second video",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "which is the cheapest voice transciption model",
+   "q": "h100 a100 dedicated server monthly cost germany colocation self hosted llm",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 4.0
   },
   {
-   "q": "openrouter vs direct api pricing comparison markup fee 2026",
+   "q": "cheapest vision model api image understanding cost per image benchmark",
    "impr": 1,
    "clicks": 0,
    "pos": 3.0
@@ -2004,12 +2040,6 @@
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "gfe voice call pricing per minute cheap 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "self-hosted llm стоимость окупаемость vllm инференс токены в месяц расчёт",
@@ -2024,34 +2054,16 @@
    "pos": 6.0
   },
   {
-   "q": "ai tools generate children's animated video pricing per minute",
+   "q": "gigaam v3 fal.ai replicate цена доллары за час или за запрос",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 5.0
   },
   {
-   "q": "cheapest llm api fast low latency function calling home assistant",
+   "q": "gfe voice call pricing per minute cheap 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "what is the cost if i use this model but for a short video that is 35 seconds to 1 minute?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "rag workload cost estimate 2 million queries per month 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "cheapest vision api 1000 images per month 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
+   "pos": 6.0
   },
   {
    "q": "openai routing api pricing model update october 2026",
@@ -2060,22 +2072,10 @@
    "pos": 10.0
   },
   {
-   "q": "cheapest tts api pricing comparison 2026",
+   "q": "text to speech bot discord voice chat which llm api is cheapest",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "which frontier model is best to analysis pdf invoices and create and validate an excel list of expenses",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "which action reduces avoidable token use while preserving quality?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
+   "pos": 4.0
   },
   {
    "q": "llm and rag which one cost friendly",
@@ -2090,22 +2090,64 @@
    "pos": 10.0
   },
   {
-   "q": "how much does a video generation cost in ai in water",
+   "q": "openrouter is the same price as dricet api access?",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 3.0
   },
   {
-   "q": "cost to transcribe phone call to text retrieval augmented generation langchain",
+   "q": "cheapest text to speech service niairpkiosk irp nia nih",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "qwen-image-layered fal.ai replicate price per run seconds h100",
+   "q": "pdf page token cost vision vs text extraction",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "openai api model routing best practices 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "openai decision model classification routing model 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "ai video generation cost optimization gpu cloud 2026 per second pricing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "whats the average cost in credits of 1 second of ai generated video?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "evaluating and selecting llms to for rag - cost vs accuracy tradeoffs",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "llm reduce unknown tokens 5000-7000 char input multiple conditions intents differentiate owner report external fact safety preservation",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
+  },
+  {
+   "q": "openrouter vs api directe coût 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "prompt engineering vs prompt tuning annual cost of owning a dog uk",
@@ -2114,22 +2156,10 @@
    "pos": 4.0
   },
   {
-   "q": "llm cost monitoring helicone langfuse openmeter pricing",
+   "q": "textmagic alternatives for text-to-speech azure api pricing overview report",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "video generation image api pricing per second 2026 veo sora cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "commercial pricing and terms comparison of stable diffusion, midjourney, and dall-e 3 api services",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
+   "pos": 2.0
   },
   {
    "q": "fal.ai or replicate \"wan 2.2 animate\" pricing per second alternative genjutsu",
@@ -2156,10 +2186,28 @@
    "pos": 6.0
   },
   {
+   "q": "openai routing api pricing model update 2026 decisions api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": "whisper vs multimodal llm transcription cost comparison",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "video generation image api pricing per second 2026 veo sora cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "commercial pricing and terms comparison of stable diffusion, midjourney, and dall-e 3 api services",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "voice profile storage cost vector embedding",
@@ -2168,40 +2216,22 @@
    "pos": 10.0
   },
   {
-   "q": "openrouter is the same price as dricet api access?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "ai video generation cost optimization gpu cloud 2026 per second pricing",
+   "q": "openrouter pricing vs direct openai api cost comparison 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "whats the average cost in credits of 1 second of ai generated video?",
+   "q": "qwen-image-layered fal.ai replicate price per run seconds h100",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 9.0
   },
   {
-   "q": "evaluating and selecting llms to for rag - cost vs accuracy tradeoffs",
+   "q": "how much does a video generation cost in ai in water",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "pdf page token cost vision vs text extraction",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "textmagic alternatives for text-to-speech azure api pricing overview report",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
+   "pos": 7.0
   },
   {
    "q": "rag cost per query python",
@@ -2234,31 +2264,7 @@
    "pos": 4.0
   },
   {
-   "q": "llm reduce unknown tokens 5000-7000 char input multiple conditions intents differentiate owner report external fact safety preservation",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "openrouter pricing vs direct openai api cost comparison 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "openai api model routing best practices 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "openai decision model classification routing model 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "openrouter vs api directe coût 2026",
+   "q": "vllm self-hosting llm gpu cost h100 per hour 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
@@ -2270,22 +2276,16 @@
    "pos": 7.0
   },
   {
-   "q": "cheapest text to speech service niairpkiosk irp nia nih",
+   "q": "cost to transcribe phone call to text retrieval augmented generation langchain",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "openai routing api pricing model update 2026 decisions api",
+   "q": "llm cost monitoring helicone langfuse openmeter pricing",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "vllm self-hosting llm gpu cost h100 per hour 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
+   "pos": 4.0
   },
   {
    "q": "openai routing api decisions api pricing model update october 2026",
@@ -2300,58 +2300,58 @@
    "pos": 9.0
   },
   {
-   "q": "agent token cost per month real bill developer experience",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "batch api  and normal api cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "openai prompt caching pricing batch api cost savings",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "kolik aktualne stojí ai generovani video 1 minut delky. obvykle",
+   "q": "how much does openai api costdify rag fusion",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "does openrouter save money",
+   "q": "vision llm batch extraction scanned pdf structured output cost 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 5.0
   },
   {
-   "q": "ai video generator 2026 launch hidden costs and credits",
+   "q": "llm token cost monitoring tools 2026 litellm langfuse opentelemetry",
    "impr": 1,
    "clicks": 0,
-   "pos": 9.0
+   "pos": 1.0
   },
   {
-   "q": "claude api multimodal image audio pricing 2026",
+   "q": "openrouter fees compared direct provider api pricing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "what is the per min ai video charges",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "openrouter vs direct provider pricing comparison 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "cloudflare dino acquisition price",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "token budget in rag??",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "ai video generation price comparison per second multi-platform",
+   "q": "ai video generation inference cost per second gpu cost breakdown 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "how uch is the rate of 20 seconds ai animations?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 4.0
   },
   {
    "q": "text-to-speech api pricing per 1 million characters neural voices 2026 google cloud azure amazon polly openai",
@@ -2372,70 +2372,16 @@
    "pos": 4.0
   },
   {
-   "q": "openrouter vs direct provider pricing comparison 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "cheapest vision api openai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "how much does openai api costdify rag fusion",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "prompt caching batch api discount openai anthropic gemini 2026 50% 90% savings",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "token budget in rag??",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "vision llm batch extraction scanned pdf structured output cost 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "openrouter fees compared direct provider api pricing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "what is the per min ai video charges",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "openai prompt caching token cost savings api",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "azure openai batch api 50% discount pricing 2026",
+   "q": "does openrouter save money",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "ai generated video cost per second production 2026 tier budget professional enterprise",
+   "q": "ai video generator 2026 launch hidden costs and credits",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 9.0
   },
   {
    "q": "which model is good for extracting information from gujrati language invoices",
@@ -2450,7 +2396,79 @@
    "pos": 3.0
   },
   {
-   "q": "cloudflare dino acquisition price",
+   "q": "cheapest vision api openai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "cheapest model in foundry that is best for summarization",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "how uch is the rate of 20 seconds ai animations?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "ai generated video cost per second production 2026 tier budget professional enterprise",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "azure openai batch api 50% discount pricing 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "prompt caching openai anthropic cost savings documentation",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "openai prompt caching pricing batch api cost savings",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "opencode.ai pricing how much does opencode cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "prompt caching batch api discount openai anthropic gemini 2026 50% 90% savings",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "batch api  and normal api cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "agent token cost per month real bill developer experience",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "kolik aktualne stojí ai generovani video 1 minut delky. obvykle",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "openai prompt caching token cost savings api",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
@@ -2462,46 +2480,22 @@
    "pos": 6.0
   },
   {
-   "q": "ai video generation inference cost per second gpu cost breakdown 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "is ocr cheaper than an llm",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "llm token cost monitoring tools 2026 litellm langfuse opentelemetry",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "opencode.ai pricing how much does opencode cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "cheapest model in foundry that is best for summarization",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "prompt caching openai anthropic cost savings documentation",
+   "q": "claude api multimodal image audio pricing 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "d270 intel cost price",
+   "q": "ai video generation price comparison per second multi-platform",
    "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "[redicted cost for intel accelerator d270",
@@ -2510,22 +2504,40 @@
    "pos": 1.0
   },
   {
-   "q": "intel gpu d270 estimated price analyst 160gb lpddr5x",
+   "q": "d270 intel cost price",
    "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
+   "clicks": 1,
+   "pos": 1.0
   },
   {
-   "q": "intel gpu d-series d270 price",
+   "q": "ai video cost per minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "intel d270 160gb price pricing cost d series gpu",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "5 easiest ai hustles to start in 2026 iman",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "cost to generate 1 min ai vid",
+   "q": "intel d270 vs rtx 6000",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 10.0
+  },
+  {
+   "q": "intel d270 benchmark",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "intel d270 160gb card cost estimate",
@@ -2534,28 +2546,16 @@
    "pos": 1.0
   },
   {
-   "q": "where to buy intel d270 in hk and how much",
+   "q": "intel d270 price estimated cost 160gb 480gb",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 5.0
   },
   {
-   "q": "site.speakai.co pricing voice agents minutes",
+   "q": "runware video generation price per second 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "ai video generation freelance pricing per second 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "intel d270 est price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
+   "pos": 5.0
   },
   {
    "q": "intel gpu d270 160gb specifications price",
@@ -2564,10 +2564,52 @@
    "pos": 3.0
   },
   {
-   "q": "how much runway cost for 1 minutues video",
+   "q": "uk voice api inbound call pricing per minute 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "how much is intel d270 going to cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "cost to generate 1 min ai vid",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "site.speakai.co pricing voice agents minutes",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
+  },
+  {
+   "q": "ai documentary channel cost per minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "openrouter pricing vs direct openai gemini api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "ai lookbook video pricing per minute",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "gemini argon cost raspberry pi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
   },
   {
    "q": "text-to-speech api pricing per million characters 2026",
@@ -2588,16 +2630,10 @@
    "pos": 2.0
   },
   {
-   "q": "intel d270 review",
+   "q": "compute cost experiment benchmark cumulating calls agents",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "intel d270 מחיר",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
+   "pos": 5.0
   },
   {
    "q": "печеночный алтайские травы фитосбор",
@@ -2606,40 +2642,88 @@
    "pos": 5.0
   },
   {
-   "q": "ниблер для прикорма mono rose",
+   "q": "intel d270 review",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 4.0
   },
   {
-   "q": "intel d270 price estimated cost 160gb 480gb",
+   "q": "ai video generation freelance pricing per second 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 3.0
   },
   {
-   "q": "ai video cost per minute",
+   "q": "intel d270 est price",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 4.0
   },
   {
-   "q": "intel d270 vs rtx 6000",
+   "q": "how much runway cost for 1 minutues video",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 6.0
   },
   {
-   "q": "openrouter pricing vs direct openai gemini api",
+   "q": "intel d270 מחיר",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 6.0
+  },
+  {
+   "q": "where to buy intel d270 in hk and how much",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "official data on ai-generated animation production costs per minute for sora runway in 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "intel gpu d270 estimated price analyst 160gb lpddr5x",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "indie hacker monetization 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "intel d270 fp16 算力",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "\"agent37.com\" sandbox agent pricing paid users",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "cheapest tts api 2026 per million characters kokoro deepinfra groq playai free tier",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "openrouter vorteile nachteile gebühren vs direkte api 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "intel gpu d-series d270 price",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "when is the release of intel d270, how much do they cost",
@@ -2672,106 +2756,16 @@
    "pos": 7.0
   },
   {
-   "q": "indie hacker monetization 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "intel d270 fp16 算力",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "\"agent37.com\" sandbox agent pricing paid users",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "ai lookbook video pricing per minute",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "gemini argon cost raspberry pi",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "intel d270 benchmark",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "ai documentary channel cost per minute",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "runware video generation price per second 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
    "q": "intel d270 estimated price",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
   },
   {
-   "q": "how much is intel d270 going to cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "intel d270 160gb price pricing cost d series gpu",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "compute cost experiment benchmark cumulating calls agents",
+   "q": "ниблер для прикорма mono rose",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
-  },
-  {
-   "q": "5 easiest ai hustles to start in 2026 iman",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "cheapest tts api 2026 per million characters kokoro deepinfra groq playai free tier",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "openrouter vorteile nachteile gebühren vs direkte api 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "uk voice api inbound call pricing per minute 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "which is the best performing small language model for data extraction from multi-page invoices, orders, contracts or delivery notices?",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
   },
   {
    "q": "github copilot opencode pricing",
@@ -2780,55 +2774,97 @@
    "pos": 8.0
   },
   {
-   "q": "canva image generator limit",
+   "q": "which is the best performing small language model for data extraction from multi-page invoices, orders, contracts or delivery notices?",
    "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
+   "clicks": 1,
+   "pos": 1.0
   },
   {
-   "q": "canva ai free image generation limits 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "ai video generation cost per second 4k resolution",
+   "q": "d270 bf16 fp16 tflops specifications training support",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "cloud embedding api comparison 2026 price latency chinese",
+   "q": "pdf extract api cost",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "openrouter pricing markup vs direct api",
+   "q": "intel gpu d270 no official price announced 2026 inference accelerator",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "perplexity free search limits daily",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "model routing service pricing 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "site.help.otter.ai monthly minutes reset free basic",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "perplexity free tier how many queries per day official",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "how many limit for image generation in canva plus",
+   "q": "fine-tuning vs prompting api cost break-even crossover number of requests calculation",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "hybrid search keyword embeddings reduce llm api costs search",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "cheapest ai talking head api per second 2026 price comparison avatar video api",
+   "q": "how much is extracting data from a pdf using gemini",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "text embedding cost",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "cost of making a1 minute ai ad including peeople",
+   "q": "opencode \"limit of messages\" \"upgrade\" paid version",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 5.0
   },
   {
-   "q": "text embedding cost",
+   "q": "intel d270 estimated cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "opencode vs openrouter vs direct api comparison",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "opencode descendent cap 24",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
@@ -2852,37 +2888,25 @@
    "pos": 3.0
   },
   {
-   "q": "intel d270 consumer ai accelerator alternatives coming?",
+   "q": "canva image generator limit",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "opencode \"limit of messages\" \"upgrade\" paid version",
+   "q": "canva ai free image generation limits 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 7.0
   },
   {
-   "q": "d270 bf16 fp16 tflops specifications training support",
+   "q": "ai video generation cost per second 4k resolution",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "model routing service pricing 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "cheap tts api",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "foundation models rag computation cost",
+   "q": "cloud embedding api comparison 2026 price latency chinese",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
@@ -2912,52 +2936,22 @@
    "pos": 3.0
   },
   {
-   "q": "intel d270 estimated cost",
+   "q": "openrouter pricing markup vs direct api",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 4.0
   },
   {
-   "q": "opencode vs openrouter vs direct api comparison",
+   "q": "intel d270 consumer ai accelerator alternatives coming?",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 7.0
   },
   {
-   "q": "how much is extracting data from a pdf using gemini",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "opencode descendent cap 24",
+   "q": "cheapest ai talking head api per second 2026 price comparison avatar video api",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
-  },
-  {
-   "q": "site.help.otter.ai monthly minutes reset free basic",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "perplexity free tier how many queries per day official",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "fine-tuning vs prompting api cost break-even crossover number of requests calculation",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "hybrid search keyword embeddings reduce llm api costs search",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
   },
   {
    "q": "intel d270 guesed cost",
@@ -2966,22 +2960,28 @@
    "pos": 1.0
   },
   {
-   "q": "pdf extract api cost",
+   "q": "how many limit for image generation in canva plus",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "cost of making a1 minute ai ad including peeople",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "cheap tts api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "foundation models rag computation cost",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
-  },
-  {
-   "q": "intel gpu d270 no official price announced 2026 inference accelerator",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "perplexity free search limits daily",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "site.canva.com ai presentations generate images free magic media limits",
@@ -2996,64 +2996,64 @@
    "pos": 1.0
   },
   {
-   "q": "microsoft bing ai image generator pricing",
+   "q": "does opencode cost money",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "gemini 4 argon output 2m",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "cost for disney worldretrieval augmented generation vortek rifle",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "openai video creation price for 1 minute clip",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "what is massad , nsa, claude mythos",
+   "q": "what are the vision models that ic ould use for invoice data extraction?",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
   },
   {
-   "q": "github copilot vs opencode pricing 10-fold crossvalidation pricing",
+   "q": "does ai cost money find an llm vector embedding simulation",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 3.0
   },
   {
-   "q": "opencode usa copilot?",
+   "q": "opencdoe ^pricing",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 3.0
   },
   {
-   "q": "prompt for not changing face in chatgpt",
+   "q": "opencode paid plan yearly",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 7.0
   },
   {
-   "q": "perplexity free tier daily queries reset",
+   "q": "token consumption opencode vs copilot cli",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "opencode-planner custos",
+   "q": "opencode github copilot licence",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 9.0
   },
   {
-   "q": "opencode how much free tokens ?",
+   "q": "what's the cost countdown in opencode",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 5.0
+  },
+  {
+   "q": "prompt engineering vs fine tuning car prices blue book",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
   },
   {
    "q": "opencode kosten",
@@ -3062,22 +3062,58 @@
    "pos": 10.0
   },
   {
-   "q": "how do you spend $1-3/min on a private video show on ai overview",
+   "q": "how many gb of vram to load deeseek v1 flash",
    "impr": 1,
    "clicks": 0,
-   "pos": 9.0
+   "pos": 5.0
   },
   {
-   "q": "opencode how much does 10 usd get mer",
+   "q": "does codex through copilot vs opencode cost more reddit",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 2.0
   },
   {
-   "q": "gemini 4 argon output 2m",
+   "q": "pixsark movie one minute cost",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 10.0
+  },
+  {
+   "q": "in genral token offer by llm make table.",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "best llm for powerpoint presentation king saul's reigning king rag stands for in healthcare a phone",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "cost per article rag-based news pipeline 2026 benchmarks",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "opencode vs copilot token consumption",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "is there a cost for muse app for iphone",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "prompt for not changing face in chatgpt",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "claude duet official pricing features october 2026",
@@ -3104,34 +3140,22 @@
    "pos": 2.0
   },
   {
-   "q": "does codex through copilot vs opencode cost more reddit",
+   "q": "opencode.ai docs providers models cost pricing",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 5.0
   },
   {
-   "q": "pixsark movie one minute cost",
+   "q": "microsoft bing ai image generator pricing",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 7.0
   },
   {
-   "q": "cost per article rag-based news pipeline 2026 benchmarks",
+   "q": "how do you spend $1-3/min on a private video show on ai overview",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "opencode vs copilot token consumption",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "what are the vision models that ic ould use for invoice data extraction?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
+   "pos": 9.0
   },
   {
    "q": "is 100k cost high for a jrxml query",
@@ -3140,46 +3164,16 @@
    "pos": 1.0
   },
   {
-   "q": "what's the cost countdown in opencode",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "opencode prices cheap",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "chatgpt plus claude pro gemini advanced perplexity pro price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "intel d270 price lpddr5x vs hbm4 cost per gb inference tco analysis",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "opencode github copilot licence",
+   "q": "cost for disney worldretrieval augmented generation vortek rifle",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "does opencode cost money",
+   "q": "openai video creation price for 1 minute clip",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "opencdoe ^pricing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
+   "pos": 4.0
   },
   {
    "q": "opencode token cap",
@@ -3194,10 +3188,10 @@
    "pos": 8.0
   },
   {
-   "q": "opencode a pagamento",
+   "q": "what is massad , nsa, claude mythos",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 10.0
   },
   {
    "q": "opencode.ai official token pricing documentation",
@@ -3218,34 +3212,40 @@
    "pos": 8.0
   },
   {
-   "q": "how many gb of vram to load deeseek v1 flash",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "prompt engineering vs fine tuning car prices blue book",
+   "q": "github copilot vs opencode pricing 10-fold crossvalidation pricing",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
   },
   {
-   "q": "opencode.ai docs providers models cost pricing",
+   "q": "opencode usa copilot?",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 4.0
   },
   {
-   "q": "token consumption opencode vs copilot cli",
+   "q": "opencode a pagamento",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "perplexity free tier daily queries reset",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "opencode paid plan yearly",
+   "q": "opencode-planner custos",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 6.0
+  },
+  {
+   "q": "opencode how much free tokens ?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "intel arc d270 specs",
@@ -3266,28 +3266,28 @@
    "pos": 5.0
   },
   {
-   "q": "in genral token offer by llm make table.",
+   "q": "chatgpt plus claude pro gemini advanced perplexity pro price",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
   },
   {
-   "q": "does ai cost money find an llm vector embedding simulation",
+   "q": "intel d270 price lpddr5x vs hbm4 cost per gb inference tco analysis",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 5.0
   },
   {
-   "q": "best llm for powerpoint presentation king saul's reigning king rag stands for in healthcare a phone",
+   "q": "opencode prices cheap",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 8.0
   },
   {
-   "q": "is there a cost for muse app for iphone",
+   "q": "opencode how much does 10 usd get mer",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 7.0
   },
   {
    "q": "x ai api pricing text to speech best free",
@@ -3296,46 +3296,34 @@
    "pos": 5.0
   },
   {
-   "q": "opencode pricing subscription free models github copilot",
+   "q": "opencode.ai pricing opencode.ai/pricing free tier included",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 6.0
   },
   {
-   "q": "\"agent37\" \"max\" \"usage\"",
+   "q": "will i owe openrouter money after making an api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "how much tokens does opencode cli use and how does it compare with copilot click",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "opencode how much cost",
    "impr": 1,
    "clicks": 0,
    "pos": 3.0
   },
   {
-   "q": "opencode contra copilot visual",
+   "q": "image recognition vision ai api pricing per month 2026 affordable",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "opencode pricin",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "how to use perplexity free",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "agentic ai runaway loop cost incident 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "d270 预计售价多少？",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 10.0
   },
   {
    "q": "canva free ai image generation limits 2026",
@@ -3344,28 +3332,70 @@
    "pos": 2.0
   },
   {
-   "q": "does opencode require a subscription to use it?",
+   "q": "opencode 10$",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 9.0
   },
   {
-   "q": "cost opencode v2",
+   "q": "80 robux for 99 cents game prompt engineering rag fine tuning calculator",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "opencode prix token",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "opencode what is the price in the lower right corner",
+   "q": "d270 intel 価格",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 6.0
   },
   {
    "q": "what is the free token cap for opencode",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
+  },
+  {
+   "q": "llm embedding techniques in machine learningcost to stain deck boards",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "agentic ai runaway loop cost incident 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "opencode github copilot total cost billing estimated cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "opencode definir cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "ups calculate time costopen ai detector tool timebest ai for video generation free",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "how much 1 minute ai video cost business ad",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "d270 intel",
@@ -3404,10 +3434,34 @@
    "pos": 10.0
   },
   {
+   "q": "automating a query to perplexity free tier",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "ai video generation cost per second gpu inference lip sync presenter",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
    "q": "ai video 4k api price per second 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
+  },
+  {
+   "q": "how to use perplexity free",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "opencode what is the price in the lower right corner",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "serverless pricing model vs pricing by token for llm",
@@ -3416,31 +3470,19 @@
    "pos": 7.0
   },
   {
-   "q": "ups calculate time costopen ai detector tool timebest ai for video generation free",
+   "q": "opencode pricing subscription free models github copilot",
    "impr": 1,
    "clicks": 0,
-   "pos": 9.0
+   "pos": 1.0
   },
   {
-   "q": "how much 1 minute ai video cost business ad",
+   "q": "does opencode require a subscription to use it?",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "opencode.ai pricing opencode.ai/pricing free tier included",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
+   "pos": 10.0
   },
   {
    "q": "opencode subscription $10 $40 pricing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "cheapest fast vision model api 2026 gui screenshot understanding comparison gemini flash qwen-vl",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
@@ -3464,34 +3506,112 @@
    "pos": 5.0
   },
   {
+   "q": "perplexity free tier tokens per day limit",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "\"agent37\" \"max\" \"usage\"",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "does opencode cost money to run locally?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "rag cost per query vector database embedding retrieval infrastructure expense",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "opencode cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "model routing cheaper model same api quality throttling 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "d270 预计售价多少？",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "cheapest fast vision model api 2026 gui screenshot understanding comparison gemini flash qwen-vl",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "monthly cost for muse app download",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "opencode price list",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "opencode contra copilot visual",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "opencode pricing plans subscription 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "opencode pricin",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "opencode.json cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "ai video generation personalized celebrity likeness service pricing 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "cost opencode v2",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
    "q": "opencode enterprise pricing",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "opencode 10$",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "will i owe openrouter money after making an api",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "prix api génération vidéo ia sora runway gen-2 pika price buy",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
-  },
-  {
-   "q": "d270 intel 価格",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "opencode ai coding agent subscription pricing",
@@ -3506,16 +3626,10 @@
    "pos": 7.0
   },
   {
-   "q": "perplexity free tier tokens per day limit",
+   "q": "\"opencode go\" alternative coding assistant $10",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "llm embedding techniques in machine learningcost to stain deck boards",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
+   "pos": 5.0
   },
   {
    "q": "intel d270 preis",
@@ -3542,120 +3656,6 @@
    "pos": 10.0
   },
   {
-   "q": "rag cost per query vector database embedding retrieval infrastructure expense",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "monthly cost for muse app download",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "opencode price list",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "opencode pricing plans subscription 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "opencode cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "opencode github copilot total cost billing estimated cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "opencode prix token",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "opencode definir cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "80 robux for 99 cents game prompt engineering rag fine tuning calculator",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "how much tokens does opencode cli use and how does it compare with copilot click",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "opencode how much cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "opencode.json cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "image recognition vision ai api pricing per month 2026 affordable",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "ai video generation personalized celebrity likeness service pricing 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "does opencode cost money to run locally?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "model routing cheaper model same api quality throttling 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "automating a query to perplexity free tier",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "ai video generation cost per second gpu inference lip sync presenter",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "\"opencode go\" alternative coding assistant $10",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
    "q": "intel d720 cost",
    "impr": 1,
    "clicks": 1,
@@ -3668,16 +3668,52 @@
    "pos": 10.0
   },
   {
-   "q": "copy of copy of rag budget 2026 versus current novenber",
+   "q": "opencode 的费用是多少？",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 5.0
   },
   {
-   "q": "d270 gpu price",
+   "q": "intel d270怎么购买",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 44.0
+  },
+  {
+   "q": "what would be the right gpt model to use for extracting information from a lot of pdf invoices",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
+  },
+  {
+   "q": "d270",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "what is intel d270?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "artificial analysis video generation leaderboard cost per second 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "gpu d 270 costo e caratteristiche",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "intel d270 gpu cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "opencode 2.0 daily limit free tier",
@@ -3692,40 +3728,22 @@
    "pos": 1.0
   },
   {
-   "q": "what would be the right gpt model to use for extracting information from a lot of pdf invoices",
+   "q": "how many photos can canva generate free",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 3.0
   },
   {
-   "q": "opencode 的费用是多少？",
+   "q": "intel d270 prezzo",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 3.0
   },
   {
-   "q": "how to increase useage for free on perplexity ai",
+   "q": "ai passport size photo prompt 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "context caching price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "270d intel gpu price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "opencode api costs",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
+   "pos": 1.0
   },
   {
    "q": "agent37 valutaion",
@@ -3764,52 +3782,28 @@
    "pos": 9.0
   },
   {
+   "q": "copy of copy of rag budget 2026 versus current novenber",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "d270 gpu price",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": "openai prompt caching 90% 2026 api cost reduction",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "what is intel d270?",
+   "q": "agent37 ai assistant business tool pricing",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "d270",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "intel d270怎么购买",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 44.0
-  },
-  {
-   "q": "artificial analysis video generation leaderboard cost per second 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "was claudi fable 5 recently jailbroekn or hacked?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "intel d270 prezzo",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "gpu d 270 costo e caratteristiche",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
+   "pos": 2.0
   },
   {
    "q": "agent37 sandbox cheapest",
@@ -3818,16 +3812,10 @@
    "pos": 3.0
   },
   {
-   "q": "how many photos can canva generate free",
+   "q": "intel gpu d270 480gb ai carte graphique spécifications prix",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "ai passport size photo prompt 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
+   "pos": 8.0
   },
   {
    "q": "how many photos can canva ai generate free",
@@ -3842,124 +3830,34 @@
    "pos": 2.0
   },
   {
-   "q": "intel d270 gpu cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "agent37 ai assistant business tool pricing",
+   "q": "how to increase useage for free on perplexity ai",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "intel gpu d270 480gb ai carte graphique spécifications prix",
+   "q": "context caching price",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 7.0
   },
   {
-   "q": "inf ai tokens",
+   "q": "270d intel gpu price",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "openrouter vs direct api price same as provider",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "chepest model for image rocognition",
+   "q": "was claudi fable 5 recently jailbroekn or hacked?",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "cost of muse app",
+   "q": "opencode api costs",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
-  },
-  {
-   "q": "do embedding models not incur token cost ?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "is there a cost to download muse app?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "openrouter fees pricing vs direct api 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "context caching llm api cost reduction tips",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "openai api batch pricing 50% discount free credits 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "new ai capabilities",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "vllm self hosted gpu server monthly cost a100 h100 cloud pricing 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "cheapest cloud tts providers",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "runway kling api price per generated video",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "cheapest model for image recognition",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "prompt engineering early arrival cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "copy of copy of rag budget 2026 versus  actual  current 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "gemini context caching kv cache cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
   },
   {
    "q": "llm based intent classification cheap model agreement human f1 production airbnb benchmark cost 2026",
@@ -3968,100 +3866,10 @@
    "pos": 8.0
   },
   {
-   "q": "ai assistant software api costs extra fees -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "q": "how much is it to download muse",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "alibaba qwen new ai model",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "\"nov 23, 2026\" model api release pricing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "openrouter pricing fee markup vs direct api",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "anthropic claude duet always-on agent pricing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "openrouter tencent hy4 flash price per 1m",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "qwen4-27b",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "what hidden fees do issuing apis charge beyond the base api price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "new ai model released today november 25 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "copy of copy of copy of rag budget 2026 versus current november 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "is there a charge to download muse ai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "copy of copy of rag budget novemeber 2026 versus actual live",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "claude vs gemini vs chatgpt pdf invoices extraction accuracy",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "best llm invoice data extraction pdf benchmark",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "text summarization api pricing token costs volume",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "canva free ai image generation daily limit 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
+   "pos": 8.0
   },
   {
    "q": "what is the best ai model for the invoice pdf reading and extracting",
@@ -4088,22 +3896,160 @@
    "pos": 6.0
   },
   {
+   "q": "claude vs gemini vs chatgpt pdf invoices extraction accuracy",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "do embedding models not incur token cost ?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "copy of copy of copy of rag budget 2026 versus current november 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "is there a charge to download muse ai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "copy of copy of rag budget novemeber 2026 versus actual live",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "text summarization api pricing token costs volume",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "canva free ai image generation daily limit 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "prompt engineering early arrival cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "vllm self hosted gpu server monthly cost a100 h100 cloud pricing 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "cheapest cloud tts providers",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "runway kling api price per generated video",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
    "q": "qwen4 27b",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "how much is it to download muse",
+   "q": "cheapest model for image recognition",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "ai assistant software api costs extra fees -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "chepest model for image rocognition",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "cost of muse app",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "batch api 50% discount openai anthropic gemini 2026 pricing",
+   "q": "openai api batch pricing 50% discount free credits 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "new ai capabilities",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "best llm invoice data extraction pdf benchmark",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "gemini context caching kv cache cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "openrouter pricing fee markup vs direct api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "inf ai tokens",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "openrouter tencent hy4 flash price per 1m",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "qwen4-27b",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
+  },
+  {
+   "q": "what hidden fees do issuing apis charge beyond the base api price",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "new ai model released today november 25 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "copy of copy of rag budget novemeber 2026 versus actual live november 2026",
@@ -4112,40 +4058,100 @@
    "pos": 7.0
   },
   {
-   "q": "how to reduce cost of embedding vector search",
+   "q": "anthropic claude duet always-on agent pricing",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 5.0
   },
   {
-   "q": "openrouter fees markup pricing versus direct provider api",
+   "q": "openrouter vs direct api price same as provider",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 6.0
   },
   {
-   "q": "siokey new releases",
+   "q": "copy of copy of rag budget 2026 versus  actual  current 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 9.0
+   "pos": 4.0
   },
   {
-   "q": "best ai model for rtx3080 coding 10gb",
+   "q": "is there a cost to download muse app?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "openrouter fees pricing vs direct api 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "context caching llm api cost reduction tips",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "\"nov 23, 2026\" model api release pricing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "batch api 50% discount openai anthropic gemini 2026 pricing",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
   },
   {
-   "q": "which one is best for nursing charting an emails  •#tab#adobe express  •#tab#canva ai assistant  •#tab#magic school ai  •#tab#microsoft copilot  •#tab#securly ai chat",
+   "q": "alibaba qwen new ai model",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "best model for pdf extracting",
+   "q": "openrouter pricing vs direct api more expensive",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "best model for pdf extraction",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "ai news november 30 2026 model release",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "openrouter vs direct subscription coding cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "best ai model for 3080 fe",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "new ai model announcement",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "canva ai image generator free limits official 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
   },
   {
    "q": "openrouter vs direct api benefits fees",
@@ -4160,10 +4166,28 @@
    "pos": 9.0
   },
   {
-   "q": "otter notes apple watch app free plan limits",
+   "q": "best ai model for rtx3080 coding 10gb",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 10.0
+  },
+  {
+   "q": "siokey new releases",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "local ai models november 29 2026 new releases",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "openrouter vs direct provider api differences fees routing fallback",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "ai news \"dec 1\" or \"dec 2\" 2026 image video model pricing api announcement creators",
@@ -4172,16 +4196,16 @@
    "pos": 4.0
   },
   {
-   "q": "ai model release november 2026",
+   "q": "otter notes apple watch app free plan limits",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 2.0
   },
   {
-   "q": "openrouter pricing vs direct api more expensive",
+   "q": "how to reduce cost of embedding vector search",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 8.0
   },
   {
    "q": "hybrid prompt definition condensed",
@@ -4190,40 +4214,10 @@
    "pos": 7.0
   },
   {
-   "q": "best model for pdf extraction",
+   "q": "prompt caching cost savings llm api pricing 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "best ai model for 3080 fe",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "new ai model release api pricing november 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "ai model releases api changes this week november 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "ai news november 30 2026 model release",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "local ai models november 29 2026 new releases",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
   },
   {
    "q": "which gpt model is best for invoice automation",
@@ -4238,91 +4232,115 @@
    "pos": 4.0
   },
   {
-   "q": "canva ai image generator free limits official 2026",
+   "q": "openrouter fees markup pricing versus direct provider api",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "openrouter vs direct provider api differences fees routing fallback",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "new ai model announcement",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "openrouter vs direct subscription coding cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "prompt caching cost savings llm api pricing 2026",
+   "q": "ai model release november 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
   },
   {
-   "q": "best ai model for rtx 4070 super",
+   "q": "new ai model release api pricing november 2026",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 3.0
   },
   {
-   "q": "hybrid in prompts",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "how much would it cost for 500 million tokenws",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "skip to main contentfinch v12.9.2 pro — paper onlyv10.1: liquidity maps in scan records; closed-candle momentum, overlapping fvgs and opposing-zone distance are recorded on accepted signals. advisory only; no automatic pattern entries.daily reset studyanchor policy — paper researchuse legacy v9.8 aligned correction policy instead of dynamic anchorsoff by default. weekly alignment, structural invalidation, fresh confirmation and risk limits remain mandatory.independent paper research accountsenabled paper modelsicc_fvgicc_structurerealized paper equity$100,000.00closed trades0win rate—scanning v12.9.2 | updated 6s agodata quality exclusionssetup and fvg trackersupply and demand trackerlegacy v9.1 account archive below; v9.2 accounts shown above.open paper position[]why is the bot not trading?latest 10,000 events; counts are evaluations, not missed trades.signal execution auditdaily diagnostic summary (utc)inspect latest setupbless-swap-usdt | icc_structureno confirmed independent bos{\"stage\":\"no confirmed independent bos\"\"anchor_diagnostics\":{}\"anchor_details\":{}\"anchor_policy\":\"dynamic\"\"structure128\":{\"1w\":{\"price\":0.014467\"range_high\":{\"kind\":\"high\"\"price\":0.03\"time\":1785715200000\"confirmed_at\":1788134400000\"label\":\"hh\"}\"range_low\":{\"kind\":\"low\"\"price\":0.006853\"time\":1793577600000\"confirmed_at\":1795996800000\"label\":\"hl\"}\"protected\":{\"kind\":\"low\"\"price\":0.003944\"time\":1780272000000\"confirmed_at\":1782691200000\"label\":\"ll\"}\"last_bos\":{\"side\":\"long\"\"level\":0.012531\"closed_at\":1785715200000\"protected\":{\"kind\":\"low\"\"price\":0.003944\"time\":1780272000000\"confirmed_at\":1782691200000\"label\":\"ll\"}}\"direction\":\"long\"\"reversal_watch\":false\"swings\":[0:{\"kind\":\"high\"\"price\":0.23289\"time\":1760313600000\"confirmed_at\":1762732800000\"label\":\"high\"}1:{\"kind\":\"low\"\"price\":0.00991\"time\":1765756800000\"confirmed_at\":1768176000000\"label\":\"low\"}2:{\"kind\":\"high\"\"price\":0.01591\"time\":1766966400000\"confirmed_at\":1769385600000\"label\":\"lh\"}3:{\"kind\":\"low\"\"price\":0.00409\"time\":1769990400000\"confirmed_at\":1772409600000\"label\":\"ll\"}4:{\"kind\":\"high\"\"price\":0.037349\"time\":1776038400000\"confirmed_at\":1778457600000\"label\":\"hh\"}5:{\"kind\":\"low\"\"price\":0.003944\"time\":1780272000000\"confirmed_at\":1782691200000\"label\":\"ll\"}6:{\"kind\":\"high\"\"price\":0.012531\"time\":1782086400000\"confirmed_at\":1784505600000\"label\":\"lh\"}7:{\"kind\":\"high\"\"price\":0.03\"time\":1785715200000\"confirmed_at\":1788134400000\"label\":\"hh\"}8:{\"kind\":\"low\"\"price\":0.006655\"time\":1786924800000\"confirmed_at\":1789344000000\"label\":\"hl\"}9:{\"kind\":\"low\"\"price\":0.006853",
+   "q": "which one is best for nursing charting an emails  •#tab#adobe express  •#tab#canva ai assistant  •#tab#magic school ai  •#tab#microsoft copilot  •#tab#securly ai chat",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "ocr token cost vs gemini 4 hyd",
+   "q": "ai model releases api changes this week november 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "best model for pdf extracting",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "deepseek v3.2 vs deepseek flash model comparison 2026 benchmarks",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "best new ai models for rtx 3080 10gb",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "xiaomi mimo new ai model",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "how many images can canva ai generate per month",
+   "q": "nvidia nim free tier new models",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "chatgpt tiers features",
+   "q": "prompt caching cost savings 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "how to tell chatgpt to not change face",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "best local ai for rtx 3060 12 gb and 16 gb ram ddr4",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "canva ai generate image limits free pro plan credits",
+   "q": "canva ai image generator limit daily amount",
    "impr": 1,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 9.0
   },
   {
-   "q": "openrouter vs direct api cost agentic coding",
+   "q": "mistral ai new ai model",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "rtx3080 what ai models can it run",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "best 12gb ai model for b580 gpu",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "best new ai models for rtx 3080 10gb",
+   "q": "biggest model you can run on 3060",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "is it good to download muse ai app",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
@@ -4334,7 +4352,13 @@
    "pos": 9.0
   },
   {
-   "q": "is it good to download muse ai app",
+   "q": "which ai models can i run rtx 3060",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "openrouter vs direct api cost agentic coding",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
@@ -4346,85 +4370,7 @@
    "pos": 7.0
   },
   {
-   "q": "mistral ai new ai model",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "how to tell chatgpt to not change face",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "\"december 8, 2026\" modeltape or infkey or \"new models\" tracker released",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "canva ai image generator limit daily amount",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "nvidia geforce rtx 3060 sufficient for ai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "deepseek v3.2 vs deepseek flash model comparison 2026 benchmarks",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "rtx3080 what ai models can it run",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "• cost of functional enhancement#r##n##r##n#• usage / leasing cost#r##n##r##n#• operating cost#r##n##r##n#• maintenance cost#r##n##r##n#cf. a detailed price break",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
    "q": "recomended ai models for 5070 ti",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "ai promt enginer core cost best",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "openrouter latency overhead vs direct api markup",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "passport size biometric photo ai prompt",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "gpt-6 pro(gpt-6 astra) $10.00 $1.00 $50.00 한국돈으로",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "instructions for not face change on chatgpt",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
@@ -4448,40 +4394,70 @@
    "pos": 5.0
   },
   {
-   "q": "best 12gb ai model for b580 gpu",
+   "q": "how much would it cost for 500 million tokenws",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 1.0
   },
   {
-   "q": "biggest model you can run on 3060",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "best local ai for rtx 3060 12 gb and 16 gb ram ddr4",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "xiaomi mimo new ai model",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "nvidia nim free tier new models",
+   "q": "skip to main contentfinch v12.9.2 pro — paper onlyv10.1: liquidity maps in scan records; closed-candle momentum, overlapping fvgs and opposing-zone distance are recorded on accepted signals. advisory only; no automatic pattern entries.daily reset studyanchor policy — paper researchuse legacy v9.8 aligned correction policy instead of dynamic anchorsoff by default. weekly alignment, structural invalidation, fresh confirmation and risk limits remain mandatory.independent paper research accountsenabled paper modelsicc_fvgicc_structurerealized paper equity$100,000.00closed trades0win rate—scanning v12.9.2 | updated 6s agodata quality exclusionssetup and fvg trackersupply and demand trackerlegacy v9.1 account archive below; v9.2 accounts shown above.open paper position[]why is the bot not trading?latest 10,000 events; counts are evaluations, not missed trades.signal execution auditdaily diagnostic summary (utc)inspect latest setupbless-swap-usdt | icc_structureno confirmed independent bos{\"stage\":\"no confirmed independent bos\"\"anchor_diagnostics\":{}\"anchor_details\":{}\"anchor_policy\":\"dynamic\"\"structure128\":{\"1w\":{\"price\":0.014467\"range_high\":{\"kind\":\"high\"\"price\":0.03\"time\":1785715200000\"confirmed_at\":1788134400000\"label\":\"hh\"}\"range_low\":{\"kind\":\"low\"\"price\":0.006853\"time\":1793577600000\"confirmed_at\":1795996800000\"label\":\"hl\"}\"protected\":{\"kind\":\"low\"\"price\":0.003944\"time\":1780272000000\"confirmed_at\":1782691200000\"label\":\"ll\"}\"last_bos\":{\"side\":\"long\"\"level\":0.012531\"closed_at\":1785715200000\"protected\":{\"kind\":\"low\"\"price\":0.003944\"time\":1780272000000\"confirmed_at\":1782691200000\"label\":\"ll\"}}\"direction\":\"long\"\"reversal_watch\":false\"swings\":[0:{\"kind\":\"high\"\"price\":0.23289\"time\":1760313600000\"confirmed_at\":1762732800000\"label\":\"high\"}1:{\"kind\":\"low\"\"price\":0.00991\"time\":1765756800000\"confirmed_at\":1768176000000\"label\":\"low\"}2:{\"kind\":\"high\"\"price\":0.01591\"time\":1766966400000\"confirmed_at\":1769385600000\"label\":\"lh\"}3:{\"kind\":\"low\"\"price\":0.00409\"time\":1769990400000\"confirmed_at\":1772409600000\"label\":\"ll\"}4:{\"kind\":\"high\"\"price\":0.037349\"time\":1776038400000\"confirmed_at\":1778457600000\"label\":\"hh\"}5:{\"kind\":\"low\"\"price\":0.003944\"time\":1780272000000\"confirmed_at\":1782691200000\"label\":\"ll\"}6:{\"kind\":\"high\"\"price\":0.012531\"time\":1782086400000\"confirmed_at\":1784505600000\"label\":\"lh\"}7:{\"kind\":\"high\"\"price\":0.03\"time\":1785715200000\"confirmed_at\":1788134400000\"label\":\"hh\"}8:{\"kind\":\"low\"\"price\":0.006655\"time\":1786924800000\"confirmed_at\":1789344000000\"label\":\"hl\"}9:{\"kind\":\"low\"\"price\":0.006853",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "prompt caching cost savings 2026",
+   "q": "openrouter latency overhead vs direct api markup",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 2.0
+  },
+  {
+   "q": "gpt-6 pro(gpt-6 astra) $10.00 $1.00 $50.00 한국돈으로",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "instructions for not face change on chatgpt",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "ocr token cost vs gemini 4 hyd",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "• cost of functional enhancement#r##n##r##n#• usage / leasing cost#r##n##r##n#• operating cost#r##n##r##n#• maintenance cost#r##n##r##n#cf. a detailed price break",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "best ai model for rtx 4070 super",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "hybrid in prompts",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "ai promt enginer core cost best",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "passport size biometric photo ai prompt",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "infokeyinc",
@@ -4490,16 +4466,34 @@
    "pos": 7.0
   },
   {
-   "q": "which ai models can i run rtx 3060",
+   "q": "how many images can canva ai generate per month",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "\"december 8, 2026\" modeltape or infkey or \"new models\" tracker released",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "chatgpt tiers features",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "is it cheaper to use openrouter vs kim2 directly",
+   "q": "canva ai generate image limits free pro plan credits",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
+  },
+  {
+   "q": "nvidia geforce rtx 3060 sufficient for ai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "new insanemodel",
@@ -4508,79 +4502,7 @@
    "pos": 6.0
   },
   {
-   "q": "openrouter fees vs direct api",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "anthropic prompt caching pricing latency savings",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "is openrouter more expensive than direct subscriptions ?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "openrouter auto:flex vs direct api cost comparison",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "is claude price down",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "1m_pricing_data_sierra_ai_gpt.json",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "ai model release december 2026 pricing api",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "open source ai model released today developers api availability announcement",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "how many free images can canva generate?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "ornith 1.5 9b mlx 4bit memory usage qpu how much ram needed run",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "is openrouter more expensive then direct subscriptions ?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "ink abbey closed models openai claude model provider -site:linkedin.com",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "best cheap llm api for reading pdfs",
+   "q": "newest model improves while holding prices api western chinese",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
@@ -4598,10 +4520,16 @@
    "pos": 9.0
   },
   {
-   "q": "batch api agent overnight jobs cost saving reddit 2026",
+   "q": "ink abbey closed models openai claude model provider -site:linkedin.com",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
+   "pos": 5.0
+  },
+  {
+   "q": "is openrouter more expensive than direct subscriptions ?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
   },
   {
    "q": "new ai model launch this week december 2026 cheap api qwen minimax z.ai alibaba pricing",
@@ -4610,16 +4538,46 @@
    "pos": 9.0
   },
   {
-   "q": "vertex ai batch api cost saving /",
+   "q": "is it cheaper to use openrouter vs kim2 directly",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "newest model improves while holding prices api western chinese",
+   "q": "ornith 1.5 9b mlx 4bit memory usage qpu how much ram needed run",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "is openrouter more expensive then direct subscriptions ?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "best cheap llm api for reading pdfs",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
+  },
+  {
+   "q": "openrouter fees vs direct api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "anthropic prompt caching pricing latency savings",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "vertex ai batch api cost saving /",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "fal.ai vs replicate comparison pricing speed cold starts",
@@ -4634,6 +4592,24 @@
    "pos": 3.0
   },
   {
+   "q": "openrouter auto:flex vs direct api cost comparison",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "is claude price down",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "how many free images can canva generate?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
    "q": "can gpt-2 run on a 3080 10gb",
    "impr": 1,
    "clicks": 0,
@@ -4644,6 +4620,30 @@
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "open source ai model released today developers api availability announcement",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "1m_pricing_data_sierra_ai_gpt.json",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "ai model release december 2026 pricing api",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "batch api agent overnight jobs cost saving reddit 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
   }
  ]
 }

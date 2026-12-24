@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-22..2026-12-21",
+ "source": "Search Console API 2026-09-23..2026-12-22",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -45,14 +45,14 @@
   },
   {
    "url": "https://ninetymins.com/league/fifa-friendly",
-   "impressions": 20,
+   "impressions": 22,
    "clicks": 1,
    "queries": [
     [
      "fifa international friendly match",
-     3,
+     4,
      0,
-     79
+     80
     ],
     [
      "football friendlies international",
@@ -65,6 +65,12 @@
      1,
      0,
      71
+    ],
+    [
+     "fifa friendlies matches",
+     1,
+     0,
+     84
     ],
     [
      "fifa friendly match",
@@ -113,16 +119,10 @@
      1,
      0,
      100
-    ],
-    [
-     "soccer friendlies international",
-     1,
-     0,
-     95
     ]
    ],
-   "position": 82.8,
-   "ctr": 0.05
+   "position": 82.9,
+   "ctr": 0.0455
   },
   {
    "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
@@ -167,6 +167,39 @@
    "ctr": 0.1111
   },
   {
+   "url": "https://ninetymins.com/team/nets-basketball-17",
+   "impressions": 9,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:nets.eu",
+     2,
+     0,
+     3
+    ],
+    [
+     "site:test.epayment.nets.eu",
+     2,
+     0,
+     2.5
+    ],
+    [
+     "site:mydispute.nets.eu",
+     1,
+     0,
+     2
+    ],
+    [
+     "site:shop.nets.eu",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 2.4,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/league/ind-1",
    "impressions": 8,
    "clicks": 1,
@@ -200,6 +233,33 @@
    "ctr": 0.125
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [
+    [
+     "san antonio spurs vs milwaukee bucks match player stats",
+     5,
+     0,
+     92.6
+    ],
+    [
+     "milwaukee bucks vs san antonio spurs match player stats",
+     2,
+     0,
+     88
+    ],
+    [
+     "bucks vs spurs",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 92.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/players/dan-burn",
    "impressions": 7,
    "clicks": 2,
@@ -215,30 +275,38 @@
    "ctr": 0.2857
   },
   {
-   "url": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
+   "url": "https://ninetymins.com/match/por-1/401885360-rio-ave-vs-benfica",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.4,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/eagles-nfl-21",
    "impressions": 5,
    "clicks": 0,
    "queries": [
     [
-     "milwaukee bucks vs san antonio spurs match player stats",
+     "eagles schedule",
      2,
      0,
-     88
+     8.5
     ],
     [
-     "san antonio spurs vs milwaukee bucks match player stats",
+     "eagles score",
      2,
      0,
-     93
+     74
     ],
     [
-     "bucks vs spurs",
+     "필라델피아 이글스 일정",
      1,
      0,
-     97
+     6
     ]
    ],
-   "position": 91.8,
+   "position": 34.2,
    "ctr": 0.0
   },
   {
@@ -250,11 +318,45 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/por-1/401885360-rio-ave-vs-benfica",
+   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
    "impressions": 4,
    "clicks": 0,
-   "queries": [],
-   "position": 6.5,
+   "queries": [
+    [
+     "charlotte hornets vs memphis grizzlies",
+     2,
+     0,
+     74.5
+    ],
+    [
+     "memphis grizzlies vs charlotte hornets",
+     2,
+     0,
+     93
+    ]
+   ],
+   "position": 83.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910173-magic-vs-hornets",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "orlando magic vs charlotte hornets timeline",
+     3,
+     0,
+     80.7
+    ],
+    [
+     "charlotte hornets vs orlando magic timeline",
+     1,
+     0,
+     88
+    ]
+   ],
+   "position": 82.5,
    "ctr": 0.0
   },
   {
@@ -271,6 +373,21 @@
    ],
    "position": 4.0,
    "ctr": 0.3333
+  },
+  {
+   "url": "https://ninetymins.com/league/cricket-8890",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "score vijay hazare trophy",
+     1,
+     0,
+     66
+    ]
+   ],
+   "position": 67.3,
+   "ctr": 0.0
   },
   {
    "url": "https://ninetymins.com/match/nba/401909991-wizards-vs-rockets",
@@ -325,27 +442,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/team/eagles-nfl-21",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "eagles score",
-     2,
-     0,
-     74
-    ],
-    [
-     "필라델피아 이글스 일정",
-     1,
-     0,
-     6
-    ]
-   ],
-   "position": 51.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/team/warriors-cricket-3353",
    "impressions": 3,
    "clicks": 0,
@@ -372,21 +468,6 @@
    "clicks": 0,
    "queries": [],
    "position": 69.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/league/cricket-8890",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "score vijay hazare trophy",
-     1,
-     0,
-     66
-    ]
-   ],
-   "position": 67.0,
    "ctr": 0.0
   },
   {
@@ -442,27 +523,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "charlotte hornets vs memphis grizzlies",
-     1,
-     0,
-     77
-    ],
-    [
-     "memphis grizzlies vs charlotte hornets",
-     1,
-     0,
-     91
-    ]
-   ],
-   "position": 84.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/match/nba/401910103-kings-vs-pelicans",
    "impressions": 2,
    "clicks": 0,
@@ -492,21 +552,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/nba/401910173-magic-vs-hornets",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "orlando magic vs charlotte hornets timeline",
-     2,
-     0,
-     82
-    ]
-   ],
-   "position": 82.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/team/dolphins-cricket-3199",
    "impressions": 2,
    "clicks": 0,
@@ -519,21 +564,6 @@
     ]
    ],
    "position": 60.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/team/nets-basketball-17",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:nets.eu",
-     1,
-     0,
-     3
-    ]
-   ],
-   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -585,11 +615,34 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/afc-champions/401912622-al-nassr-vs-al-wasl",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/cricket-1566840/1566848-thailand-vs-philippines",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
    "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/cricket-20921/1557454-desert-vipers-vs-gulf-giants",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "desert vipers vs gulf giants stats",
+     1,
+     0,
+     88
+    ]
+   ],
+   "position": 88.0,
    "ctr": 0.0
   },
   {
@@ -854,6 +907,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/por-1/401885363-braga-vs-academico",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/por-1/401885366-alverca-vs-gil-vicente",
    "impressions": 1,
    "clicks": 0,
@@ -923,6 +984,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/team/greece-football-455",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "grieks voetbalelftal wedstrijden",
+     1,
+     0,
+     89
+    ]
+   ],
+   "position": 89.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/ipswich-football-373",
    "impressions": 1,
    "clicks": 0,
@@ -976,6 +1052,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/team/pelicans-basketball-3",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/saints-nfl-18",
    "impressions": 1,
    "clicks": 0,
@@ -988,6 +1072,29 @@
     ]
    ],
    "position": 86.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/timberwolves-basketball-16",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/usa-football-660",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "usa fc matches today",
+     1,
+     0,
+     94
+    ]
+   ],
+   "position": 94.0,
    "ctr": 0.0
   }
  ]

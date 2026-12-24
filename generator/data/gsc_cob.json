@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-22..2026-12-21",
+ "source": "Search Console API 2026-09-23..2026-12-22",
  "pages": [
   {
    "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
@@ -1467,7 +1467,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/ain/75/151",
-   "impressions": 234,
+   "impressions": 236,
    "clicks": 7,
    "queries": [
     [
@@ -1544,7 +1544,7 @@
     ]
    ],
    "position": 4.7,
-   "ctr": 0.0299
+   "ctr": 0.0297
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/panchagarh",
@@ -1569,7 +1569,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/bazar/dal",
-   "impressions": 226,
+   "impressions": 227,
    "clicks": 5,
    "queries": [
     [
@@ -1646,7 +1646,7 @@
     ]
    ],
    "position": 4.2,
-   "ctr": 0.0221
+   "ctr": 0.022
   },
   {
    "url": "https://coloursofbangladesh.com/seat/zila/narayanganj",
@@ -2776,31 +2776,16 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/3440",
-   "impressions": 145,
-   "clicks": 1,
-   "queries": [
-    [
-     "নাসিরনগর পোস্ট কোড",
-     7,
-     0,
-     7.4
-    ],
-    [
-     "brahmanbaria nasirnagar",
-     1,
-     0,
-     10
-    ]
-   ],
-   "position": 5.5,
-   "ctr": 0.0069
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/upazila/sarail",
-   "impressions": 145,
+   "impressions": 146,
    "clicks": 0,
    "queries": [
+    [
+     "sarail upazila",
+     2,
+     0,
+     37.5
+    ],
     [
      "sarail",
      1,
@@ -2812,12 +2797,6 @@
      1,
      0,
      9
-    ],
-    [
-     "sarail upazila",
-     1,
-     0,
-     29
     ],
     [
      "সরাইল",
@@ -2844,8 +2823,29 @@
      29
     ]
    ],
-   "position": 7.8,
+   "position": 8.0,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3440",
+   "impressions": 145,
+   "clicks": 1,
+   "queries": [
+    [
+     "নাসিরনগর পোস্ট কোড",
+     7,
+     0,
+     7.4
+    ],
+    [
+     "brahmanbaria nasirnagar",
+     1,
+     0,
+     10
+    ]
+   ],
+   "position": 5.5,
+   "ctr": 0.0069
   },
   {
    "url": "https://coloursofbangladesh.com/data/division/mymensingh",
@@ -21387,6 +21387,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/186",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/205c",
    "impressions": 1,
    "clicks": 0,
@@ -21400,6 +21408,14 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/369",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 17.0,
    "ctr": 0.0
   },
   {
@@ -22248,6 +22264,21 @@
    "clicks": 0,
    "queries": [],
    "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/upazila/sonaimori",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "sonaimuri noakhali",
+     1,
+     0,
+     59
+    ]
+   ],
+   "position": 59.0,
    "ctr": 0.0
   },
   {
@@ -23464,6 +23495,21 @@
    "clicks": 0,
    "queries": [],
    "position": 6.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/zila/khulna",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "hulking politician near me",
+     1,
+     0,
+     2
+    ]
+   ],
+   "position": 2.0,
    "ctr": 0.0
   },
   {
