@@ -1,46 +1,52 @@
 {
- "_note": "Real queries (Search Console 2026-09-23..2026-12-22, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-24..2026-12-23, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "গোখরা সাপ চেনার উপায়",
-   "impr": 169,
+   "impr": 174,
    "pos": 8.1,
    "src": "gsc"
   },
   {
    "q": "এক্সেল এর কাজ ও শেখার নিয়ম",
-   "impr": 114,
+   "impr": 118,
    "pos": 9.0,
    "src": "gsc"
   },
   {
    "q": "৭ম শ্রেণির গণিত বই ২০২৬ pdf",
-   "impr": 94,
+   "impr": 103,
    "pos": 9.1,
-   "src": "gsc"
-  },
-  {
-   "q": "class 7 math book",
-   "impr": 58,
-   "pos": 10.9,
    "src": "gsc"
   },
   {
    "q": "general math class 9-10 pdf",
-   "impr": 57,
-   "pos": 8.9,
+   "impr": 67,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
-   "q": "প্রম্পট কি",
-   "impr": 54,
-   "pos": 9.1,
+   "q": "class 7 math book",
+   "impr": 59,
+   "pos": 10.9,
    "src": "gsc"
   },
   {
    "q": "হার্ডওয়্যার ও সফটওয়্যার এর মধ্যে পার্থক্য",
-   "impr": 53,
-   "pos": 9.4,
+   "impr": 59,
+   "pos": 9.2,
+   "src": "gsc"
+  },
+  {
+   "q": "কম্পিউটার এর বিভিন্ন অংশের নাম ও কাজ",
+   "impr": 56,
+   "pos": 16.8,
+   "src": "gsc"
+  },
+  {
+   "q": "প্রম্পট কি",
+   "impr": 56,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
@@ -50,15 +56,15 @@
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটার এর বিভিন্ন অংশের নাম ও কাজ",
-   "impr": 52,
-   "pos": 17.4,
-   "src": "gsc"
-  },
-  {
    "q": "প্রাথমিক চিকিৎসা কি",
    "impr": 51,
    "pos": 8.9,
+   "src": "gsc"
+  },
+  {
+   "q": "কম্পিউটারের কয়টি অংশ ও কি কি",
+   "impr": 48,
+   "pos": 14.7,
    "src": "gsc"
   },
   {
@@ -68,14 +74,8 @@
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটারের কয়টি অংশ ও কি কি",
-   "impr": 44,
-   "pos": 15.1,
-   "src": "gsc"
-  },
-  {
    "q": "কম্পিউটারের প্রধান অংশ কয়টি ও কি কি",
-   "impr": 41,
+   "impr": 45,
    "pos": 10.6,
    "src": "gsc"
   },
@@ -93,14 +93,14 @@
   },
   {
    "q": "course phone",
-   "impr": 36,
-   "pos": 12.7,
+   "impr": 37,
+   "pos": 12.9,
    "src": "gsc"
   },
   {
    "q": "a an the এর ব্যবহার",
-   "impr": 35,
-   "pos": 10.3,
+   "impr": 36,
+   "pos": 10.1,
    "src": "gsc"
   },
   {
@@ -134,15 +134,15 @@
    "src": "gsc"
   },
   {
-   "q": "ইন্টারনেট কাকে বলে",
+   "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
    "impr": 29,
-   "pos": 10.0,
+   "pos": 9.0,
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটারের হার্ডওয়্যার এর কয়টি অংশ ও কি কি",
-   "impr": 27,
-   "pos": 8.9,
+   "q": "ইন্টারনেট কাকে বলে",
+   "impr": 29,
+   "pos": 10.0,
    "src": "gsc"
   },
   {
@@ -158,6 +158,12 @@
    "src": "gsc"
   },
   {
+   "q": "galileo gds",
+   "impr": 25,
+   "pos": 9.3,
+   "src": "gsc"
+  },
+  {
    "q": "কম্পিউটারের প্রধান তিনটি অংশ কি কি",
    "impr": 24,
    "pos": 17.4,
@@ -165,14 +171,20 @@
   },
   {
    "q": "কম্পিউটারের বিভিন্ন অংশের নাম ও ছবি",
-   "impr": 23,
-   "pos": 28.6,
+   "impr": 24,
+   "pos": 27.8,
    "src": "gsc"
   },
   {
    "q": "কম্পিউটারের মূল অংশ কয়টি ও কি কি",
+   "impr": 24,
+   "pos": 19.6,
+   "src": "gsc"
+  },
+  {
+   "q": "article a an the এর ব্যবহার",
    "impr": 23,
-   "pos": 20,
+   "pos": 9.2,
    "src": "gsc"
   },
   {
@@ -182,15 +194,9 @@
    "src": "gsc"
   },
   {
-   "q": "article a an the এর ব্যবহার",
+   "q": "history guide",
    "impr": 22,
-   "pos": 9.1,
-   "src": "gsc"
-  },
-  {
-   "q": "galileo gds",
-   "impr": 22,
-   "pos": 9.1,
+   "pos": 9.5,
    "src": "gsc"
   },
   {
@@ -224,15 +230,21 @@
    "src": "gsc"
   },
   {
-   "q": "chennai airport code",
-   "impr": 16,
-   "pos": 44.8,
+   "q": "কম্পিউটার কিভাবে শিখবো",
+   "impr": 18,
+   "pos": 9.1,
    "src": "gsc"
   },
   {
-   "q": "কম্পিউটার কিভাবে শিখবো",
+   "q": "chennai airport code",
+   "impr": 17,
+   "pos": 42.2,
+   "src": "gsc"
+  },
+  {
+   "q": "#### মানে এক্সেলে",
    "impr": 16,
-   "pos": 9.4,
+   "pos": 9.9,
    "src": "gsc"
   },
   {
@@ -248,9 +260,15 @@
    "src": "gsc"
   },
   {
-   "q": "history guide",
+   "q": "ms excel ki",
    "impr": 15,
-   "pos": 10.5,
+   "pos": 8.7,
+   "src": "gsc"
+  },
+  {
+   "q": "prathomik chikitsa ki",
+   "impr": 15,
+   "pos": 11.8,
    "src": "gsc"
   },
   {
@@ -266,15 +284,21 @@
    "src": "gsc"
   },
   {
-   "q": "prathomik chikitsa ki",
-   "impr": 14,
-   "pos": 10.8,
-   "src": "gsc"
-  },
-  {
    "q": "tense koto prokar",
    "impr": 14,
    "pos": 8.7,
+   "src": "gsc"
+  },
+  {
+   "q": "class seven math book pdf 2026",
+   "impr": 14,
+   "pos": 9.6,
+   "src": "gsc"
+  },
+  {
+   "q": "নবম দশম শ্রেণির গণিত বই",
+   "impr": 14,
+   "pos": 8.9,
    "src": "gsc"
   },
   {
@@ -302,27 +326,21 @@
    "src": "gsc"
   },
   {
-   "q": "#### মানে এক্সেলে",
+   "q": "সারজা এয়ারপোর্ট কোন দেশে",
    "impr": 12,
-   "pos": 10.4,
+   "pos": 8.6,
+   "src": "gsc"
+  },
+  {
+   "q": "ইংরেজি বাক্য তৈরি করার নিয়ম",
+   "impr": 12,
+   "pos": 9.3,
    "src": "gsc"
   },
   {
    "q": "প্রাথমিক চিকিৎসা কাকে বলে class 4",
    "impr": 12,
    "pos": 8.4,
-   "src": "gsc"
-  },
-  {
-   "q": "class seven math book pdf 2026",
-   "impr": 12,
-   "pos": 9.5,
-   "src": "gsc"
-  },
-  {
-   "q": "নবম দশম শ্রেণির গণিত বই",
-   "impr": 12,
-   "pos": 9.1,
    "src": "gsc"
   },
   {
@@ -335,12 +353,6 @@
    "q": "malaysia airport code",
    "impr": 11,
    "pos": 75.6,
-   "src": "gsc"
-  },
-  {
-   "q": "ms excel ki",
-   "impr": 11,
-   "pos": 8.5,
    "src": "gsc"
   },
   {
@@ -368,27 +380,33 @@
    "src": "gsc"
   },
   {
-   "q": "সারজা এয়ারপোর্ট কোন দেশে",
-   "impr": 10,
-   "pos": 8.7,
-   "src": "gsc"
-  },
-  {
    "q": "কম্পিউটার শিখার পদ্ধতি",
    "impr": 10,
    "pos": 9.5,
    "src": "gsc"
   },
   {
-   "q": "ইংরেজি বাক্য তৈরি করার নিয়ম",
+   "q": "hardware o software er modhye parthokko",
    "impr": 10,
-   "pos": 9.8,
+   "pos": 9.4,
+   "src": "gsc"
+  },
+  {
+   "q": "সফটওয়্যার ও হার্ডওয়্যার এর মধ্যে ৫টি পার্থক্য",
+   "impr": 10,
+   "pos": 8.2,
    "src": "gsc"
   },
   {
    "q": "জীবন ও বৃক্ষ সৃজনশীল প্রশ্ন উত্তর",
    "impr": 10,
    "pos": 9.7,
+   "src": "gsc"
+  },
+  {
+   "q": "বাংলাদেশের ইতিহাস ও বিশ্বসভ্যতা নবম দশম শ্রেণি গাইড",
+   "impr": 10,
+   "pos": 8.6,
    "src": "gsc"
   }
  ]
