@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-24..2026-12-23, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-25..2026-12-24, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "average dubai salary",
@@ -1081,6 +1081,12 @@
    "src": "gsc"
   },
   {
+   "q": "aed to inr",
+   "impr": 129,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
    "q": "uae public holidays 2027",
    "impr": 89,
    "pos": 9.1,
@@ -1118,6 +1124,12 @@
   },
   {
    "q": "rera calculator 2026",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "2027 kuwait holidays",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"

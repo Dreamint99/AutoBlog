@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-24..2026-12-23",
+ "source": "Search Console API 2026-09-25..2026-12-24",
  "pages": [
   {
    "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
@@ -1319,42 +1319,15 @@
    "ctr": 0.0154
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/noakhali",
-   "impressions": 249,
-   "clicks": 3,
-   "queries": [
-    [
-     "নোয়াখালী পোস্ট অফিস",
-     6,
-     0,
-     7.7
-    ],
-    [
-     "নোয়াখালী জেলার থানা কয়টি",
-     1,
-     0,
-     48
-    ],
-    [
-     "মাইজদী পোস্ট কোড",
-     1,
-     0,
-     11
-    ]
-   ],
-   "position": 8.2,
-   "ctr": 0.012
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/75/151",
-   "impressions": 246,
+   "impressions": 256,
    "clicks": 7,
    "queries": [
     [
      "১৫১ ধারা কি",
-     52,
+     56,
      0,
-     4.6
+     4.3
     ],
     [
      "ফৌজদারি কার্যবিধি ১৫১ ধারা কি",
@@ -1393,16 +1366,22 @@
      7.8
     ],
     [
+     "১৫১ ধারা",
+     3,
+     0,
+     4
+    ],
+    [
      "১৫১ ধারা ফৌজদারি কার্যবিধি",
      3,
      0,
      2
     ],
     [
-     "১৫১ ধারা",
+     "১৫১ ধারা মামলার শাস্তি কি",
      2,
      0,
-     5.5
+     1
     ],
     [
      "১৫১ ধারা মামলার শাস্তি",
@@ -1415,16 +1394,37 @@
      1,
      0,
      10
-    ],
-    [
-     "151 ধারা কি",
-     1,
-     0,
-     1
     ]
    ],
-   "position": 4.6,
-   "ctr": 0.0285
+   "position": 4.4,
+   "ctr": 0.0273
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/noakhali",
+   "impressions": 249,
+   "clicks": 3,
+   "queries": [
+    [
+     "নোয়াখালী পোস্ট অফিস",
+     6,
+     0,
+     7.7
+    ],
+    [
+     "নোয়াখালী জেলার থানা কয়টি",
+     1,
+     0,
+     48
+    ],
+    [
+     "মাইজদী পোস্ট কোড",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 8.2,
+   "ctr": 0.012
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/3560",
@@ -4851,7 +4851,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/3580",
-   "impressions": 66,
+   "impressions": 67,
    "clicks": 0,
    "queries": [
     [
@@ -4873,8 +4873,47 @@
      6
     ]
    ],
-   "position": 7.7,
+   "position": 7.6,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/",
+   "impressions": 65,
+   "clicks": 6,
+   "queries": [
+    [
+     "colors of bangladesh",
+     1,
+     1,
+     8
+    ],
+    [
+     "bangladesh colours",
+     1,
+     0,
+     57
+    ],
+    [
+     "bangladesh flag color code",
+     1,
+     0,
+     95
+    ],
+    [
+     "colorism in bangladesh",
+     1,
+     0,
+     3
+    ],
+    [
+     "colors bangladesh",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 7.7,
+   "ctr": 0.0923
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/7351",
@@ -4902,39 +4941,6 @@
    ],
    "position": 7.5,
    "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/",
-   "impressions": 64,
-   "clicks": 6,
-   "queries": [
-    [
-     "colors of bangladesh",
-     1,
-     1,
-     8
-    ],
-    [
-     "bangladesh colours",
-     1,
-     0,
-     57
-    ],
-    [
-     "colorism in bangladesh",
-     1,
-     0,
-     3
-    ],
-    [
-     "colors bangladesh",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 6.4,
-   "ctr": 0.0938
   },
   {
    "url": "https://coloursofbangladesh.com/data/upazila/hajiganj",
@@ -7297,6 +7303,27 @@
    "ctr": 0.0345
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/138/365",
+   "impressions": 29,
+   "clicks": 0,
+   "queries": [
+    [
+     "৩৬৫ ধারা",
+     11,
+     0,
+     9.6
+    ],
+    [
+     "365 act",
+     4,
+     0,
+     8.8
+    ]
+   ],
+   "position": 7.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/people/orchita-sporshia",
    "impressions": 29,
    "clicks": 0,
@@ -7613,27 +7640,6 @@
    "clicks": 0,
    "queries": [],
    "position": 5.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/138/365",
-   "impressions": 27,
-   "clicks": 0,
-   "queries": [
-    [
-     "৩৬৫ ধারা",
-     11,
-     0,
-     9.6
-    ],
-    [
-     "365 act",
-     4,
-     0,
-     8.8
-    ]
-   ],
-   "position": 8.1,
    "ctr": 0.0
   },
   {
@@ -16876,6 +16882,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/307",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "section 307 of penal code bangladesh",
+     1,
+     0,
+     5
+    ]
+   ],
+   "position": 16.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/11/322",
    "impressions": 2,
    "clicks": 0,
@@ -17820,6 +17841,21 @@
    "clicks": 0,
    "queries": [],
    "position": 30.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/86/33",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "813.02",
+     1,
+     0,
+     3
+    ]
+   ],
+   "position": 6.0,
    "ctr": 0.0
   },
   {
@@ -19757,21 +19793,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/307",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "section 307 of penal code bangladesh",
-     1,
-     0,
-     5
-    ]
-   ],
-   "position": 5.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/310",
    "impressions": 1,
    "clicks": 0,
@@ -19897,6 +19918,22 @@
    "clicks": 0,
    "queries": [],
    "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/1105/15",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/1105/5",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -21462,6 +21499,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/196",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 11.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/205c",
    "impressions": 1,
    "clicks": 0,
@@ -21550,6 +21595,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/551",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/93",
    "impressions": 1,
    "clicks": 0,
@@ -21611,14 +21664,6 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/86/33",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -22269,6 +22314,21 @@
     ]
    ],
    "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/data/people/mirza-azam",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "mirza azom mp",
+     1,
+     0,
+     18
+    ]
+   ],
+   "position": 18.0,
    "ctr": 0.0
   },
   {
@@ -23573,6 +23633,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/seat/lalmonirhat-3",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/seat/madaripur-2",
    "impressions": 1,
    "clicks": 0,
@@ -23641,6 +23709,22 @@
     ]
    ],
    "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/zila/kushtia",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/seat/zila/patuakhali",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
    "ctr": 0.0
   },
   {

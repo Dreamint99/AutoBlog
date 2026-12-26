@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-24..2026-12-23",
+ "source": "Search Console API 2026-09-25..2026-12-24",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -29,29 +29,8 @@
    "ctr": 0.2195
   },
   {
-   "url": "https://ninetymins.com/league/nba",
-   "impressions": 31,
-   "clicks": 0,
-   "queries": [
-    [
-     "nba scores yesterday",
-     16,
-     0,
-     9.1
-    ],
-    [
-     "nba basketball last night",
-     1,
-     0,
-     90
-    ]
-   ],
-   "position": 8.7,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/league/fifa-friendly",
-   "impressions": 30,
+   "impressions": 33,
    "clicks": 1,
    "queries": [
     [
@@ -91,6 +70,12 @@
      76
     ],
     [
+     "fifa world friendly matches results",
+     1,
+     0,
+     61
+    ],
+    [
      "football friendly matches",
      1,
      0,
@@ -109,26 +94,41 @@
      89
     ],
     [
-     "friendly games international",
+     "friendlies matches",
      1,
      0,
-     99
+     79
     ],
     [
-     "friendly match football",
+     "friendlies soccer international",
      1,
      0,
-     94
-    ],
-    [
-     "inter friendlies",
-     1,
-     0,
-     95
+     93
     ]
    ],
-   "position": 82.7,
-   "ctr": 0.0333
+   "position": 82.2,
+   "ctr": 0.0303
+  },
+  {
+   "url": "https://ninetymins.com/league/nba",
+   "impressions": 32,
+   "clicks": 0,
+   "queries": [
+    [
+     "nba scores yesterday",
+     16,
+     0,
+     9.1
+    ],
+    [
+     "nba basketball last night",
+     1,
+     0,
+     90
+    ]
+   ],
+   "position": 8.5,
+   "ctr": 0.0
   },
   {
    "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
@@ -147,12 +147,18 @@
   },
   {
    "url": "https://ninetymins.com/team/nets-basketball-17",
-   "impressions": 14,
+   "impressions": 16,
    "clicks": 0,
    "queries": [
     [
      "site:shop.nets.eu",
      3,
+     0,
+     2
+    ],
+    [
+     "site:mydispute.nets.eu",
+     2,
      0,
      2
     ],
@@ -181,7 +187,7 @@
      2
     ],
     [
-     "site:mydispute.nets.eu",
+     "site:insights.nets.eu",
      1,
      0,
      2
@@ -193,19 +199,19 @@
      3
     ]
    ],
-   "position": 2.4,
+   "position": 2.3,
    "ctr": 0.0
   },
   {
    "url": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
-   "impressions": 11,
+   "impressions": 12,
    "clicks": 0,
    "queries": [
     [
      "san antonio spurs vs milwaukee bucks match player stats",
-     5,
+     6,
      0,
-     92.6
+     92.3
     ],
     [
      "milwaukee bucks vs san antonio spurs match player stats",
@@ -227,6 +233,78 @@
     ]
    ],
    "position": 91.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/ind-1",
+   "impressions": 10,
+   "clicks": 1,
+   "queries": [
+    [
+     "indian super league match",
+     1,
+     0,
+     96
+    ],
+    [
+     "indian super league website",
+     1,
+     0,
+     76
+    ],
+    [
+     "isl football match today",
+     1,
+     0,
+     84
+    ],
+    [
+     "isl yesterday match",
+     1,
+     0,
+     90
+    ],
+    [
+     "today isl match",
+     1,
+     0,
+     99
+    ]
+   ],
+   "position": 76.0,
+   "ctr": 0.1
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs memphis grizzlies",
+     4,
+     0,
+     79.5
+    ],
+    [
+     "memphis grizzlies vs charlotte hornets",
+     4,
+     0,
+     90.2
+    ],
+    [
+     "hornets vs grizzlies",
+     1,
+     0,
+     93
+    ],
+    [
+     "memphis grizzlies vs hornets",
+     1,
+     0,
+     98
+    ]
+   ],
+   "position": 87.0,
    "ctr": 0.0
   },
   {
@@ -255,39 +333,6 @@
    ],
    "position": 10.7,
    "ctr": 0.1111
-  },
-  {
-   "url": "https://ninetymins.com/league/ind-1",
-   "impressions": 8,
-   "clicks": 1,
-   "queries": [
-    [
-     "indian super league match",
-     1,
-     0,
-     96
-    ],
-    [
-     "indian super league website",
-     1,
-     0,
-     76
-    ],
-    [
-     "isl football match today",
-     1,
-     0,
-     84
-    ],
-    [
-     "today isl match",
-     1,
-     0,
-     99
-    ]
-   ],
-   "position": 74.0,
-   "ctr": 0.125
   },
   {
    "url": "https://ninetymins.com/players/dan-burn",
@@ -346,6 +391,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/league/cricket-8890",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "score vijay hazare trophy",
+     1,
+     0,
+     66
+    ],
+    [
+     "vht scorecard",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 70.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/afc-champions/401912622-al-nassr-vs-al-wasl",
    "impressions": 4,
    "clicks": 0,
@@ -393,27 +459,6 @@
     ]
    ],
    "position": 90.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [
-    [
-     "charlotte hornets vs memphis grizzlies",
-     2,
-     0,
-     74.5
-    ],
-    [
-     "memphis grizzlies vs charlotte hornets",
-     2,
-     0,
-     93
-    ]
-   ],
-   "position": 83.8,
    "ctr": 0.0
   },
   {
@@ -474,18 +519,18 @@
    "ctr": 0.3333
   },
   {
-   "url": "https://ninetymins.com/league/cricket-8890",
+   "url": "https://ninetymins.com/highlights/KQ3NY5amG2U-t20-series-highlights-west-indies-v",
    "impressions": 3,
    "clicks": 0,
    "queries": [
     [
-     "score vijay hazare trophy",
+     "pak vs west indies highlights",
      1,
      0,
-     66
+     37
     ]
    ],
-   "position": 67.3,
+   "position": 58.3,
    "ctr": 0.0
   },
   {
@@ -549,11 +594,32 @@
    "ctr": 0.5
   },
   {
-   "url": "https://ninetymins.com/highlights/KQ3NY5amG2U-t20-series-highlights-west-indies-v",
+   "url": "https://ninetymins.com/match/cricket-8044/1545510-perth-scorchers-vs-melbourne-stars",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "where to watch melbourne stars vs perth scorchers",
+     1,
+     0,
+     94
+    ],
+    [
+     "where to watch perth scorchers vs melbourne stars",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 87.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401879678-wolves-vs-swansea",
    "impressions": 2,
    "clicks": 0,
    "queries": [],
-   "position": 69.0,
+   "position": 3.5,
    "ctr": 0.0
   },
   {
@@ -606,6 +672,27 @@
     ]
    ],
    "position": 82.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401909307-cavaliers-vs-pacers",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "cleveland cavaliers vs indiana pacers",
+     1,
+     0,
+     98
+    ],
+    [
+     "indiana pacers vs cleveland cavaliers",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 97.5,
    "ctr": 0.0
   },
   {
@@ -680,6 +767,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910186-clippers-vs-warriors",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "la clippers vs golden state warriors timeline",
+     2,
+     0,
+     86.5
+    ]
+   ],
+   "position": 86.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/benfica-football-1929",
    "impressions": 2,
    "clicks": 0,
@@ -698,6 +800,21 @@
     ]
    ],
    "position": 70.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/borac-football-20710",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "borac",
+     2,
+     0,
+     81.5
+    ]
+   ],
+   "position": 81.5,
    "ctr": 0.0
   },
   {
@@ -786,6 +903,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/league/cricket-8044",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "who won bbl tonight",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 97.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/cricket-1566840/1566848-thailand-vs-philippines",
    "impressions": 1,
    "clicks": 0,
@@ -809,6 +941,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/cricket-24938/1568027-thailand-vs-uzbekistan",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "uzbekistan vs thailand",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 97.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/cricket-8890/1546813-karnataka-vs-tripura",
    "impressions": 1,
    "clicks": 0,
@@ -821,6 +968,36 @@
     ]
    ],
    "position": 74.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/cricket-8890/1546879-railways-vs-tamil-nadu",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "railways cricket team vs tamil nadu cricket team players",
+     1,
+     0,
+     99
+    ]
+   ],
+   "position": 99.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/cricket-8890/1546901-gujarat-vs-mumbai",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "mum vs guj",
+     1,
+     0,
+     79
+    ]
+   ],
+   "position": 79.0,
    "ctr": 0.0
   },
   {
@@ -848,6 +1025,22 @@
   },
   {
    "url": "https://ninetymins.com/match/eng-1/401879204-arsenal-vs-man-utd",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401880069-qpr-vs-bristol-city",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401880072-lincoln-city-vs-west-brom",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
@@ -923,21 +1116,6 @@
     ]
    ],
    "position": 73.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401909307-cavaliers-vs-pacers",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "cleveland cavaliers vs indiana pacers",
-     1,
-     0,
-     98
-    ]
-   ],
-   "position": 98.0,
    "ctr": 0.0
   },
   {
@@ -1024,21 +1202,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/nba/401910186-clippers-vs-warriors",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "la clippers vs golden state warriors timeline",
-     1,
-     0,
-     82
-    ]
-   ],
-   "position": 82.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/match/nba/401910191-magic-vs-raptors",
    "impressions": 1,
    "clicks": 0,
@@ -1051,6 +1214,21 @@
     ]
    ],
    "position": 84.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910193-mavericks-vs-suns",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "phoenix suns vs dallas mavericks timeline",
+     1,
+     0,
+     86
+    ]
+   ],
+   "position": 86.0,
    "ctr": 0.0
   },
   {
@@ -1115,6 +1293,36 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nhl/401892863-flames-vs-capitals",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "calgary flames vs washington capitals",
+     1,
+     0,
+     95
+    ]
+   ],
+   "position": 95.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nhl/401892880-canucks-vs-capitals",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "canucks vs washington capitals",
+     1,
+     0,
+     99
+    ]
+   ],
+   "position": 99.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nhl/401892934-devils-vs-rangers",
    "impressions": 1,
    "clicks": 0,
@@ -1173,21 +1381,6 @@
     ]
    ],
    "position": 37.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/team/borac-football-20710",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "borac",
-     1,
-     0,
-     95
-    ]
-   ],
-   "position": 95.0,
    "ctr": 0.0
   },
   {
