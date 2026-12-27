@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-25..2026-12-24",
+ "source": "Search Console API 2026-09-26..2026-12-25",
  "pages": [
   {
    "url": "https://infkey.com/",
@@ -81,6 +81,38 @@
    ],
    "position": 37.7,
    "ctr": 0.0312
+  },
+  {
+   "url": "https://infkey.com/changes",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://infkey.com/compare",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://infkey.com/models",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://infkey.com/status",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-25..2026-12-24",
+ "source": "Search Console API 2026-09-26..2026-12-25",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -131,42 +131,33 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
-   "impressions": 16,
-   "clicks": 2,
-   "queries": [
-    [
-     "ninetymins.com",
-     6,
-     0,
-     53
-    ]
-   ],
-   "position": 21.5,
-   "ctr": 0.125
-  },
-  {
    "url": "https://ninetymins.com/team/nets-basketball-17",
-   "impressions": 16,
+   "impressions": 20,
    "clicks": 0,
    "queries": [
     [
-     "site:shop.nets.eu",
+     "site:epayment.nets.eu",
+     3,
+     0,
+     1.7
+    ],
+    [
+     "site:mydispute.nets.eu",
      3,
      0,
      2
     ],
     [
-     "site:mydispute.nets.eu",
-     2,
+     "site:nets.eu",
+     3,
      0,
-     2
+     2.3
     ],
     [
-     "site:nets.eu",
-     2,
+     "site:shop.nets.eu",
+     3,
      0,
-     3
+     2
     ],
     [
      "site:test.epayment.nets.eu",
@@ -176,12 +167,6 @@
     ],
     [
      "site:calc.nets.org.au",
-     1,
-     0,
-     2
-    ],
-    [
-     "site:epayment.nets.eu",
      1,
      0,
      2
@@ -199,8 +184,23 @@
      3
     ]
    ],
-   "position": 2.3,
+   "position": 2.1,
    "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
+   "impressions": 16,
+   "clicks": 2,
+   "queries": [
+    [
+     "ninetymins.com",
+     6,
+     0,
+     53
+    ]
+   ],
+   "position": 21.5,
+   "ctr": 0.125
   },
   {
    "url": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
@@ -233,6 +233,45 @@
     ]
    ],
    "position": 91.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs memphis grizzlies",
+     4,
+     0,
+     79.5
+    ],
+    [
+     "memphis grizzlies vs charlotte hornets",
+     4,
+     0,
+     90.2
+    ],
+    [
+     "charlotte hornets memphis grizzlies",
+     1,
+     0,
+     98
+    ],
+    [
+     "hornets vs grizzlies",
+     1,
+     0,
+     93
+    ],
+    [
+     "memphis grizzlies vs hornets",
+     1,
+     0,
+     98
+    ]
+   ],
+   "position": 88.0,
    "ctr": 0.0
   },
   {
@@ -275,41 +314,8 @@
    "ctr": 0.1
   },
   {
-   "url": "https://ninetymins.com/match/nba/401910036-hornets-vs-grizzlies",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [
-    [
-     "charlotte hornets vs memphis grizzlies",
-     4,
-     0,
-     79.5
-    ],
-    [
-     "memphis grizzlies vs charlotte hornets",
-     4,
-     0,
-     90.2
-    ],
-    [
-     "hornets vs grizzlies",
-     1,
-     0,
-     93
-    ],
-    [
-     "memphis grizzlies vs hornets",
-     1,
-     0,
-     98
-    ]
-   ],
-   "position": 87.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/league/nfl",
-   "impressions": 9,
+   "impressions": 10,
    "clicks": 1,
    "queries": [
     [
@@ -325,14 +331,20 @@
      26
     ],
     [
+     "nf today",
+     1,
+     0,
+     60
+    ],
+    [
      "nfl schedule this weekend",
      1,
      0,
      2
     ]
    ],
-   "position": 10.7,
-   "ctr": 0.1111
+   "position": 15.6,
+   "ctr": 0.1
   },
   {
    "url": "https://ninetymins.com/players/dan-burn",
@@ -531,6 +543,33 @@
     ]
    ],
    "position": 58.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910104-hornets-vs-raptors",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs toronto raptors",
+     1,
+     0,
+     96
+    ],
+    [
+     "toronto raptors vs charlotte hornets",
+     1,
+     0,
+     90
+    ],
+    [
+     "toronto raptors vs hornets",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 94.3,
    "ctr": 0.0
   },
   {
@@ -782,6 +821,42 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910191-magic-vs-raptors",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "toronto raptors vs orlando magic timeline",
+     2,
+     0,
+     78
+    ]
+   ],
+   "position": 78.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nhl/401892851-oilers-vs-capitals",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "edmonton vs washington capitals",
+     1,
+     0,
+     98
+    ],
+    [
+     "washington capitals edmonton oilers",
+     1,
+     0,
+     100
+    ]
+   ],
+   "position": 99.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/benfica-football-1929",
    "impressions": 2,
    "clicks": 0,
@@ -800,6 +875,21 @@
     ]
    ],
    "position": 70.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/besiktas-football-1895",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "besiktas vs",
+     2,
+     0,
+     90.5
+    ]
+   ],
+   "position": 90.5,
    "ctr": 0.0
   },
   {
@@ -845,6 +935,27 @@
     ]
    ],
    "position": 60.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/newcastle-football-361",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "newcastle score",
+     1,
+     0,
+     92
+    ],
+    [
+     "newcastle vs",
+     1,
+     0,
+     95
+    ]
+   ],
+   "position": 93.5,
    "ctr": 0.0
   },
   {
@@ -1032,6 +1143,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/eng-2/401879676-bristol-city-vs-stoke",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "bristol city vs stoke",
+     1,
+     0,
+     85
+    ]
+   ],
+   "position": 85.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/eng-2/401880069-qpr-vs-bristol-city",
    "impressions": 1,
    "clicks": 0,
@@ -1149,6 +1275,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910046-wizards-vs-magic",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "orlando magic vs washington wizards",
+     1,
+     0,
+     83
+    ]
+   ],
+   "position": 83.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401910102-spurs-vs-clippers",
    "impressions": 1,
    "clicks": 0,
@@ -1161,21 +1302,6 @@
     ]
    ],
    "position": 80.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401910104-hornets-vs-raptors",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "toronto raptors vs charlotte hornets",
-     1,
-     0,
-     90
-    ]
-   ],
-   "position": 90.0,
    "ctr": 0.0
   },
   {
@@ -1199,21 +1325,6 @@
     ]
    ],
    "position": 98.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401910191-magic-vs-raptors",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "toronto raptors vs orlando magic timeline",
-     1,
-     0,
-     84
-    ]
-   ],
-   "position": 84.0,
    "ctr": 0.0
   },
   {
@@ -1275,21 +1386,6 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nhl/401892851-oilers-vs-capitals",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "washington capitals edmonton oilers",
-     1,
-     0,
-     100
-    ]
-   ],
-   "position": 100.0,
    "ctr": 0.0
   },
   {
@@ -1480,21 +1576,6 @@
     ]
    ],
    "position": 76.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/team/newcastle-football-361",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "newcastle score",
-     1,
-     0,
-     92
-    ]
-   ],
-   "position": 92.0,
    "ctr": 0.0
   },
   {

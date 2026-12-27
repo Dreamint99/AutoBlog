@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-25..2026-12-24",
+ "source": "Search Console API 2026-09-26..2026-12-25",
  "pages": [
   {
    "url": "https://coloursofbangladesh.com/data/best/jamuna-bridge",
@@ -2322,7 +2322,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/1704",
-   "impressions": 184,
+   "impressions": 185,
    "clicks": 3,
    "queries": [
     [
@@ -2354,6 +2354,12 @@
      1,
      0,
      10
+    ],
+    [
+     "current location",
+     1,
+     0,
+     4
     ],
     [
      "gazipur national university postcode",
@@ -2393,7 +2399,7 @@
     ]
    ],
    "position": 5.5,
-   "ctr": 0.0163
+   "ctr": 0.0162
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/shariatpur",
@@ -3343,23 +3349,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/6740",
-   "impressions": 113,
-   "clicks": 1,
-   "queries": [
-    [
-     "বেলকুচি পোস্ট কোড",
-     1,
-     0,
-     6
-    ]
-   ],
-   "position": 4.3,
-   "ctr": 0.0088
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/471",
-   "impressions": 113,
+   "impressions": 114,
    "clicks": 0,
    "queries": [
     [
@@ -3383,6 +3374,21 @@
    ],
    "position": 7.5,
    "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/6740",
+   "impressions": 113,
+   "clicks": 1,
+   "queries": [
+    [
+     "বেলকুচি পোস্ট কোড",
+     1,
+     0,
+     6
+    ]
+   ],
+   "position": 4.3,
+   "ctr": 0.0088
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/3410",
@@ -4878,7 +4884,7 @@
   },
   {
    "url": "https://coloursofbangladesh.com/",
-   "impressions": 65,
+   "impressions": 66,
    "clicks": 6,
    "queries": [
     [
@@ -4912,8 +4918,8 @@
      4
     ]
    ],
-   "position": 7.7,
-   "ctr": 0.0923
+   "position": 7.6,
+   "ctr": 0.0909
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/7351",
@@ -5388,31 +5394,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/postcode/2350",
-   "impressions": 55,
-   "clicks": 1,
-   "queries": [
-    [
-     "ভৈরব পোস্ট কোড",
-     8,
-     0,
-     9.2
-    ]
-   ],
-   "position": 7.8,
-   "ctr": 0.0182
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/4530",
-   "impressions": 55,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.3,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/477",
-   "impressions": 54,
+   "impressions": 55,
    "clicks": 1,
    "queries": [
     [
@@ -5429,7 +5412,38 @@
     ]
    ],
    "position": 4.2,
-   "ctr": 0.0185
+   "ctr": 0.0182
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/2350",
+   "impressions": 55,
+   "clicks": 1,
+   "queries": [
+    [
+     "ভৈরব পোস্ট কোড",
+     8,
+     0,
+     9.2
+    ]
+   ],
+   "position": 7.8,
+   "ctr": 0.0182
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/3804",
+   "impressions": 55,
+   "clicks": 1,
+   "queries": [],
+   "position": 3.7,
+   "ctr": 0.0182
+  },
+  {
+   "url": "https://coloursofbangladesh.com/postcode/4530",
+   "impressions": 55,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.3,
+   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/postcode/3010",
@@ -5437,14 +5451,6 @@
    "clicks": 1,
    "queries": [],
    "position": 3.7,
-   "ctr": 0.0185
-  },
-  {
-   "url": "https://coloursofbangladesh.com/postcode/3804",
-   "impressions": 54,
-   "clicks": 1,
-   "queries": [],
-   "position": 3.6,
    "ctr": 0.0185
   },
   {
@@ -6428,6 +6434,14 @@
    "ctr": 0.05
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/28",
+   "impressions": 40,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.2,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/postcode/3200",
    "impressions": 40,
    "clicks": 0,
@@ -6490,14 +6504,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/28",
-   "impressions": 39,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.2,
    "ctr": 0.0
   },
   {
@@ -8040,6 +8046,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/c/national",
+   "impressions": 22,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data",
    "impressions": 22,
    "clicks": 0,
@@ -8249,14 +8263,6 @@
    "clicks": 0,
    "queries": [],
    "position": 5.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/c/national",
-   "impressions": 21,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -8741,6 +8747,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/data/people/benazir-ahmed",
+   "impressions": 18,
+   "clicks": 0,
+   "queries": [
+    [
+     "বেনজির আহমেদ এর পরিচয়",
+     2,
+     0,
+     7
+    ],
+    [
+     "benojir ahmed",
+     1,
+     0,
+     92
+    ]
+   ],
+   "position": 12.4,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/data/upazila/madhupur",
    "impressions": 18,
    "clicks": 0,
@@ -8838,24 +8865,11 @@
    "ctr": 0.0588
   },
   {
-   "url": "https://coloursofbangladesh.com/data/people/benazir-ahmed",
+   "url": "https://coloursofbangladesh.com/c/international",
    "impressions": 17,
    "clicks": 0,
-   "queries": [
-    [
-     "বেনজির আহমেদ এর পরিচয়",
-     2,
-     0,
-     7
-    ],
-    [
-     "benojir ahmed",
-     1,
-     0,
-     92
-    ]
-   ],
-   "position": 12.9,
+   "queries": [],
+   "position": 5.5,
    "ctr": 0.0
   },
   {
@@ -8898,6 +8912,14 @@
     ]
    ],
    "position": 6.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/live",
+   "impressions": 17,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.1,
    "ctr": 0.0
   },
   {
@@ -9060,14 +9082,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/c/international",
-   "impressions": 16,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.6,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/data/people/runa-laila",
    "impressions": 16,
    "clicks": 0,
@@ -9134,14 +9148,6 @@
     ]
    ],
    "position": 31.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/live",
-   "impressions": 16,
-   "clicks": 0,
-   "queries": [],
-   "position": 7.1,
    "ctr": 0.0
   },
   {
@@ -9525,6 +9531,53 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/topics",
+   "impressions": 14,
+   "clicks": 1,
+   "queries": [],
+   "position": 6.1,
+   "ctr": 0.0714
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/302",
+   "impressions": 14,
+   "clicks": 0,
+   "queries": [
+    [
+     "ipc 302 in malayalam",
+     2,
+     0,
+     76
+    ],
+    [
+     "302 case punishment in pakistan",
+     1,
+     0,
+     69
+    ],
+    [
+     "302 ki saza",
+     1,
+     0,
+     86
+    ],
+    [
+     "302 ধারা কি",
+     1,
+     0,
+     38
+    ],
+    [
+     "section 302 penal code malaysia punishment",
+     1,
+     0,
+     11
+    ]
+   ],
+   "position": 29.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/11/358",
    "impressions": 14,
    "clicks": 0,
@@ -9732,14 +9785,6 @@
    "ctr": 0.0769
   },
   {
-   "url": "https://coloursofbangladesh.com/topics",
-   "impressions": 13,
-   "clicks": 1,
-   "queries": [],
-   "position": 6.3,
-   "ctr": 0.0769
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/154",
    "impressions": 13,
    "clicks": 0,
@@ -9752,45 +9797,6 @@
     ]
    ],
    "position": 11.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/302",
-   "impressions": 13,
-   "clicks": 0,
-   "queries": [
-    [
-     "ipc 302 in malayalam",
-     2,
-     0,
-     76
-    ],
-    [
-     "302 case punishment in pakistan",
-     1,
-     0,
-     69
-    ],
-    [
-     "302 ki saza",
-     1,
-     0,
-     86
-    ],
-    [
-     "302 ধারা কি",
-     1,
-     0,
-     38
-    ],
-    [
-     "section 302 penal code malaysia punishment",
-     1,
-     0,
-     11
-    ]
-   ],
-   "position": 31.7,
    "ctr": 0.0
   },
   {
@@ -10219,6 +10225,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/epaper",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/jobs/govt/15458-mail-guard-rms-v-dvn",
    "impressions": 12,
    "clicks": 0,
@@ -10444,6 +10458,14 @@
    "ctr": 0.0909
   },
   {
+   "url": "https://coloursofbangladesh.com/today",
+   "impressions": 11,
+   "clicks": 1,
+   "queries": [],
+   "position": 7.0,
+   "ctr": 0.0909
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/83",
    "impressions": 11,
    "clicks": 0,
@@ -10500,6 +10522,14 @@
     ]
    ],
    "position": 9.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/c/country",
+   "impressions": 11,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.5,
    "ctr": 0.0
   },
   {
@@ -10566,14 +10596,6 @@
    "clicks": 0,
    "queries": [],
    "position": 10.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/epaper",
-   "impressions": 11,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.1,
    "ctr": 0.0
   },
   {
@@ -10788,14 +10810,6 @@
    "ctr": 0.1
   },
   {
-   "url": "https://coloursofbangladesh.com/today",
-   "impressions": 10,
-   "clicks": 1,
-   "queries": [],
-   "position": 6.9,
-   "ctr": 0.1
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/40",
    "impressions": 10,
    "clicks": 0,
@@ -10852,14 +10866,6 @@
   },
   {
    "url": "https://coloursofbangladesh.com/ain/957/46",
-   "impressions": 10,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/c/country",
    "impressions": 10,
    "clicks": 0,
    "queries": [],
@@ -11708,6 +11714,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/c/travel",
+   "impressions": 8,
+   "clicks": 0,
+   "queries": [],
+   "position": 11.9,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/calendar/2027/february",
    "impressions": 8,
    "clicks": 0,
@@ -12017,6 +12031,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/36",
+   "impressions": 7,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/138/113",
    "impressions": 7,
    "clicks": 0,
@@ -12162,14 +12184,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/c/travel",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [],
-   "position": 12.3,
    "ctr": 0.0
   },
   {
@@ -12499,14 +12513,6 @@
    "queries": [],
    "position": 3.8,
    "ctr": 0.1667
-  },
-  {
-   "url": "https://coloursofbangladesh.com/ain/11/36",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [],
-   "position": 5.3,
-   "ctr": 0.0
   },
   {
    "url": "https://coloursofbangladesh.com/ain/11/89",
@@ -13772,6 +13778,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/jobs",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [],
+   "position": 12.6,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/jobs/govt/15158-security-guard",
    "impressions": 5,
    "clicks": 0,
@@ -14833,14 +14847,6 @@
    "clicks": 0,
    "queries": [],
    "position": 7.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://coloursofbangladesh.com/jobs",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [],
-   "position": 13.2,
    "ctr": 0.0
   },
   {
@@ -16882,6 +16888,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/11/298",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/11/307",
    "impressions": 2,
    "clicks": 0,
@@ -16932,6 +16946,14 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/483",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.5,
    "ctr": 0.0
   },
   {
@@ -19762,14 +19784,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/298",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 2.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://coloursofbangladesh.com/ain/11/299",
    "impressions": 1,
    "clicks": 0,
@@ -19873,11 +19887,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://coloursofbangladesh.com/ain/11/483",
+   "url": "https://coloursofbangladesh.com/ain/11/476",
    "impressions": 1,
    "clicks": 0,
    "queries": [],
-   "position": 6.0,
+   "position": 4.0,
    "ctr": 0.0
   },
   {
@@ -19886,6 +19900,14 @@
    "clicks": 0,
    "queries": [],
    "position": 3.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/11/489c",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
    "ctr": 0.0
   },
   {
@@ -20994,6 +21016,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/24/88a",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 1.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/24/95",
    "impressions": 1,
    "clicks": 0,
@@ -21531,6 +21561,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/241",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 4.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/245",
    "impressions": 1,
    "clicks": 0,
@@ -21571,6 +21609,14 @@
    "ctr": 0.0
   },
   {
+   "url": "https://coloursofbangladesh.com/ain/75/471",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 2.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://coloursofbangladesh.com/ain/75/529",
    "impressions": 1,
    "clicks": 0,
@@ -21592,6 +21638,14 @@
    "clicks": 0,
    "queries": [],
    "position": 4.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://coloursofbangladesh.com/ain/75/548",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.0,
    "ctr": 0.0
   },
   {

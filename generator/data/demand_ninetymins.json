@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-25..2026-12-24, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-09-26..2026-12-25, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league hall of fame",
@@ -507,7 +507,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 357,
+   "impr": 361,
    "pos": 8.0,
    "src": "bing"
   },
@@ -567,7 +567,7 @@
   },
   {
    "q": "pep chavarria",
-   "impr": 95,
+   "impr": 99,
    "pos": 9.0,
    "src": "bing"
   },
@@ -579,7 +579,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 81,
+   "impr": 77,
    "pos": 9.0,
    "src": "bing"
   },
@@ -848,15 +848,15 @@
    "src": "bing"
   },
   {
-   "q": "premier league schedule 2026",
+   "q": "isl match fixture 2026",
    "impr": 15,
-   "pos": 9.0,
+   "pos": 9.9,
    "src": "bing"
   },
   {
-   "q": "world cup 2026 group standings",
-   "impr": 14,
-   "pos": 8.0,
+   "q": "premier league schedule 2026",
+   "impr": 15,
+   "pos": 9.0,
    "src": "bing"
   },
   {
@@ -866,9 +866,9 @@
    "src": "bing"
   },
   {
-   "q": "isl match fixture 2026",
+   "q": "world cup 2026 group standings",
    "impr": 14,
-   "pos": 10.0,
+   "pos": 8.0,
    "src": "bing"
   },
   {
@@ -980,25 +980,25 @@
    "src": "bing"
   },
   {
-   "q": "what time are england playing today",
-   "impr": 11,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
    "q": "saff cup",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "monaco vs auxerre",
+   "q": "what time are england playing today",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
    "q": "paris saint-germain vs as roma",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "monaco vs auxerre",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
