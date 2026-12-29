@@ -1,10 +1,10 @@
 {
- "source": "Search Console API 2026-09-27..2026-12-26",
+ "source": "Search Console API 2026-09-28..2026-12-27",
  "pages": [
   {
    "url": "https://ninetymins.com/",
-   "impressions": 41,
-   "clicks": 9,
+   "impressions": 42,
+   "clicks": 10,
    "queries": [
     [
      "ninetymins.com",
@@ -25,8 +25,8 @@
      18
     ]
    ],
-   "position": 16.4,
-   "ctr": 0.2195
+   "position": 16.0,
+   "ctr": 0.2381
   },
   {
    "url": "https://ninetymins.com/league/fifa-friendly",
@@ -132,7 +132,7 @@
   },
   {
    "url": "https://ninetymins.com/team/nets-basketball-17",
-   "impressions": 28,
+   "impressions": 29,
    "clicks": 0,
    "queries": [
     [
@@ -178,13 +178,19 @@
      2.5
     ],
     [
+     "nets",
+     1,
+     0,
+     97
+    ],
+    [
      "site:payments.nets.eu",
      1,
      0,
      3
     ]
    ],
-   "position": 2.0,
+   "position": 5.2,
    "ctr": 0.0
   },
   {
@@ -395,6 +401,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/afc-champions/401912622-al-nassr-vs-al-wasl",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "al nassr vs al wasl",
+     2,
+     0,
+     76.5
+    ],
+    [
+     "al-nassr vs al wasl",
+     1,
+     0,
+     98
+    ]
+   ],
+   "position": 51.4,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/por-1/401885360-rio-ave-vs-benfica",
    "impressions": 5,
    "clicks": 0,
@@ -421,21 +448,6 @@
     ]
    ],
    "position": 70.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/afc-champions/401912622-al-nassr-vs-al-wasl",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [
-    [
-     "al nassr vs al wasl",
-     2,
-     0,
-     76.5
-    ]
-   ],
-   "position": 39.8,
    "ctr": 0.0
   },
   {
@@ -546,6 +558,21 @@
     ]
    ],
    "position": 80.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/bucks-basketball-15",
+   "impressions": 4,
+   "clicks": 0,
+   "queries": [
+    [
+     "bucks",
+     4,
+     0,
+     91
+    ]
+   ],
+   "position": 91.0,
    "ctr": 0.0
   },
   {
@@ -733,6 +760,27 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/team/besiktas-football-1895",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "besiktas vs",
+     2,
+     0,
+     90.5
+    ],
+    [
+     "besiktas football match",
+     1,
+     0,
+     79
+    ]
+   ],
+   "position": 86.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/borac-football-20710",
    "impressions": 3,
    "clicks": 0,
@@ -745,21 +793,6 @@
     ]
    ],
    "position": 85.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/team/bucks-basketball-15",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "bucks",
-     3,
-     0,
-     90
-    ]
-   ],
-   "position": 90.0,
    "ctr": 0.0
   },
   {
@@ -998,6 +1031,36 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910222-bulls-vs-celtics",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "bulls vs celtics live",
+     1,
+     0,
+     97
+    ]
+   ],
+   "position": 95.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910229-pacers-vs-magic",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "orlando magic vs pacers timeline",
+     2,
+     0,
+     66.5
+    ]
+   ],
+   "position": 66.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nhl/401892851-oilers-vs-capitals",
    "impressions": 2,
    "clicks": 0,
@@ -1061,18 +1124,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/team/besiktas-football-1895",
+   "url": "https://ninetymins.com/team/brentford-football-337",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
-     "besiktas vs",
-     2,
+     "brentford bees schedule",
+     1,
      0,
-     90.5
+     79
     ]
    ],
-   "position": 90.5,
+   "position": 43.5,
    "ctr": 0.0
   },
   {
@@ -1534,21 +1597,6 @@
     ]
    ],
    "position": 93.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401910229-pacers-vs-magic",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "orlando magic vs pacers timeline",
-     1,
-     0,
-     63
-    ]
-   ],
-   "position": 63.0,
    "ctr": 0.0
   },
   {
