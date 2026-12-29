@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-28T10:27:11+00:00",
+ "checked": "2026-12-29T10:05:59+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,22 +9,23 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-28T06:15:55.848Z",
+   "lastDownloaded": "2026-12-29T03:18:56.067Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "6256",
+     "submitted": "6275",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 6258,
+ "sitemap_count": 6279,
  "byState": {
-  "Submitted and indexed": 40,
-  "Page with redirect": 1
+  "Submitted and indexed": 39,
+  "Page with redirect": 1,
+  "error 500": 1
  },
  "urls": [
   {
@@ -250,19 +251,8 @@
   },
   {
    "url": "https://aiuniversitybd.com/about",
-   "verdict": "PASS",
-   "coverageState": "Submitted and indexed",
-   "robotsTxtState": "ALLOWED",
-   "indexingState": "INDEXING_ALLOWED",
-   "pageFetchState": "SUCCESSFUL",
-   "googleCanonical": "https://aiuniversitybd.com/about",
-   "userCanonical": "https://aiuniversitybd.com/about",
-   "lastCrawlTime": "2026-12-25T11:59:13Z",
-   "crawledAs": "MOBILE",
-   "referringUrls": [
-    "https://aiuniversitybd.com/class-9-10/math",
-    "https://aiuniversitybd.com/"
-   ]
+   "error": 500,
+   "body": "{\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
   },
   {
    "url": "https://aiuniversitybd.com/refund",
@@ -371,7 +361,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/kids",
    "userCanonical": "https://aiuniversitybd.com/kids",
-   "lastCrawlTime": "2026-12-17T02:27:01Z",
+   "lastCrawlTime": "2026-12-25T16:21:28Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -405,7 +395,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/reviews",
    "userCanonical": "https://aiuniversitybd.com/reviews",
-   "lastCrawlTime": "2026-12-16T15:00:32Z",
+   "lastCrawlTime": "2026-12-27T01:21:15Z",
    "crawledAs": "MOBILE",
    "referringUrls": null
   },
@@ -515,7 +505,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/ai-for-everyone",
    "userCanonical": "https://aiuniversitybd.com/course/ai-for-everyone",
-   "lastCrawlTime": "2026-12-16T23:00:39Z",
+   "lastCrawlTime": "2026-12-22T22:11:44Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/ai-for-everyone",
@@ -531,7 +521,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/vibe-coding",
    "userCanonical": "https://aiuniversitybd.com/course/vibe-coding",
-   "lastCrawlTime": "2026-12-15T19:59:43Z",
+   "lastCrawlTime": "2026-12-23T07:43:04Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/blog/category/coding",
