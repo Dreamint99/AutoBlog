@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-28..2026-12-27",
+ "source": "Search Console API 2026-09-29..2026-12-28",
  "pages": [
   {
    "url": "https://visapoint.net/visa-check/romania",
@@ -165,14 +165,14 @@
   },
   {
    "url": "https://visapoint.net/",
-   "impressions": 160,
+   "impressions": 162,
    "clicks": 4,
    "queries": [
     [
      "visapoint",
-     32,
+     33,
      1,
-     15.9
+     15.7
     ],
     [
      "visa index",
@@ -241,8 +241,89 @@
      64
     ]
    ],
-   "position": 27.8,
-   "ctr": 0.025
+   "position": 28.0,
+   "ctr": 0.0247
+  },
+  {
+   "url": "https://visapoint.net/passport-index",
+   "impressions": 137,
+   "clicks": 1,
+   "queries": [
+    [
+     "passport index",
+     22,
+     0,
+     32.5
+    ],
+    [
+     "visa index",
+     19,
+     0,
+     30.9
+    ],
+    [
+     "index passport",
+     6,
+     0,
+     40.7
+    ],
+    [
+     "index visa",
+     6,
+     0,
+     26.8
+    ],
+    [
+     "visaindex",
+     5,
+     0,
+     25.6
+    ],
+    [
+     "passport ranking",
+     4,
+     0,
+     42.2
+    ],
+    [
+     "passport index 2026",
+     3,
+     0,
+     56
+    ],
+    [
+     "global passport index",
+     2,
+     0,
+     37
+    ],
+    [
+     "index of /passport",
+     2,
+     0,
+     35.5
+    ],
+    [
+     "passaport index",
+     2,
+     0,
+     26
+    ],
+    [
+     "passeport ranking",
+     2,
+     0,
+     58
+    ],
+    [
+     "passport",
+     2,
+     0,
+     10.5
+    ]
+   ],
+   "position": 36.2,
+   "ctr": 0.0073
   },
   {
    "url": "https://visapoint.net/bangladesh-to-italy-work-visa-2026-cost-process-salary",
@@ -324,87 +405,6 @@
    ],
    "position": 5.7,
    "ctr": 0.0294
-  },
-  {
-   "url": "https://visapoint.net/passport-index",
-   "impressions": 136,
-   "clicks": 1,
-   "queries": [
-    [
-     "passport index",
-     22,
-     0,
-     32.5
-    ],
-    [
-     "visa index",
-     18,
-     0,
-     32.1
-    ],
-    [
-     "index passport",
-     6,
-     0,
-     40.7
-    ],
-    [
-     "index visa",
-     6,
-     0,
-     26.8
-    ],
-    [
-     "visaindex",
-     5,
-     0,
-     25.6
-    ],
-    [
-     "passport ranking",
-     4,
-     0,
-     42.2
-    ],
-    [
-     "passport index 2026",
-     3,
-     0,
-     56
-    ],
-    [
-     "global passport index",
-     2,
-     0,
-     37
-    ],
-    [
-     "index of /passport",
-     2,
-     0,
-     35.5
-    ],
-    [
-     "passaport index",
-     2,
-     0,
-     26
-    ],
-    [
-     "passeport ranking",
-     2,
-     0,
-     58
-    ],
-    [
-     "passport",
-     2,
-     0,
-     10.5
-    ]
-   ],
-   "position": 36.4,
-   "ctr": 0.0074
   },
   {
    "url": "https://visapoint.net/visa-check/moldova",
@@ -918,7 +918,7 @@
   },
   {
    "url": "https://visapoint.net/visa-check/south-korea",
-   "impressions": 39,
+   "impressions": 40,
    "clicks": 1,
    "queries": [
     [
@@ -932,6 +932,12 @@
      5,
      0,
      8.2
+    ],
+    [
+     "visa check korea",
+     2,
+     0,
+     5.5
     ],
     [
      "application status korean visa",
@@ -986,16 +992,10 @@
      1,
      0,
      7
-    ],
-    [
-     "hikorea visa check online",
-     1,
-     0,
-     75
     ]
    ],
-   "position": 18.3,
-   "ctr": 0.0256
+   "position": 17.9,
+   "ctr": 0.025
   },
   {
    "url": "https://visapoint.net/serbia-work-permit-2025-cost-documents-timeline-for-bangladeshi",
@@ -2651,6 +2651,39 @@
    "ctr": 0.0
   },
   {
+   "url": "https://visapoint.net/visa-check/turkey",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "how to verify turkey",
+     2,
+     0,
+     3
+    ],
+    [
+     "how to check turkey visa original or fake",
+     1,
+     0,
+     7
+    ],
+    [
+     "how to check turkey visa status",
+     1,
+     0,
+     27
+    ],
+    [
+     "verify turkey online",
+     1,
+     0,
+     4
+    ]
+   ],
+   "position": 6.8,
+   "ctr": 0.0
+  },
+  {
    "url": "https://visapoint.net/welder-salary-poland-2026-complete-net-pay-savings-work-visa",
    "impressions": 11,
    "clicks": 1,
@@ -2778,39 +2811,6 @@
     ]
    ],
    "position": 24.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/visa-check/turkey",
-   "impressions": 11,
-   "clicks": 0,
-   "queries": [
-    [
-     "how to check turkey visa original or fake",
-     1,
-     0,
-     7
-    ],
-    [
-     "how to check turkey visa status",
-     1,
-     0,
-     27
-    ],
-    [
-     "how to verify turkey",
-     1,
-     0,
-     3
-    ],
-    [
-     "verify turkey online",
-     1,
-     0,
-     4
-    ]
-   ],
-   "position": 7.2,
    "ctr": 0.0
   },
   {
