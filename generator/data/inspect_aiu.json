@@ -1,7 +1,7 @@
 {
  "site": "aiu",
  "property": "https://aiuniversitybd.com/",
- "checked": "2026-12-29T10:05:59+00:00",
+ "checked": "2026-12-30T09:57:11+00:00",
  "sitemaps": [
   {
    "path": "https://aiuniversitybd.com/sitemap.xml",
@@ -9,23 +9,22 @@
    "isPending": false,
    "isSitemapsIndex": false,
    "type": "sitemap",
-   "lastDownloaded": "2026-12-29T03:18:56.067Z",
+   "lastDownloaded": "2026-12-30T04:29:24.008Z",
    "warnings": "0",
    "errors": "0",
    "contents": [
     {
      "type": "web",
-     "submitted": "6275",
+     "submitted": "6300",
      "indexed": "0"
     }
    ]
   }
  ],
- "sitemap_count": 6279,
+ "sitemap_count": 6310,
  "byState": {
-  "Submitted and indexed": 39,
-  "Page with redirect": 1,
-  "error 500": 1
+  "Submitted and indexed": 40,
+  "Page with redirect": 1
  },
  "urls": [
   {
@@ -37,7 +36,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/",
    "userCanonical": "https://aiuniversitybd.com/",
-   "lastCrawlTime": "2026-12-27T13:07:59Z",
+   "lastCrawlTime": "2026-12-30T05:57:49Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -119,7 +118,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/board",
    "userCanonical": "https://aiuniversitybd.com/board",
-   "lastCrawlTime": "2026-12-18T08:55:10Z",
+   "lastCrawlTime": "2026-12-29T17:43:30Z",
    "crawledAs": "MOBILE",
    "referringUrls": null
   },
@@ -178,7 +177,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/academy",
    "userCanonical": "https://aiuniversitybd.com/academy",
-   "lastCrawlTime": "2026-12-20T11:07:14Z",
+   "lastCrawlTime": "2026-12-27T21:35:09Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/academy?book=ssc-math&p=300",
@@ -251,8 +250,19 @@
   },
   {
    "url": "https://aiuniversitybd.com/about",
-   "error": 500,
-   "body": "{\n  \"error\": {\n    \"code\": 500,\n    \"message\": \"Internal error encountered.\",\n    \"status\": \"INTERNAL\"\n  }\n}\n"
+   "verdict": "PASS",
+   "coverageState": "Submitted and indexed",
+   "robotsTxtState": "ALLOWED",
+   "indexingState": "INDEXING_ALLOWED",
+   "pageFetchState": "SUCCESSFUL",
+   "googleCanonical": "https://aiuniversitybd.com/about",
+   "userCanonical": "https://aiuniversitybd.com/about",
+   "lastCrawlTime": "2026-12-29T11:48:32Z",
+   "crawledAs": "MOBILE",
+   "referringUrls": [
+    "https://aiuniversitybd.com/class-9-10/math",
+    "https://aiuniversitybd.com/"
+   ]
   },
   {
    "url": "https://aiuniversitybd.com/refund",
@@ -310,7 +320,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/app",
    "userCanonical": "https://aiuniversitybd.com/app",
-   "lastCrawlTime": "2026-12-22T03:37:58Z",
+   "lastCrawlTime": "2026-12-28T11:29:26Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -327,7 +337,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/help",
    "userCanonical": "https://aiuniversitybd.com/help",
-   "lastCrawlTime": "2026-12-18T14:09:50Z",
+   "lastCrawlTime": "2026-12-27T18:39:02Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -471,7 +481,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/gds-lab",
    "userCanonical": "https://aiuniversitybd.com/gds-lab",
-   "lastCrawlTime": "2026-12-20T23:32:21Z",
+   "lastCrawlTime": "2026-12-27T22:01:35Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://aiuniversitybd.com/class-9-10/math",
@@ -584,7 +594,7 @@
    "pageFetchState": "SUCCESSFUL",
    "googleCanonical": "https://aiuniversitybd.com/course/air-ticketing",
    "userCanonical": "https://aiuniversitybd.com/course/air-ticketing",
-   "lastCrawlTime": "2026-12-22T06:28:24Z",
+   "lastCrawlTime": "2026-12-29T08:57:51Z",
    "crawledAs": "MOBILE",
    "referringUrls": [
     "https://www.aiuniversitybd.com/course/air-ticketing"
