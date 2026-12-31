@@ -24,6 +24,8 @@ for o in cfg["pages"]:
     b = {"id": p["id"], "slug": p["slug"], "status": p["status"], "modified": p["modified"],
          "title": p["title"]["raw"], "content": p["content"]["raw"], "excerpt": p.get("excerpt", {}).get("raw", ""),
          "meta": {k: (p.get("meta") or {}).get(k) for k in ("rank_math_title", "rank_math_description", "rank_math_focus_keyword")}}
+    if p["status"] != "publish":
+        sys.exit("Refusing to export non-public post %s" % p["id"])
     backup.append(b)
     posts.append((o, b))
 json.dump(backup, open("/tmp/n1231_backup.json", "w", encoding="utf-8"), ensure_ascii=False)
