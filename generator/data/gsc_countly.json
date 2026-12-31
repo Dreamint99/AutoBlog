@@ -1,9 +1,9 @@
 {
- "source": "Search Console API 2026-09-29..2026-12-28",
+ "source": "Search Console API 2026-09-30..2026-12-29",
  "pages": [
   {
    "url": "https://countly.net/",
-   "impressions": 117,
+   "impressions": 110,
    "clicks": 1,
    "queries": [
     [
@@ -14,13 +14,13 @@
     ],
     [
      "site:countly.net",
-     12,
+     10,
      0,
      1
     ]
    ],
-   "position": 13.2,
-   "ctr": 0.0085
+   "position": 13.8,
+   "ctr": 0.0091
   },
   {
    "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-7a5b",
@@ -39,12 +39,12 @@
   },
   {
    "url": "https://countly.net/contact",
-   "impressions": 34,
+   "impressions": 32,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     12,
+     10,
      0,
      4
     ],
@@ -61,17 +61,17 @@
      2
     ]
    ],
-   "position": 3.3,
+   "position": 3.2,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/best-ai-tools",
-   "impressions": 33,
+   "impressions": 31,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     12,
+     10,
      0,
      9
     ],
@@ -82,17 +82,17 @@
      50.3
     ]
    ],
-   "position": 14.9,
+   "position": 15.3,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/crypto",
-   "impressions": 31,
+   "impressions": 29,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     12,
+     10,
      0,
      3
     ],
@@ -157,35 +157,29 @@
      2
     ]
    ],
-   "position": 36.8,
+   "position": 39.1,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/topic/rankings",
-   "impressions": 24,
+   "impressions": 20,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     12,
+     10,
      0,
-     7.6
+     7.5
     ]
    ],
-   "position": 6.9,
+   "position": 7.2,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/top-100-richest-people-in-united-states-2026",
-   "impressions": 18,
+   "impressions": 17,
    "clicks": 0,
    "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     36.5
-    ],
     [
      "top 100 wealthiest americans",
      2,
@@ -203,6 +197,12 @@
      1,
      0,
      91
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     37
     ],
     [
      "top 100 richest",
@@ -223,12 +223,12 @@
      85
     ]
    ],
-   "position": 56.4,
+   "position": 57.6,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/top-82-richest-people-in-canada-2026",
-   "impressions": 17,
+   "impressions": 16,
    "clicks": 0,
    "queries": [
     [
@@ -239,44 +239,17 @@
     ],
     [
      "site:countly.net",
-     2,
-     0,
-     28
-    ]
-   ],
-   "position": 18.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top10",
-   "impressions": 17,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     12,
-     0,
-     2
-    ],
-    [
-     "top 1 in world",
      1,
      0,
-     84
-    ],
-    [
-     "top 10 lists",
-     1,
-     0,
-     14
+     29
     ]
    ],
-   "position": 7.5,
+   "position": 18.0,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/top-universities-in-bangladesh-2026-ranking-guide",
-   "impressions": 16,
+   "impressions": 15,
    "clicks": 0,
    "queries": [
     [
@@ -284,12 +257,6 @@
      2,
      0,
      89
-    ],
-    [
-     "site:countly.net",
-     2,
-     0,
-     13
     ],
     [
      "dhaka international university ranking in bangladesh",
@@ -322,38 +289,71 @@
      66
     ],
     [
+     "site:countly.net",
+     1,
+     0,
+     13
+    ],
+    [
      "top 10 university in bangladesh world ranking 2026",
      1,
      0,
      49
     ]
    ],
-   "position": 56.1,
+   "position": 59.0,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/topic/countries",
-   "impressions": 16,
+   "url": "https://countly.net/top10",
+   "impressions": 15,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     12,
+     10,
      0,
-     6
+     2
+    ],
+    [
+     "top 1 in world",
+     1,
+     0,
+     84
+    ],
+    [
+     "top 10 lists",
+     1,
+     0,
+     14
     ]
    ],
-   "position": 10.6,
+   "position": 8.3,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/currency-converter",
+   "url": "https://countly.net/topic/countries",
    "impressions": 14,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     12,
+     10,
+     0,
+     6
+    ]
+   ],
+   "position": 11.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/currency-converter",
+   "impressions": 12,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     10,
      0,
      5
     ],
@@ -370,12 +370,12 @@
      1
     ]
    ],
-   "position": 8.9,
+   "position": 9.5,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/starbucks-stores-worldwide-2026-count-by-country",
-   "impressions": 13,
+   "impressions": 12,
    "clicks": 0,
    "queries": [
     [
@@ -391,12 +391,6 @@
      60
     ],
     [
-     "site:countly.net",
-     2,
-     0,
-     26
-    ],
-    [
      "\"countly\"",
      1,
      0,
@@ -407,51 +401,57 @@
      1,
      0,
      79
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     27
     ]
    ],
-   "position": 23.6,
+   "position": 23.5,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/smartphone-users-by-country-2026-top-10-global-penetration",
-   "impressions": 12,
+   "impressions": 11,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     54
+     56
     ]
    ],
-   "position": 20.0,
+   "position": 17.1,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/ai-companies-by-revenue-2026-who-earns-the-most",
-   "impressions": 11,
+   "impressions": 10,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     48
+     49
     ]
    ],
-   "position": 10.9,
+   "position": 7.3,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/how-many-people-use-instagram-in-2026-global-users-trends",
-   "impressions": 11,
+   "impressions": 10,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     65
+     66
     ],
     [
      "total instagram users in world 2026",
@@ -484,58 +484,7 @@
      10
     ]
    ],
-   "position": 19.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/topic/internet",
-   "impressions": 9,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     7,
-     0,
-     7
-    ]
-   ],
-   "position": 6.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/chatgpt-users-2026-400m-monthly-active-demographics",
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     19
-    ]
-   ],
-   "position": 8.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-e388",
-   "impressions": 8,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     80.5
-    ],
-    [
-     "how many people are on pinterest",
-     1,
-     0,
-     14
-    ]
-   ],
-   "position": 24.5,
+   "position": 14.7,
    "ctr": 0.0
   },
   {
@@ -547,18 +496,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/tiktok-users-by-country-2026-top-rankings-growth-trends",
-   "impressions": 8,
+   "url": "https://countly.net/chatgpt-users-2026-400m-monthly-active-demographics",
+   "impressions": 7,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     53
+     19
     ]
    ],
-   "position": 18.1,
+   "position": 6.4,
    "ctr": 0.0
   },
   {
@@ -583,96 +532,33 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-youtube-music-subscribers-are-there-in-2026-global",
+   "url": "https://countly.net/tiktok-users-by-country-2026-top-rankings-growth-trends",
    "impressions": 7,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
-     0,
-     56
-    ],
-    [
-     "how many youtube premium subscribers",
      1,
      0,
-     27
+     55
     ]
    ],
-   "position": 24.1,
+   "position": 13.4,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-romania-2026-billionaires-net-worth",
+   "url": "https://countly.net/topic/internet",
    "impressions": 7,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     5,
      0,
-     37.5
-    ],
-    [
-     "top miliardari romania",
-     1,
-     0,
-     77
+     7
     ]
    ],
-   "position": 55.9,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-54-richest-people-in-singapore-2026",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     7,
-     0,
-     10
-    ]
-   ],
-   "position": 10.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-68-richest-people-in-taiwan-2026",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     6,
-     0,
-     10.3
-    ]
-   ],
-   "position": 9.6,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-71-richest-people-in-brazil-2026",
-   "impressions": 7,
-   "clicks": 0,
-   "queries": [
-    [
-     "richest families in brazil",
-     2,
-     0,
-     8.5
-    ],
-    [
-     "site:countly.net",
-     2,
-     0,
-     24
-    ]
-   ],
-   "position": 10.4,
+   "position": 6.1,
    "ctr": 0.0
   },
   {
@@ -691,16 +577,82 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-facebook-users-are-there-in-2026-global-by-country-d4e4",
+   "url": "https://countly.net/how-many-pinterest-users-are-there-in-2026-global-by-country-e388",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "how many people are on pinterest",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 5.8,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-youtube-music-subscribers-are-there-in-2026-global",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "how many youtube premium subscribers",
+     1,
+     0,
+     27
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     58
+    ]
+   ],
+   "position": 19.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-romania-2026-billionaires-net-worth",
    "impressions": 6,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     78.5
+     38
     ],
+    [
+     "top miliardari romania",
+     1,
+     0,
+     77
+    ]
+   ],
+   "position": 59.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-68-richest-people-in-taiwan-2026",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     5,
+     0,
+     10.2
+    ]
+   ],
+   "position": 9.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-facebook-users-are-there-in-2026-global-by-country-d4e4",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
     [
      "how many countries use facebook",
      1,
@@ -712,111 +664,36 @@
      1,
      0,
      30
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     79
     ]
    ],
-   "position": 42.5,
+   "position": 35.4,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/how-many-starbucks-stores-are-there-in-2026-global-by-countr",
-   "impressions": 6,
+   "impressions": 5,
    "clicks": 0,
    "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     77.5
-    ],
     [
      "how many starbucks in the us",
      1,
      0,
      27
-    ]
-   ],
-   "position": 32.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/openai-revenue-2026-8-5b-annual-earnings-growth",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     33.5
     ],
     [
-     "openai annualized revenue run rate 2026",
+     "site:countly.net",
      1,
      0,
-     9
+     78
     ]
    ],
-   "position": 15.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-30-richest-people-in-indonesia-2026",
-   "impressions": 6,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     27
-    ]
-   ],
-   "position": 19.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/companies-with-the-most-employees-2026-top-20-global-workforces",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     57
-    ]
-   ],
-   "position": 27.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-etsy-sellers-are-there-in-2026-global-statistics-tr",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     66
-    ]
-   ],
-   "position": 32.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-tiktok-users-are-there-in-2026-global-by-country",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     72
-    ]
-   ],
-   "position": 34.8,
+   "position": 23.2,
    "ctr": 0.0
   },
   {
@@ -828,8 +705,59 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-the-world-2026-net-worth-rankings-trends",
+   "url": "https://countly.net/openai-revenue-2026-8-5b-annual-earnings-growth",
    "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "openai annualized revenue run rate 2026",
+     1,
+     0,
+     9
+    ],
+    [
+     "site:countly.net",
+     1,
+     0,
+     34
+    ]
+   ],
+   "position": 12.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-30-richest-people-in-indonesia-2026",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     28
+    ]
+   ],
+   "position": 18.6,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-54-richest-people-in-singapore-2026",
+   "impressions": 5,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     5,
+     0,
+     10
+    ]
+   ],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/companies-with-the-most-employees-2026-top-20-global-workforces",
+   "impressions": 4,
    "clicks": 0,
    "queries": [
     [
@@ -839,130 +767,22 @@
      59
     ]
    ],
-   "position": 19.0,
+   "position": 20.0,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-10-car-brands-japan-2026-most-popular-automakers-ranked",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     63
-    ]
-   ],
-   "position": 51.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-10-travel-agencies-in-dhaka-2026-updated",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     31.5
-    ]
-   ],
-   "position": 33.4,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-100-richest-people-in-india-2026",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     15
-    ],
-    [
-     "india richest man 2026 top 100",
-     1,
-     0,
-     77
-    ]
-   ],
-   "position": 33.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-25-richest-people-in-bangladesh-2026-estimated-net-worth",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     58
-    ]
-   ],
-   "position": 26.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-discord-users-are-there-in-2026-global-by-country",
+   "url": "https://countly.net/how-many-etsy-sellers-are-there-in-2026-global-statistics-tr",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
-     0,
-     75
-    ]
-   ],
-   "position": 40.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-duolingo-users-are-there-in-2026-global-by-country",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [
-    [
-     "how many people have duolingo",
-     2,
-     0,
-     10
-    ],
-    [
-     "how many people use duolingo",
      1,
      0,
-     11
-    ],
-    [
-     "site:countly.net",
-     1,
-     0,
-     72
+     67
     ]
    ],
-   "position": 25.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-electric-vehicle-charging-stations-are-there-in-202",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     64
-    ]
-   ],
-   "position": 34.0,
+   "position": 24.8,
    "ctr": 0.0
   },
   {
@@ -987,93 +807,99 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-10-hospitals-in-india-2026-best-healthcare-facilities",
+   "url": "https://countly.net/how-many-tiktok-users-are-there-in-2026-global-by-country",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     50.5
+     73
     ]
    ],
-   "position": 38.0,
+   "position": 25.8,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-10-tech-startups-2026-fastest-growing-companies-to-watch",
+   "url": "https://countly.net/top-10-car-brands-japan-2026-most-popular-automakers-ranked",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     59
+     64
     ]
    ],
-   "position": 31.8,
+   "position": 48.8,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-10-universities-in-uk-2026-rankings-for-international-students",
+   "url": "https://countly.net/top-10-travel-agencies-in-dhaka-2026-updated",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     3,
+     1,
      0,
-     61
+     32
     ]
    ],
-   "position": 46.2,
+   "position": 34.0,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-100-richest-people-in-russia-2026",
+   "url": "https://countly.net/top-100-richest-people-in-india-2026",
    "impressions": 4,
    "clicks": 0,
    "queries": [
     [
-     "site:countly.net",
-     2,
+     "india richest man 2026 top 100",
+     1,
      0,
-     18
-    ]
-   ],
-   "position": 11.8,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-21-richest-people-in-thailand-2026",
-   "impressions": 4,
-   "clicks": 0,
-   "queries": [
+     77
+    ],
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     23
+     15
     ]
    ],
-   "position": 16.5,
+   "position": 37.8,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/best-hospitals-in-dubai-2026-top-10-ranked-compared",
+   "url": "https://countly.net/how-many-discord-users-are-there-in-2026-global-by-country",
    "impressions": 3,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     55
+     75
     ]
    ],
-   "position": 53.7,
+   "position": 28.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-electric-vehicle-charging-stations-are-there-in-202",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     65
+    ]
+   ],
+   "position": 24.3,
    "ctr": 0.0
   },
   {
@@ -1082,102 +908,6 @@
    "clicks": 0,
    "queries": [],
    "position": 9.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-internet-users-are-there-in-2026-global-by-country",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     68
-    ]
-   ],
-   "position": 48.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-paypal-users-are-there-in-2026-global-by-country",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     73.5
-    ]
-   ],
-   "position": 52.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-shopify-stores-are-there-in-2026-global-by-country",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     67
-    ]
-   ],
-   "position": 46.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-slack-users-are-there-in-2026-global-by-country",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     71
-    ]
-   ],
-   "position": 51.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-snapchat-users-are-there-in-2026-global-by-country",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     69
-    ]
-   ],
-   "position": 47.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-twitch-streamers-are-there-in-2026-global-by-countr",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "how many streamers are on twitch",
-     2,
-     0,
-     9
-    ],
-    [
-     "site:countly.net",
-     1,
-     0,
-     76
-    ]
-   ],
-   "position": 31.3,
    "ctr": 0.0
   },
   {
@@ -1196,90 +926,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-uber-riders-are-there-in-2026-global-by-country",
+   "url": "https://countly.net/richest-people-in-the-world-2026-net-worth-rankings-trends",
    "impressions": 3,
    "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     1,
-     0,
-     69
-    ],
-    [
-     "uber monthly active users",
-     1,
-     0,
-     16
-    ]
-   ],
-   "position": 28.7,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-weibo-users-are-there-in-2026-global-by-country",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     1,
-     0,
-     74
-    ],
-    [
-     "weibo maus 578 million august 2026 q2 2026 weibo mau 578",
-     1,
-     0,
-     8
-    ]
-   ],
-   "position": 31.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/richest-people-in-colombia-2026-billionaires-net-worth",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     30.5
-    ]
-   ],
-   "position": 22.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/richest-people-in-hungary-2026-billionaires-net-worth",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     39
-    ]
-   ],
-   "position": 53.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/richest-people-in-morocco-2026-billionaires-net-worth",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     43.5
-    ]
-   ],
-   "position": 47.7,
+   "queries": [],
+   "position": 8.3,
    "ctr": 0.0
   },
   {
@@ -1291,99 +942,129 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-10-banks-in-bangladesh-2026-updated-ranking-data",
+   "url": "https://countly.net/top-10-hospitals-in-india-2026-best-healthcare-facilities",
    "impressions": 3,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     49
+     52
     ]
    ],
-   "position": 33.7,
+   "position": 34.3,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-24-richest-people-in-mexico-2026",
+   "url": "https://countly.net/top-10-tech-startups-2026-fastest-growing-companies-to-watch",
    "impressions": 3,
    "clicks": 0,
    "queries": [
     [
-     "richest mexico",
+     "site:countly.net",
      1,
      0,
-     26
+     61
+    ]
+   ],
+   "position": 23.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-100-richest-people-in-russia-2026",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     18
+    ]
+   ],
+   "position": 9.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-21-richest-people-in-thailand-2026",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     23
+    ]
+   ],
+   "position": 14.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-25-richest-people-in-bangladesh-2026-estimated-net-worth",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     60
+    ]
+   ],
+   "position": 24.7,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-71-richest-people-in-brazil-2026",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     24
+    ]
+   ],
+   "position": 10.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/best-hospitals-in-dubai-2026-top-10-ranked-compared",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     57
+    ]
+   ],
+   "position": 54.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-duolingo-users-are-there-in-2026-global-by-country",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "how many people have duolingo",
+     1,
+     0,
+     10
     ],
     [
-     "site:countly.net",
+     "how many people use duolingo",
      1,
      0,
-     21
+     11
     ]
    ],
-   "position": 16.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-41-richest-people-in-israel-2026",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     12
-    ]
-   ],
-   "position": 12.3,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-50-countries-by-gdp-june-2026",
-   "impressions": 3,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     20
-    ]
-   ],
-   "position": 43.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/fastest-growing-companies-2026-top-revenue-growth-leaders",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     35
-    ]
-   ],
-   "position": 35.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/game-store-industry-2026-definitive-market-size-retailer-stats",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     51.5
-    ]
-   ],
-   "position": 51.5,
+   "position": 10.5,
    "ctr": 0.0
   },
   {
@@ -1395,6 +1076,36 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/how-many-internet-users-are-there-in-2026-global-by-country",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     69
+    ]
+   ],
+   "position": 38.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-paypal-users-are-there-in-2026-global-by-country",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     74
+    ]
+   ],
+   "position": 42.5,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/how-many-paypal-users-are-there-in-2026-global-by-country-5558",
    "impressions": 2,
    "clicks": 0,
@@ -1403,63 +1114,138 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-austria-2026-billionaires-net-worth",
+   "url": "https://countly.net/how-many-shopify-stores-are-there-in-2026-global-by-country",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     32.5
+     68
     ]
    ],
-   "position": 32.5,
+   "position": 36.0,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-nigeria-2026-billionaires-net-worth",
+   "url": "https://countly.net/how-many-slack-users-are-there-in-2026-global-by-country",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     45.5
+     72
     ]
    ],
-   "position": 45.5,
+   "position": 41.5,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-qatar-2026-billionaires-net-worth",
+   "url": "https://countly.net/how-many-snapchat-users-are-there-in-2026-global-by-country",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     44.5
+     70
     ]
    ],
-   "position": 44.5,
+   "position": 37.0,
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-vietnam-2026-billionaires-net-worth",
+   "url": "https://countly.net/how-many-twitch-streamers-are-there-in-2026-global-by-countr",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "how many streamers are on twitch",
+     2,
+     0,
+     9
+    ]
+   ],
+   "position": 9.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-uber-riders-are-there-in-2026-global-by-country",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "uber monthly active users",
+     1,
+     0,
+     16
+    ]
+   ],
+   "position": 8.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-weibo-users-are-there-in-2026-global-by-country",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "weibo maus 578 million august 2026 q2 2026 weibo mau 578",
+     1,
+     0,
+     8
+    ]
+   ],
+   "position": 9.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-colombia-2026-billionaires-net-worth",
    "impressions": 2,
    "clicks": 0,
    "queries": [
     [
      "site:countly.net",
-     2,
+     1,
      0,
-     41
+     31
     ]
    ],
-   "position": 41.0,
+   "position": 18.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-hungary-2026-billionaires-net-worth",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     39
+    ]
+   ],
+   "position": 60.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-morocco-2026-billionaires-net-worth",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     44
+    ]
+   ],
+   "position": 50.0,
    "ctr": 0.0
   },
   {
@@ -1471,127 +1257,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/top-11-richest-people-in-poland-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     14
-    ]
-   ],
-   "position": 14.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-11-richest-people-in-saudi-arabia-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     47
-    ]
-   ],
-   "position": 47.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-12-richest-people-in-czech-republic-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     40
-    ]
-   ],
-   "position": 40.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-13-richest-people-in-netherlands-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     16
-    ]
-   ],
-   "position": 16.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-17-richest-people-in-belgium-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     22
-    ]
-   ],
-   "position": 22.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-25-cryptocurrencies-by-market-cap-june-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     42
-    ]
-   ],
-   "position": 42.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-36-richest-people-in-turkey-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     17
-    ]
-   ],
-   "position": 17.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-42-richest-people-in-switzerland-2026",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     2,
-     0,
-     29
-    ]
-   ],
-   "position": 29.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/top-universities-in-the-world-2026-global-rankings-for-researchers",
+   "url": "https://countly.net/top-10-banks-in-bangladesh-2026-updated-ranking-data",
    "impressions": 2,
    "clicks": 0,
    "queries": [
@@ -1599,10 +1265,55 @@
      "site:countly.net",
      1,
      0,
-     58
+     50
     ]
    ],
-   "position": 32.5,
+   "position": 26.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-10-universities-in-uk-2026-rankings-for-international-students",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     62
+    ]
+   ],
+   "position": 32.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-41-richest-people-in-israel-2026",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     12
+    ]
+   ],
+   "position": 12.5,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-50-countries-by-gdp-june-2026",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     20
+    ]
+   ],
+   "position": 54.5,
    "ctr": 0.0
   },
   {
@@ -1645,15 +1356,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/how-many-chatgpt-users-are-there-in-2026-global-by-country-45ee",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 3.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/how-many-google-drive-users-are-there-in-2026-global-by-coun",
+   "url": "https://countly.net/fastest-growing-companies-2026-top-revenue-growth-leaders",
    "impressions": 1,
    "clicks": 0,
    "queries": [
@@ -1661,10 +1364,33 @@
      "site:countly.net",
      1,
      0,
-     79
+     36
     ]
    ],
-   "position": 79.0,
+   "position": 36.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/game-store-industry-2026-definitive-market-size-retailer-stats",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     53
+    ]
+   ],
+   "position": 53.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/how-many-chatgpt-users-are-there-in-2026-global-by-country-45ee",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 3.0,
    "ctr": 0.0
   },
   {
@@ -1790,7 +1516,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-cyprus-2026-billionaires-net-worth",
+   "url": "https://countly.net/richest-people-in-austria-2026-billionaires-net-worth",
    "impressions": 1,
    "clicks": 0,
    "queries": [
@@ -1798,29 +1524,14 @@
      "site:countly.net",
      1,
      0,
-     29
+     33
     ]
    ],
-   "position": 29.0,
+   "position": 33.0,
    "ctr": 0.0
   },
   {
    "url": "https://countly.net/richest-people-in-dubai-2026-billionaires-net-worth",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [
-    [
-     "site:countly.net",
-     1,
-     0,
-     35
-    ]
-   ],
-   "position": 35.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://countly.net/richest-people-in-finland-2026-billionaires-net-worth",
    "impressions": 1,
    "clicks": 0,
    "queries": [
@@ -1850,7 +1561,7 @@
    "ctr": 0.0
   },
   {
-   "url": "https://countly.net/richest-people-in-lebanon-2026-billionaires-net-worth",
+   "url": "https://countly.net/richest-people-in-nigeria-2026-billionaires-net-worth",
    "impressions": 1,
    "clicks": 0,
    "queries": [
@@ -1858,10 +1569,25 @@
      "site:countly.net",
      1,
      0,
-     38
+     46
     ]
    ],
-   "position": 38.0,
+   "position": 46.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-qatar-2026-billionaires-net-worth",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     45
+    ]
+   ],
+   "position": 45.0,
    "ctr": 0.0
   },
   {
@@ -1870,6 +1596,21 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/richest-people-in-vietnam-2026-billionaires-net-worth",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     41
+    ]
+   ],
+   "position": 41.0,
    "ctr": 0.0
   },
   {
@@ -1896,6 +1637,81 @@
    "ctr": 0.0
   },
   {
+   "url": "https://countly.net/top-11-richest-people-in-poland-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     14
+    ]
+   ],
+   "position": 14.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-11-richest-people-in-saudi-arabia-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     48
+    ]
+   ],
+   "position": 48.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-12-richest-people-in-czech-republic-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     40
+    ]
+   ],
+   "position": 40.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-13-richest-people-in-netherlands-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     16
+    ]
+   ],
+   "position": 16.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-17-richest-people-in-belgium-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     22
+    ]
+   ],
+   "position": 22.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://countly.net/top-21-richest-people-in-greece-2026",
    "impressions": 1,
    "clicks": 0,
@@ -1908,6 +1724,51 @@
     ]
    ],
    "position": 26.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-25-cryptocurrencies-by-market-cap-june-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     42
+    ]
+   ],
+   "position": 42.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-36-richest-people-in-turkey-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     17
+    ]
+   ],
+   "position": 17.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-42-richest-people-in-switzerland-2026",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "site:countly.net",
+     1,
+     0,
+     30
+    ]
+   ],
+   "position": 30.0,
    "ctr": 0.0
   },
   {
@@ -1938,6 +1799,14 @@
     ]
    ],
    "position": 25.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://countly.net/top-universities-in-the-world-2026-global-rankings-for-researchers",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 7.0,
    "ctr": 0.0
   }
  ]

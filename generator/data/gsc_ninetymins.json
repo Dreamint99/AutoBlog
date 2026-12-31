@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-09-29..2026-12-28",
+ "source": "Search Console API 2026-09-30..2026-12-29",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -216,14 +216,14 @@
   },
   {
    "url": "https://ninetymins.com/league/ind-1",
-   "impressions": 14,
+   "impressions": 16,
    "clicks": 1,
    "queries": [
     [
      "indian super league match",
-     3,
+     4,
      0,
-     88.3
+     85.2
     ],
     [
      "hero indian super league today",
@@ -256,8 +256,8 @@
      99
     ]
    ],
-   "position": 74.9,
-   "ctr": 0.0714
+   "position": 70.3,
+   "ctr": 0.0625
   },
   {
    "url": "https://ninetymins.com/match/nba/401910066-bucks-vs-spurs",
@@ -365,6 +365,27 @@
    "ctr": 0.1
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910252-bucks-vs-hornets",
+   "impressions": 10,
+   "clicks": 0,
+   "queries": [
+    [
+     "charlotte hornets vs milwaukee bucks timeline",
+     8,
+     0,
+     72.6
+    ],
+    [
+     "milwaukee bucks vs charlotte hornets timeline",
+     2,
+     0,
+     69
+    ]
+   ],
+   "position": 71.9,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/players/dan-burn",
    "impressions": 7,
    "clicks": 2,
@@ -410,6 +431,66 @@
     ]
    ],
    "position": 46.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/bucks-basketball-15",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "bucks",
+     5,
+     0,
+     91.2
+    ]
+   ],
+   "position": 77.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/newcastle-football-361",
+   "impressions": 6,
+   "clicks": 0,
+   "queries": [
+    [
+     "did newcastle win today",
+     1,
+     0,
+     95
+    ],
+    [
+     "newcastle football game",
+     1,
+     0,
+     92
+    ],
+    [
+     "newcastle results",
+     1,
+     0,
+     94
+    ],
+    [
+     "newcastle score",
+     1,
+     0,
+     92
+    ],
+    [
+     "newcastle united results",
+     1,
+     0,
+     72
+    ],
+    [
+     "newcastle vs",
+     1,
+     0,
+     95
+    ]
+   ],
+   "position": 90.0,
    "ctr": 0.0
   },
   {
@@ -523,57 +604,18 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/team/bucks-basketball-15",
+   "url": "https://ninetymins.com/team/borac-football-20710",
    "impressions": 5,
    "clicks": 0,
    "queries": [
     [
-     "bucks",
+     "borac",
      5,
      0,
-     91.2
+     88.8
     ]
    ],
-   "position": 91.2,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/team/newcastle-football-361",
-   "impressions": 5,
-   "clicks": 0,
-   "queries": [
-    [
-     "did newcastle win today",
-     1,
-     0,
-     95
-    ],
-    [
-     "newcastle football game",
-     1,
-     0,
-     92
-    ],
-    [
-     "newcastle score",
-     1,
-     0,
-     92
-    ],
-    [
-     "newcastle united results",
-     1,
-     0,
-     72
-    ],
-    [
-     "newcastle vs",
-     1,
-     0,
-     95
-    ]
-   ],
-   "position": 89.2,
+   "position": 88.8,
    "ctr": 0.0
   },
   {
@@ -708,18 +750,11 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/team/borac-football-20710",
+   "url": "https://ninetymins.com/match/nba/401910208-celtics-vs-cavaliers",
    "impressions": 4,
    "clicks": 0,
-   "queries": [
-    [
-     "borac",
-     4,
-     0,
-     88.5
-    ]
-   ],
-   "position": 88.5,
+   "queries": [],
+   "position": 4.8,
    "ctr": 0.0
   },
   {
@@ -865,6 +900,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/team/everton-football-368",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "everton score yesterday",
+     1,
+     0,
+     63
+    ],
+    [
+     "evertons score",
+     1,
+     0,
+     86
+    ],
+    [
+     "eveton score",
+     1,
+     0,
+     99
+    ]
+   ],
+   "position": 82.7,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/warriors-cricket-3353",
    "impressions": 3,
    "clicks": 0,
@@ -920,6 +982,14 @@
    "clicks": 0,
    "queries": [],
    "position": 8.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-1/401879186-spurs-vs-brighton",
+   "impressions": 2,
+   "clicks": 0,
+   "queries": [],
+   "position": 5.0,
    "ctr": 0.0
   },
   {
@@ -1261,27 +1331,6 @@
    "ctr": 0.0
   },
   {
-   "url": "https://ninetymins.com/team/everton-football-368",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "everton score yesterday",
-     1,
-     0,
-     63
-    ],
-    [
-     "eveton score",
-     1,
-     0,
-     99
-    ]
-   ],
-   "position": 81.0,
-   "ctr": 0.0
-  },
-  {
    "url": "https://ninetymins.com/team/timberwolves-basketball-16",
    "impressions": 2,
    "clicks": 0,
@@ -1295,6 +1344,14 @@
    ],
    "position": 4.0,
    "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/league/cricket-22581",
+   "impressions": 1,
+   "clicks": 1,
+   "queries": [],
+   "position": 22.0,
+   "ctr": 1.0
   },
   {
    "url": "https://ninetymins.com/league/cricket-24901",
@@ -1342,6 +1399,14 @@
    "clicks": 0,
    "queries": [],
    "position": 2.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/cricket-1568149/1568165-blue-star-vs-citizens-bank",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -1495,6 +1560,14 @@
    "clicks": 0,
    "queries": [],
    "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/eng-2/401879670-southampton-vs-west-ham",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.0,
    "ctr": 0.0
   },
   {
@@ -1804,6 +1877,36 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910239-rockets-vs-mavericks",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "dallas mavericks vs houston rockets timeline",
+     1,
+     0,
+     74
+    ]
+   ],
+   "position": 74.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nba/401910247-thunder-vs-jazz",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "oklahoma city thunder vs utah jazz timeline",
+     1,
+     0,
+     64
+    ]
+   ],
+   "position": 64.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401937104-raptors-vs-hornets",
    "impressions": 1,
    "clicks": 0,
@@ -1895,6 +1998,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nhl/401893056-stars-vs-blackhawks",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "dallas stars vs chicago blackhawks",
+     1,
+     0,
+     81
+    ]
+   ],
+   "position": 81.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/por-1/401885352-fc-porto-vs-nacional",
    "impressions": 1,
    "clicks": 0,
@@ -1970,6 +2088,21 @@
     ]
    ],
    "position": 65.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/dinamo-zagreb-football-597",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "dinamo zagreb vs",
+     1,
+     0,
+     69
+    ]
+   ],
+   "position": 69.0,
    "ctr": 0.0
   },
   {
