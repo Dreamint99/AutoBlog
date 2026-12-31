@@ -8,6 +8,8 @@ def request(method,path,**kw):
 w=types.SimpleNamespace(wp=request)
 
 path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "data", "n1231_probashi.json")
+if os.environ.get("N1231_ACTION") == "rollback":
+    path = path.replace("n1231_probashi.json", "n1231_probashi_rollback.json")
 cfg = json.load(open(path, encoding="utf-8"))
 apply = os.environ.get("N1231_ACTION") == cfg.get("action") and cfg.get("action") in ("apply", "rollback")
 backup = []
