@@ -51,6 +51,7 @@ jobs:
       - name: Research + write + publish to D1
         env:
           STORAGE_BACKEND: d1
+          DRIP_DUPLICATE_FALLBACK: "1"   # try at most two other topics if duplicates left a site with nothing
           # Free-tier fallback chain (see generator/config/settings.py LLM_CHAIN):
           # Gemini → Mistral → Groq → Cerebras → OpenRouter free → DeepSeek.
           LLM_PROVIDER: chain

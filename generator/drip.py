@@ -378,6 +378,9 @@ def drip_site(site: dict):
     # Real demand first: Search Console / Bing AI queries (data/demand_<site>.json) that no
     # existing article answers yet. Covered = an existing title holds all the query's topic words.
     demand_titles = []
+    demand_used = []
+    duplicate_seen = False
+    conflicts = []
     _rank, _intent = ranked_guard(site["id"]), intent_guard(site["id"], existing)
     ranked = lambda text: _rank(text) or _intent(text)
     if not SEED:
@@ -404,6 +407,7 @@ def drip_site(site: dict):
                     f"({q.get('impr', '?')} searches/AI citations seen). The title must use the query's own words "
                     f"and promise the specific answer.")
             log(f"[{site['id']}] demand seed: {q['q']}")
+            demand_used.append(q['q'])
             got = suggest_titles(site, count=1, seed=seed, avoid=avoid + demand_titles)
             demand_titles += got
             have_tok.append(core)  # one article per query even if the title drifts
@@ -450,6 +454,8 @@ def drip_site(site: dict):
             if m and is_data_managed(site["id"], m.get("slug", "")):
                 m = None  # never rewrite a data page; the writer's own near-duplicate guard still applies
             if m:
+                duplicate_seen = True
+                conflicts.append(m.get("title", ""))
                 if try_refresh(t, m):
                     done += 1
                 continue
@@ -468,9 +474,16 @@ def drip_site(site: dict):
                 break
             except Exception as e:
                 log(f"[{site['id']}] ❌ {t} — {e}" + (" — retrying" if attempt == 1 else ""))
+                if "near-duplicate" in str(e):
+                    duplicate_seen = True
                 if attempt == 1 and "near-duplicate" in str(e) and dedupe:
                     # the writer converged on an existing page's title: refresh that page instead
                     clash = str(e).split("'")[1] if "'" in str(e) else ""
+                    prefix, suffix = "near-duplicate of existing article '", "' — skipping"
+                    msg = str(e)
+                    if msg.startswith(prefix) and msg.endswith(suffix):
+                        clash = msg[len(prefix):-len(suffix)]
+                    conflicts.append(clash)
                     m = match_existing(clash, published) if clash else None
                     if m and try_refresh(t, m):
                         done += 1
@@ -479,6 +492,89 @@ def drip_site(site: dict):
                     # the same title would clash again — ask for a different angle instead
                     avoid.append(t)
                     t = (suggest_titles(site, count=1, seed=SEED, avoid=avoid + titles) or [t])[0]
+    # Daily D1 workflow only: a stuck demand query can produce the same duplicate every day.
+    # Try at most two other topics, and only when this site published nothing because of duplicates.
+    if done == 0 and duplicate_seen and os.getenv("DRIP_DUPLICATE_FALLBACK", "0") == "1":
+        fb_avoid = list(avoid) + list(titles) + [c for c in conflicts if c] + demand_used
+        try:
+            fb_demand = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data",
+                                                    f"demand_{site['id']}.json"), encoding="utf-8")).get("queries", [])
+        except Exception:
+            fb_demand = []
+        fb_cov = None if SEED else _coverage(site["id"])
+        existing_tok = [_pipe._tokens(t) for t in fb_avoid if t]
+
+        def demand_options():
+            opts = []
+            toks = list(existing_tok)
+            for q in fb_demand:
+                query = (q.get("q") or "").strip()
+                if not query or query in demand_used:
+                    continue
+                core = _topic_words(query)
+                if any(b in query.lower() for b in _BRANDS):
+                    continue
+                if not core or any(_covers(h, core) for h in toks):
+                    continue
+                if _pipe.too_similar(query, fb_avoid) or ranked(query) or match_existing(query, published):
+                    continue
+                # Avoid close variants of the query that just failed.
+                if any(len(core & _topic_words(d)) >= max(1, len(core) - 1) for d in demand_used):
+                    continue
+                opts.append(query)
+                toks.append(core)
+                if len(opts) >= 40:
+                    break
+            return opts
+
+        options = [] if SEED else demand_options()
+        if options:
+            # Rotate alternatives by date so a different topic gets a chance on another day.
+            offset = datetime.now().toordinal() % len(options)
+            options = options[offset:] + options[:offset]
+
+        def demand_seed():
+            if not options:
+                return ""
+            query = options.pop(0)
+            return (f'Write the article that directly answers this REAL search query: "{query}". '
+                    "The title must use the query's own words and promise the specific answer.")
+
+        for fb in range(2):
+            fb_seed = SEED
+            if not SEED:
+                prefer_coverage = fb_cov and (fb == 0 or not options)
+                if prefer_coverage:
+                    fb_seed = coverage_seed(fb_cov, [a.get("title", "") for a in existing] + list(titles)
+                                            + [c for c in conflicts if c])
+                if not fb_seed:
+                    fb_seed = demand_seed()
+            fb_seed = ((fb_seed + " ") if fb_seed else "") + (
+                "Choose a substantially different subject from these rejected or existing topics: "
+                + "; ".join(dict.fromkeys([*demand_used, *titles, *[c for c in conflicts if c]]))[:1200]
+            )
+            log(f"[{site['id']}] duplicate fallback {fb + 1}/2: {fb_seed[:160]}")
+            try:
+                got = suggest_titles(site, count=1, seed=fb_seed, avoid=fb_avoid)
+                if not got:
+                    continue
+                alt = got[0]
+                fb_avoid.append(alt)
+                if (ranked(alt) or match_existing(alt, published)
+                        or _pipe.too_similar(alt, [c for c in fb_avoid[:-1] if c])):
+                    log(f"[{site['id']}] skip fallback title (already covered): {alt}")
+                    continue
+                _pipe.MIN_PUBLISH_WORDS = 900
+                art = generate_article(site, alt, log=lambda m, sid=site["id"]: log(f"[{sid}] {m.strip()}")
+                                       if any(k in m for k in ("grounding", "humanizer", "brief")) else None)
+                done += 1
+                log(f"[{site['id']}] ✅ {art['title']} ({art['word_count']}w)")
+                break
+            except Exception as e:
+                log(f"[{site['id']}] ❌ fallback — {e}")
+                if "near-duplicate" not in str(e):
+                    # Don't spend more quota on provider outages or other generation failures.
+                    break
     log(f"[{site['id']}] drip done +{done} → {have + done}/{target}")
     if done == 0:
         _FAILED.append(site["id"])

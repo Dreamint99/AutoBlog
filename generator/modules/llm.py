@@ -157,7 +157,7 @@ def chat(system: str, user: str, temperature: float = 0.7,
                     errors.append(f"{name}:{use_model} → {str(e)[:160]}")
                     if kind in ("account", "model"):
                         _dead.add(name if kind == "account" else f"{name}:{use_model}")
-                        print(f"LLM: {name}:{use_model} disabled for this run ({str(e)[:120]})",
+                        print(f"LLM: {name}:{use_model} disabled for this run ({str(e)[:400]})",
                               file=sys.stderr, flush=True)
                         break
                     if kind == "cool":
