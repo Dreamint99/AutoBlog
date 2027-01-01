@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-09-30..2026-12-29, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-10-01..2026-12-30, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "premier league hall of fame",
@@ -104,13 +104,13 @@
    "src": "bingkw"
   },
   {
-   "q": "premier league most red cards players",
+   "q": "premier league stats",
    "impr": 7196,
    "pos": null,
    "src": "bingkw"
   },
   {
-   "q": "premier league stats",
+   "q": "premier league most red cards players",
    "impr": 7196,
    "pos": null,
    "src": "bingkw"
@@ -242,13 +242,13 @@
    "src": "bingkw"
   },
   {
-   "q": "english premier league standings",
+   "q": "premier league matches",
    "impr": 1526,
    "pos": null,
    "src": "bingkw"
   },
   {
-   "q": "premier league matches",
+   "q": "english premier league standings",
    "impr": 1526,
    "pos": null,
    "src": "bingkw"
@@ -507,7 +507,7 @@
   },
   {
    "q": "us open tennis 2026 dates",
-   "impr": 362,
+   "impr": 361,
    "pos": 8.0,
    "src": "bing"
   },
@@ -579,7 +579,7 @@
   },
   {
    "q": "nba cup schedule",
-   "impr": 77,
+   "impr": 81,
    "pos": 9.0,
    "src": "bing"
   },
@@ -860,13 +860,13 @@
    "src": "bing"
   },
   {
-   "q": "world cup 2026 group standings",
+   "q": "fifa 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "fifa 2026 group standings",
+   "q": "world cup 2026 group standings",
    "impr": 14,
    "pos": 8.0,
    "src": "bing"
@@ -980,25 +980,25 @@
    "src": "bing"
   },
   {
-   "q": "saff cup",
-   "impr": 11,
-   "pos": 8.0,
-   "src": "bing"
-  },
-  {
    "q": "what time are england playing today",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
-   "q": "paris saint-germain vs as roma",
+   "q": "saff cup",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
   },
   {
    "q": "monaco vs auxerre",
+   "impr": 11,
+   "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "paris saint-germain vs as roma",
    "impr": 11,
    "pos": 8.0,
    "src": "bing"
