@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-10-01..2026-12-30, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-10-02..2026-12-31, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "japan work visa",
@@ -168,14 +168,26 @@
    "src": "gsc"
   },
   {
+   "q": "visa point",
+   "impr": 11,
+   "pos": 54.5,
+   "src": "gsc"
+  },
+  {
    "q": "poland welder salary per month in india rupees in fresher",
    "impr": 18,
    "pos": 10.0,
    "src": "bing"
   },
   {
+   "q": "passport index 2026",
+   "impr": 12,
+   "pos": 8.5,
+   "src": "bing"
+  },
+  {
    "q": "ipc gov cz status check",
-   "impr": 11,
+   "impr": 12,
    "pos": 8.0,
    "src": "bing"
   }

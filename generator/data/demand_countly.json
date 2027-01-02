@@ -1,5 +1,5 @@
 {
- "_note": "Real queries (Search Console 2026-10-01..2026-12-30, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
+ "_note": "Real queries (Search Console 2026-10-02..2026-12-31, position 8+), refreshed weekly by gsc_pull.py; other sources kept.",
  "queries": [
   {
    "q": "richest countries in world",
@@ -612,8 +612,8 @@
   },
   {
    "q": "richard warke net worth",
-   "impr": 14,
-   "pos": 18,
+   "impr": 13,
+   "pos": 17.6,
    "src": "gsc"
   },
   {
@@ -684,8 +684,8 @@
   },
   {
    "q": "most popular github projects",
-   "impr": 74,
-   "pos": 17.1,
+   "impr": 88,
+   "pos": 17.9,
    "src": "bing"
   },
   {
@@ -696,8 +696,8 @@
   },
   {
    "q": "richest man in the world 2026",
-   "impr": 61,
-   "pos": 10.4,
+   "impr": 58,
+   "pos": 10.7,
    "src": "bing"
   },
   {
@@ -830,6 +830,12 @@
    "q": "how many accounts are on roblox",
    "impr": 13,
    "pos": 8.0,
+   "src": "bing"
+  },
+  {
+   "q": "which is the world's largest company based on the number of employees?",
+   "impr": 12,
+   "pos": 8.8,
    "src": "bing"
   },
   {

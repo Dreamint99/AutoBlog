@@ -3,45 +3,57 @@
  "queries": [
   {
    "q": "big ticket",
-   "impr": 1150,
-   "clicks": 6,
-   "pos": 6.8
-  },
-  {
-   "q": "kuwait holidays 2027",
-   "impr": 357,
-   "clicks": 2,
-   "pos": 7.3
+   "impr": 2159,
+   "clicks": 9,
+   "pos": 6.4
   },
   {
    "q": "1 aed to inr",
-   "impr": 278,
+   "impr": 599,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 7.5
+  },
+  {
+   "q": "kuwait holidays 2027",
+   "impr": 525,
+   "clicks": 3,
+   "pos": 7.2
   },
   {
    "q": "kuwait public holidays 2027",
-   "impr": 190,
+   "impr": 246,
    "clicks": 4,
-   "pos": 4.9
+   "pos": 4.7
   },
   {
    "q": "big ticket abu dhabi",
-   "impr": 168,
-   "clicks": 1,
-   "pos": 7.3
+   "impr": 186,
+   "clicks": 2,
+   "pos": 7.2
   },
   {
    "q": "aed to inr",
-   "impr": 129,
+   "impr": 143,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 8.1
+  },
+  {
+   "q": "big ticket uae",
+   "impr": 137,
+   "clicks": 2,
+   "pos": 7.0
   },
   {
    "q": "1 kwd to usd",
-   "impr": 97,
+   "impr": 120,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 7.4
+  },
+  {
+   "q": "holidays in kuwait 2027",
+   "impr": 90,
+   "clicks": 4,
+   "pos": 4.7
   },
   {
    "q": "uae public holidays 2027",
@@ -50,34 +62,22 @@
    "pos": 9.1
   },
   {
-   "q": "holidays in kuwait 2027",
-   "impr": 59,
-   "clicks": 4,
-   "pos": 5.0
-  },
-  {
-   "q": "big ticket uae",
-   "impr": 58,
-   "clicks": 2,
-   "pos": 7.0
-  },
-  {
    "q": "public holidays in kuwait 2027",
-   "impr": 55,
+   "impr": 77,
    "clicks": 0,
-   "pos": 6.3
+   "pos": 5.9
+  },
+  {
+   "q": "big ticket abu dhabi raffle draw",
+   "impr": 46,
+   "clicks": 2,
+   "pos": 5.8
   },
   {
    "q": "exchange rate today",
    "impr": 44,
    "clicks": 0,
    "pos": 7.0
-  },
-  {
-   "q": "big ticket abu dhabi raffle draw",
-   "impr": 38,
-   "clicks": 2,
-   "pos": 5.8
   },
   {
    "q": "big ticket price",
@@ -92,8 +92,14 @@
    "pos": 4.4
   },
   {
+   "q": "abu dhabi big ticket online purchase",
+   "impr": 34,
+   "clicks": 3,
+   "pos": 5.3
+  },
+  {
    "q": "big ticket abu dhabi buy online",
-   "impr": 29,
+   "impr": 32,
    "clicks": 7,
    "pos": 3.4
   },
@@ -110,16 +116,28 @@
    "pos": 5.7
   },
   {
-   "q": "abu dhabi big ticket online purchase",
-   "impr": 26,
+   "q": "gulf exchange rate today",
+   "impr": 25,
    "clicks": 2,
-   "pos": 4.8
+   "pos": 3.6
   },
   {
-   "q": "gulf exchange rate today",
-   "impr": 20,
-   "clicks": 2,
-   "pos": 3.5
+   "q": "abu dhabi big ticket",
+   "impr": 24,
+   "clicks": 0,
+   "pos": 7.3
+  },
+  {
+   "q": "2027 kuwait holidays",
+   "impr": 24,
+   "clicks": 0,
+   "pos": 7.5
+  },
+  {
+   "q": "big ticket purchase",
+   "impr": 21,
+   "clicks": 5,
+   "pos": 4.8
   },
   {
    "q": "kuwait public holidays 2026",
@@ -132,6 +150,12 @@
    "impr": 18,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "rera calculator 2026",
+   "impr": 16,
+   "clicks": 0,
+   "pos": 8.3
   },
   {
    "q": "public holidays uae 2027",
@@ -164,12 +188,6 @@
    "pos": 8.4
   },
   {
-   "q": "abu dhabi big ticket",
-   "impr": 13,
-   "clicks": 0,
-   "pos": 7.6
-  },
-  {
    "q": "uae national day 2026",
    "impr": 12,
    "clicks": 0,
@@ -194,18 +212,6 @@
    "pos": 6.0
   },
   {
-   "q": "rera calculator 2026",
-   "impr": 11,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "2027 kuwait holidays",
-   "impr": 11,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
    "q": "today exchange rate",
    "impr": 10,
    "clicks": 0,
@@ -224,13 +230,19 @@
    "pos": 4.0
   },
   {
-   "q": "big ticket purchase",
-   "impr": 10,
-   "clicks": 3,
-   "pos": 4.6
+   "q": "kuwait visa check online by passport number",
+   "impr": 9,
+   "clicks": 1,
+   "pos": 7.4
   },
   {
-   "q": "kuwait visa check online by passport number",
+   "q": "big ticket abu dhabi online",
+   "impr": 9,
+   "clicks": 1,
+   "pos": 6.7
+  },
+  {
+   "q": "uae public holidays 2027 calendar",
    "impr": 9,
    "clicks": 1,
    "pos": 7.4
@@ -260,6 +272,12 @@
    "pos": 9.0
   },
   {
+   "q": "big ticket online purchase",
+   "impr": 7,
+   "clicks": 3,
+   "pos": 5.3
+  },
+  {
    "q": "kuwait 2027 public holidays",
    "impr": 7,
    "clicks": 0,
@@ -278,22 +296,28 @@
    "pos": 7.0
   },
   {
-   "q": "g%20fuel%20uae",
-   "impr": 6,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "indian currency rate today",
    "impr": 6,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "big ticket abu dhabi online",
+   "q": "g%20fuel%20uae",
+   "impr": 6,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "qatar salary per month",
    "impr": 6,
    "clicks": 1,
-   "pos": 6.0
+   "pos": 6.3
+  },
+  {
+   "q": "abu dhabi lottery ticket price",
+   "impr": 6,
+   "clicks": 1,
+   "pos": 4.0
   },
   {
    "q": "online traffic system bahrain",
@@ -314,12 +338,6 @@
    "pos": 6.0
   },
   {
-   "q": "vehicle fine check online",
-   "impr": 5,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
    "q": "public holidays in uae 2027",
    "impr": 5,
    "clicks": 0,
@@ -332,16 +350,10 @@
    "pos": 3.0
   },
   {
-   "q": "public holidays kuwait 2027",
+   "q": "vehicle fine check online",
    "impr": 5,
-   "clicks": 1,
-   "pos": 6.6
-  },
-  {
-   "q": "uae public holidays 2027 calendar",
-   "impr": 5,
-   "clicks": 1,
-   "pos": 7.0
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "oman short work visa chek",
@@ -392,22 +404,16 @@
    "pos": 8.0
   },
   {
+   "q": "eid al fitr 2027 date uae",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
    "q": "quaik pay rate in today",
    "impr": 4,
    "clicks": 1,
    "pos": 2.0
-  },
-  {
-   "q": "portal.moi.gov.qa visa check",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "uae holiday in 2027",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "eid holidays in uae 2027",
@@ -416,22 +422,22 @@
    "pos": 9.0
   },
   {
+   "q": "uae holiday in 2027",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "portal.moi.gov.qa visa check",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
    "q": "kuwait govt holidays 2027",
    "impr": 4,
    "clicks": 1,
    "pos": 5.0
-  },
-  {
-   "q": "kuwait visa status",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "petrol price in oman",
-   "impr": 4,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "diesel fuel price in the sultanate of oman in november 2026",
@@ -446,28 +452,34 @@
    "pos": 6.0
   },
   {
+   "q": "petrol price in oman",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
    "q": "oman country work permit online application check",
    "impr": 4,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "qatar salary per month",
+   "q": "kuwait visa status",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "public holidays kuwait 2027",
    "impr": 4,
    "clicks": 1,
-   "pos": 7.0
+   "pos": 6.0
   },
   {
    "q": "dubai public holidays 2027",
    "impr": 4,
    "clicks": 0,
    "pos": 9.0
-  },
-  {
-   "q": "gcc exchange rate today india",
-   "impr": 4,
-   "clicks": 1,
-   "pos": 2.8
   },
   {
    "q": "qatar manormal salery ka ha",
@@ -494,6 +506,18 @@
    "pos": 4.0
   },
   {
+   "q": "the big ticket",
+   "impr": 4,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "e traffic",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
    "q": "kuwait ban kyse chwck kare visa",
    "impr": 3,
    "clicks": 0,
@@ -506,12 +530,6 @@
    "pos": 6.0
   },
   {
-   "q": "e traffic",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
    "q": "oman visa cost",
    "impr": 3,
    "clicks": 1,
@@ -519,12 +537,6 @@
   },
   {
    "q": "self employed qatar laskuttaminen familyvisa  kotimaahan pitääkö olla workvisa",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "self employment qatar voiko tehdä töitä omaan kotimaahan",
    "impr": 3,
    "clicks": 0,
    "pos": 4.0
@@ -548,6 +560,12 @@
    "pos": 5.0
   },
   {
+   "q": "self employment qatar voiko tehdä töitä omaan kotimaahan",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
    "q": "kuwait basic salary for indian",
    "impr": 3,
    "clicks": 1,
@@ -560,25 +578,7 @@
    "pos": 7.0
   },
   {
-   "q": "uae average salary",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "bahrain traffic fine check",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
    "q": "how i cheack kuwait visa process on going or not by usig passport number",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "eid al fitr 2027 date uae",
    "impr": 3,
    "clicks": 0,
    "pos": 7.0
@@ -590,16 +590,22 @@
    "pos": 7.0
   },
   {
+   "q": "bahrain traffic fine check",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "uae average salary",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
    "q": "moi qatar visa status check online payment",
    "impr": 3,
    "clicks": 0,
    "pos": 8.7
-  },
-  {
-   "q": "srilankaembassyriyadtelephonnumber",
-   "impr": 3,
-   "clicks": 1,
-   "pos": 5.0
   },
   {
    "q": "gulf exchange rate",
@@ -614,6 +620,24 @@
    "pos": 1.0
   },
   {
+   "q": "srilankaembassyriyadtelephonnumber",
+   "impr": 3,
+   "clicks": 1,
+   "pos": 5.0
+  },
+  {
+   "q": "uae office holdiays 2027",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "uae 2027 holidays",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
    "q": "big ticket abu dhabi buy",
    "impr": 3,
    "clicks": 0,
@@ -624,18 +648,6 @@
    "impr": 3,
    "clicks": 0,
    "pos": 2.0
-  },
-  {
-   "q": "uae 2027 holidays",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "uae office holdiays 2027",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "doha international arpt 签证",
@@ -650,22 +662,28 @@
    "pos": 3.0
   },
   {
+   "q": "cpr renewal bahrain",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "big ticket lottery buy 3 december 2026 i buy ticket same day",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": "uae 55th national day",
    "impr": 3,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "55th uae national day",
+   "q": "parking space building in west bay area and how much is the rate per parking in qatar",
    "impr": 3,
    "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "cpr renewal bahrain",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 9.0
+   "pos": 8.0
   },
   {
    "q": "us cit need visa for oman",
@@ -680,28 +698,10 @@
    "pos": 5.0
   },
   {
-   "q": "parking space building in west bay area and how much is the rate per parking in qatar",
+   "q": "55th uae national day",
    "impr": 3,
    "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "big ticket lottery buy 3 december 2026 i buy ticket same day",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "big ticket online purchase",
-   "impr": 3,
-   "clicks": 2,
-   "pos": 4.3
-  },
-  {
-   "q": "visitqatarvisaaplay",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 9.0
   },
   {
    "q": "salary",
@@ -710,10 +710,22 @@
    "pos": 6.0
   },
   {
+   "q": "visitqatarvisaaplay",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
    "q": "kuwait holiday 2027",
    "impr": 3,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "gcc exchange rate today india",
+   "impr": 3,
+   "clicks": 1,
+   "pos": 3.0
   },
   {
    "q": "big ticket price this month",
@@ -734,18 +746,6 @@
    "pos": 4.0
   },
   {
-   "q": "monthly salary in qatar",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "ramadan eid holiday in kuwait 2027",
-   "impr": 3,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
    "q": "holiday in kuwait 2027",
    "impr": 3,
    "clicks": 0,
@@ -758,10 +758,16 @@
    "pos": 6.0
   },
   {
-   "q": "how much big ticket price",
+   "q": "ramadan eid holiday in kuwait 2027",
    "impr": 3,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 1.0
+  },
+  {
+   "q": "monthly salary in qatar",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "big ticket buy online",
@@ -782,10 +788,46 @@
    "pos": 1.0
   },
   {
-   "q": "how to kuwait visa check by passport number",
-   "impr": 2,
+   "q": "how much big ticket price",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "public holidays 2027 kuwait",
+   "impr": 3,
+   "clicks": 1,
+   "pos": 5.0
+  },
+  {
+   "q": "compare supermarket prices qatar lulu carrefour al meera",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "eur/omr rate 24 december 2026",
+   "impr": 3,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "1 bhd to usd",
+   "impr": 3,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "gcc driving licence conversion abu dhabi",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "oman driving license book pdf",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "smp saudi aramco salary tate 2026",
@@ -794,10 +836,28 @@
    "pos": 2.0
   },
   {
-   "q": "oman driving license book pdf",
+   "q": "how to kuwait visa check by passport number",
    "impr": 2,
    "clicks": 0,
-   "pos": 9.0
+   "pos": 5.0
+  },
+  {
+   "q": "salary petroleum engineer saudi aramco",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "traffic payment online",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "2d driving licence",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "aramco average salaries for expatriates from africa 2026",
@@ -818,30 +878,6 @@
    "pos": 6.0
   },
   {
-   "q": "traffic payment online",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "2d driving licence",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "gcc driving licence conversion abu dhabi",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "salary petroleum engineer saudi aramco",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
    "q": "abud dhabi expat salary",
    "impr": 2,
    "clicks": 2,
@@ -854,30 +890,6 @@
    "pos": 9.0
   },
   {
-   "q": "bahrain traffic",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "moi visa to civil id",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "kuwait moi visa check",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "aramco job pay scale",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
    "q": "how good is uae wages",
    "impr": 2,
    "clicks": 0,
@@ -888,6 +900,30 @@
    "impr": 2,
    "clicks": 0,
    "pos": 2.0
+  },
+  {
+   "q": "aramco job pay scale",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "kuwait moi visa check",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "moi visa to civil id",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "bahrain traffic",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
   },
   {
    "q": "bahrain traffic contravention",
@@ -914,72 +950,6 @@
    "pos": 6.0
   },
   {
-   "q": "kuwait recepionish salary for new in peso  2026 per month",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "kuwait residency renewal status check",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "check my qatar id status",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "average salary in kuwait for oil & gas",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "whow much can you make at dubai",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "aed60,000 - aed180,000 per year",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "trafic fine payment bahrain",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "kuwuith gold smith salry",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "qatar id renewal status check",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "average monthly salary in kuwait",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "absherexchange foreign driving license",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
    "q": "moi kuwait residency visa check",
    "impr": 2,
    "clicks": 0,
@@ -992,10 +962,76 @@
    "pos": 6.0
   },
   {
+   "q": "average monthly salary in kuwait",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "kuwait residency renewal status check",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "absherexchange foreign driving license",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "trafic fine payment bahrain",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "average salary in kuwait for oil & gas",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "kuwait recepionish salary for new in peso  2026 per month",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
    "q": "what its the monthly income from dubai",
    "impr": 2,
    "clicks": 0,
    "pos": 7.0
+  },
+  {
+   "q": "kuwuith gold smith salry",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "check my qatar id status",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "aed60,000 - aed180,000 per year",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "whow much can you make at dubai",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "qatar id renewal status check",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "gulf currency to inr today exchange rate",
@@ -1016,19 +1052,7 @@
    "pos": 1.0
   },
   {
-   "q": "saudi arabia mein driving license kaise banate hain step by step in urdu",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
    "q": "qatar salary regulations",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "eid al fitr 2027 holidays uae",
    "impr": 2,
    "clicks": 0,
    "pos": 4.0
@@ -1040,40 +1064,40 @@
    "pos": 2.0
   },
   {
-   "q": "\"driving licence\" dubai cost package beginner how to start",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "qatar expat employment benefits allowances negotiate",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
    "q": "+qquanto ganha um fisioterapeuta no kwait",
    "impr": 2,
    "clicks": 0,
    "pos": 3.0
   },
   {
-   "q": "bahrain traffic ticket payment",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "kuwait average monthly salary 2026 kwd expat",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "uae bank holidays 2027",
+   "q": "\"driving licence\" dubai cost package beginner how to start",
    "impr": 2,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "find my traffic record bahrain",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "tax in dubai on salary",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "eid al fitr 2027 holidays uae",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "gulf currencies comparison kwd bhd omr jod",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
   },
   {
    "q": "national holidays in dubai 2027",
@@ -1088,22 +1112,34 @@
    "pos": 6.0
   },
   {
-   "q": "gulf currencies comparison kwd bhd omr jod",
+   "q": "uae bank holidays 2027",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "bahrain traffic ticket payment",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "kuwait average monthly salary 2026 kwd expat",
    "impr": 2,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "find my traffic record bahrain",
+   "q": "qatar expat employment benefits allowances negotiate",
    "impr": 2,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 6.0
   },
   {
-   "q": "tax in dubai on salary",
+   "q": "saudi arabia mein driving license kaise banate hain step by step in urdu",
    "impr": 2,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 9.0
   },
   {
    "q": "average salary in the uae",
@@ -1124,10 +1160,16 @@
    "pos": 1.0
   },
   {
-   "q": "wat is gemiddels salaris in dubai voor expat werknemers",
+   "q": "most affordable health insurance plan for expats in the gcc countries",
    "impr": 2,
    "clicks": 1,
    "pos": 1.0
+  },
+  {
+   "q": "buy big ticket uae website",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 3.0
   },
   {
    "q": "office attender visa in oman forexpacts",
@@ -1142,18 +1184,6 @@
    "pos": 4.0
   },
   {
-   "q": "most affordable health insurance plan for expats in the gcc countries",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "buy big ticket uae website",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
    "q": "bahrain official holidays in 2027",
    "impr": 2,
    "clicks": 1,
@@ -1166,10 +1196,34 @@
    "pos": 8.0
   },
   {
-   "q": "doctor salary in kuwait",
+   "q": "wat is gemiddels salaris in dubai voor expat werknemers",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "qatar median salary",
    "impr": 2,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 8.0
+  },
+  {
+   "q": "average salary in quatar",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "kuwait work visa sponsorship expatriate salary package housing allowance",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "buy big ticket price online",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
   },
   {
    "q": "cross rate middle east",
@@ -1178,10 +1232,16 @@
    "pos": 5.0
   },
   {
-   "q": "qatar direct exchanging a foreign license",
+   "q": "qaasid visa fee",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
+  },
+  {
+   "q": "adnec airshow 2026 uae national day",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "wafieqah prking bay",
@@ -1196,24 +1256,6 @@
    "pos": 6.0
   },
   {
-   "q": "qatar median salary",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "what pays more doctor pediatric  or dentist in kuwait",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "qatar 2026 public holidays list",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
    "q": "is a driving licence sufficient for a sar",
    "impr": 2,
    "clicks": 0,
@@ -1226,34 +1268,28 @@
    "pos": 9.0
   },
   {
-   "q": "adnec airshow 2026 uae national day",
+   "q": "qatar 2026 public holidays list",
    "impr": 2,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 10.0
   },
   {
-   "q": "qaasid visa fee",
+   "q": "qatar direct exchanging a foreign license",
    "impr": 2,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "buy big ticket price online",
+   "q": "doctor salary in kuwait",
    "impr": 2,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 6.0
   },
   {
-   "q": "kuwait work visa sponsorship expatriate salary package housing allowance",
+   "q": "what pays more doctor pediatric  or dentist in kuwait",
    "impr": 2,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "average salary in quatar",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 10.0
+   "pos": 5.0
   },
   {
    "q": "oman done esta",
@@ -1268,34 +1304,10 @@
    "pos": 5.0
   },
   {
-   "q": "kuwait kuwait holiday 2027",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "eid ul fitr 2027 kuwait holidays",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
    "q": "qatar vij chak",
    "impr": 2,
    "clicks": 1,
    "pos": 5.0
-  },
-  {
-   "q": "oman id card fees",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "sharjah rental cap 2026",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 2.0
   },
   {
    "q": "2027 public holidays kuwait",
@@ -1304,25 +1316,31 @@
    "pos": 3.0
   },
   {
-   "q": "qatar tax rate for foreign investors",
+   "q": "sharjah rental cap 2026",
    "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "oman id card fees",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "eid ul fitr 2027 kuwait holidays",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "kuwait kuwait holiday 2027",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 2.0
   },
   {
    "q": "typically how long does qatar e visa take to come",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "gcc holidays",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "embassy of bangladesh muscat oman",
    "impr": 2,
    "clicks": 0,
    "pos": 8.0
@@ -1340,16 +1358,58 @@
    "pos": 9.0
   },
   {
-   "q": "bank holidays in uae 2027",
+   "q": "big ticket in g major",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "2027 kuwait holiday",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "qatar embassy receptionist salary",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "a380 approved gates kuwait airport",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "gcc holidays",
    "impr": 2,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "kuwait public holidays october",
+   "q": "how to buy big ticket",
    "impr": 2,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 5.0
+  },
+  {
+   "q": "qatar mbb salaries",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "embassy of bangladesh muscat oman",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "bank holidays in uae 2027",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "march holidays in uae 2027",
@@ -1364,40 +1424,16 @@
    "pos": 9.0
   },
   {
-   "q": "how to buy big ticket",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "qatar embassy receptionist salary",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "big ticket in g major",
+   "q": "kuwait public holidays october",
    "impr": 2,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "2027 kuwait holiday",
+   "q": "qatar tax rate for foreign investors",
    "impr": 2,
    "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "a380 approved gates kuwait airport",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "qatar mbb salaries",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
+   "pos": 7.0
   },
   {
    "q": "anu basic salary ng katulog sa qatar",
@@ -1424,19 +1460,25 @@
    "pos": 2.0
   },
   {
-   "q": "dubai salaire expert comptable en dollar americain par mois",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "kuwait work visa process",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
    "q": "how to pay a bahrain ticket if my car is saudi",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "\"compensation and benefits\" dubai job \"aed\" \"per month\" salary 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "expected eid al fitr dates 2027 in uae",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "how much do accountants earn in qatar tax free allowance",
    "impr": 2,
    "clicks": 0,
    "pos": 9.0
@@ -1448,10 +1490,16 @@
    "pos": 10.0
   },
   {
-   "q": "how much do accountants earn in qatar tax free allowance",
+   "q": "public holiday in bahrain 2026",
    "impr": 2,
    "clicks": 0,
-   "pos": 9.0
+   "pos": 8.0
+  },
+  {
+   "q": "is there a limit on liquid through hamad internation in hand luggage?",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "ramadan eid holiday in kuwait",
@@ -1466,28 +1514,16 @@
    "pos": 10.0
   },
   {
-   "q": "is there a limit on liquid through hamad internation in hand luggage?",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "abu dhabi lottery ticket price",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "public holiday in bahrain 2026",
+   "q": "6099 aed vs sar and inr price",
    "impr": 2,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "\"compensation and benefits\" dubai job \"aed\" \"per month\" salary 2026",
+   "q": "katar qatar otel personel maaş 2026 qar yabancı çalışan",
    "impr": 2,
    "clicks": 0,
-   "pos": 7.0
+   "pos": 4.0
   },
   {
    "q": "average salary for butic in qatar per month",
@@ -1502,28 +1538,28 @@
    "pos": 5.0
   },
   {
-   "q": "expected eid al fitr dates 2027 in uae",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "6099 aed vs sar and inr price",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "katar qatar otel personel maaş 2026 qar yabancı çalışan",
+   "q": "kuwait work visa process",
    "impr": 2,
    "clicks": 0,
    "pos": 4.0
+  },
+  {
+   "q": "dubai salaire expert comptable en dollar americain par mois",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
   },
   {
    "q": "21st december aed exchange rate in rupees",
    "impr": 2,
    "clicks": 2,
    "pos": 3.0
+  },
+  {
+   "q": "expat salary of ndt level iii in oman",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 4.0
   },
   {
    "q": "uae to inr today on 18 /12/2026",
@@ -1533,12 +1569,6 @@
   },
   {
    "q": "when is the big ticket raffle draw this december 2026",
-   "impr": 2,
-   "clicks": 1,
-   "pos": 4.0
-  },
-  {
-   "q": "expat salary of ndt level iii in oman",
    "impr": 2,
    "clicks": 1,
    "pos": 4.0
@@ -1556,76 +1586,10 @@
    "pos": 1.0
   },
   {
-   "q": "bm ticket ya 23/12/2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "best paye in qatar today",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "big ticket abudhabi online purchase",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "percentage of saudi managements and engineers in aramco",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
    "q": "can i convert a dutch driver license into a qatari one one",
    "impr": 2,
    "clicks": 0,
    "pos": 5.0
-  },
-  {
-   "q": "ooredoo fibre internet price per month speed tunisia 2026",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "vehicle fine check online bahrain",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "big ticket price money",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "what is the annual salary in in catar",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "uae jobs \"aed 45,000\" per month dubai abu dhabi",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "basic salary of electrical engineer in aramco company for american",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "aed exchange rate today",
-   "impr": 2,
-   "clicks": 0,
-   "pos": 7.0
   },
   {
    "q": "villa no. 36 & 145, abdulla hussain al malik villa 123/3 street, abu hail road, al wuheida, deira, dubai, uae",
@@ -1634,10 +1598,10 @@
    "pos": 9.0
   },
   {
-   "q": "qatar freelance visa",
+   "q": "best paye in qatar today",
    "impr": 2,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 8.0
   },
   {
    "q": "whats the highest paying salary in oman",
@@ -1652,6 +1616,30 @@
    "pos": 8.0
   },
   {
+   "q": "uae jobs \"aed 45,000\" per month dubai abu dhabi",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "vehicle fine check online bahrain",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "ooredoo fibre internet price per month speed tunisia 2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "percentage of saudi managements and engineers in aramco",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
    "q": "how much does saudi aramco pay for expatriate",
    "impr": 2,
    "clicks": 0,
@@ -1664,34 +1652,178 @@
    "pos": 8.0
   },
   {
+   "q": "big ticket price money",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "qatar freelance visa",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "what is the annual salary in in catar",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "big ticket abudhabi online purchase",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "basic salary of electrical engineer in aramco company for american",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "aed exchange rate today",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "bm ticket ya 23/12/2026",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "abudhabu big ticket price list for jan 3 , 2027",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "big ticket price for this year",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "kuwait official public holidays 2027",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "dubai driver 1 experience salary monthly ? how much  ?",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 6.0
+  },
+  {
+   "q": "abu dhabi big ticket price today",
+   "impr": 2,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "1 omr to eur",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "minimum salary of expat in saudi arabia new law",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "eid 2027 kuwait",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "omani monthly labor  salary for foreigners",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "bdt bhd",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "qatar \"operations manager\" \"visa sponsorship\" salary qar",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "gas stations kuwait 95 octane",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "quanto ganhar um chefe de segurança particular de um sheikh em dubai",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "eshailsat qatar salary",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "iam applying through the ksa visa platform the status of my application is send to embassy what does that mean?",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "work visa in gulf",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "oman expatriate visa fees reduced 2026 investor visa cost rop",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "أرباح يومية مضمونة البحرين",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "1 bdt to bhd",
+   "impr": 2,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
    "q": "kuwait civil id renewal medical examination blood test fasting requirements",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
   },
   {
-   "q": "what is gross monthly income in bahrain for expat inlcuding ?",
+   "q": "qqatari mejlis rules",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "what is gross monthly income in bahrain for expat including ?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
+   "pos": 3.0
   },
   {
    "q": "how to apply for qatar freelancer work evisa",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
-  },
-  {
-   "q": "qqatari mejlis rules",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
   },
   {
    "q": "66379#tab#pending for approval#tab##tab##tab##tab##r##n#115915#tab#personal reasons#tab#18-oct-2026#tab#07:00#tab#09:41#tab#02:",
@@ -1718,22 +1850,16 @@
    "pos": 3.0
   },
   {
-   "q": "when are oman visa fees waived off",
+   "q": "what is gross monthly income in bahrain for expat inlcuding ?",
    "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
+   "clicks": 0,
+   "pos": 2.0
   },
   {
-   "q": "traffic fines inquiry",
+   "q": "what is gross monthly income in bahrain for expat including ?",
    "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "mechanical engineer saudi aramco salary",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
+   "clicks": 0,
+   "pos": 10.0
   },
   {
    "q": "e&h specialist manager  salary in aramco",
@@ -1748,34 +1874,34 @@
    "pos": 7.0
   },
   {
+   "q": "mechanical engineer saudi aramco salary",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "when are oman visa fees waived off",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "traffic fines inquiry",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
    "q": "aramco offshore salary",
    "impr": 1,
    "clicks": 1,
    "pos": 2.0
   },
   {
-   "q": "aramco graduate programs pay engineers",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "how to convert uae license into chinese tourist",
+   "q": "saudi arabia salary for engineers recruited abroad",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
-  },
-  {
-   "q": "oman 1 year visa price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "saudi aramco pay",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
   },
   {
    "q": "what is a transfer licence in dubai",
@@ -1788,54 +1914,6 @@
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
-  },
-  {
-   "q": "saudi arabia salary for engineers recruited abroad",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "hr admin salary range in bahrain for expat",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "saudi arabia satcommunications job salary for expat",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "uae and ksa expat salaries",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "saudi aramco mechanical engineer salary usd",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "cost oman visa",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "ilang araw bago magawa iqama sa saudi arabia 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "what schools in qatar let you wear casual attire",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "names of kuwait government apps to check status",
@@ -1862,76 +1940,16 @@
    "pos": 3.0
   },
   {
-   "q": "saudi driving licence clinic cost",
+   "q": "hr admin salary range in bahrain for expat",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 9.0
   },
   {
-   "q": "from where should i check the status of my kuwait work visa",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "quest qatar dress code",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "how much the cost of conversion of saudi driver's license to uae driving license",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "how many says does it take for you to get ur license",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "from where should i check the status of my kuwait work visa apply online",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "oman license price driwing",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "kuwait government apps to chack status",
+   "q": "saudi aramco mechanical engineer salary usd",
    "impr": 1,
    "clicks": 0,
    "pos": 1.0
-  },
-  {
-   "q": "muqeem reentry",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "oman 1 year visa cost",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "oman visit visa price",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "convert licence abu dhabi",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
   },
   {
    "q": "aramco pay",
@@ -1946,16 +1964,34 @@
    "pos": 1.0
   },
   {
-   "q": "how to know kuwait visa status in passport",
+   "q": "kuweet viza checked",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 8.0
   },
   {
-   "q": "grade aramco",
+   "q": "abu dhabi drivers license for us green card holder",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "cost oman visa",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "kuwait government apps to chack status",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "muqeem reentry",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
   },
   {
    "q": "licence conversion course",
@@ -1970,6 +2006,24 @@
    "pos": 7.0
   },
   {
+   "q": "convert licence abu dhabi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "ilang araw bago magawa iqama sa saudi arabia 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "what schools in qatar let you wear casual attire",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
    "q": "can you covert your canadian drivers license to a uae one if you are a resident",
    "impr": 1,
    "clicks": 0,
@@ -1980,24 +2034,6 @@
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "if you have an abu dhabi visa do you need thawtheeq to open a driving licence file",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "from where should i check the status of my kuwait visa",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "kuweet viza checked",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "bahrain comfortable salary for single person migration",
@@ -2012,10 +2048,52 @@
    "pos": 7.0
   },
   {
-   "q": "abu dhabi drivers license for us green card holder",
+   "q": "oman 1 year visa price",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "saudi aramco pay",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
+  },
+  {
+   "q": "oman 1 year visa cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "oman visit visa price",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "how to know kuwait visa status in passport",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "grade aramco",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "if you have an abu dhabi visa do you need thawtheeq to open a driving licence file",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "from where should i check the status of my kuwait visa",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
   },
   {
    "q": "aramco engineer salaru",
@@ -2060,10 +2138,106 @@
    "pos": 6.0
   },
   {
+   "q": "from where should i check the status of my kuwait work visa apply online",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "from where should i check the status of my kuwait work visa",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "oman license price driwing",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "how much the cost of conversion of saudi driver's license to uae driving license",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "how many says does it take for you to get ur license",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "quest qatar dress code",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "saudi arabia satcommunications job salary for expat",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "uae and ksa expat salaries",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "how to convert uae license into chinese tourist",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "aramco graduate programs pay engineers",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "saudi driving licence clinic cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
    "q": "bahrain traffic violation",
    "impr": 1,
    "clicks": 2,
    "pos": 4.0
+  },
+  {
+   "q": "private light licence to light licence conversion in oman",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "average salaries in london gate montreal  uae",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "check traffic violations bahrain",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "bahrain traffic fine",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "kuwait visa mibile verficateion takes time ?",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 8.0
   },
   {
    "q": "can indian get personal motor bike license in oman",
@@ -2078,52 +2252,16 @@
    "pos": 3.0
   },
   {
-   "q": "check traffic violations bahrain",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "private light licence to light licence conversion in oman",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "kuwait visa mibile verficateion takes time ?",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 8.0
-  },
-  {
-   "q": "average salaries in london gate montreal  uae",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 4.0
-  },
-  {
-   "q": "bahrain traffic fine",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "how much offshore payment",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "can indian get personal motor bike license in oman online registration",
+   "q": "how to check my visa on uae pass",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "saudi aramco expats salaries",
+   "q": "do dubai pay good dlaaries",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 4.0
   },
   {
    "q": "how much does aramco pay in saudia arabia",
@@ -2132,22 +2270,28 @@
    "pos": 7.0
   },
   {
-   "q": "664524https://services.bahrain.bh/wps/portal/trafficcontraventionspayment_en",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
    "q": "purchase manager aramco salary",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
   },
   {
-   "q": "how to check my visa on uae pass",
+   "q": "abu dhabi it jobs expat package housing allowance flights medical insurance typical senior engineer",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
+   "pos": 6.0
+  },
+  {
+   "q": "dubai average pay tise",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "how much visa application",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
   },
   {
    "q": "etraffic bahrain",
@@ -2156,16 +2300,124 @@
    "pos": 4.0
   },
   {
-   "q": "salary of turbine engineer in saudi aramco",
+   "q": "how much does the average person in the uae make",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "court traffic bahrain",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "dubai ke driving licence bnane me kitna paise lagta hai",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "oman ore areanged visa cost",
+   "q": "oman driver license 有多久",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "visa status check kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "wearing tattered pants in qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "avg. salary annually for working abu dhabi residents in u.s. dollars?",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
+  },
+  {
+   "q": "average salary dubai expat",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "oman residency visa cost uae residency visa cost 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "dubai average salary 2026 expat entry level professional",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "664524https://services.bahrain.bh/wps/portal/trafficcontraventionspayment_en",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "visa status check kuwait passport number",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "oman driving licence",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "multiple exit re entry fees for 6 months",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "oman \"tourist visit visa\" 20 omr \"one month\" rop official fee",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "kuet visa check",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "how much for freelance visa from qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "saudi aramco salaries for expats",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "65k usd in uae slary annumally is good",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "oman driving license valid countries list",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
   },
   {
    "q": "saudi arabia oil gas rotational project manager salary expat rotation",
@@ -2192,18 +2444,6 @@
    "pos": 6.0
   },
   {
-   "q": "\"irish dentist\" dubai \"tax-free\" salary",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "convert foreign driving licence dubai fees documents",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
    "q": "india uae driving licence conversion 2026 official rto",
    "impr": 1,
    "clicks": 0,
@@ -2214,252 +2454,6 @@
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
-  },
-  {
-   "q": "how to renew iqama with levi charge step by step",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "abu dhabi it jobs expat package housing allowance flights medical insurance typical senior engineer",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "dubai average pay tise",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "how much visa application",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "uae driving licence conversion countries residency idp",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "avaerage monthly ex pat salary in dubai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "and of course the average individual earning and abu dhabi",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "24654 aed per month a good salary",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "how much do aramco engineers make",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "what does sausi aramcos pay looks likem",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "dubai teacher salary 2026 international school aed housing allowance",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "kuwait country has oil fields salary in rupees.",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "abu dhabi expat car allowance annual aed typical senior executive",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "how mucg dies saudiaramco pay",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "dynamic drilling fluids transportation manager wages in saudi arabia",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "translicence in uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "oman \"tourist visit visa\" 20 omr \"one month\" rop official fee",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "aramco pay if i am a manager",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "kuet visa check",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "abu dhabi expatriate salary general manager package housing schooling 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "how much for freelance visa from qatar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "saudi aramco salaries for expats",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "avg. salary annually for working abu dhabi residents in u.s. dollars?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "oman driving licence",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "average salary dubai expat",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "oman residency visa cost uae residency visa cost 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "omand drving lincense download",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "spinsorship gilden visa self sponsered requirements oman",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "eidd ul fitr in uae 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "how much does the average person in the uae make",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "do dubai pay good dlaaries",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "dubai average salary 2026 expat entry level professional",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "65k usd in uae slary annumally is good",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "oman driving license valid countries list",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "visa status check kuwait passport number",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "dubai ke driving licence bnane me kitna paise lagta hai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "oman driver license 有多久",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "visa status check kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "court traffic bahrain",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "multiple exit re entry fees for 6 months",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "wearing tattered pants in qatar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
   },
   {
    "q": "what does aed mean regarding salaries in dubai",
@@ -2516,10 +2510,178 @@
    "pos": 7.0
   },
   {
+   "q": "aramco pay if i am a manager",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "abu dhabi expatriate salary general manager package housing schooling 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "\"irish dentist\" dubai \"tax-free\" salary",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "oman ore areanged visa cost",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "convert foreign driving licence dubai fees documents",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "uae driving licence conversion countries residency idp",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "avaerage monthly ex pat salary in dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "and of course the average individual earning and abu dhabi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "24654 aed per month a good salary",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "how much do aramco engineers make",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "what does sausi aramcos pay looks likem",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "dubai teacher salary 2026 international school aed housing allowance",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "kuwait country has oil fields salary in rupees.",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "how mucg dies saudiaramco pay",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "dynamic drilling fluids transportation manager wages in saudi arabia",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "translicence in uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "how much offshore payment",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "how to renew iqama with levi charge step by step",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "can indian get personal motor bike license in oman online registration",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "saudi aramco expats salaries",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "omand drving lincense download",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "spinsorship gilden visa self sponsered requirements oman",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "salary of turbine engineer in saudi aramco",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "abu dhabi expat car allowance annual aed typical senior executive",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "eidd ul fitr in uae 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
    "q": "saba medical cost for iqama physical",
    "impr": 1,
    "clicks": 2,
    "pos": 1.0
+  },
+  {
+   "q": "etraffic bh'",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 5.0
+  },
+  {
+   "q": "vehicle fine check",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "jubail driving license fees",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 4.0
   },
   {
    "q": "car fine check bahrain online portal",
@@ -2540,18 +2702,6 @@
    "pos": 1.0
   },
   {
-   "q": "top management salary in saudi arabia for oil and gas",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "kuwait verfify the visa link",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 10.0
-  },
-  {
    "q": "how much it admin salary in kuwait in indian rupees",
    "impr": 1,
    "clicks": 1,
@@ -2564,82 +2714,16 @@
    "pos": 10.0
   },
   {
-   "q": "jubail driving license fees",
+   "q": "top management salary in saudi arabia for oil and gas",
    "impr": 1,
    "clicks": 1,
-   "pos": 4.0
+   "pos": 2.0
   },
   {
-   "q": "vehicle fine check",
+   "q": "kuwait verfify the visa link",
    "impr": 1,
    "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "etraffic bh'",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 5.0
-  },
-  {
-   "q": "good salary uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "koweitcity median salary",
-   "impr": 1,
-   "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "price of petrol in gas stations in kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "moi kw civil id check",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "total compensation for a grade 10 mechanical engineer in middle east oil and gas",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "hologram saudi iqama card",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "wie checkt man den kuwait visum status",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "qatar visa check moi",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "salary: 25,000 to 35,000 aed per month",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "check 5 year uae visa status",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
   },
   {
    "q": "salary of a graduate engineer in saudi aramco per year",
@@ -2648,70 +2732,16 @@
    "pos": 2.0
   },
   {
-   "q": "average wage in dubai in canadian dollars",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "traffic fines check online bhrain",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "is there any available parkings if i am going to the ned doha and i don't want to give my car to valet people",
+   "q": "qatar visa check moi",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "tourist  visa status  related to which article in kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "oman tourist visa price 2026 e-visa cost 14 days",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "does hamad international airport immigration and airline transit visa clearance desks ever close",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "2250 per month is it good",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "salary of a graduate engineer in saudi aramco",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "when is eid al fitr 2027 (uae)",
+   "q": "check 5 year uae visa status",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
-  },
-  {
-   "q": "berapa gaji di dubai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "sueldos uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
   },
   {
    "q": "municipality trafic violation portal",
@@ -2736,18 +2766,6 @@
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
-  },
-  {
-   "q": "how much does an aramco worker get paid on average in the ksa",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "municipality traffic violation portal",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
   },
   {
    "q": "shj migration uae salary per month",
@@ -2775,6 +2793,240 @@
   },
   {
    "q": "moi qatar visa status check online payment date",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "average wage in dubai in canadian dollars",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "municipality traffic violation portal",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "average filipino expat salary in the uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "income in the uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "good salary for single dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "aramco engineering civil engineer salary",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "what is your current salary (aed per month)?*",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "bahrain 200 bhd fine",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "traffic fines check online bhrain",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "is there any available parkings if i am going to the ned doha and i don't want to give my car to valet people",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "moi visa kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "top 5 percent earnings uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "what is a good salar in uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "moi kw civil id check",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "meidasm salary kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "total compensation for a grade 10 mechanical engineer in middle east oil and gas",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "hologram saudi iqama card",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "sueldos uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "average nigerian expat salary in the uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "how much does an aramco worker get paid on average in the ksa",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "uae eid al fitre 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "salary: 25,000 to 35,000 aed per month",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "today 8 gram gold rate in gulf",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "eid al fitr holidays 2027 dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "is saudi work visa for from qatar issuing?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "oman tourist visa price 2026 e-visa cost 14 days",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "does hamad international airport immigration and airline transit visa clearance desks ever close",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "salary of a graduate engineer in saudi aramco",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "berapa gaji di dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "15000 per month dubai to usd per month",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "initial pays dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "dubai driving license renewal fees in canada",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "eid fitr uae 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "lower licence fees in qatar from nigeria",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "2250 per month is it good",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "tourist  visa status  related to which article in kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "when is eid al fitr 2027 (uae)",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "dubai average income",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "how much does it cost to covert chiense driver liscnece to uae one?",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
@@ -2816,28 +3068,16 @@
    "pos": 7.0
   },
   {
-   "q": "how much does it cost to covert chiense driver liscnece to uae one?",
+   "q": "good salary uae",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 9.0
   },
   {
-   "q": "lower licence fees in qatar from nigeria",
+   "q": "koweitcity median salary",
    "impr": 1,
    "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "average nigerian expat salary in the uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "uae eid al fitre 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
+   "pos": 10.0
   },
   {
    "q": "are there dress restrictions in qatar",
@@ -2846,148 +3086,10 @@
    "pos": 8.0
   },
   {
-   "q": "dubai average income",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "top 5 percent earnings uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "moi visa kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "today 8 gram gold rate in gulf",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "eid al fitr holidays 2027 dubai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "is saudi work visa for from qatar issuing?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "average filipino expat salary in the uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "what is a good salar in uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "income in the uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "good salary for single dubai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "aramco engineering civil engineer salary",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "meidasm salary kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "what is your current salary (aed per month)?*",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "bahrain 200 bhd fine",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "15000 per month dubai to usd per month",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "initial pays dubai",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "what is the ect salary in qatar",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "minimum salary of bca and mca graduates in kuwait per month",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "fuel price in bahrain and saudi",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "saudi arabia iqama cost",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 10.0
-  },
-  {
    "q": "upcoming holidays in uae in 2027",
    "impr": 1,
    "clicks": 1,
    "pos": 8.0
-  },
-  {
-   "q": "2027 public.holidays in uae",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 5.0
-  },
-  {
-   "q": "almeera exchange rate today",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 4.0
-  },
-  {
-   "q": "traffic fine new",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
   },
   {
    "q": "how to check kuwait visa online",
@@ -3014,16 +3116,34 @@
    "pos": 7.0
   },
   {
+   "q": "oman visiting visa status",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 6.0
+  },
+  {
    "q": "gold rates in gulf coubtries today",
    "impr": 1,
    "clicks": 1,
    "pos": 3.0
   },
   {
-   "q": "oman visiting visa status",
+   "q": "fuel price in bahrain and saudi",
    "impr": 1,
    "clicks": 1,
-   "pos": 6.0
+   "pos": 3.0
+  },
+  {
+   "q": "saudi arabia iqama cost",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 10.0
+  },
+  {
+   "q": "2027 public.holidays in uae",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 5.0
   },
   {
    "q": "oman sponsored tourist visa cost",
@@ -3044,34 +3164,28 @@
    "pos": 5.0
   },
   {
-   "q": "what documents do i need to check my saudi visa status -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "q": "almeera exchange rate today",
    "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
+   "clicks": 1,
+   "pos": 4.0
   },
   {
-   "q": "omans avrage income",
+   "q": "traffic fine new",
    "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
+   "clicks": 1,
+   "pos": 3.0
   },
   {
-   "q": "qatar minimum pay",
+   "q": "what is the ect salary in qatar",
    "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
+   "clicks": 1,
+   "pos": 1.0
   },
   {
-   "q": "qatar flex pay requirements",
+   "q": "minimum salary of bca and mca graduates in kuwait per month",
    "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "durchschnittsgehalt uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
+   "clicks": 1,
+   "pos": 1.0
   },
   {
    "q": "requisiti per lavorare in quwait",
@@ -3092,10 +3206,118 @@
    "pos": 10.0
   },
   {
-   "q": "pay traffic fine bahrain",
+   "q": "how long is kuwait freelance work visa",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "杜拜平均月薪",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "dubai mein driving kara ja toh kitna salary milega mahine ka",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "moi qatar visa check online 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "lavori più pagato a kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "kuwait public holidays december 2026 official",
    "impr": 1,
    "clicks": 0,
    "pos": 3.0
+  },
+  {
+   "q": "preis für visum oman?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "which infectious diseases are tested for in kuwait visa medical exams -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "public hols uae 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "lls and salaries for bahrain branch",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "阿联酋2027年公共假期",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "quatar salaire femme",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "eid holiday in uae 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "average salary foreign workers oman 2026 by sector",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "dubai riyal",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "qatar labor law 2026 expatriate work conditions",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "bahrain chech visa status",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "average rent 1 bedroom 2 bedroom bahrain 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "aed exchange rate boc",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "basic kuwait salary",
@@ -3116,130 +3338,46 @@
    "pos": 3.0
   },
   {
-   "q": "how long is kuwait freelance work visa",
+   "q": "2027 uae holidays list",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
   },
   {
-   "q": "bahrain chech visa status",
+   "q": "pay traffic fine bahrain",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 3.0
   },
   {
-   "q": "which infectious diseases are tested for in kuwait visa medical exams -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
+   "q": "qatar flex pay requirements",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "saudi iqama medical exam biometrics mersat timeline",
+   "q": "what documents and passport validity are required for a kuwait work visa -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
    "impr": 1,
    "clicks": 0,
-   "pos": 2.0
+   "pos": 5.0
   },
   {
-   "q": "how much is a good monthly salary in dubai?",
+   "q": "durchschnittsgehalt uae",
    "impr": 1,
    "clicks": 0,
    "pos": 10.0
   },
   {
-   "q": "how to pay parking grand hamad street doha -filetype:pdf -site:reddit.com -site:quora.com -site:facebook.com -site:youtube.com -site:instagram.com -site:wikipedia.org",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "al saad qatar wages per week",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "uae 2027 public holiday announcement",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "kuwait oil gas electrician supervisor salary expat monthly 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "eid fitr holiday dubai 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "hay algun feriado en enero o febrero en dubai 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "is there a salary tax in dubai",
+   "q": "resident re entry visa 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "saudi arabia foreign residents renting apartment iqama requirements",
+   "q": "basic salary: qar 1,500 per month. daily overtime as per company requirements. accommodation provided by the company. transportation provided by the c",
    "impr": 1,
    "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "pbuh 2027 dates uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "qatar military vs private sector salary comparison",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "2027 public hoy days uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "杜拜平均月薪",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "dubai mein driving kara ja toh kitna salary milega mahine ka",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "public hols uae 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "moi qatar visa check online 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "thrift store doha",
-   "impr": 1,
-   "clicks": 2,
-   "pos": 3.0
+   "pos": 5.0
   },
   {
    "q": "buy big ticket abu dhabi today",
@@ -3248,10 +3386,10 @@
    "pos": 1.0
   },
   {
-   "q": "カタール salary level",
+   "q": "thrift store doha",
    "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
+   "clicks": 2,
+   "pos": 3.0
   },
   {
    "q": "inline cheak kwait visa application",
@@ -3272,22 +3410,22 @@
    "pos": 8.0
   },
   {
-   "q": "aisa konsa kaam ha jinki value oman me or yorup me zyada ha or salaries bhi",
+   "q": "big ticket price next how much",
    "impr": 1,
    "clicks": 1,
-   "pos": 2.0
+   "pos": 1.0
   },
   {
-   "q": "moi gov ku visa status check",
+   "q": "abudabi big ticket price in dollars",
    "impr": 1,
    "clicks": 1,
-   "pos": 3.0
+   "pos": 1.0
   },
   {
-   "q": "how do you renew the bahrain cpr online",
+   "q": "how mucks is the ticket in big ticket  in  dubai to omani riyals",
    "impr": 1,
    "clicks": 1,
-   "pos": 3.0
+   "pos": 4.0
   },
   {
    "q": "what is the price of big ticket 2026",
@@ -3308,36 +3446,6 @@
    "pos": 3.0
   },
   {
-   "q": "job hiring qatar 2026 salary",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "gulf money exchnage  1 rupees how much",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "abudabi big ticket price in dollars",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "big ticket price next how much",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "how mucks is the ticket in big ticket  in  dubai to omani riyals",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 4.0
-  },
-  {
    "q": "v,oi civil id",
    "impr": 1,
    "clicks": 1,
@@ -3356,21 +3464,39 @@
    "pos": 6.0
   },
   {
-   "q": "free oman",
+   "q": "カタール salary level",
    "impr": 1,
-   "clicks": 0,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "gulf money exchnage  1 rupees how much",
+   "impr": 1,
+   "clicks": 1,
    "pos": 1.0
   },
   {
-   "q": "uae national day放多久",
+   "q": "aisa konsa kaam ha jinki value oman me or yorup me zyada ha or salaries bhi",
    "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
+   "clicks": 1,
+   "pos": 2.0
   },
   {
-   "q": "gulf countries december 2026 updates",
+   "q": "moi gov ku visa status check",
    "impr": 1,
-   "clicks": 0,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "how do you renew the bahrain cpr online",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "job hiring qatar 2026 salary",
+   "impr": 1,
+   "clicks": 1,
    "pos": 2.0
   },
   {
@@ -3386,10 +3512,46 @@
    "pos": 6.0
   },
   {
-   "q": "is fuel cheap in uae",
+   "q": "xxxdubai currency rate",
    "impr": 1,
    "clicks": 0,
-   "pos": 10.0
+   "pos": 4.0
+  },
+  {
+   "q": "public holidays oman december 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "holidays saudi-arabia 2027 ramadan",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "doha parking",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "\"passport\" \"kuwait\" \"veridos\"",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "saudi aramco expat benefits housing software engineer 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "average yearly salary in dubai in us dollar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "查找2026迪拜national day 的游行详细路线",
@@ -3404,70 +3566,106 @@
    "pos": 7.0
   },
   {
-   "q": "kuwait vis a status check",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
    "q": "holidays in uae 2027",
    "impr": 1,
    "clicks": 0,
    "pos": 7.0
   },
   {
-   "q": "al majaz waterfront fireworks 55 uae day",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "visa oman rop",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "qatar avg annual income usd",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "eid fitr 27 holidays in uae",
+   "q": "eid al etihad 55 uae national day celebrations screens drone show december 2 2026",
    "impr": 1,
    "clicks": 0,
    "pos": 9.0
   },
   {
-   "q": "nurse salary qatar per month",
+   "q": "abu dhabi pay",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
   },
   {
-   "q": "qatar holiday calendar 2026",
+   "q": "5th january 2027 public holiday in uae?",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 6.0
   },
   {
-   "q": "xxxdubai currency rate",
+   "q": "cibc qatar riyal rate",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "public holidays oman december 2026",
+   "q": "has 21 days ban to come frim uganda to use lifted ?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "qatar compensation",
    "impr": 1,
    "clicks": 0,
    "pos": 8.0
+  },
+  {
+   "q": "free parking in qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
   },
   {
    "q": "2027 holidays observance in kuwait",
    "impr": 1,
    "clicks": 2,
    "pos": 5.0
+  },
+  {
+   "q": "kuwait clendiar 2027 kuwait holiday",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "bahrain public holiday 2027, official",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 8.0
+  },
+  {
+   "q": "festivita kuwait 2027",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "latest safety news in hamad airport for international travel",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 5.0
+  },
+  {
+   "q": "how to buy big ticket number",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "january government holiday kuwait 2027 calendar",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "who can play big ticket?",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "january 2027 calendar holidays kuwait",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 4.0
   },
   {
    "q": "holidays in kuwait j2027",
@@ -3494,72 +3692,6 @@
    "pos": 3.0
   },
   {
-   "q": "kuwait clendiar 2027 kuwait holiday",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "january 2027 calendar holidays kuwait",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 4.0
-  },
-  {
-   "q": "january government holiday kuwait 2027 calendar",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "how to buy big ticket number",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "who can play big ticket?",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "bahrain public holiday 2027, official",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 8.0
-  },
-  {
-   "q": "latest safety news in hamad airport for international travel",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 5.0
-  },
-  {
-   "q": "festivita kuwait 2027",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "29a gcc oman fee is 5 omr or 5000 omr?",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "upcoming bank holidays in gcc include eid",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "how much is the qatar visa fee",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
    "q": "sarlicence",
    "impr": 1,
    "clicks": 0,
@@ -3578,90 +3710,6 @@
    "pos": 3.0
   },
   {
-   "q": "bahrain labour law working hours annual leave overtime",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "بكم 21.83sar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "unsa naa sa kontrata sa trabaho oman reference number visa",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "qatar cost of living doha rent expat 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "omi has already passed the visa certificatio",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "emirates saudi arabia",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "gulf dinar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 1.0
-  },
-  {
-   "q": "eid elfitr calendar uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "\"professional community\" education \"pharmacist\" \"sahebganj\" india",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "price of bigticket",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "salario minimo catar doha",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "aa game riyal rate",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "dubai public holidays 2027 calendar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "current salary (in dirhams for chemist",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
    "q": "what is average monthly salary in qatar?",
    "impr": 1,
    "clicks": 0,
@@ -3672,12 +3720,6 @@
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
-  },
-  {
-   "q": "holiday calender 2027 kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
   },
   {
    "q": "remuneration au quatar",
@@ -3704,22 +3746,166 @@
    "pos": 2.0
   },
   {
+   "q": "bahrain labour law working hours annual leave overtime",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "بكم 21.83sar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "what are the beniftis of 2 year visa with oman",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "\"exit re-entry visa\" absher official saudi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "gas prices today in uae vs qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "doha airport sicherheitshinweise",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "repartition des salaire au qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "qatar expat salary deductions income tax social security",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "public holidays dubai 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "gulf business culture expatriates islam wasta ramadan working hours",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "currency rate today kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "monthly allowance in qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "mindestlohn qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "the iqama processing fee incurred",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "eid ul fitr holidays 2027 uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "how much is the qatar visa fee",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "dubai public holidays 2027 calendar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "current salary (in dirhams for chemist",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "what was petrol.per.litre bedore.middle.east aituation",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
    "q": "kuwait holiday schedule 2027",
    "impr": 1,
    "clicks": 2,
    "pos": 2.0
   },
   {
-   "q": "holidays schdule 2027 in oman",
+   "q": "pharmacist salary dubai",
    "impr": 1,
    "clicks": 1,
-   "pos": 5.0
+   "pos": 10.0
+  },
+  {
+   "q": "public holidays in kuwait in may in 2027",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "abudhabi big ticket take",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "moi new labour law for iqama december 2026",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 7.0
   },
   {
    "q": "vehicle driving license in qatar charges for beginners",
    "impr": 1,
    "clicks": 1,
    "pos": 8.0
+  },
+  {
+   "q": "traffic payment bahrain",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 6.0
+  },
+  {
+   "q": "how big ticket purchase",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
   },
   {
    "q": "how much in bonuses do staff get paid in qatar",
@@ -3734,106 +3920,40 @@
    "pos": 1.0
   },
   {
-   "q": "pharmacist salary dubai",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 10.0
-  },
-  {
-   "q": "how big ticket purchase",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
-   "q": "abudhabi big ticket take",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
-  },
-  {
-   "q": "traffic payment bahrain",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 6.0
-  },
-  {
-   "q": "moi new labour law for iqama december 2026",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 7.0
-  },
-  {
-   "q": "public holidays in kuwait in may in 2027",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 2.0
-  },
-  {
    "q": "uae big ticket howto paraches",
    "impr": 1,
    "clicks": 1,
    "pos": 2.0
   },
   {
-   "q": "gulf currency list",
+   "q": "holidays schdule 2027 in oman",
    "impr": 1,
-   "clicks": 0,
+   "clicks": 1,
    "pos": 5.0
   },
   {
-   "q": "chcking status of bahrain visa",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "dhchytsd gulf ghet d kkrh dj",
+   "q": "what is family visa fee for ksa from pakistan",
    "impr": 1,
    "clicks": 0,
    "pos": 3.0
-  },
-  {
-   "q": "lng jkm dubai oman freight",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "gulf heatwave december 2026 forecast 35°c uae oman qatar bahrain kuwait 10 day",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "gcc finance → treasury / fx rates",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "uae平均月給",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "official public holidays in kuwait on governemt website",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "oman viza kaise chek kare",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
   },
   {
    "q": "qatar work in hospitality salary in euro",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
+  },
+  {
+   "q": "oman omanisation managerial roles it manager expat work permit",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "oman viza kaise chek kare",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
   },
   {
    "q": "gulf public holidays 2027 uae saudi qatar",
@@ -3848,28 +3968,46 @@
    "pos": 7.0
   },
   {
-   "q": "doha airport air side carry on security checks",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
    "q": "saudi aramco package #4 manager",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "average wage of kuwait 2026 foreigner",
+   "q": "minimum wage in saudi arabia",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "rop oman visa status",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "big ticket abu dhabi purchase",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "uae fog weather warning december 12 2026 driving advisory",
    "impr": 1,
    "clicks": 0,
    "pos": 2.0
   },
   {
-   "q": "what is family visa fee for ksa from pakistan",
+   "q": "in bahrain how much hours intell 12 or 1",
    "impr": 1,
    "clicks": 0,
-   "pos": 3.0
+   "pos": 9.0
+  },
+  {
+   "q": "shawarma qatar price 2026 chicken shawarma sandwich doha",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "ooredoo qatar home fibre internet monthly price qar",
@@ -3884,10 +4022,22 @@
    "pos": 10.0
   },
   {
-   "q": "sadio mane salary 2026",
+   "q": "salario minimo en qatar",
    "impr": 1,
    "clicks": 0,
-   "pos": 8.0
+   "pos": 10.0
+  },
+  {
+   "q": "does qatar vharge resident tax",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "qatar obligation starting from 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
   },
   {
    "q": "energy manager salary saudi arabia 2026",
@@ -3902,70 +4052,58 @@
    "pos": 2.0
   },
   {
-   "q": "additional travel advisory qatar airways",
+   "q": "qatar average salary per month",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "salaire responsable maintenance site pétrolier en arabie saoudite",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 3.0
-  },
-  {
-   "q": "minimu wage saudi arabia usd",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "dubai rera rent increase cap 2026 ireland rent pressure zone cap 2 percent luxembourg rent cap 5 percent capital invested",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 2.0
-  },
-  {
-   "q": "aramco salaries",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "al karsaah refinancing",
+   "q": "feiertage märz 2027 kuwait",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "dubai truck driver average salary per month",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "holiday in uae 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "gulf news exchange rate",
+   "q": "holiday in uae 2027 for februaruy",
    "impr": 1,
    "clicks": 0,
    "pos": 5.0
   },
   {
-   "q": "qatar income tax expat salary 2026",
+   "q": "aramco salaries in euros",
    "impr": 1,
    "clicks": 0,
-   "pos": 6.0
+   "pos": 7.0
   },
   {
-   "q": "ph days in kuwait for 2027",
+   "q": "2027 public holidays uae",
    "impr": 1,
-   "clicks": 2,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "precio lgp uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "british embassy in dubai opening times",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "kuwait days off for new year 2027",
+   "impr": 1,
+   "clicks": 0,
    "pos": 2.0
+  },
+  {
+   "q": "additional travel advisory qatar airways",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
   },
   {
    "q": "bahrain calendar 2027 days off for holidays",
@@ -3974,46 +4112,10 @@
    "pos": 2.0
   },
   {
-   "q": "abu dhabi big ticket online",
+   "q": "ph days in kuwait for 2027",
    "impr": 1,
-   "clicks": 1,
-   "pos": 4.0
-  },
-  {
-   "q": "hoilday 2027in kuwait",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "transit hamad airport with a vibrator",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 9.0
-  },
-  {
-   "q": "how people are paid in qatar for jobs",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 5.0
-  },
-  {
-   "q": "is saudi still open for family visit visa for philippines",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 6.0
-  },
-  {
-   "q": "buy big ticket online",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 6.0
-  },
-  {
-   "q": "big ticket ticket price",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 1.0
+   "clicks": 2,
+   "pos": 2.0
   },
   {
    "q": "kuwait 2027 official holidays",
@@ -4028,24 +4130,6 @@
    "pos": 8.0
   },
   {
-   "q": "gold rate 24k in doha december",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "official public holidays in kuwait 2027",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
-   "q": "مدة الزيارة#r##n#sponsor name#tab#alkhalavi trading / الخلا",
-   "impr": 1,
-   "clicks": 1,
-   "pos": 3.0
-  },
-  {
    "q": "the holidays in december 2026 at emarait",
    "impr": 1,
    "clicks": 1,
@@ -4058,10 +4142,34 @@
    "pos": 3.0
   },
   {
+   "q": "official public holidays in kuwait 2027",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "how people are paid in qatar for jobs",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 5.0
+  },
+  {
    "q": "buy abudhabi big ticket",
    "impr": 1,
    "clicks": 1,
    "pos": 2.0
+  },
+  {
+   "q": "is saudi still open for family visit visa for philippines",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 6.0
+  },
+  {
+   "q": "big ticket ticket price",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
   },
   {
    "q": "i have 1 year  multiple entry saudi tourist visa, can i take my family with me from pakistan and get their visa at jeddah airport",
@@ -4070,46 +4178,52 @@
    "pos": 2.0
   },
   {
-   "q": "uae big ticket",
+   "q": "buy big ticket online",
    "impr": 1,
-   "clicks": 0,
-   "pos": 4.0
-  },
-  {
-   "q": "oman driver license",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "vencimento minimo qatar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
-   "q": "8 kwd to usd",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "kuwait international airport new",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "卡塔尔平均工资",
-   "impr": 1,
-   "clicks": 0,
+   "clicks": 1,
    "pos": 6.0
   },
   {
-   "q": "dubai rent increase cap rera rental index 2026",
+   "q": "مدة الزيارة#r##n#sponsor name#tab#alkhalavi trading / الخلا",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "abu dhabi big ticket online",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "hoilday 2027in kuwait",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "gold rate 24k in doha december",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "transit hamad airport with a vibrator",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 9.0
+  },
+  {
+   "q": "what is the average waged in quatar",
    "impr": 1,
    "clicks": 0,
-   "pos": 5.0
+   "pos": 10.0
+  },
+  {
+   "q": "average salary in abu dhabi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
   },
   {
    "q": "kuwait rules for residents",
@@ -4124,118 +4238,16 @@
    "pos": 6.0
   },
   {
-   "q": "average salary in abu dhabi",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 9.0
-  },
-  {
    "q": "is emirates flying back to riyadh",
    "impr": 1,
    "clicks": 0,
    "pos": 4.0
   },
   {
-   "q": "jours fériés 2027 kuwait",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "400 kmh versuvh in abu dhabi",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "qatar travel advice government doha airport transit security december 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
    "q": "sadio mane al nassr salary total earnings saudi arabia",
    "impr": 1,
    "clicks": 0,
    "pos": 6.0
-  },
-  {
-   "q": "what is the average waged in quatar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "科威特假期2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "how much are international arbitration lawyers paid in qatar",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "(dubai or \"abu dhabi\" or \"al ain\") (history or humanities or \"social studies\") teacher job \"housing allowance\" \"aed\" salary",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "do qatar residents pay tax",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 10.0
-  },
-  {
-   "q": "pay traffic contravention bahrain",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "tentitve eid holiday in march 2027 in uae",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 8.0
-  },
-  {
-   "q": "saudi aramco pmp grade 10 maximum salary cap 2026",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "aramco salary pachage",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "oman driiving license",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 6.0
-  },
-  {
-   "q": "abu dhabi residence visa status check online",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 7.0
-  },
-  {
-   "q": "kuwait eid holidays 2027",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
-  },
-  {
-   "q": "bahrain driving license online check",
-   "impr": 1,
-   "clicks": 0,
-   "pos": 5.0
   },
   {
    "q": "qatar hayya visa processing time working days official",
@@ -4256,10 +4268,460 @@
    "pos": 7.0
   },
   {
-   "q": "dubai pay scales for eu ro amreican citiyen",
+   "q": "how much are international arbitration lawyers paid in qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "saudi holiday break 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "uae federal traffic law 2026 vehicle changes ownership transfer",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "quanto sadio mane ganha no al nasser",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "weather tips 2026 quicktips",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "colp rate exchange today uae dirhams",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "(dubai or \"abu dhabi\" or \"al ain\") (history or humanities or \"social studies\") teacher job \"housing allowance\" \"aed\" salary",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "do qatar residents pay tax",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "eid kuwait 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "qar to euro",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "holiday list gulf news latest updated",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "how much you get paid in doha? is it good salary",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "400 kmh versuvh in abu dhabi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "qatar travel advice government doha airport transit security december 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "jours fériés 2027 kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "卡塔尔平均工资",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "bahrain driving license online check",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "\"aed 25,000 per month\" (dubai or \"abu dhabi\" or \"al ain\") job accommodation",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "カタール　平均賃金",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "qar to 1 eur",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "park security salary dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "tentitve eid holiday in march 2027 in uae",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "abu dhabi residence visa status check online",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "1 year qid fees in qatar",
+   "impr": 1,
+   "clicks": 2,
+   "pos": 1.0
+  },
+  {
+   "q": "qiddiya golf resort",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 7.0
+  },
+  {
+   "q": "bi ticke 1st prize how much",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "maximum years eosb saudi",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 7.0
+  },
+  {
+   "q": "big ticket parcha",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "public holidays in kuwait 2027 january",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "how much is big ticket price",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "saudi famikly visit visa processing time philippines",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 5.0
+  },
+  {
+   "q": "big ticket boking",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 4.0
+  },
+  {
+   "q": "abu dhabi price ticket big",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "kuwaiit offical hoiday kuwait 2027",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "2027 kuwait holidays including ramadan",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 2.0
+  },
+  {
+   "q": "abu dhabi lottery ticket price list",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 1.0
+  },
+  {
+   "q": "big ticket 35",
+   "impr": 1,
+   "clicks": 1,
+   "pos": 3.0
+  },
+  {
+   "q": "avg monthly salary in qatar today",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "qatar petrol price 91 95 octane per liter 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "dubi big ticketg",
    "impr": 1,
    "clicks": 0,
    "pos": 3.0
+  },
+  {
+   "q": "avarage salary bahrian for professional in corporate secotrs",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "qatar salary per month in dollars for expats",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "feiertage kuwait 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "visit saudi arabia visa cost from philippines",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "increase in rent in uae?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "how much cost visa saudi arabia",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "diesel price per litre with vat in saudi",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "salik charges in peak hours",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "2027 kuwait offical holiday",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "omr to eur exchange rate december 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "big ticket abu dhabi in one series how many tickets are there",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "saudi arabia 60 to bdt",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "what visa office processes work permit applications for kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "how much is the fee to renew qatari id investor",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 4.0
+  },
+  {
+   "q": "average salary in qatar per month",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "salario minimo catar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "days off in kuwait in dcember 2026",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "dubai income tax expats salary",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "aramco chief executive engineer slaray",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "doha airport liquid limit in hand laggyage",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "qar 750 per month.",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 6.0
+  },
+  {
+   "q": "december 31 2026 saudi arabia qatar oman working day thursday new year holiday",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 3.0
+  },
+  {
+   "q": "avarage salary bahrian",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 8.0
+  },
+  {
+   "q": "big ticket abu dhabi can buy indian",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 7.0
+  },
+  {
+   "q": "doha 24 hour parking",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "salaire dun planificateur en qatar",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "uae big ticket",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
+  },
+  {
+   "q": "how much money do you need to live in sadrdinia? for a family of 5?",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "doha safe walk night",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "bank holidays in kuwait in january 2027",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "can uganda ciruzen visur dubai",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 5.0
+  },
+  {
+   "q": "höhe des unterhaltes in saudi arabien",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 9.0
+  },
+  {
+   "q": "convert aed to inr",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "qatar manager \"basic salary\" \"visa\" (retail or operations or logistics or facilities or \"area manager\")",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 1.0
+  },
+  {
+   "q": "799 aed / day",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 10.0
+  },
+  {
+   "q": "festività eid al bitr 2027 kuwait",
+   "impr": 1,
+   "clicks": 0,
+   "pos": 2.0
   }
  ]
 }

@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-10-01..2026-12-30",
+ "source": "Search Console API 2026-10-02..2026-12-31",
  "pages": [
   {
    "url": "https://visapoint.net/visa-check/romania",
@@ -165,7 +165,7 @@
   },
   {
    "url": "https://visapoint.net/",
-   "impressions": 169,
+   "impressions": 172,
    "clicks": 4,
    "queries": [
     [
@@ -188,9 +188,9 @@
     ],
     [
      "visa point",
-     9,
+     11,
      0,
-     48.2
+     54.5
     ],
     [
      "immigration point",
@@ -241,8 +241,8 @@
      64
     ]
    ],
-   "position": 28.3,
-   "ctr": 0.0237
+   "position": 29.0,
+   "ctr": 0.0233
   },
   {
    "url": "https://visapoint.net/passport-index",
@@ -2373,24 +2373,8 @@
    "ctr": 0.0
   },
   {
-   "url": "https://visapoint.net/farm-worker-salary-in-bulgaria-2026-gross-net-savings-guide",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [],
-   "position": 8.1,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://visapoint.net/serbia-work-permit-vs-residence-permit-how-to-switch-2026",
-   "impressions": 14,
-   "clicks": 0,
-   "queries": [],
-   "position": 6.9,
-   "ctr": 0.0
-  },
-  {
    "url": "https://visapoint.net/visa-check/turkey",
-   "impressions": 14,
+   "impressions": 15,
    "clicks": 0,
    "queries": [
     [
@@ -2404,6 +2388,12 @@
      2,
      0,
      3.5
+    ],
+    [
+     "check turkey",
+     1,
+     0,
+     5
     ],
     [
      "check turkey online",
@@ -2424,7 +2414,23 @@
      27
     ]
    ],
-   "position": 6.3,
+   "position": 6.2,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/farm-worker-salary-in-bulgaria-2026-gross-net-savings-guide",
+   "impressions": 14,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.1,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://visapoint.net/serbia-work-permit-vs-residence-permit-how-to-switch-2026",
+   "impressions": 14,
+   "clicks": 0,
+   "queries": [],
+   "position": 6.9,
    "ctr": 0.0
   },
   {

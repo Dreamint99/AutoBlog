@@ -1,5 +1,5 @@
 {
- "source": "Search Console API 2026-10-01..2026-12-30",
+ "source": "Search Console API 2026-10-02..2026-12-31",
  "pages": [
   {
    "url": "https://ninetymins.com/",
@@ -207,7 +207,7 @@
   },
   {
    "url": "https://ninetymins.com/league/ind-1",
-   "impressions": 20,
+   "impressions": 24,
    "clicks": 1,
    "queries": [
     [
@@ -247,10 +247,22 @@
      90
     ],
     [
+     "last isl match",
+     1,
+     0,
+     70
+    ],
+    [
      "show me answer",
      1,
      0,
      2
+    ],
+    [
+     "today hero indian super league match",
+     1,
+     0,
+     44
     ],
     [
      "today isl match",
@@ -259,8 +271,8 @@
      99
     ]
    ],
-   "position": 66.2,
-   "ctr": 0.05
+   "position": 60.1,
+   "ctr": 0.0417
   },
   {
    "url": "https://ninetymins.com/match/uefa-champions/401915396-lille-vs-galatasaray",
@@ -899,6 +911,33 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910237-raptors-vs-clippers",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [
+    [
+     "la clippers vs toronto raptors timeline",
+     1,
+     0,
+     100
+    ],
+    [
+     "raptors vs clippers live",
+     1,
+     0,
+     88
+    ],
+    [
+     "toronto raptors vs la clippers timeline",
+     1,
+     0,
+     92
+    ]
+   ],
+   "position": 93.3,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401938765-mavericks-vs-trail-blazers",
    "impressions": 3,
    "clicks": 0,
@@ -911,6 +950,14 @@
     ]
    ],
    "position": 95.3,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nhl/401893044-ducks-vs-devils",
+   "impressions": 3,
+   "clicks": 0,
+   "queries": [],
+   "position": 8.3,
    "ctr": 0.0
   },
   {
@@ -1271,27 +1318,6 @@
     ]
    ],
    "position": 66.5,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nba/401910237-raptors-vs-clippers",
-   "impressions": 2,
-   "clicks": 0,
-   "queries": [
-    [
-     "la clippers vs toronto raptors timeline",
-     1,
-     0,
-     100
-    ],
-    [
-     "toronto raptors vs la clippers timeline",
-     1,
-     0,
-     92
-    ]
-   ],
-   "position": 96.0,
    "ctr": 0.0
   },
   {
@@ -2016,6 +2042,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/match/nba/401910262-suns-vs-celtics",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "phoenix suns vs celtics timeline",
+     1,
+     0,
+     90
+    ]
+   ],
+   "position": 90.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/match/nba/401937104-raptors-vs-hornets",
    "impressions": 1,
    "clicks": 0,
@@ -2044,6 +2085,21 @@
    "clicks": 0,
    "queries": [],
    "position": 1.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/match/nhl/401892794-kraken-vs-blackhawks",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "seattle kraken vs chicago blackhawks",
+     1,
+     0,
+     95
+    ]
+   ],
+   "position": 95.0,
    "ctr": 0.0
   },
   {
@@ -2104,14 +2160,6 @@
     ]
    ],
    "position": 62.0,
-   "ctr": 0.0
-  },
-  {
-   "url": "https://ninetymins.com/match/nhl/401893044-ducks-vs-devils",
-   "impressions": 1,
-   "clicks": 0,
-   "queries": [],
-   "position": 9.0,
    "ctr": 0.0
   },
   {
@@ -2314,6 +2362,21 @@
    "ctr": 0.0
   },
   {
+   "url": "https://ninetymins.com/team/milan-football-103",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "risultati milan",
+     1,
+     0,
+     87
+    ]
+   ],
+   "position": 87.0,
+   "ctr": 0.0
+  },
+  {
    "url": "https://ninetymins.com/team/napoli-football-114",
    "impressions": 1,
    "clicks": 0,
@@ -2334,6 +2397,21 @@
    "clicks": 0,
    "queries": [],
    "position": 5.0,
+   "ctr": 0.0
+  },
+  {
+   "url": "https://ninetymins.com/team/rennes-football-169",
+   "impressions": 1,
+   "clicks": 0,
+   "queries": [
+    [
+     "rennes fc vs",
+     1,
+     0,
+     80
+    ]
+   ],
+   "position": 80.0,
    "ctr": 0.0
   },
   {
